@@ -55,22 +55,22 @@
       color: #ffffff;
     }
     .breaking {
-      background: #fef2f2;
+      background: #fee2e2;
       border-bottom: 1px solid #fecaca;
       color: #991b1b;
       padding: 10px 16px;
-      font-size: 14px;
       text-align: center;
+      font-size: 14px;
       font-weight: 600;
     }
     main {
-      max-width: 960px;
+      max-width: 1100px;
       margin: 24px auto;
       padding: 0 16px;
     }
     .news-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
       gap: 18px;
     }
     .card {
@@ -80,13 +80,20 @@
       box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      gap: 10px;
+    }
+    .card-img {
+      width: 100%;
+      height: 170px;
+      object-fit: cover;
+      border-radius: 6px;
+      background: #e5e7eb;
     }
     .tag {
       display: inline-block;
       width: fit-content;
       background: #fee2e2;
-      color: #991b1b;
+      color: #b91c1c;
       font-size: 12px;
       font-weight: 600;
       padding: 3px 10px;
@@ -95,10 +102,10 @@
     }
     .card h2 {
       font-size: 18px;
-      color: #111827;
+      line-height: 1.35;
     }
     .card h2 a {
-      color: inherit;
+      color: #111827;
       text-decoration: none;
     }
     .card h2 a:hover {
@@ -115,6 +122,7 @@
       margin-top: auto;
       padding-top: 8px;
       gap: 10px;
+      flex-wrap: wrap;
     }
     .date {
       font-size: 12px;
@@ -131,8 +139,8 @@
     }
     .status-msg {
       text-align: center;
-      color: #6b7280;
-      padding: 30px 10px;
+      color: #4b5563;
+      padding: 40px 16px;
       grid-column: 1 / -1;
     }
     footer {
@@ -140,7 +148,7 @@
       padding: 20px;
       margin-top: 30px;
       background: #111827;
-      color: #9ca3af;
+      color: #e5e7eb;
       font-size: 13px;
     }
   </style>
@@ -163,17 +171,66 @@
   </div>
 
   <main>
-    <div class="news-grid" id="newsGrid">
+    <section class="news-grid" id="newsGrid">
       <p class="status-msg">Taaza khabrein load ho rahi hain...</p>
-    </div>
+    </section>
   </main>
 
   <footer>
-    &copy; 2026 The News. All rights reserved.
+    <p>&copy; 2026 The News. All rights reserved.</p>
   </footer>
 
   <script>
     let currentCategory = "all";
+
+    function extractArticles(data) {
+      if (Array.isArray(data)) {
+        return data;
+      }
+
+      if (data && data.en && typeof data.en === "object") {
+        const articles = [];
+        const seen = new Set();
+        const keys = Object.keys(data.en);
+        const orderedKeys = [
+          ...keys.filter((k) => k.toLowerCase() !== "all"),
+          ...keys.filter((k) => k.toLowerCase() === "all")
+        ];
+
+        orderedKeys.forEach((key) => {
+          if (Array.isArray(data.en[key])) {
+            data.en[key].forEach((item) => {
+              const uniqueKey = item.id || item.link || item.title;
+              if (uniqueKey && !seen.has(uniqueKey)) {
+                seen.add(uniqueKey);
+                articles.push({
+                  ...item,
+                  _section: key
+                });
+              }
+            });
+          }
+        });
+
+        return articles;
+      }
+
+      return (data && (data.articles || data.news || data.items)) || [];
+    }
+
+    function formatDate(item) {
+      if (item.pubTimeMs) {
+        const d = new Date(item.pubTimeMs);
+        if (!isNaN(d.getTime())) {
+          return d.toLocaleDateString("en-IN", {
+            day: "numeric",
+            month: "short",
+            year: "numeric"
+          });
+        }
+      }
+      return item.date || item.published || item.publishedAt || item.time || "Updated today";
+    }
 
     async function loadNews() {
       const grid = document.getElementById("newsGrid");
@@ -186,12 +243,10 @@
         }
 
         const data = await response.json();
-        const articles = Array.isArray(data)
-          ? data
-          : (data.articles || data.news || data.items || []);
+        const articles = extractArticles(data);
 
         if (!articles.length) {
-          grid.innerHTML = '<p class="status-msg">Abhi koi news available nahi hai.</p>';
+          grid.innerHTML = `<p class="status-msg">Abhi koi news available nahi hai.</p>`;
           breakingBar.textContent = "Breaking: The News website live hai!";
           return;
         }
@@ -202,19 +257,51 @@
         grid.innerHTML = "";
 
         articles.forEach((item) => {
-          const category = (item.category || item.tag || "india").toString().trim();
+          const displayTag =
+            (item._section && item._section.toLowerCase() !== "all" ? item._section : "") ||
+            (item.category && item.category.toLowerCase() !== "all" ? item.category : "") ||
+            item.examTag ||
+            item.tag ||
+            "General";
+
           const title = item.title || item.headline || "Untitled News";
           const summary = item.description || item.summary || item.content || "";
-          const dateText = item.date || item.published || item.publishedAt || item.time || "Updated today";
+          const dateText = formatDate(item);
+          const sourceText = item.source ? `${item.source} • ${dateText}` : dateText;
           const url = item.link || item.url || "";
+          const imageUrl = item.imageUrl || item.image || "";
+
+          const searchableText = [
+            item._section,
+            item.category,
+            item.examTag,
+            item.tag,
+            item.source,
+            title
+          ]
+            .filter(Boolean)
+            .join(" ")
+            .toLowerCase();
 
           const card = document.createElement("article");
           card.className = "card";
-          card.dataset.category = category.toLowerCase();
+          card.dataset.category = searchableText;
+
+          if (imageUrl) {
+            const imgEl = document.createElement("img");
+            imgEl.className = "card-img";
+            imgEl.src = imageUrl;
+            imgEl.alt = title;
+            imgEl.loading = "lazy";
+            imgEl.onerror = function () {
+              this.remove();
+            };
+            card.appendChild(imgEl);
+          }
 
           const tagEl = document.createElement("span");
           tagEl.className = "tag";
-          tagEl.textContent = category;
+          tagEl.textContent = displayTag;
           card.appendChild(tagEl);
 
           const titleEl = document.createElement("h2");
@@ -241,7 +328,7 @@
 
           const dateEl = document.createElement("span");
           dateEl.className = "date";
-          dateEl.textContent = dateText;
+          dateEl.textContent = sourceText;
           footerEl.appendChild(dateEl);
 
           if (url) {
@@ -250,7 +337,7 @@
             moreLink.href = url;
             moreLink.target = "_blank";
             moreLink.rel = "noopener noreferrer";
-            moreLink.textContent = "Padhein →";
+            moreLink.textContent = "Padhein ->";
             footerEl.appendChild(moreLink);
           }
 
@@ -259,22 +346,37 @@
         });
 
         applyFilter(currentCategory);
-      } catch (err) {
-        console.error(err);
-        grid.innerHTML = '<p class="status-msg">News load karne mein error aaya. Thodi der baad refresh karein.</p>';
-        breakingBar.textContent = "Breaking: News fetch nahi ho paayi.";
+      } catch (error) {
+        console.error(error);
+        grid.innerHTML = `<p class="status-msg">News load karne mein error aaya. Thodi der baad refresh karein.</p>`;
+        breakingBar.textContent = "Breaking: News fetch nahi ho payi.";
       }
     }
 
     function applyFilter(category) {
+      const grid = document.getElementById("newsGrid");
       const cards = document.querySelectorAll(".card");
+      let visibleCount = 0;
+
       cards.forEach((card) => {
-        if (category === "all" || card.dataset.category === category) {
+        if (category === "all" || card.dataset.category.includes(category)) {
           card.style.display = "flex";
+          visibleCount++;
         } else {
           card.style.display = "none";
         }
       });
+
+      const oldMsg = document.getElementById("emptyFilterMsg");
+      if (oldMsg) oldMsg.remove();
+
+      if (cards.length > 0 && visibleCount === 0) {
+        const msg = document.createElement("p");
+        msg.id = "emptyFilterMsg";
+        msg.className = "status-msg";
+        msg.textContent = "Is category mein abhi koi news available nahi hai.";
+        grid.appendChild(msg);
+      }
     }
 
     function filterNews(category, btn) {
