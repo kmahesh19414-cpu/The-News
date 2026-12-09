@@ -91,20 +91,49 @@
       font-weight: 600;
       padding: 3px 10px;
       border-radius: 12px;
+      text-transform: capitalize;
     }
     .card h2 {
       font-size: 18px;
       color: #111827;
     }
+    .card h2 a {
+      color: inherit;
+      text-decoration: none;
+    }
+    .card h2 a:hover {
+      color: #b91c1c;
+    }
     .card p {
       font-size: 14px;
       color: #4b5563;
     }
+    .card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: auto;
+      padding-top: 8px;
+      gap: 10px;
+    }
     .date {
       font-size: 12px;
       color: #6b7280;
-      margin-top: auto;
-      padding-top: 8px;
+    }
+    .read-more {
+      font-size: 13px;
+      font-weight: 600;
+      color: #b91c1c;
+      text-decoration: none;
+    }
+    .read-more:hover {
+      text-decoration: underline;
+    }
+    .status-msg {
+      text-align: center;
+      color: #6b7280;
+      padding: 30px 10px;
+      grid-column: 1 / -1;
     }
     footer {
       text-align: center;
@@ -117,45 +146,25 @@
   </style>
 </head>
 <body>
-
   <header>
     <h1>THE NEWS</h1>
     <p>Har zaroori khabar, sabse tez</p>
   </header>
 
-  <nav>
+  <nav id="categoryNav">
     <button class="active" onclick="filterNews('all', this)">All</button>
     <button onclick="filterNews('india', this)">India</button>
     <button onclick="filterNews('tech', this)">Tech</button>
     <button onclick="filterNews('sports', this)">Sports</button>
   </nav>
 
-  <div class="breaking">
-    Breaking: The News website ab live ho chuki hai!
+  <div class="breaking" id="breakingBar">
+    Breaking: Latest news load ho rahi hai...
   </div>
 
   <main>
     <div class="news-grid" id="newsGrid">
-      <article class="card" data-category="india">
-        <span class="tag">India</span>
-        <h2>Digital India mein naye startups ka tezi se vikas</h2>
-        <p>Desh ke chhote shehron se bhi ab naye tech startups ubhar kar samne aa rahe hain aur rozgaar badha rahe hain.</p>
-        <div class="date">Updated today</div>
-      </article>
-
-      <article class="card" data-category="tech">
-        <span class="tag">Tech</span>
-        <h2>AI aur Web Development seekhna hua pehle se aasaan</h2>
-        <p>Free online tools aur GitHub Pages ki madad se students bina kisi kharch ke apni khud ki website bana sakte hain.</p>
-        <div class="date">Updated today</div>
-      </article>
-
-      <article class="card" data-category="sports">
-        <span class="tag">Sports</span>
-        <h2>Cricket season ke liye young players ki zabardast taiyari</h2>
-        <p>Domestic tournaments mein shandaar pradarshan ke baad kai naye khiladiyon par sabki nazrein tiki hui hain.</p>
-        <div class="date">Updated today</div>
-      </article>
+      <p class="status-msg">Taaza khabrein load ho rahi hain...</p>
     </div>
   </main>
 
@@ -164,13 +173,102 @@
   </footer>
 
   <script>
-    function filterNews(category, btn) {
-      const buttons = document.querySelectorAll("nav button");
-      buttons.forEach(b => b.classList.remove("active"));
-      btn.classList.add("active");
+    let currentCategory = "all";
 
+    async function loadNews() {
+      const grid = document.getElementById("newsGrid");
+      const breakingBar = document.getElementById("breakingBar");
+
+      try {
+        const response = await fetch("news.json?t=" + Date.now());
+        if (!response.ok) {
+          throw new Error("news.json load nahi hui");
+        }
+
+        const data = await response.json();
+        const articles = Array.isArray(data)
+          ? data
+          : (data.articles || data.news || data.items || []);
+
+        if (!articles.length) {
+          grid.innerHTML = '<p class="status-msg">Abhi koi news available nahi hai.</p>';
+          breakingBar.textContent = "Breaking: The News website live hai!";
+          return;
+        }
+
+        const firstTitle = articles[0].title || articles[0].headline || "Latest updates live hain!";
+        breakingBar.textContent = "Breaking: " + firstTitle;
+
+        grid.innerHTML = "";
+
+        articles.forEach((item) => {
+          const category = (item.category || item.tag || "india").toString().trim();
+          const title = item.title || item.headline || "Untitled News";
+          const summary = item.description || item.summary || item.content || "";
+          const dateText = item.date || item.published || item.publishedAt || item.time || "Updated today";
+          const url = item.link || item.url || "";
+
+          const card = document.createElement("article");
+          card.className = "card";
+          card.dataset.category = category.toLowerCase();
+
+          const tagEl = document.createElement("span");
+          tagEl.className = "tag";
+          tagEl.textContent = category;
+          card.appendChild(tagEl);
+
+          const titleEl = document.createElement("h2");
+          if (url) {
+            const titleLink = document.createElement("a");
+            titleLink.href = url;
+            titleLink.target = "_blank";
+            titleLink.rel = "noopener noreferrer";
+            titleLink.textContent = title;
+            titleEl.appendChild(titleLink);
+          } else {
+            titleEl.textContent = title;
+          }
+          card.appendChild(titleEl);
+
+          if (summary) {
+            const descEl = document.createElement("p");
+            descEl.textContent = summary;
+            card.appendChild(descEl);
+          }
+
+          const footerEl = document.createElement("div");
+          footerEl.className = "card-footer";
+
+          const dateEl = document.createElement("span");
+          dateEl.className = "date";
+          dateEl.textContent = dateText;
+          footerEl.appendChild(dateEl);
+
+          if (url) {
+            const moreLink = document.createElement("a");
+            moreLink.className = "read-more";
+            moreLink.href = url;
+            moreLink.target = "_blank";
+            moreLink.rel = "noopener noreferrer";
+            moreLink.textContent = "Padhein →";
+            footerEl.appendChild(moreLink);
+          }
+
+          card.appendChild(footerEl);
+          grid.appendChild(card);
+        });
+
+        applyFilter(currentCategory);
+      } catch (err) {
+        console.error(err);
+        grid.innerHTML = '<p class="status-msg">News load karne mein error aaya. Thodi der baad refresh karein.</p>';
+        breakingBar.textContent = "Breaking: News fetch nahi ho paayi.";
+      }
+    }
+
+    function applyFilter(category) {
       const cards = document.querySelectorAll(".card");
-      cards.forEach(card => {
+      cards.forEach((card) => {
         if (category === "all" || card.dataset.category === category) {
           card.style.display = "flex";
         } else {
@@ -178,7 +276,16 @@
         }
       });
     }
-  </script>
 
+    function filterNews(category, btn) {
+      currentCategory = category;
+      const buttons = document.querySelectorAll("nav button");
+      buttons.forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      applyFilter(category);
+    }
+
+    loadNews();
+  </script>
 </body>
 </html>
