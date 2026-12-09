@@ -1,0 +1,506 @@
+import concurrent.futures
+import datetime
+import email.utils
+import hashlib
+import html
+import json
+import re
+import ssl
+import time
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+
+CATEGORIES = [
+    "All",
+    "National",
+    "Geography",
+    "Politics",
+    "Technology",
+    "Economy",
+    "Sports",
+    "World",
+]
+
+BLOCKED_KEYWORDS = [
+    "बॉलीवुड", "अभिनेता", "अभिनेत्री", "सेंसर बोर्ड", "फिल्म", "बॉक्स ऑफिस",
+    "रियलिटी शो", "बिग बॉस", "राशिफल", "ज्योतिष", "कुंडली", "तलाक", "लव लाइफ",
+    "अफेयर", "बिकिनी", "वायरल वीडियो", "सीरियल", "ट्रेलर", "टीजर", "हनीमून",
+    "रेप", "कत्ल", "खुदकुशी", "मर्डर", "हत्याकांड", "बलात्कार", "सुसाइड",
+    "स्मार्टफोन", "गेमिंग", "वीडियो गेम", "जीटीए", "पबजी", "फ्री फायर",
+    "रिचार्ज", "प्रीपेड", "पोस्टपेड", "ब्रॉडबैंड", "एयरफाइबर", "स्मार्ट टीवी",
+    "ईयरबड्स", "स्मार्टवॉच", "आईफोन", "वनप्लस", "रेडमी", "रियलमी", "वीवो", "ओप्पो",
+    "bollywood", "bigg boss", "box office", "celebrity", "actress", "actor",
+    "horoscope", "astrology", "zodiac", "trailer", "teaser", "gossip",
+    "viral video", "reality show", "tv serial", "divorce", "dating",
+    "wedding pics", "fashion week", "bikini", "murder", "rape", "suicide",
+    "movie review", "ott release", "gta 6", "video game", "playstation",
+    "samsung galaxy", "iphone", "oneplus", "redmi", "realme", "recharge plan",
+    "prepaid plan", "smart tv", "earbuds", "smartwatch", "unboxing", "sale offer",
+]
+
+GEO_KEYWORDS = [
+    "भूगोल", "नदी", "पर्वत", "हिमालय", "जलवायु", "मानसून", "चक्रवात", "भूकंप",
+    "ज्वालामुखी", "ग्लेशियर", "पर्यावरण", "वन्यजीव", "राष्ट्रीय उद्यान", "महासागर",
+    "प्रदूषण", "वायु गुणवत्ता", "बाढ़", "सूखा", "मौसम विभाग", "रामसर", "जैव विविधता",
+    "geography", "river", "mountain", "himalaya", "climate", "monsoon", "cyclone",
+    "earthquake", "volcano", "glacier", "environment", "wildlife", "national park",
+    "ocean", "forest", "biodiversity", "wetland", "ramsar", "weather", "pollution", "aqi",
+]
+
+POLITY_KEYWORDS = [
+    "संविधान", "सुप्रीम कोर्ट", "उच्च न्यायालय", "हाईकोर्ट", "संसद", "लोकसभा",
+    "राज्यसभा", "विधेयक", "अधिनियम", "राष्ट्रपति", "प्रधानमंत्री", "चुनाव आयोग",
+    "राज्यपाल", "सरकारी योजना", "मंत्रालय", "कैबिनेट", "नीति आयोग", "अनुच्छेद",
+    "केंद्र सरकार", "संशोधन", "कानून", "अध्यादेश",
+    "constitution", "supreme court", "high court", "parliament", "lok sabha",
+    "rajya sabha", "bill", "act", "president", "prime minister", "election commission",
+    "governor", "scheme", "yojana", "ministry", "cabinet", "niti aayog", "amendment",
+    "judiciary", "policy", "governance",
+]
+
+SCITECH_KEYWORDS = [
+    "इसरो", "नासा", "अंतरिक्ष", "उपग्रह", "रॉकेट", "मिसाइल", "डीआरडीओ", "टेलीस्कोप",
+    "वैज्ञानिक", "विज्ञान", "कृत्रिम बुद्धिमत्ता", "सैटेलाइट", "चंद्रयान", "गगनयान",
+    "रक्षा", "नौसेना", "वायुसेना", "थलसेना", "परमाणु", "सौर ऊर्जा", "सेमीकंडक्टर",
+    "isro", "nasa", "space", "satellite", "rocket", "missile", "drdo", "telescope",
+    "science", "scientist", "quantum", "artificial intelligence", "spacecraft",
+    "defence", "defense", "navy", "air force", "nuclear", "solar", "renewable",
+    "vaccine", "semiconductor", "cyber", "orbit",
+]
+
+ECONOMY_KEYWORDS = [
+    "आरबीआई", "रिजर्व बैंक", "बजट", "जीडीपी", "मुद्रास्फीति", "महंगाई", "अर्थव्यवस्था",
+    "निर्यात", "आयात", "जीएसटी", "आयकर", "रेपो रेट", "व्यापार", "निवेश", "शेयर बाजार",
+    "विश्व बैंक", "आईएमएफ", "यूपीआई", "रुपया", "सेबी", "बैंकिंग", "सेंसेक्स", "निफ्टी",
+    "rbi", "reserve bank", "budget", "gdp", "inflation", "economy", "economic",
+    "export", "import", "gst", "income tax", "repo rate", "trade", "investment",
+    "world bank", "imf", "upi", "rupee", "fiscal", "sebi", "monetary", "banking",
+]
+
+WORLD_KEYWORDS = [
+    "संयुक्त राष्ट्र", "यूनेस्को", "जी20", "ब्रिक्स", "नाटो", "शिखर सम्मेलन",
+    "द्विपक्षीय", "संधि", "विदेश नीति", "अंतरराष्ट्रीय", "विदेश मंत्री", "अमेरिका",
+    "चीन", "रूस", "यूरोप", "जापान", "इजरायल", "ईरान", "यूक्रेन", "क्वाड",
+    "united nations", "unesco", "g20", "g7", "brics", "nato", "quad", "asean",
+    "summit", "treaty", "bilateral", "diplomatic", "foreign", "global",
+    "international", "geopolitics", "ukraine", "russia", "china", "europe",
+]
+
+SPORTS_KEYWORDS = [
+    "पुरस्कार", "नोबेल", "भारत रत्न", "पद्मश्री", "पद्म भूषण", "ओलंपिक",
+    "एशियाई खेल", "विश्व कप", "चैंपियन", "स्वर्ण पदक", "खेल रत्न", "अर्जुन पुरस्कार",
+    "शतरंज", "एथलेटिक्स", "हॉकी", "बैडमिंटन", "क्रिकेट", "बीसीसीआई", "आईसीसी", "फीफा",
+    "award", "nobel", "bharat ratna", "padma", "olympic", "asian games", "world cup",
+    "championship", "gold medal", "chess", "athletics", "hockey", "badminton",
+    "cricket", "fifa", "icc", "trophy", "tournament",
+]
+
+IMG_PATTERN = re.compile(r'<img[^>]+(?:src|data-src)=["\']([^"\']+)["\']', re.IGNORECASE)
+TAG_PATTERN = re.compile(r"<[^>]+>")
+SCRIPT_STYLE_PATTERN = re.compile(r"<(script|style)[^>]*>[\s\S]*?</\1>", re.IGNORECASE)
+URL_PATTERN = re.compile(r"https?://\S+")
+SPACE_PATTERN = re.compile(r"\s+")
+
+
+def google_news_url(query: str, is_hindi: bool) -> str:
+    encoded = urllib.parse.quote_plus(f"{query} when:3d")
+    if is_hindi:
+        return f"https://news.google.com/rss/search?q={encoded}&hl=hi&gl=IN&ceid=IN:hi"
+    return f"https://news.google.com/rss/search?q={encoded}&hl=en-IN&gl=IN&ceid=IN:en"
+
+
+def get_feeds(category: str, is_hindi: bool):
+    if is_hindi:
+        mapping = {
+            "National": [
+                ("NDTV India", "https://feeds.feedburner.com/ndtvkhabar-india"),
+                ("Navbharat", "https://navbharattimes.indiatimes.com/rssfeeds/1564454.cms"),
+                ("Amar Ujala", "https://www.amarujala.com/rss/india-news.xml"),
+                ("BBC Hindi", "https://feeds.bbci.co.uk/hindi/rss.xml"),
+            ],
+            "Geography": [
+                ("Zee Science", "https://zeenews.india.com/hindi/science.xml"),
+                ("BBC Hindi", "https://feeds.bbci.co.uk/hindi/rss.xml"),
+                ("Amar Ujala", "https://www.amarujala.com/rss/india-news.xml"),
+                ("Geo Fresh", google_news_url("भूगोल OR पर्यावरण OR जलवायु OR मानसून OR भूकंप भारत", True)),
+            ],
+            "Politics": [
+                ("NDTV India", "https://feeds.feedburner.com/ndtvkhabar-india"),
+                ("Zee India", "https://zeenews.india.com/hindi/india.xml"),
+                ("Navbharat", "https://navbharattimes.indiatimes.com/rssfeeds/1564454.cms"),
+                ("Polity Fresh", google_news_url("सुप्रीम कोर्ट OR संसद OR संविधान OR सरकारी योजना", True)),
+            ],
+            "Technology": [
+                ("Zee Science", "https://zeenews.india.com/hindi/science.xml"),
+                ("Amar Ujala Tech", "https://www.amarujala.com/rss/technology.xml"),
+                ("Navbharat Tech", "https://navbharattimes.indiatimes.com/rssfeeds/18285060.cms"),
+                ("Sci Fresh", google_news_url("इसरो OR नासा OR अंतरिक्ष OR डीआरडीओ OR विज्ञान", True)),
+            ],
+            "Economy": [
+                ("NDTV Business", "https://feeds.feedburner.com/ndtvkhabar-business"),
+                ("Navbharat Biz", "https://navbharattimes.indiatimes.com/rssfeeds/2279786.cms"),
+                ("Amar Ujala Biz", "https://www.amarujala.com/rss/business.xml"),
+                ("Zee Business", "https://zeenews.india.com/hindi/business.xml"),
+            ],
+            "Sports": [
+                ("NDTV Sports", "https://feeds.feedburner.com/ndtvkhabar-sports"),
+                ("Navbharat Sports", "https://navbharattimes.indiatimes.com/rssfeeds/2279790.cms"),
+                ("Amar Ujala Sports", "https://www.amarujala.com/rss/sports.xml"),
+                ("Zee Sports", "https://zeenews.india.com/hindi/sports.xml"),
+            ],
+            "World": [
+                ("NDTV World", "https://feeds.feedburner.com/ndtvkhabar-world"),
+                ("Navbharat World", "https://navbharattimes.indiatimes.com/rssfeeds/2279801.cms"),
+                ("Amar Ujala World", "https://www.amarujala.com/rss/world.xml"),
+                ("Zee World", "https://zeenews.india.com/hindi/world.xml"),
+            ],
+        }
+        return mapping.get(
+            category,
+            [
+                ("NDTV India", "https://feeds.feedburner.com/ndtvkhabar-india"),
+                ("NDTV World", "https://feeds.feedburner.com/ndtvkhabar-world"),
+                ("NDTV Business", "https://feeds.feedburner.com/ndtvkhabar-business"),
+                ("BBC Hindi", "https://feeds.bbci.co.uk/hindi/rss.xml"),
+                ("Navbharat", "https://navbharattimes.indiatimes.com/rssfeeds/1564454.cms"),
+            ],
+        )
+    else:
+        mapping = {
+            "National": [
+                ("The Hindu", "https://www.thehindu.com/news/national/feeder/default.rss"),
+                ("NDTV India", "https://feeds.feedburner.com/ndtvnews-india-news"),
+            ],
+            "Geography": [
+                ("The Hindu Env", "https://www.thehindu.com/sci-tech/energy-and-environment/feeder/default.rss"),
+                ("BBC Env & Sci", "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"),
+            ],
+            "Politics": [
+                ("The Hindu", "https://www.thehindu.com/news/national/feeder/default.rss"),
+                ("NDTV India", "https://feeds.feedburner.com/ndtvnews-india-news"),
+            ],
+            "Technology": [
+                ("The Hindu Sci", "https://www.thehindu.com/sci-tech/science/feeder/default.rss"),
+                ("BBC Science", "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"),
+                ("The Hindu Tech", "https://www.thehindu.com/sci-tech/technology/feeder/default.rss"),
+            ],
+            "Economy": [
+                ("The Hindu Econ", "https://www.thehindu.com/business/Economy/feeder/default.rss"),
+                ("NDTV Profit", "https://feeds.feedburner.com/ndtvprofit-latest"),
+            ],
+            "Sports": [
+                ("The Hindu Sport", "https://www.thehindu.com/sport/feeder/default.rss"),
+                ("NDTV Sports", "https://feeds.feedburner.com/ndtvsports-latest"),
+            ],
+            "World": [
+                ("BBC World", "https://feeds.bbci.co.uk/news/world/rss.xml"),
+                ("The Hindu World", "https://www.thehindu.com/news/international/feeder/default.rss"),
+                ("NDTV World", "https://feeds.feedburner.com/ndtvnews-world-news"),
+            ],
+        }
+        return mapping.get(
+            category,
+            [
+                ("The Hindu", "https://www.thehindu.com/news/national/feeder/default.rss"),
+                ("The Hindu Env", "https://www.thehindu.com/sci-tech/energy-and-environment/feeder/default.rss"),
+                ("The Hindu Econ", "https://www.thehindu.com/business/Economy/feeder/default.rss"),
+                ("BBC World", "https://feeds.bbci.co.uk/news/world/rss.xml"),
+            ],
+        )
+
+
+def clean_html(raw: str) -> str:
+    if not raw:
+        return ""
+    text = SCRIPT_STYLE_PATTERN.sub(" ", raw)
+    for _ in range(2):
+        text = html.unescape(text)
+        text = TAG_PATTERN.sub(" ", text)
+    text = text.replace("\u00a0", " ")
+    text = URL_PATTERN.sub(" ", text)
+    text = SPACE_PATTERN.sub(" ", text).strip()
+
+    for marker in ["यह भी पढ़ें", "ये भी पढ़ें", "Read Also", "Also Read", "Must Read"]:
+        idx = text.lower().find(marker.lower())
+        if idx > 25:
+            text = text[:idx].strip()
+    return text
+
+
+def normalize_image(url: str) -> str:
+    if not url:
+        return ""
+    url = url.strip()
+    if url.startswith("//"):
+        url = "https:" + url
+    if "ichef.bbci.co.uk" in url and "/240/" in url:
+        url = url.replace("/240/", "/800/")
+    return url if url.startswith("http") else ""
+
+
+def has_devanagari(text: str) -> bool:
+    return sum(1 for ch in text if "\u0900" <= ch <= "\u097F") >= 3
+
+
+def parse_pub_ms(date_str: str) -> int:
+    now_ms = int(time.time() * 1000)
+    if not date_str:
+        return now_ms
+    date_str = date_str.strip()
+    try:
+        dt = email.utils.parsedate_to_datetime(date_str)
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=datetime.timezone.utc)
+        return int(dt.timestamp() * 1000)
+    except Exception:
+        pass
+    try:
+        dt = datetime.datetime.fromisoformat(date_str.replace("Z", "+00:00"))
+        return int(dt.timestamp() * 1000)
+    except Exception:
+        return now_ms
+
+
+def local_tag(tag: str) -> str:
+    return tag.split("}")[-1].lower() if tag else ""
+
+
+def fetch_rss(url: str, source_name: str, category: str):
+    items = []
+    try:
+        req = urllib.request.Request(
+            url,
+            headers={
+                "User-Agent": "Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 Chrome/124.0 Mobile Safari/537.36",
+                "Accept": "application/rss+xml, application/xml, text/xml, */*",
+            },
+        )
+        ctx = ssl.create_default_context()
+        with urllib.request.urlopen(req, timeout=10, context=ctx) as resp:
+            raw_xml = resp.read()
+        root = ET.fromstring(raw_xml)
+    except Exception:
+        return items
+
+    for elem in root.iter():
+        if local_tag(elem.tag) not in ("item", "entry"):
+            continue
+        if len(items) >= 18:
+            break
+
+        title = ""
+        desc = ""
+        link = ""
+        image_url = ""
+        pub_date = ""
+        item_source = source_name
+
+        for child in elem:
+            t = local_tag(child.tag)
+            txt = (child.text or "").strip()
+
+            if t == "title" and not title:
+                title = txt
+            elif t == "source" and txt:
+                item_source = clean_html(txt) or item_source
+            elif t in ("description", "summary", "encoded"):
+                if not image_url and txt:
+                    m = IMG_PATTERN.search(html.unescape(txt))
+                    if m:
+                        image_url = m.group(1)
+                cleaned = clean_html(txt)
+                if not desc or (len(cleaned) > len(desc) and len(desc) < 40):
+                    desc = cleaned
+            elif t == "link" and not link:
+                href = child.attrib.get("href", "").strip()
+                link = href if href else txt
+            elif t in ("pubdate", "published", "updated", "date") and not pub_date:
+                pub_date = txt
+            elif t in ("storyimage", "fullimage", "thumbimage", "image_url") and not image_url:
+                if txt.startswith("http"):
+                    image_url = txt
+            elif t in ("content", "thumbnail", "enclosure", "image") and not image_url:
+                u = child.attrib.get("url", "").strip()
+                tp = child.attrib.get("type", "").strip().lower()
+                if u.startswith("http") and (
+                    not tp
+                    or tp.startswith("image")
+                    or any(ext in u.lower() for ext in (".jpg", ".jpeg", ".png", ".webp", "ichef.bbci"))
+                ):
+                    image_url = u
+
+        clean_title = clean_html(title)
+        if not clean_title:
+            continue
+
+        dash_idx = clean_title.rfind(" - ")
+        if dash_idx > 22:
+            pub = clean_title[dash_idx + 3 :].strip()
+            if 2 <= len(pub) <= 30:
+                item_source = pub
+                clean_title = clean_title[:dash_idx].strip()
+
+        if desc.lower() == clean_title.lower() or (
+            len(desc) <= len(clean_title) + 12 and desc.lower().startswith(clean_title[:25].lower())
+        ):
+            desc = ""
+
+        pub_ms = parse_pub_ms(pub_date)
+        uid = hashlib.md5((link or clean_title).encode("utf-8")).hexdigest()[:12]
+        items.append(
+            {
+                "id": uid,
+                "title": clean_title,
+                "description": desc,
+                "link": link,
+                "imageUrl": normalize_image(image_url),
+                "pubTimeMs": pub_ms,
+                "source": item_source,
+                "category": category,
+                "examTag": "",
+                "isLive": False,
+            }
+        )
+    return items
+
+
+def count_hits(title: str, desc: str, keywords) -> int:
+    hits = 0
+    for kw in keywords:
+        if kw in title:
+            hits += 3
+        elif kw in desc:
+            hits += 1
+    return hits
+
+
+def detect_exam_tag(item: dict, category: str, is_hindi: bool) -> str:
+    t = item["title"].lower()
+    d = item["description"].lower()
+    scores = [
+        ("GEO", count_hits(t, d, GEO_KEYWORDS)),
+        ("SCI", count_hits(t, d, SCITECH_KEYWORDS)),
+        ("ECON", count_hits(t, d, ECONOMY_KEYWORDS)),
+        ("POL", count_hits(t, d, POLITY_KEYWORDS)),
+        ("WORLD", count_hits(t, d, WORLD_KEYWORDS)),
+        ("SPORT", count_hits(t, d, SPORTS_KEYWORDS)),
+    ]
+    top_key, top_val = max(scores, key=lambda x: x[1])
+    if top_val >= 2:
+        labels = {
+            "GEO": ("Geography & Env", "भूगोल व पर्यावरण"),
+            "SCI": ("Sci & Space", "विज्ञान व अंतरिक्ष"),
+            "ECON": ("Economy", "अर्थव्यवस्था"),
+            "POL": ("Polity & Schemes", "राजव्यवस्था"),
+            "WORLD": ("International", "अंतरराष्ट्रीय"),
+            "SPORT": ("Sports & Awards", "खेल व पुरस्कार"),
+        }
+        return labels[top_key][1] if is_hindi else labels[top_key][0]
+
+    fallback = {
+        "Geography": ("Geography & Env", "भूगोल व पर्यावरण"),
+        "Economy": ("Economy", "अर्थव्यवस्था"),
+        "Sports": ("Sports & Awards", "खेल व पुरस्कार"),
+        "World": ("International", "अंतरराष्ट्रीय"),
+        "Technology": ("Sci & Tech", "विज्ञान व तकनीक"),
+        "Politics": ("Polity", "राजव्यवस्था"),
+        "National": ("National", "राष्ट्रीय"),
+    }
+    en, hi = fallback.get(category, ("Current Affairs", "करेंट अफेयर्स"))
+    return hi if is_hindi else en
+
+
+def compute_score(item: dict, category: str, now_ms: int) -> int:
+    t = item["title"].lower()
+    d = item["description"].lower()
+    score = 35 if item["imageUrl"].startswith("http") else 0
+
+    age_hrs = max(0, (now_ms - item["pubTimeMs"]) // 3600000)
+    if age_hrs <= 6:
+        score += 26
+    elif age_hrs <= 24:
+        score += 20
+    elif age_hrs <= 48:
+        score += 12
+    elif age_hrs <= 96:
+        score += 5
+
+    score += count_hits(t, d, GEO_KEYWORDS) * (5 if category == "Geography" else 2)
+    score += count_hits(t, d, POLITY_KEYWORDS) * (5 if category in ("Politics", "National") else 2)
+    score += count_hits(t, d, SCITECH_KEYWORDS) * (5 if category == "Technology" else 2)
+    score += count_hits(t, d, ECONOMY_KEYWORDS) * (5 if category == "Economy" else 2)
+    score += count_hits(t, d, WORLD_KEYWORDS) * (5 if category == "World" else 2)
+    score += count_hits(t, d, SPORTS_KEYWORDS) * (5 if category == "Sports" else 2)
+    return score
+
+
+def build_category(category: str, is_hindi: bool, feed_cache: dict):
+    now_ms = int(time.time() * 1000)
+    seven_days_ms = 7 * 24 * 60 * 60 * 1000
+    seen = set()
+    scored = []
+
+    for source_name, url in get_feeds(category, is_hindi):
+        for raw_item in feed_cache.get((url, source_name), []):
+            key = raw_item["title"].lower()[:46]
+            if key in seen:
+                continue
+            seen.add(key)
+
+            combo = f"{raw_item['title']} {raw_item['description']}".lower()
+            if any(b in combo for b in BLOCKED_KEYWORDS):
+                continue
+            if is_hindi and not has_devanagari(raw_item["title"]):
+                continue
+            if raw_item["pubTimeMs"] > 0 and (now_ms - raw_item["pubTimeMs"]) > seven_days_ms:
+                continue
+
+            item = dict(raw_item)
+            item["category"] = category
+            item["examTag"] = detect_exam_tag(item, category, is_hindi)
+            scored.append((compute_score(item, category, now_ms), item))
+
+    scored.sort(key=lambda x: x[0], reverse=True)
+    result = [x[1] for x in scored[:26]]
+    for idx in range(min(2, len(result))):
+        result[idx]["isLive"] = True
+    return result
+
+
+def main():
+    unique_tasks = {}
+    for is_hindi in (False, True):
+        for cat in CATEGORIES:
+            for source_name, url in get_feeds(cat, is_hindi):
+                unique_tasks[(url, source_name)] = cat
+
+    feed_cache = {}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
+        future_map = {
+            pool.submit(fetch_rss, url, src, cat): (url, src)
+            for (url, src), cat in unique_tasks.items()
+        }
+        for fut in concurrent.futures.as_completed(future_map):
+            key = future_map[fut]
+            try:
+                feed_cache[key] = fut.result()
+            except Exception:
+                feed_cache[key] = []
+
+    now_utc = datetime.datetime.now(datetime.timezone.utc)
+    payload = {
+        "updatedAt": now_utc.strftime("%Y-%m-%d %H:%M UTC"),
+        "updatedMs": int(now_utc.timestamp() * 1000),
+        "en": {cat: build_category(cat, False, feed_cache) for cat in CATEGORIES},
+        "hi": {cat: build_category(cat, True, feed_cache) for cat in CATEGORIES},
+    }
+
+    with open("news.json", "w", encoding="utf-8") as f:
+        json.dump(payload, f, ensure_ascii=False, indent=2)
+
+    print("news.json updated successfully.")
+
+
+if __name__ == "__main__":
+    main()
