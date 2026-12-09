@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-09 20:22 UTC",
-  "updatedMs": 1796847754750,
+  "updatedAt": "2026-12-09 22:09 UTC",
+  "updatedMs": 1796854179922,
   "en": {
     "All": [
+      {
+        "id": "e69542dbf334",
+        "title": "AAP-BJP trade barbs over PM’s Punjab visit",
+        "description": "Chief Minister Bhagwant Mann expressed disappointment over the Prime Minister’s visit, saying several important issues concerning the state and its people remained unaddressed",
+        "link": "https://www.thehindu.com/news/national/punjab/aap-bjp-trade-barbs-over-pms-punjab-visit/article71795994.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/mgf3aq/article71797220.ece/alternates/LANDSCAPE_1200/PTI12_08_2026_000313B.jpg",
+        "pubTimeMs": 1796850975000,
+        "source": "The Hindu",
+        "category": "All",
+        "examTag": "Economy",
+        "isLive": true
+      },
       {
         "id": "e534b9b8ea7f",
         "title": "Bengaluru’s commercial growth must be matched by investment in roads, public transport, basic civic amenities: Mansoor Ali Khan",
@@ -14,54 +26,6 @@
         "category": "All",
         "examTag": "Economy",
         "isLive": true
-      },
-      {
-        "id": "ab804459d104",
-        "title": "Indian rupee has been a stable currency over the past year, says Matthew Winkler",
-        "description": "The Editor-in-Chief (Emeritus) of Bloomberg News says the rupee has been stable over the course of the year presumably because of the stable economy",
-        "link": "https://www.thehindu.com/news/national/tamil-nadu/indian-rupee-has-been-a-stable-currency-over-the-past-year-says-matthew-winkler/article71796678.ece",
-        "imageUrl": "https://th-i.thgim.com/public/incoming/2qo8sk/article71796770.ece/alternates/LANDSCAPE_1200/UMS_8342.JPG",
-        "pubTimeMs": 1796841481000,
-        "source": "The Hindu",
-        "category": "All",
-        "examTag": "Economy",
-        "isLive": true
-      },
-      {
-        "id": "eaedb9df269b",
-        "title": "Ganga Water Treaty should not become a casualty of India-Bangladesh political differences: Deve Gowda",
-        "description": "Former Prime Minister H.D. Deve Gowda, who had signed the treaty in 1996, said it should be renewed for 30 years after taking into consideration the “changing circumstances”",
-        "link": "https://www.thehindu.com/news/national/ganga-water-treaty-should-not-become-a-casualty-of-india-bangladesh-political-differences-deve-gowda/article71796885.ece",
-        "imageUrl": "https://th-i.thgim.com/public/incoming/kqr9x8/article71797150.ece/alternates/LANDSCAPE_1200/_JAI5129.JPG",
-        "pubTimeMs": 1796841088000,
-        "source": "The Hindu",
-        "category": "All",
-        "examTag": "International",
-        "isLive": false
-      },
-      {
-        "id": "a741ad693fd6",
-        "title": "RBI eyes durable liquidity tools as core surplus seen narrowing to ₹2 trillion",
-        "description": "Government spending ahead of the Union Budget could provide some relief, although currency in circulation and government cash balances will remain critical variables.",
-        "link": "https://www.thehindu.com/business/Economy/rbi-eyes-durable-liquidity-tools-as-core-surplus-seen-narrowing-to-2-trillion/article71795758.ece",
-        "imageUrl": "https://th-i.thgim.com/public/incoming/june7l/article71796088.ece/alternates/LANDSCAPE_1200/2026-12-07T044110Z_1195840570_RC2V80AUBP30_RTRMADP_3_INDIA-CENBANK-RATES.JPG",
-        "pubTimeMs": 1796828781000,
-        "source": "The Hindu Econ",
-        "category": "All",
-        "examTag": "Economy",
-        "isLive": false
-      },
-      {
-        "id": "b6ef77cac87a",
-        "title": "Union Cabinet approves Sagarmala 2.0 with ₹8,872.85 crore outlay",
-        "description": "The scheme would be for a period of ten years, that is, FY 2026-27 and FY 2035-36.",
-        "link": "https://www.thehindu.com/business/Industry/union-cabinet-sagarmala-programme-2-0-updates-on-december-9-2026/article71794219.ece",
-        "imageUrl": "https://th-i.thgim.com/public/incoming/y0tceb/article71365717.ece/alternates/LANDSCAPE_1200/CHENNAI%20PORT%20TRUST%20HARBOUR%20CONTAINER%20TERMINAL%20CARGO%20SHIPPING_06.jpg",
-        "pubTimeMs": 1796824914000,
-        "source": "The Hindu Econ",
-        "category": "All",
-        "examTag": "Polity & Schemes",
-        "isLive": false
       },
       {
         "id": "1fa72f7d8636",
@@ -88,15 +52,15 @@
         "isLive": false
       },
       {
-        "id": "660984a49ed3",
-        "title": "BJP-appointed agents filed 859 false Form 7 applications to delete Muslim voters in Delhi’s Mustafabad, finds probe",
-        "description": "Election Commission officials seek FIRs against BLAs under Section 31 of the RP Act, but Delhi Police register a Non-Cognizable Report stating that the offence ‘made out is non-cognizable’",
-        "link": "https://www.thehindu.com/news/cities/Delhi/bjp-appointed-agents-filed-859-false-form-7-applications-to-delete-muslim-voters-in-delhis-mustafabad-finds-probe/article71796522.ece",
-        "imageUrl": "https://th-i.thgim.com/public/incoming/6a2xo0/article71796969.ece/alternates/LANDSCAPE_1200/4col_Lead_StoryGFPGT0GOS.3.jpg.jpg",
-        "pubTimeMs": 1796841351000,
-        "source": "The Hindu",
+        "id": "f40964759a65",
+        "title": "U.S. Fed rate hike: Fed chair says not late in raising rates to fight inflation",
+        "description": "“I don’t believe that the inflation situation is deteriorating. I think that inflation is a level which is too high,” U.S. central bank chief said at a press conference after the Fed announced an interest rate hike",
+        "link": "https://www.thehindu.com/business/Economy/us-fed-rate-hike-fed-chair-says-not-late-in-raising-rates-to-fight-inflation/article71797209.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/5mzosc/article71797211.ece/alternates/LANDSCAPE_1200/2026-12-09T201755Z_806832508_RC2K4PAGWXIG_RTRMADP_3_USA-FED.JPG",
+        "pubTimeMs": 1796848220000,
+        "source": "The Hindu Econ",
         "category": "All",
-        "examTag": "Polity & Schemes",
+        "examTag": "Economy",
         "isLive": false
       },
       {
@@ -136,13 +100,61 @@
         "isLive": false
       },
       {
+        "id": "a741ad693fd6",
+        "title": "RBI eyes durable liquidity tools as core surplus seen narrowing to ₹2 trillion",
+        "description": "Government spending ahead of the Union Budget could provide some relief, although currency in circulation and government cash balances will remain critical variables.",
+        "link": "https://www.thehindu.com/business/Economy/rbi-eyes-durable-liquidity-tools-as-core-surplus-seen-narrowing-to-2-trillion/article71795758.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/june7l/article71796088.ece/alternates/LANDSCAPE_1200/2026-12-07T044110Z_1195840570_RC2V80AUBP30_RTRMADP_3_INDIA-CENBANK-RATES.JPG",
+        "pubTimeMs": 1796828781000,
+        "source": "The Hindu Econ",
+        "category": "All",
+        "examTag": "Economy",
+        "isLive": false
+      },
+      {
+        "id": "b6ef77cac87a",
+        "title": "Union Cabinet approves Sagarmala 2.0 with ₹8,872.85 crore outlay",
+        "description": "The scheme would be for a period of ten years, that is, FY 2026-27 and FY 2035-36.",
+        "link": "https://www.thehindu.com/business/Industry/union-cabinet-sagarmala-programme-2-0-updates-on-december-9-2026/article71794219.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/y0tceb/article71365717.ece/alternates/LANDSCAPE_1200/CHENNAI%20PORT%20TRUST%20HARBOUR%20CONTAINER%20TERMINAL%20CARGO%20SHIPPING_06.jpg",
+        "pubTimeMs": 1796824914000,
+        "source": "The Hindu Econ",
+        "category": "All",
+        "examTag": "Polity & Schemes",
+        "isLive": false
+      },
+      {
         "id": "05288ab40767",
         "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
         "description": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
         "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
         "imageUrl": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e598/live/d39fd210-f3db-11f1-a11e-7d1d67700488.jpg",
-        "pubTimeMs": 1796842381000,
+        "pubTimeMs": 1796852494000,
         "source": "BBC World",
+        "category": "All",
+        "examTag": "Current Affairs",
+        "isLive": false
+      },
+      {
+        "id": "98b917766060",
+        "title": "Maharashtra FDA suspends licences of 18 food establishments including Zepto, BigBasket",
+        "description": "Citizens have been urged to report suspected food adulteration or food safety violations through the FDA grievance portal (complaints.mahafda.in) or its toll-free helpline, 1800-222-365",
+        "link": "https://www.thehindu.com/news/cities/mumbai/maharashtra-fda-suspends-licences-of-18-food-establishments-including-zepto-bigbasket/article71796082.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/vu7e7c/article71796229.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-09%20at%2017.29.47.jpeg",
+        "pubTimeMs": 1796853895000,
+        "source": "The Hindu",
+        "category": "All",
+        "examTag": "Current Affairs",
+        "isLive": false
+      },
+      {
+        "id": "d8cd6ac9cf63",
+        "title": "Congress leader Captain Amarider asks leaders, workers to put aside differences",
+        "description": "Captain Amarinder Singh said despite spending six years in the BJP, he realised that serving Punjab effectively was possible only through the Congress",
+        "link": "https://www.thehindu.com/news/national/punjab/congress-leader-captain-amarider-asks-leaders-workers-to-put-aside-differences/article71796098.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/agh2va/article71797218.ece/alternates/LANDSCAPE_1200/IMG_10TH-CAPTAIN_2_1_HJ85FDVN.jpg",
+        "pubTimeMs": 1796849926000,
+        "source": "The Hindu",
         "category": "All",
         "examTag": "Current Affairs",
         "isLive": false
@@ -256,6 +268,18 @@
         "isLive": false
       },
       {
+        "id": "75233cfbecaf",
+        "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+        "description": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+        "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+        "imageUrl": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/dcf2/live/bf058e30-f41c-11f1-90a5-01f102bdb52c.jpg",
+        "pubTimeMs": 1796850157000,
+        "source": "BBC World",
+        "category": "All",
+        "examTag": "Current Affairs",
+        "isLive": false
+      },
+      {
         "id": "e6d7cebcbd44",
         "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
         "description": "The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record.",
@@ -290,30 +314,6 @@
         "category": "All",
         "examTag": "Current Affairs",
         "isLive": false
-      },
-      {
-        "id": "9db8c0df1cba",
-        "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
-        "description": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
-        "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
-        "imageUrl": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4843/live/d2db9050-f3de-11f1-a11e-7d1d67700488.jpg",
-        "pubTimeMs": 1796825669000,
-        "source": "BBC World",
-        "category": "All",
-        "examTag": "Current Affairs",
-        "isLive": false
-      },
-      {
-        "id": "149d44d97162",
-        "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
-        "description": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
-        "link": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
-        "imageUrl": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1442/live/3a6cd2c0-f311-11f1-88b9-059a8c8889e3.jpg",
-        "pubTimeMs": 1796750323000,
-        "source": "BBC World",
-        "category": "All",
-        "examTag": "International",
-        "isLive": false
       }
     ],
     "National": [
@@ -342,48 +342,24 @@
         "isLive": true
       },
       {
-        "id": "e534b9b8ea7f",
-        "title": "Bengaluru’s commercial growth must be matched by investment in roads, public transport, basic civic amenities: Mansoor Ali Khan",
-        "description": "Real estate is local, but the forces shaping it were global and Bengaluru showed how technology, innovation and investment could transform a City, says Lily Chang, FIABCI, Global President",
-        "link": "https://www.thehindu.com/news/national/karnataka/bengalurus-commercial-growth-must-be-matched-by-investment-in-roads-public-transportbasic-civic-amenities-mansoor-ali-khan/article71796865.ece",
-        "imageUrl": "https://th-i.thgim.com/public/news/national/karnataka/h88n4o/article71797140.ece/alternates/LANDSCAPE_1200/Pic%202.jpeg",
-        "pubTimeMs": 1796844138000,
+        "id": "e69542dbf334",
+        "title": "AAP-BJP trade barbs over PM’s Punjab visit",
+        "description": "Chief Minister Bhagwant Mann expressed disappointment over the Prime Minister’s visit, saying several important issues concerning the state and its people remained unaddressed",
+        "link": "https://www.thehindu.com/news/national/punjab/aap-bjp-trade-barbs-over-pms-punjab-visit/article71795994.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/mgf3aq/article71797220.ece/alternates/LANDSCAPE_1200/PTI12_08_2026_000313B.jpg",
+        "pubTimeMs": 1796850975000,
         "source": "The Hindu",
         "category": "National",
         "examTag": "Economy",
         "isLive": false
       },
       {
-        "id": "eaedb9df269b",
-        "title": "Ganga Water Treaty should not become a casualty of India-Bangladesh political differences: Deve Gowda",
-        "description": "Former Prime Minister H.D. Deve Gowda, who had signed the treaty in 1996, said it should be renewed for 30 years after taking into consideration the “changing circumstances”",
-        "link": "https://www.thehindu.com/news/national/ganga-water-treaty-should-not-become-a-casualty-of-india-bangladesh-political-differences-deve-gowda/article71796885.ece",
-        "imageUrl": "https://th-i.thgim.com/public/incoming/kqr9x8/article71797150.ece/alternates/LANDSCAPE_1200/_JAI5129.JPG",
-        "pubTimeMs": 1796841088000,
-        "source": "The Hindu",
-        "category": "National",
-        "examTag": "International",
-        "isLive": false
-      },
-      {
-        "id": "660984a49ed3",
-        "title": "BJP-appointed agents filed 859 false Form 7 applications to delete Muslim voters in Delhi’s Mustafabad, finds probe",
-        "description": "Election Commission officials seek FIRs against BLAs under Section 31 of the RP Act, but Delhi Police register a Non-Cognizable Report stating that the offence ‘made out is non-cognizable’",
-        "link": "https://www.thehindu.com/news/cities/Delhi/bjp-appointed-agents-filed-859-false-form-7-applications-to-delete-muslim-voters-in-delhis-mustafabad-finds-probe/article71796522.ece",
-        "imageUrl": "https://th-i.thgim.com/public/incoming/6a2xo0/article71796969.ece/alternates/LANDSCAPE_1200/4col_Lead_StoryGFPGT0GOS.3.jpg.jpg",
-        "pubTimeMs": 1796841351000,
-        "source": "The Hindu",
-        "category": "National",
-        "examTag": "Polity & Schemes",
-        "isLive": false
-      },
-      {
-        "id": "ab804459d104",
-        "title": "Indian rupee has been a stable currency over the past year, says Matthew Winkler",
-        "description": "The Editor-in-Chief (Emeritus) of Bloomberg News says the rupee has been stable over the course of the year presumably because of the stable economy",
-        "link": "https://www.thehindu.com/news/national/tamil-nadu/indian-rupee-has-been-a-stable-currency-over-the-past-year-says-matthew-winkler/article71796678.ece",
-        "imageUrl": "https://th-i.thgim.com/public/incoming/2qo8sk/article71796770.ece/alternates/LANDSCAPE_1200/UMS_8342.JPG",
-        "pubTimeMs": 1796841481000,
+        "id": "e534b9b8ea7f",
+        "title": "Bengaluru’s commercial growth must be matched by investment in roads, public transport, basic civic amenities: Mansoor Ali Khan",
+        "description": "Real estate is local, but the forces shaping it were global and Bengaluru showed how technology, innovation and investment could transform a City, says Lily Chang, FIABCI, Global President",
+        "link": "https://www.thehindu.com/news/national/karnataka/bengalurus-commercial-growth-must-be-matched-by-investment-in-roads-public-transportbasic-civic-amenities-mansoor-ali-khan/article71796865.ece",
+        "imageUrl": "https://th-i.thgim.com/public/news/national/karnataka/h88n4o/article71797140.ece/alternates/LANDSCAPE_1200/Pic%202.jpeg",
+        "pubTimeMs": 1796844138000,
         "source": "The Hindu",
         "category": "National",
         "examTag": "Economy",
@@ -457,6 +433,30 @@
         "imageUrl": "https://c.ndtvimg.com/2026-12/bzhfau03n_cover_625x300_09_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
         "pubTimeMs": 1796838096000,
         "source": "NDTV India",
+        "category": "National",
+        "examTag": "National",
+        "isLive": false
+      },
+      {
+        "id": "98b917766060",
+        "title": "Maharashtra FDA suspends licences of 18 food establishments including Zepto, BigBasket",
+        "description": "Citizens have been urged to report suspected food adulteration or food safety violations through the FDA grievance portal (complaints.mahafda.in) or its toll-free helpline, 1800-222-365",
+        "link": "https://www.thehindu.com/news/cities/mumbai/maharashtra-fda-suspends-licences-of-18-food-establishments-including-zepto-bigbasket/article71796082.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/vu7e7c/article71796229.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-09%20at%2017.29.47.jpeg",
+        "pubTimeMs": 1796853895000,
+        "source": "The Hindu",
+        "category": "National",
+        "examTag": "National",
+        "isLive": false
+      },
+      {
+        "id": "d8cd6ac9cf63",
+        "title": "Congress leader Captain Amarider asks leaders, workers to put aside differences",
+        "description": "Captain Amarinder Singh said despite spending six years in the BJP, he realised that serving Punjab effectively was possible only through the Congress",
+        "link": "https://www.thehindu.com/news/national/punjab/congress-leader-captain-amarider-asks-leaders-workers-to-put-aside-differences/article71796098.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/agh2va/article71797218.ece/alternates/LANDSCAPE_1200/IMG_10TH-CAPTAIN_2_1_HJ85FDVN.jpg",
+        "pubTimeMs": 1796849926000,
+        "source": "The Hindu",
         "category": "National",
         "examTag": "National",
         "isLive": false
@@ -546,6 +546,18 @@
         "isLive": false
       },
       {
+        "id": "34cfaa833e9d",
+        "title": "4 Dead, 6 Injured In Multi-Vehicle Collision In Jharkhand",
+        "description": "Four people died and six others were injured in a multi-vehicle collision in Jharkhand's Hazaribag district on Wednesday, a police officer said.",
+        "link": "https://www.ndtv.com/india-news/4-dead-6-injured-in-multi-vehicle-collision-in-jharkhand-12442057#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2023-01/7hfj4un8_accident-generic-road-sign-generic-getty_625x300_20_January_23.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "pubTimeMs": 1796848034000,
+        "source": "NDTV India",
+        "category": "National",
+        "examTag": "National",
+        "isLive": false
+      },
+      {
         "id": "4ed0d0df74e3",
         "title": "5 Nipah Virus Deaths Recorded In Telangana, 294 In Hospital Isolation",
         "description": "Chief Minister A Revanth Reddy directed officials to take all necessary precautions to prevent the spread of the virus in the state.",
@@ -612,18 +624,6 @@
         "link": "https://www.ndtv.com/india-news/man-eater-tiger-eludes-capture-for-5th-day-stressed-elephants-delay-op-12441216#publisher=newsstand",
         "imageUrl": "https://c.ndtvimg.com/2026-12/adh4hemen_tiger_625x300_08_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
         "pubTimeMs": 1796836933000,
-        "source": "NDTV India",
-        "category": "National",
-        "examTag": "National",
-        "isLive": false
-      },
-      {
-        "id": "7008b46a257d",
-        "title": "Rift In Hoshiarpur Congress Explodes in Public, Pargat Singh Plays Peacemaker",
-        "description": "Heated exchange over ownership of party event, Punjab Congress chief intervenes to pacify leaders",
-        "link": "https://www.ndtv.com/india-news/rift-in-hoshiarpur-congress-explodes-in-public-pargat-singh-plays-peacemaker-12441379#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/3nmr8fbbr_hoshiarpur-factionalism_625x300_09_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
-        "pubTimeMs": 1796834333000,
         "source": "NDTV India",
         "category": "National",
         "examTag": "National",
@@ -970,48 +970,24 @@
         "isLive": true
       },
       {
-        "id": "e534b9b8ea7f",
-        "title": "Bengaluru’s commercial growth must be matched by investment in roads, public transport, basic civic amenities: Mansoor Ali Khan",
-        "description": "Real estate is local, but the forces shaping it were global and Bengaluru showed how technology, innovation and investment could transform a City, says Lily Chang, FIABCI, Global President",
-        "link": "https://www.thehindu.com/news/national/karnataka/bengalurus-commercial-growth-must-be-matched-by-investment-in-roads-public-transportbasic-civic-amenities-mansoor-ali-khan/article71796865.ece",
-        "imageUrl": "https://th-i.thgim.com/public/news/national/karnataka/h88n4o/article71797140.ece/alternates/LANDSCAPE_1200/Pic%202.jpeg",
-        "pubTimeMs": 1796844138000,
+        "id": "e69542dbf334",
+        "title": "AAP-BJP trade barbs over PM’s Punjab visit",
+        "description": "Chief Minister Bhagwant Mann expressed disappointment over the Prime Minister’s visit, saying several important issues concerning the state and its people remained unaddressed",
+        "link": "https://www.thehindu.com/news/national/punjab/aap-bjp-trade-barbs-over-pms-punjab-visit/article71795994.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/mgf3aq/article71797220.ece/alternates/LANDSCAPE_1200/PTI12_08_2026_000313B.jpg",
+        "pubTimeMs": 1796850975000,
         "source": "The Hindu",
         "category": "Politics",
         "examTag": "Economy",
         "isLive": false
       },
       {
-        "id": "eaedb9df269b",
-        "title": "Ganga Water Treaty should not become a casualty of India-Bangladesh political differences: Deve Gowda",
-        "description": "Former Prime Minister H.D. Deve Gowda, who had signed the treaty in 1996, said it should be renewed for 30 years after taking into consideration the “changing circumstances”",
-        "link": "https://www.thehindu.com/news/national/ganga-water-treaty-should-not-become-a-casualty-of-india-bangladesh-political-differences-deve-gowda/article71796885.ece",
-        "imageUrl": "https://th-i.thgim.com/public/incoming/kqr9x8/article71797150.ece/alternates/LANDSCAPE_1200/_JAI5129.JPG",
-        "pubTimeMs": 1796841088000,
-        "source": "The Hindu",
-        "category": "Politics",
-        "examTag": "International",
-        "isLive": false
-      },
-      {
-        "id": "660984a49ed3",
-        "title": "BJP-appointed agents filed 859 false Form 7 applications to delete Muslim voters in Delhi’s Mustafabad, finds probe",
-        "description": "Election Commission officials seek FIRs against BLAs under Section 31 of the RP Act, but Delhi Police register a Non-Cognizable Report stating that the offence ‘made out is non-cognizable’",
-        "link": "https://www.thehindu.com/news/cities/Delhi/bjp-appointed-agents-filed-859-false-form-7-applications-to-delete-muslim-voters-in-delhis-mustafabad-finds-probe/article71796522.ece",
-        "imageUrl": "https://th-i.thgim.com/public/incoming/6a2xo0/article71796969.ece/alternates/LANDSCAPE_1200/4col_Lead_StoryGFPGT0GOS.3.jpg.jpg",
-        "pubTimeMs": 1796841351000,
-        "source": "The Hindu",
-        "category": "Politics",
-        "examTag": "Polity & Schemes",
-        "isLive": false
-      },
-      {
-        "id": "ab804459d104",
-        "title": "Indian rupee has been a stable currency over the past year, says Matthew Winkler",
-        "description": "The Editor-in-Chief (Emeritus) of Bloomberg News says the rupee has been stable over the course of the year presumably because of the stable economy",
-        "link": "https://www.thehindu.com/news/national/tamil-nadu/indian-rupee-has-been-a-stable-currency-over-the-past-year-says-matthew-winkler/article71796678.ece",
-        "imageUrl": "https://th-i.thgim.com/public/incoming/2qo8sk/article71796770.ece/alternates/LANDSCAPE_1200/UMS_8342.JPG",
-        "pubTimeMs": 1796841481000,
+        "id": "e534b9b8ea7f",
+        "title": "Bengaluru’s commercial growth must be matched by investment in roads, public transport, basic civic amenities: Mansoor Ali Khan",
+        "description": "Real estate is local, but the forces shaping it were global and Bengaluru showed how technology, innovation and investment could transform a City, says Lily Chang, FIABCI, Global President",
+        "link": "https://www.thehindu.com/news/national/karnataka/bengalurus-commercial-growth-must-be-matched-by-investment-in-roads-public-transportbasic-civic-amenities-mansoor-ali-khan/article71796865.ece",
+        "imageUrl": "https://th-i.thgim.com/public/news/national/karnataka/h88n4o/article71797140.ece/alternates/LANDSCAPE_1200/Pic%202.jpeg",
+        "pubTimeMs": 1796844138000,
         "source": "The Hindu",
         "category": "Politics",
         "examTag": "Economy",
@@ -1085,6 +1061,30 @@
         "imageUrl": "https://c.ndtvimg.com/2026-12/bzhfau03n_cover_625x300_09_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
         "pubTimeMs": 1796838096000,
         "source": "NDTV India",
+        "category": "Politics",
+        "examTag": "Polity",
+        "isLive": false
+      },
+      {
+        "id": "98b917766060",
+        "title": "Maharashtra FDA suspends licences of 18 food establishments including Zepto, BigBasket",
+        "description": "Citizens have been urged to report suspected food adulteration or food safety violations through the FDA grievance portal (complaints.mahafda.in) or its toll-free helpline, 1800-222-365",
+        "link": "https://www.thehindu.com/news/cities/mumbai/maharashtra-fda-suspends-licences-of-18-food-establishments-including-zepto-bigbasket/article71796082.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/vu7e7c/article71796229.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-09%20at%2017.29.47.jpeg",
+        "pubTimeMs": 1796853895000,
+        "source": "The Hindu",
+        "category": "Politics",
+        "examTag": "Polity",
+        "isLive": false
+      },
+      {
+        "id": "d8cd6ac9cf63",
+        "title": "Congress leader Captain Amarider asks leaders, workers to put aside differences",
+        "description": "Captain Amarinder Singh said despite spending six years in the BJP, he realised that serving Punjab effectively was possible only through the Congress",
+        "link": "https://www.thehindu.com/news/national/punjab/congress-leader-captain-amarider-asks-leaders-workers-to-put-aside-differences/article71796098.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/agh2va/article71797218.ece/alternates/LANDSCAPE_1200/IMG_10TH-CAPTAIN_2_1_HJ85FDVN.jpg",
+        "pubTimeMs": 1796849926000,
+        "source": "The Hindu",
         "category": "Politics",
         "examTag": "Polity",
         "isLive": false
@@ -1174,6 +1174,18 @@
         "isLive": false
       },
       {
+        "id": "34cfaa833e9d",
+        "title": "4 Dead, 6 Injured In Multi-Vehicle Collision In Jharkhand",
+        "description": "Four people died and six others were injured in a multi-vehicle collision in Jharkhand's Hazaribag district on Wednesday, a police officer said.",
+        "link": "https://www.ndtv.com/india-news/4-dead-6-injured-in-multi-vehicle-collision-in-jharkhand-12442057#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2023-01/7hfj4un8_accident-generic-road-sign-generic-getty_625x300_20_January_23.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "pubTimeMs": 1796848034000,
+        "source": "NDTV India",
+        "category": "Politics",
+        "examTag": "Polity",
+        "isLive": false
+      },
+      {
         "id": "4ed0d0df74e3",
         "title": "5 Nipah Virus Deaths Recorded In Telangana, 294 In Hospital Isolation",
         "description": "Chief Minister A Revanth Reddy directed officials to take all necessary precautions to prevent the spread of the virus in the state.",
@@ -1240,18 +1252,6 @@
         "link": "https://www.ndtv.com/india-news/man-eater-tiger-eludes-capture-for-5th-day-stressed-elephants-delay-op-12441216#publisher=newsstand",
         "imageUrl": "https://c.ndtvimg.com/2026-12/adh4hemen_tiger_625x300_08_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
         "pubTimeMs": 1796836933000,
-        "source": "NDTV India",
-        "category": "Politics",
-        "examTag": "Polity",
-        "isLive": false
-      },
-      {
-        "id": "7008b46a257d",
-        "title": "Rift In Hoshiarpur Congress Explodes in Public, Pargat Singh Plays Peacemaker",
-        "description": "Heated exchange over ownership of party event, Punjab Congress chief intervenes to pacify leaders",
-        "link": "https://www.ndtv.com/india-news/rift-in-hoshiarpur-congress-explodes-in-public-pargat-singh-plays-peacemaker-12441379#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/3nmr8fbbr_hoshiarpur-factionalism_625x300_09_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
-        "pubTimeMs": 1796834333000,
         "source": "NDTV India",
         "category": "Politics",
         "examTag": "Polity",
@@ -1574,18 +1574,6 @@
     ],
     "Economy": [
       {
-        "id": "a741ad693fd6",
-        "title": "RBI eyes durable liquidity tools as core surplus seen narrowing to ₹2 trillion",
-        "description": "Government spending ahead of the Union Budget could provide some relief, although currency in circulation and government cash balances will remain critical variables.",
-        "link": "https://www.thehindu.com/business/Economy/rbi-eyes-durable-liquidity-tools-as-core-surplus-seen-narrowing-to-2-trillion/article71795758.ece",
-        "imageUrl": "https://th-i.thgim.com/public/incoming/june7l/article71796088.ece/alternates/LANDSCAPE_1200/2026-12-07T044110Z_1195840570_RC2V80AUBP30_RTRMADP_3_INDIA-CENBANK-RATES.JPG",
-        "pubTimeMs": 1796828781000,
-        "source": "The Hindu Econ",
-        "category": "Economy",
-        "examTag": "Economy",
-        "isLive": true
-      },
-      {
         "id": "19c0941d45e0",
         "title": "Trade Setup For Dec. 10: Nifty’s Key Hurdle At 26,000; Can Bulls Beat Fed Jitters?",
         "description": "Nifty and Sensex ended marginally higher on December 9, but the benchmarks struggled to hold their intraday gains. Analysts expect further consolidation, with 26,000 emerging as the crucial level for Nifty and 63,000 acting as immediate support for Bank Nifty.",
@@ -1607,7 +1595,7 @@
         "source": "The Hindu Econ",
         "category": "Economy",
         "examTag": "Economy",
-        "isLive": false
+        "isLive": true
       },
       {
         "id": "112fa67c0ef2",
@@ -1616,6 +1604,18 @@
         "link": "https://www.thehindu.com/business/Economy/rbi-mpc-monetary-policy-updates-december-4-2026/article71775878.ece",
         "imageUrl": "https://th-i.thgim.com/public/incoming/hhgrsz/article71775883.ece/alternates/LANDSCAPE_1200/PTI12_04_2026_000017B.jpg",
         "pubTimeMs": 1796413252000,
+        "source": "The Hindu Econ",
+        "category": "Economy",
+        "examTag": "Economy",
+        "isLive": false
+      },
+      {
+        "id": "f40964759a65",
+        "title": "U.S. Fed rate hike: Fed chair says not late in raising rates to fight inflation",
+        "description": "“I don’t believe that the inflation situation is deteriorating. I think that inflation is a level which is too high,” U.S. central bank chief said at a press conference after the Fed announced an interest rate hike",
+        "link": "https://www.thehindu.com/business/Economy/us-fed-rate-hike-fed-chair-says-not-late-in-raising-rates-to-fight-inflation/article71797209.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/5mzosc/article71797211.ece/alternates/LANDSCAPE_1200/2026-12-09T201755Z_806832508_RC2K4PAGWXIG_RTRMADP_3_USA-FED.JPG",
+        "pubTimeMs": 1796848220000,
         "source": "The Hindu Econ",
         "category": "Economy",
         "examTag": "Economy",
@@ -1646,6 +1646,18 @@
         "isLive": false
       },
       {
+        "id": "a741ad693fd6",
+        "title": "RBI eyes durable liquidity tools as core surplus seen narrowing to ₹2 trillion",
+        "description": "Government spending ahead of the Union Budget could provide some relief, although currency in circulation and government cash balances will remain critical variables.",
+        "link": "https://www.thehindu.com/business/Economy/rbi-eyes-durable-liquidity-tools-as-core-surplus-seen-narrowing-to-2-trillion/article71795758.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/june7l/article71796088.ece/alternates/LANDSCAPE_1200/2026-12-07T044110Z_1195840570_RC2V80AUBP30_RTRMADP_3_INDIA-CENBANK-RATES.JPG",
+        "pubTimeMs": 1796828781000,
+        "source": "The Hindu Econ",
+        "category": "Economy",
+        "examTag": "Economy",
+        "isLive": false
+      },
+      {
         "id": "fa4b270c6dfd",
         "title": "Between Budget and Basket | An exclusive series",
         "description": "Follow this exclusive series from The Hindu analysing the price-rise scenario across the country",
@@ -1655,18 +1667,6 @@
         "source": "The Hindu Econ",
         "category": "Economy",
         "examTag": "Economy",
-        "isLive": false
-      },
-      {
-        "id": "b6ef77cac87a",
-        "title": "Union Cabinet approves Sagarmala 2.0 with ₹8,872.85 crore outlay",
-        "description": "The scheme would be for a period of ten years, that is, FY 2026-27 and FY 2035-36.",
-        "link": "https://www.thehindu.com/business/Industry/union-cabinet-sagarmala-programme-2-0-updates-on-december-9-2026/article71794219.ece",
-        "imageUrl": "https://th-i.thgim.com/public/incoming/y0tceb/article71365717.ece/alternates/LANDSCAPE_1200/CHENNAI%20PORT%20TRUST%20HARBOUR%20CONTAINER%20TERMINAL%20CARGO%20SHIPPING_06.jpg",
-        "pubTimeMs": 1796824914000,
-        "source": "The Hindu Econ",
-        "category": "Economy",
-        "examTag": "Polity & Schemes",
         "isLive": false
       },
       {
@@ -1778,6 +1778,18 @@
         "isLive": false
       },
       {
+        "id": "b6ef77cac87a",
+        "title": "Union Cabinet approves Sagarmala 2.0 with ₹8,872.85 crore outlay",
+        "description": "The scheme would be for a period of ten years, that is, FY 2026-27 and FY 2035-36.",
+        "link": "https://www.thehindu.com/business/Industry/union-cabinet-sagarmala-programme-2-0-updates-on-december-9-2026/article71794219.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/y0tceb/article71365717.ece/alternates/LANDSCAPE_1200/CHENNAI%20PORT%20TRUST%20HARBOUR%20CONTAINER%20TERMINAL%20CARGO%20SHIPPING_06.jpg",
+        "pubTimeMs": 1796824914000,
+        "source": "The Hindu Econ",
+        "category": "Economy",
+        "examTag": "Polity & Schemes",
+        "isLive": false
+      },
+      {
         "id": "90ae9033ec7d",
         "title": "Hawkish Pivot: Fed 'Dot Plot' Pencils In Two Rate Hikes For 2027, Delays Cuts To 2028",
         "description": "The Federal Reserve signals a more hawkish policy outlook, with its latest projections pointing to two rate hikes in 2027 and pushing the prospect of interest rate cuts to 2028.",
@@ -1868,18 +1880,6 @@
         "link": "https://www.ndtvprofit.com/india/kolkata-may-rename-22-roads-lenin-karl-marx-and-biswa-bangla-sarani-on-list-12441657#publisher=newsstand",
         "imageUrl": "https://c.ndtvimg.com/2026-12/9oytw0kpe_kolkata-traffic_625x300_09_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
         "pubTimeMs": 1796837205000,
-        "source": "NDTV Profit",
-        "category": "Economy",
-        "examTag": "Economy",
-        "isLive": false
-      },
-      {
-        "id": "b19186e80756",
-        "title": "This Chinese Farmer Has 63 'Sons', And Every One Of Them Is A Robot He Built From Scrap",
-        "description": "Going by the moniker 'Robot Dad', Yulu has created up to 63 different robots, that can do tasks ranging from pulling rickshaws to playing the erhu.",
-        "link": "https://www.ndtvprofit.com/technology/this-chinese-farmer-has-63-sons-and-every-one-of-them-is-a-robot-he-built-from-scrap-12441561#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/0bqoyny16_wu-yulu_625x300_09_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "pubTimeMs": 1796836445000,
         "source": "NDTV Profit",
         "category": "Economy",
         "examTag": "Economy",
@@ -2104,54 +2104,6 @@
         "isLive": false
       },
       {
-        "id": "b3eb43bb6849",
-        "title": "Weightlifting: Gyaneshwari has raised the bar in her breakthrough year",
-        "description": "",
-        "link": "https://www.thehindu.com/sport/weightlifting-gyaneshwari-has-raised-the-bar-in-her-breakthrough-year/article71795925.ece",
-        "imageUrl": "https://th-i.thgim.com/public/sport/1trc6g/article71796129.ece/alternates/LANDSCAPE_1200/TH10GYAN.jpg",
-        "pubTimeMs": 1796828959000,
-        "source": "The Hindu Sport",
-        "category": "Sports",
-        "examTag": "Sports & Awards",
-        "isLive": false
-      },
-      {
-        "id": "d671e0bf004d",
-        "title": "Rohan Bopanna appointed India's Davis Cup captain, replaces Rohit Rajpal",
-        "description": "Bopanna's first assignment will be a home tie against Canada in the World Group Qualifier round 1, which will most likely be held in Chennai",
-        "link": "https://www.thehindu.com/sport/tennis/rohan-bopanna-appointed-indias-davis-cup-captain-replaces-rohit-rajpal/article71795908.ece",
-        "imageUrl": "https://th-i.thgim.com/public/incoming/3nmyo/article71795970.ece/alternates/LANDSCAPE_1200/GettyImages-2144348529.jpg",
-        "pubTimeMs": 1796827808000,
-        "source": "The Hindu Sport",
-        "category": "Sports",
-        "examTag": "Sports & Awards",
-        "isLive": false
-      },
-      {
-        "id": "45c442378afb",
-        "title": "Australian opener Jake Fraser-McGurk eyes IPL return",
-        "description": "",
-        "link": "https://www.thehindu.com/sport/cricket/australian-opener-jake-fraser-mcgurk-eyes-ipl-return/article71795801.ece",
-        "imageUrl": "https://th-i.thgim.com/public/incoming/jtfy5l/article71795808.ece/alternates/LANDSCAPE_1200/4871_9_12_2026_16_29_59_1_DSC_6357.JPG",
-        "pubTimeMs": 1796825742000,
-        "source": "The Hindu Sport",
-        "category": "Sports",
-        "examTag": "Sports & Awards",
-        "isLive": false
-      },
-      {
-        "id": "6336703b5ad8",
-        "title": "Big Bash League: It’s a short trip, but we need to embrace what India brings, says Ronchi",
-        "description": "",
-        "link": "https://www.thehindu.com/sport/cricket/its-a-short-trip-but-we-need-to-embrace-what-india-brings-says-ronchi/article71795782.ece",
-        "imageUrl": "https://th-i.thgim.com/public/incoming/wcbnv2/article71795794.ece/alternates/LANDSCAPE_1200/4871_9_12_2026_16_32_54_1_DSC_6346.JPG",
-        "pubTimeMs": 1796825600000,
-        "source": "The Hindu Sport",
-        "category": "Sports",
-        "examTag": "Sports & Awards",
-        "isLive": false
-      },
-      {
         "id": "3e4e2a3fa8b8",
         "title": "\"Injuries Are Happening\": How the NBA’s Shorter Preseason Has Fueled Early-Season Concerns",
         "description": "Andre Iguodala believes the NBA’s shorter preseason has contributed to early-season injuries, renewing questions about how much time teams have to prepare players for the regular season.",
@@ -2198,6 +2150,54 @@
         "category": "Sports",
         "examTag": "Sports & Awards",
         "isLive": false
+      },
+      {
+        "id": "2460a93d2f72",
+        "title": "What Makes Pyotr Kochetkov's Latest Carolina Hurricanes Shutout A Rare NHL Achievement",
+        "description": "Pyotr Kochetkov posted a shutout, an assist, and a penalty in the same game Tuesday, joining a five-man NHL club spanning four decades. See how his rare feat stacks up and what it means for Carolina's crease.",
+        "link": "https://sports.ndtv.com/us/nhl/what-makes-pyotr-kochetkovs-latest-carolina-hurricanes-shutout-a-rare-nhl-achievement-12441542#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/pswt0avlf_pyotr-kochetkov_625x300_09_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+        "pubTimeMs": 1796836700000,
+        "source": "NDTV Sports",
+        "category": "Sports",
+        "examTag": "Sports & Awards",
+        "isLive": false
+      },
+      {
+        "id": "728ae2c5564f",
+        "title": "NBA Betting Scandal: Malik Beasley Expected To Admit Guilt As Ed Davis Connection Draws Attention",
+        "description": "Former Milwaukee Bucks guard Malik Beasley is expected to plead guilty in a Brooklyn sports betting case involving allegations of performance manipulation and payments linked to gambling debts.",
+        "link": "https://sports.ndtv.com/us/nba/nba-betting-scandal-malik-beasley-expected-to-admit-guilt-as-ed-davis-connection-draws-attention-12441581#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/x02lbf6is_malik-beasley_625x300_09_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+        "pubTimeMs": 1796836690000,
+        "source": "NDTV Sports",
+        "category": "Sports",
+        "examTag": "Sports & Awards",
+        "isLive": false
+      },
+      {
+        "id": "f690f5f3b207",
+        "title": "Unrivaled Could Leave Miami As 2028 Plans Point Toward California",
+        "description": "Unrivaled could move from Miami to Santa Monica in 2028, with Barker Hangar offering more seats. The proposed deal still needs city council approval.",
+        "link": "https://sports.ndtv.com/us/nba/unrivaled-could-leave-miami-as-2028-plans-point-toward-california-12441609#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2026-11/zmbco5dka_nba-logo_625x300_28_November_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+        "pubTimeMs": 1796836676000,
+        "source": "NDTV Sports",
+        "category": "Sports",
+        "examTag": "Sports & Awards",
+        "isLive": false
+      },
+      {
+        "id": "a760cc516ca5",
+        "title": "Sayali Satghare's 4-Wicket Haul Helps India Bowl Out South Africa For 276 On Day 1 Of One-Off Women's Test",
+        "description": "India bowled out South Africa for 276 on the opening day of the one-off women's Test at St George's Park in Gqeberha on Wednesday.",
+        "link": "https://sports.ndtv.com/cricket/sayali-satghares-4-wicket-haul-helps-india-bowl-out-south-africa-for-276-on-day-1-of-one-off-womens-test-12441423#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/3tp1bwlc9_team-india-women_625x300_09_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "pubTimeMs": 1796836469000,
+        "source": "NDTV Sports",
+        "category": "Sports",
+        "examTag": "Sports & Awards",
+        "isLive": false
       }
     ],
     "World": [
@@ -2219,7 +2219,7 @@
         "description": "In an interview with Politico on Tuesday, Zelensky said the US could put an end to the war by imposing tougher sanctions on Moscow and supplying Ukraine with weapons, particularly air defence systems.",
         "link": "https://www.ndtv.com/world-news/volodymyr-zelensky-reveals-why-donald-trump-fears-a-ukrainian-victory-more-than-a-russian-one-12440962#publisher=newsstand",
         "imageUrl": "https://c.ndtvimg.com/2026-01/amr9g348_zelensky-afp_625x300_22_January_26.jpeg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
-        "pubTimeMs": 1796827976000,
+        "pubTimeMs": 1796842792000,
         "source": "NDTV World",
         "category": "World",
         "examTag": "International",
@@ -2262,6 +2262,18 @@
         "isLive": false
       },
       {
+        "id": "6ab3e8b93923",
+        "title": "Russia States Plan To Seize Ukrainian City, Kyiv Calls Out 'Fake Victories'",
+        "description": "Ukraine's military rejected Gerasimov's account of the situation on the battlefield. In a post on Telegram, it sarcastically thanked the Russian general for repeatedly misleading Putin and reporting military successes that did not exist.",
+        "link": "https://www.ndtv.com/world-news/russia-states-plan-to-seize-ukrainian-city-kyiv-calls-out-fake-victories-12441898#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2026-02/8qubb6hg_putin-zelensky_625x300_26_February_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "pubTimeMs": 1796841845000,
+        "source": "NDTV World",
+        "category": "World",
+        "examTag": "International",
+        "isLive": false
+      },
+      {
         "id": "149d44d97162",
         "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
         "description": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
@@ -2298,6 +2310,18 @@
         "isLive": false
       },
       {
+        "id": "f3d4b2cb25b4",
+        "title": "\"Ukraine Wouldn't Exist Without US\": Rubio Slams Zelensky Over Trump Remark",
+        "description": "The United States has provided more assistance to Ukraine than any country in the world,\" Rubio said during his last press briefing of the year.",
+        "link": "https://www.ndtv.com/world-news/ukraine-wouldnt-exist-without-us-marco-rubio-slams-zelensky-over-donald-trump-remark-12442014#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/oclk67e2k_marco-rubio_625x300_10_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "pubTimeMs": 1796845799000,
+        "source": "NDTV World",
+        "category": "World",
+        "examTag": "International",
+        "isLive": false
+      },
+      {
         "id": "aa45246844b4",
         "title": "CIA Shares Top-Secret Intel With US AI Firms To Counter China: Report",
         "description": "OpenAI, Anthropic, Google, Meta and Elon Musk's xAI are among the companies receiving these briefings, according to a report by The Washington Post.",
@@ -2307,30 +2331,6 @@
         "source": "NDTV World",
         "category": "World",
         "examTag": "International",
-        "isLive": false
-      },
-      {
-        "id": "92e178f79e8a",
-        "title": "Over 450 Journalists Face Violence While Covering 2026 Protests Globally",
-        "description": "In France, RSF documented 83 journalists and media professionals subjected to violence, threats or attempts to obstruct their reporting between September 29 and November 21.",
-        "link": "https://www.ndtv.com/world-news/over-450-journalists-face-violence-while-covering-2026-protests-globally-12438700#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/dpn5htta1_journalists_625x300_09_December_26.jpeg",
-        "pubTimeMs": 1796804542000,
-        "source": "NDTV World",
-        "category": "World",
-        "examTag": "International",
-        "isLive": false
-      },
-      {
-        "id": "4e781a295c12",
-        "title": "U.S. mega defence bill includes provisions to improve intelligence ties with India, Vietnam",
-        "description": "U.S. National Defence Authorisation Act for 2027 boosts intelligence ties with India and Vietnam, expands regional cooperation, drones, and defence modernisation",
-        "link": "https://www.thehindu.com/news/international/us-mega-defence-bill-includes-provisions-to-improve-intelligence-ties-with-india-vietnam/article71794832.ece",
-        "imageUrl": "https://th-i.thgim.com/public/incoming/qaic5o/article71794856.ece/alternates/LANDSCAPE_1200/CCI_UDHindu_KSL_UEB7TV201_R1604244141_1_cd1bef50-81b1-45a2-81f6-b24ff89ebdaf.jpg",
-        "pubTimeMs": 1796812541000,
-        "source": "The Hindu World",
-        "category": "World",
-        "examTag": "Polity & Schemes",
         "isLive": false
       },
       {
@@ -2346,6 +2346,30 @@
         "isLive": false
       },
       {
+        "id": "3eb2ff7bb196",
+        "title": "Macron-Zelensky Meeting In France Postponed",
+        "description": "French President Emmanuel Macron's plans to host talks on Thursday with Ukraine's President Volodymyr Zelenskiy have been postponed, said Macron's Elysee office.",
+        "link": "https://www.ndtv.com/world-news/macron-zelensky-meeting-in-france-postponed-12441981#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2025-09/78rggc2o_zelensky-macron_625x300_04_September_25.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "pubTimeMs": 1796844464000,
+        "source": "NDTV World",
+        "category": "World",
+        "examTag": "International",
+        "isLive": false
+      },
+      {
+        "id": "f40964759a65",
+        "title": "U.S. Fed rate hike: Fed chair says not late in raising rates to fight inflation",
+        "description": "“I don’t believe that the inflation situation is deteriorating. I think that inflation is a level which is too high,” U.S. central bank chief said at a press conference after the Fed announced an interest rate hike",
+        "link": "https://www.thehindu.com/business/Economy/us-fed-rate-hike-fed-chair-says-not-late-in-raising-rates-to-fight-inflation/article71797209.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/5mzosc/article71797211.ece/alternates/LANDSCAPE_1200/2026-12-09T201755Z_806832508_RC2K4PAGWXIG_RTRMADP_3_USA-FED.JPG",
+        "pubTimeMs": 1796848220000,
+        "source": "The Hindu World",
+        "category": "World",
+        "examTag": "Economy",
+        "isLive": false
+      },
+      {
         "id": "a342c203026e",
         "title": "French parties to discuss change to presidential election dates",
         "description": "Emmanuel Macron asked interior minister Laurent Nunez to conduct talks with candidates ‘to unlock a consensus on the date’",
@@ -2358,15 +2382,15 @@
         "isLive": false
       },
       {
-        "id": "a2f6d9754247",
-        "title": "PM Modi's 1st Czech Republic Visit: Defence, Trade And Technology On Agenda",
-        "description": "Whilst the visit to the Czech Republic is significant in itself, it follows the signing of the India-Czech Republic Strategic Partnership on Innovation in January 2024.",
-        "link": "https://www.ndtv.com/world-news/pm-modis-1st-czech-republic-visit-defence-trade-and-technology-on-agenda-12438506#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/44jizhb8u_modi_625x300_07_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
-        "pubTimeMs": 1796802597000,
+        "id": "7fbb4c199c01",
+        "title": "US Federal Reserve Raises Interest Rates Despite Trump Pressure",
+        "description": "The US Federal Reserve on Wednesday projected that it would enact at least two rate hikes in 2027, while raising its inflation expectations and growth forecast, according to its Summary of Economic Projections.",
+        "link": "https://www.ndtv.com/world-news/us-federal-reserve-raises-interest-rates-despite-trump-pressure-12441964#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/5lxcdtm0k_us-fed-reserve_625x300_10_December_26.jpeg",
+        "pubTimeMs": 1796843919000,
         "source": "NDTV World",
         "category": "World",
-        "examTag": "Sci & Space",
+        "examTag": "Economy",
         "isLive": false
       },
       {
@@ -2387,7 +2411,7 @@
         "description": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
         "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
         "imageUrl": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e598/live/d39fd210-f3db-11f1-a11e-7d1d67700488.jpg",
-        "pubTimeMs": 1796842381000,
+        "pubTimeMs": 1796852494000,
         "source": "BBC World",
         "category": "World",
         "examTag": "International",
@@ -2418,18 +2442,6 @@
         "isLive": false
       },
       {
-        "id": "c29971f9f1be",
-        "title": "Eisenkot Inches Closer To Israel PM Dream, Strikes Deal With Orthodox Party",
-        "description": "Eisenkot plans to ask the country's parliament to approve his proposed government on Thursday, a bid that, if successful, would mean he replaces Benjamin Netanyahu as the country's leader.",
-        "link": "https://www.ndtv.com/world-news/eisenkot-inches-closer-to-israel-pm-dream-strikes-deal-with-orthodox-party-12440565#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/sv9iley6u_gadi-eisenkot-afp_625x300_07_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "pubTimeMs": 1796824335000,
-        "source": "NDTV World",
-        "category": "World",
-        "examTag": "International",
-        "isLive": false
-      },
-      {
         "id": "500ef33f4119",
         "title": "Indian among 13 injured in Houthi attack in Saudi Arabia’s Riyadh",
         "description": "Those injured comprised seven Saudi citizens and six foreigners from Syria, Egypt, India, Yemen, Tunisia and Palestine, Saudi Civil Defence said in a statement",
@@ -2437,6 +2449,18 @@
         "imageUrl": "https://th-i.thgim.com/public/incoming/7vy4a0/article71794772.ece/alternates/LANDSCAPE_1200/2026-12-09T082752Z_1336001669_RC264PAI4J1U_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN.JPG",
         "pubTimeMs": 1796817223000,
         "source": "The Hindu World",
+        "category": "World",
+        "examTag": "International",
+        "isLive": false
+      },
+      {
+        "id": "75233cfbecaf",
+        "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+        "description": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+        "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+        "imageUrl": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/dcf2/live/bf058e30-f41c-11f1-90a5-01f102bdb52c.jpg",
+        "pubTimeMs": 1796850157000,
+        "source": "BBC World",
         "category": "World",
         "examTag": "International",
         "isLive": false
@@ -2478,36 +2502,12 @@
         "isLive": false
       },
       {
-        "id": "9db8c0df1cba",
-        "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
-        "description": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
-        "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
-        "imageUrl": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4843/live/d2db9050-f3de-11f1-a11e-7d1d67700488.jpg",
-        "pubTimeMs": 1796825669000,
-        "source": "BBC World",
-        "category": "World",
-        "examTag": "International",
-        "isLive": false
-      },
-      {
         "id": "4285b5f58448",
         "title": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million",
         "description": "Diana wore the dress on June 29, 1994, the broadcast date of an interview in which the then-Prince Charles acknowledged infidelity.",
         "link": "https://www.thehindu.com/news/international/princess-dianas-iconic-black-revenge-dress-sells-at-auction-for-72-million/article71797039.ece",
         "imageUrl": "https://th-i.thgim.com/public/incoming/rzc3qe/article71797061.ece/alternates/LANDSCAPE_1200/Princess_Diana_Dress_Auction_55398.jpg",
         "pubTimeMs": 1796838474000,
-        "source": "The Hindu World",
-        "category": "World",
-        "examTag": "International",
-        "isLive": false
-      },
-      {
-        "id": "b9142f80fd87",
-        "title": "Hezbollah supporters block roads for hours in show of force against government",
-        "description": "Hezbollah supporters have taken to the streets to protest the government for nine consecutive days after the authorities decided last week to refer the seizure of a shipment of the group's explosives to a high-level criminal court",
-        "link": "https://www.thehindu.com/news/international/hezbollah-supporters-block-roads-for-hours-in-show-of-force-against-government/article71796966.ece",
-        "imageUrl": "https://th-i.thgim.com/public/incoming/ehapzu/article71797049.ece/alternates/LANDSCAPE_1200/2026-12-09T155106Z_636470944_RC284PAJFBEH_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-PROTESTS.JPG",
-        "pubTimeMs": 1796838103000,
         "source": "The Hindu World",
         "category": "World",
         "examTag": "International",
@@ -2580,7 +2580,7 @@
       {
         "id": "fb66fb5f9860",
         "title": "FED के फैसले से अमेरिकी शेयर बाजार में हाहाकार, डाउ जोंस 402 अंक टूटा, नैस्डैक भी धड़ाम",
-        "description": "अमेरिकी फेडरल रिजर्व के ब्याज दरों में 0.25 फीसदी की बढ़ोतरी और 2027 में और बढ़ोतरी के संकेत से अमेरिकी शेयर बाजार में गिरावट आई. डाउ जोंस 402 अंक और S&P 500 0.8 फीसदी टूट गया. नैस्डैक में भी गिरावट रही.",
+        "description": "अमेरिकी फेडरल रिजर्व के ब्याज दरों में 0.25 फीसदी की बढ़ोतरी और 2027 में और बढ़ोतरी के संकेत से अमेरिकी शेयर बाजार में गिरावट आई. डाउ जोंस 402 अंक और एसएंडपी 500 0.8 फीसदी टूट गया. नैस्डैक में भी गिरावट रही.",
         "link": "https://ndtv.in/business-news/us-stock-market-falls-fed-interest-rate-hike-dow-jones-nasdaq-12442031#publisher=newsstand",
         "imageUrl": "https://c.ndtvimg.com/2026-12/nm341akjs_us-markets_625x300_10_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
         "pubTimeMs": 1796847215000,
@@ -2662,6 +2662,18 @@
         "isLive": false
       },
       {
+        "id": "b4293cea521a",
+        "title": "IPS पंकज चौधरी के जबरन रिटायरमेंट की वजह? दो शादी या गाजी फकीर की हिस्ट्रीशीट",
+        "description": "राजस्थान कैडर के 2009 बैच के आईपीएस पंकज कुमार चौधरी को केंद्र सरकार ने अनिवार्य सेवानिवृत्ति दे दी है. जैसलमेर में एसपी रहते हुए गाजी फकीर की हिस्ट्रीशीट दोबारा खोलकर चर्चा में आए पंकज चौधरी को 2019 में बर्खास्त भी किया गया था.",
+        "link": "https://ndtv.in/career/ips-pankaj-chaudhary-compulsory-retirement-gazi-fakir-history-sheet-controversy-12441832#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/fsf66dkks_ips-pankaj-chaudhary-compulsory-retirement-gazi-fakir-history-sheet-controversy_625x300_09_December_26.jpeg",
+        "pubTimeMs": 1796840640000,
+        "source": "NDTV India",
+        "category": "All",
+        "examTag": "करेंट अफेयर्स",
+        "isLive": false
+      },
+      {
         "id": "5e875a5bba11",
         "title": "बुजुर्गों को रेल किराये में छूट क्यों नहीं हो रही बहाल? रेल मंत्री ने गिनाई थीं कौन सी वजहें",
         "description": "कोविड में बंद हुई बुजुर्गों की रेल छूट फिर शुरू करने की मांग उठी है. RSS से जुड़े भारतीय मजदूर संघ ने रेल मंत्री अश्विनी वैष्णव को चिट्ठी लिखकर बजट में छूट बहाल करने की मांग की है.",
@@ -2693,6 +2705,18 @@
         "imageUrl": "https://c.ndtvimg.com/2026-12/bq2katwuy_us-fed_625x300_10_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
         "pubTimeMs": 1796843429000,
         "source": "NDTV Business",
+        "category": "All",
+        "examTag": "करेंट अफेयर्स",
+        "isLive": false
+      },
+      {
+        "id": "823f9b047b7f",
+        "title": "तेलंगाना में निपाह वायरस से 5 मौतें, 294 लोग अस्पतालों में आइसोलेट; कर्नाटक भी अलर्ट मोड पर",
+        "description": "प्रशासन ने हाई-रिस्क संपर्कों को संस्थागत क्वारंटाइन में रखने, होम आइसोलेशन, दैनिक स्वास्थ्य निगरानी और जरूरत पड़ने पर जांच सुनिश्चित करने को कहा है.",
+        "link": "https://ndtv.in/india/telangana-5-deaths-from-nipah-virus-294-people-in-hospital-isolation-12441803#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/7kjl7ypt2_delhi_625x300_09_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "pubTimeMs": 1796840079000,
+        "source": "NDTV India",
         "category": "All",
         "examTag": "करेंट अफेयर्स",
         "isLive": false
@@ -2794,37 +2818,13 @@
         "isLive": false
       },
       {
-        "id": "8d4f245cf327",
-        "title": "80 की हुईं सोनिया गांधी, कांग्रेस की राजनीति में आज भी क्यों हैं धुरी?",
-        "description": "80 साल की हुईं सोनिया गांधी आज भी कांग्रेस की सबसे बड़ी ताकत हैं. कांग्रेस के लिए वो आज भी तुरुप का इक्का हैं.",
-        "link": "https://ndtv.in/india/sonia-gandhi-80th-birthday-congress-trump-card-sharad-pawar-kharge-12440852#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/3wfez8w79_sonia-gandhi_625x300_09_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "pubTimeMs": 1796827227000,
-        "source": "NDTV India",
-        "category": "All",
-        "examTag": "करेंट अफेयर्स",
-        "isLive": false
-      },
-      {
-        "id": "6b540fd65e56",
-        "title": "अखिलेश के सपोर्ट से परहेज नहीं, भाजपा सीएम भी बनाए तो साथ नहीं जाऊंगा, NDTV को लिखकर दे गए चंद्रशेखर आजाद",
-        "description": "चंद्रशेखर आजाद ने यह भी किया कि वह किसी भी हाल में भाजपा के साथ नहीं जाएंगे. उन्होंने कहा कि भाजपा उन्हें सीएम का पद भी दे तो वह साथ नहीं जाएंगे. यह बात उन्होंने लिखकर भी दी है.",
-        "link": "https://ndtv.in/india/chandrashekhar-azad-gives-a-committment-in-written-to-ndtv-on-bjp-and-akhilesh-yadav-12440823#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/rjmbi53o2_chandrashekhar-azad_625x300_09_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "pubTimeMs": 1796826565000,
-        "source": "NDTV India",
-        "category": "All",
-        "examTag": "करेंट अफेयर्स",
-        "isLive": false
-      },
-      {
-        "id": "1ad7422b688f",
-        "title": "9 साल की हरनाज कौर कोहली ने बनाया गिनीज वर्ल्ड रिकॉर्ड, 30 सेकंड में एक पैर पर 78 बार घुमाया हूला हूप",
-        "description": "पंजाब के जालंधर की 9 वर्षीय हरनाज कौर कोहली ने 30 सेकंड में एक पैर पर खड़े होकर हूला हूप के 78 चक्कर पूरे कर गिनीज वर्ल्ड रिकॉर्ड बनाया है. हरनाज ने यूके की एक लड़की का 74 चक्करों का रिकॉर्ड तोड़ा.",
-        "link": "https://ndtv.in/india/nine-year-old-harnaz-kaur-kohli-sets-guinness-world-record-in-hula-hoop-spinning-12440736#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/rmm2piatt_india_625x300_09_December_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "pubTimeMs": 1796825589000,
-        "source": "NDTV India",
+        "id": "29d4a5d5ba2e",
+        "title": "LeT आतंकी मौलाना फैसल यूनुस की संदिग्ध सड़क हादसे में मौत, शादी से दो दिन पहले गई जान",
+        "description": "पाकिस्तान में लश्कर-ए-तैयबा (LeT) से जुड़े मौलाना फैसल यूनुस की संदिग्ध सड़क हादसे में मौत हो गई है. बताया जा रहा है कि वह कथित हिट एंड रन का शिकार हुआ. उसकी शादी दो दिन बाद होने वाली थी, लेकिन उससे पहले ही उसकी मौत हो गई. पंजाब प्रांत के पाकपट्टन जिले में उसका अंतिम संस्कार किया गया. लश्कर-ए-तैयबा के मुरीदके स्थित मुख्यालय मरकज जमात-उद-दावा ने उसकी मौत की पुष्टि की है.",
+        "link": "https://ndtv.in/world-news/let-terrorist-maulana-faisal-yunus-dies-in-suspicious-hit-and-run-in-pakistan-12440992#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/3kcjssuci_india_625x300_09_December_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "pubTimeMs": 1796829291000,
+        "source": "NDTV World",
         "category": "All",
         "examTag": "करेंट अफेयर्स",
         "isLive": false
@@ -2892,6 +2892,18 @@
         "isLive": false
       },
       {
+        "id": "b4293cea521a",
+        "title": "IPS पंकज चौधरी के जबरन रिटायरमेंट की वजह? दो शादी या गाजी फकीर की हिस्ट्रीशीट",
+        "description": "राजस्थान कैडर के 2009 बैच के आईपीएस पंकज कुमार चौधरी को केंद्र सरकार ने अनिवार्य सेवानिवृत्ति दे दी है. जैसलमेर में एसपी रहते हुए गाजी फकीर की हिस्ट्रीशीट दोबारा खोलकर चर्चा में आए पंकज चौधरी को 2019 में बर्खास्त भी किया गया था.",
+        "link": "https://ndtv.in/career/ips-pankaj-chaudhary-compulsory-retirement-gazi-fakir-history-sheet-controversy-12441832#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/fsf66dkks_ips-pankaj-chaudhary-compulsory-retirement-gazi-fakir-history-sheet-controversy_625x300_09_December_26.jpeg",
+        "pubTimeMs": 1796840640000,
+        "source": "NDTV India",
+        "category": "National",
+        "examTag": "राष्ट्रीय",
+        "isLive": false
+      },
+      {
         "id": "909c264b5267",
         "title": "नए विदेश सचिव पवन कपूर कौन हैं? विक्रम मिसरी की लेंगे जगह, अब तक थे अजित डोभाल के साथ",
         "description": "Pavan Kapoor New Foreign Secretary: भारत के नए विदेश सचिव पवन कपूर कौन हैं? 1990 बैच के IFS अधिकारी पवन कपूर फिलहाल उप राष्ट्रीय सुरक्षा सलाहकार हैं. वह 30 दिसंबर 2026 को विक्रम मिस्री की जगह लेंगे. जानिए उनकी नई नियुक्ति और जिम्मेदारियों के बारे में.",
@@ -2922,6 +2934,18 @@
         "link": "https://ndtv.in/india/senior-citizen-railway-concession-restore-demand-bms-letter-ashwini-vaishnaw-12441221#publisher=newsstand",
         "imageUrl": "https://c.ndtvimg.com/2026-12/hicpx9s3n_ashwini-vaishaw_625x300_09_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
         "pubTimeMs": 1796831525000,
+        "source": "NDTV India",
+        "category": "National",
+        "examTag": "राष्ट्रीय",
+        "isLive": false
+      },
+      {
+        "id": "823f9b047b7f",
+        "title": "तेलंगाना में निपाह वायरस से 5 मौतें, 294 लोग अस्पतालों में आइसोलेट; कर्नाटक भी अलर्ट मोड पर",
+        "description": "प्रशासन ने हाई-रिस्क संपर्कों को संस्थागत क्वारंटाइन में रखने, होम आइसोलेशन, दैनिक स्वास्थ्य निगरानी और जरूरत पड़ने पर जांच सुनिश्चित करने को कहा है.",
+        "link": "https://ndtv.in/india/telangana-5-deaths-from-nipah-virus-294-people-in-hospital-isolation-12441803#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/7kjl7ypt2_delhi_625x300_09_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "pubTimeMs": 1796840079000,
         "source": "NDTV India",
         "category": "National",
         "examTag": "राष्ट्रीय",
@@ -3024,72 +3048,12 @@
         "isLive": false
       },
       {
-        "id": "8d4f245cf327",
-        "title": "80 की हुईं सोनिया गांधी, कांग्रेस की राजनीति में आज भी क्यों हैं धुरी?",
-        "description": "80 साल की हुईं सोनिया गांधी आज भी कांग्रेस की सबसे बड़ी ताकत हैं. कांग्रेस के लिए वो आज भी तुरुप का इक्का हैं.",
-        "link": "https://ndtv.in/india/sonia-gandhi-80th-birthday-congress-trump-card-sharad-pawar-kharge-12440852#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/3wfez8w79_sonia-gandhi_625x300_09_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "pubTimeMs": 1796827227000,
-        "source": "NDTV India",
-        "category": "National",
-        "examTag": "राष्ट्रीय",
-        "isLive": false
-      },
-      {
-        "id": "6b540fd65e56",
-        "title": "अखिलेश के सपोर्ट से परहेज नहीं, भाजपा सीएम भी बनाए तो साथ नहीं जाऊंगा, NDTV को लिखकर दे गए चंद्रशेखर आजाद",
-        "description": "चंद्रशेखर आजाद ने यह भी किया कि वह किसी भी हाल में भाजपा के साथ नहीं जाएंगे. उन्होंने कहा कि भाजपा उन्हें सीएम का पद भी दे तो वह साथ नहीं जाएंगे. यह बात उन्होंने लिखकर भी दी है.",
-        "link": "https://ndtv.in/india/chandrashekhar-azad-gives-a-committment-in-written-to-ndtv-on-bjp-and-akhilesh-yadav-12440823#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/rjmbi53o2_chandrashekhar-azad_625x300_09_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "pubTimeMs": 1796826565000,
-        "source": "NDTV India",
-        "category": "National",
-        "examTag": "राष्ट्रीय",
-        "isLive": false
-      },
-      {
-        "id": "1ad7422b688f",
-        "title": "9 साल की हरनाज कौर कोहली ने बनाया गिनीज वर्ल्ड रिकॉर्ड, 30 सेकंड में एक पैर पर 78 बार घुमाया हूला हूप",
-        "description": "पंजाब के जालंधर की 9 वर्षीय हरनाज कौर कोहली ने 30 सेकंड में एक पैर पर खड़े होकर हूला हूप के 78 चक्कर पूरे कर गिनीज वर्ल्ड रिकॉर्ड बनाया है. हरनाज ने यूके की एक लड़की का 74 चक्करों का रिकॉर्ड तोड़ा.",
-        "link": "https://ndtv.in/india/nine-year-old-harnaz-kaur-kohli-sets-guinness-world-record-in-hula-hoop-spinning-12440736#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/rmm2piatt_india_625x300_09_December_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "pubTimeMs": 1796825589000,
-        "source": "NDTV India",
-        "category": "National",
-        "examTag": "राष्ट्रीय",
-        "isLive": false
-      },
-      {
-        "id": "318880e7fd79",
-        "title": "कबाड़ से 3 महीने में बना दिया इलेक्ट्रिक ट्रैक्टर... जम्मू के 17 साल के लड़के का कमाल",
-        "description": "जम्मू के गजनसू गांव के 17 साल के अंशु भगत ने सिर्फ 3 महीने में कबाड़ से इलेक्ट्रिक ट्रैक्टर बना दिया. अब पूरा गांव इसे देखने आ रहा है.",
-        "link": "https://ndtv.in/india/jammu-17-year-old-boy-anshu-bhagat-electric-tractor-scrap-12440624#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/ynh262tu5_jammu-tractor_625x300_09_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "pubTimeMs": 1796825223000,
-        "source": "NDTV India",
-        "category": "National",
-        "examTag": "राष्ट्रीय",
-        "isLive": false
-      },
-      {
         "id": "006e1f4f6456",
         "title": "इसराइल: आइज़नकोट ने सरकार बनाने के लिए अल्ट्रा-ऑर्थोडॉक्स पार्टी के साथ किया समझौता",
         "description": "इसराइल के विपक्षी नेता गादी आइज़ेनकोट ने अपनी बनने वाली अल्पमत सरकार में शामिल होने के लिए अति-रूढ़िवादी यहूदी पार्टी यूनाइटेड तोराह जूडइज़्म (यूटीजे) के साथ गठबंधन समझौते पर हस्ताक्षर किए हैं.",
         "link": "https://www.bbc.co.uk/hindi/live/cm5y1xk7xe7pt?at_medium=RSS&at_campaign=rss",
         "imageUrl": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f110/live/e4054ca0-f3ec-11f1-a177-cdd300155b36.jpg",
-        "pubTimeMs": 1796847751227,
-        "source": "BBC Hindi",
-        "category": "National",
-        "examTag": "राष्ट्रीय",
-        "isLive": false
-      },
-      {
-        "id": "4f4fcc815f99",
-        "title": "पाकिस्तान ने हिंदू गुरुमाता हासी देवी की याद में जारी किया 200 रुपये का सिक्का, कौन थीं वो?",
-        "description": "पाकिस्तान के केंद्रीय बैंक ने 200 रुपये मूल्य का स्मारक सिक्का जारी किया जो सिंध के ऐतिहासिक शदाणी दरबार की इकलौती गद्दीनशीन रहीं गुरुमाता हासी देवी की स्मृति को समर्पित है.",
-        "link": "https://www.bbc.com/hindi/articles/cm702778r9r3o?at_medium=RSS&at_campaign=rss",
-        "imageUrl": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/fe9d/live/f752c120-efb9-11f1-a716-1bf9cf1a0445.jpg",
-        "pubTimeMs": 1796824725000,
+        "pubTimeMs": 1796854177896,
         "source": "BBC Hindi",
         "category": "National",
         "examTag": "राष्ट्रीय",
@@ -3120,6 +3084,18 @@
         "isLive": false
       },
       {
+        "id": "4f4fcc815f99",
+        "title": "पाकिस्तान ने हिंदू गुरुमाता हासी देवी की याद में जारी किया 200 रुपये का सिक्का, कौन थीं वो?",
+        "description": "पाकिस्तान के केंद्रीय बैंक ने 200 रुपये मूल्य का स्मारक सिक्का जारी किया जो सिंध के ऐतिहासिक शदाणी दरबार की इकलौती गद्दीनशीन रहीं गुरुमाता हासी देवी की स्मृति को समर्पित है.",
+        "link": "https://www.bbc.com/hindi/articles/cm702778r9r3o?at_medium=RSS&at_campaign=rss",
+        "imageUrl": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/fe9d/live/f752c120-efb9-11f1-a716-1bf9cf1a0445.jpg",
+        "pubTimeMs": 1796824725000,
+        "source": "BBC Hindi",
+        "category": "National",
+        "examTag": "राष्ट्रीय",
+        "isLive": false
+      },
+      {
         "id": "cdb1c5fce49e",
         "title": "प्रेमानंद के आश्रम में वर्चस्व की लड़ाई इतनी बदतर क्यों हुई, एक शिष्य की मौत से भी उठे सवाल- ग्राउंड रिपोर्ट",
         "description": "प्रेमानंद बाक़ी बाबाओं की तुलना में विवादों से परे थे लेकिन पिछले कुछ महीनों में ऐसी चीज़ें सामने आई हैं, जिन्हें लेकर कई तरह के सवाल उठ रहे हैं. जानिए विवाद की पूरी कहानी.",
@@ -3138,6 +3114,30 @@
         "link": "https://www.bbc.com/hindi/articles/ckq6epj49q81o?at_medium=RSS&at_campaign=rss",
         "imageUrl": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/514d/live/bb48ea10-f3c9-11f1-b69c-7967aa6eaa8e.jpg",
         "pubTimeMs": 1796818624000,
+        "source": "BBC Hindi",
+        "category": "National",
+        "examTag": "राष्ट्रीय",
+        "isLive": false
+      },
+      {
+        "id": "603fc12ad00a",
+        "title": "बाघ कब आदमखोर बन जाता है और यह बात कितनी सच है कि वह घास खाता है?",
+        "description": "कुछ बाघ बुढ़ापे के कारण शिकार करने की अपनी क्षमता खो देते हैं. ऐसे में, इस बात की संभावना रहती है कि वे इंसानों पर हमला कर दें, क्योंकि इंसानों को आसानी से शिकार बनाया जा सकता है.",
+        "link": "https://www.bbc.com/hindi/articles/c63rg2748n9eo?at_medium=RSS&at_campaign=rss",
+        "imageUrl": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/43a3/live/59675c40-f244-11f1-a094-5fdc692f3e33.jpg",
+        "pubTimeMs": 1796804503000,
+        "source": "BBC Hindi",
+        "category": "National",
+        "examTag": "राष्ट्रीय",
+        "isLive": false
+      },
+      {
+        "id": "a5ea4028bce9",
+        "title": "निपाह वायरसः कैसे फैलता है यह संक्रमण, क्या है इलाज",
+        "description": "तेलंगाना के करीमनगर और जगतियाल ज़िलों में निपाह वायरस से संक्रमित चार लोगों की मौत हो गई है. अधिकारियों ने बताया है कि 400 लोगों को क्वारंटाइन किया गया है.",
+        "link": "https://www.bbc.com/hindi/articles/cvj6lpdz3k1wo?at_medium=RSS&at_campaign=rss",
+        "imageUrl": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/7bcd/live/53e695d0-f3a5-11f1-a094-5fdc692f3e33.jpg",
+        "pubTimeMs": 1796804315000,
         "source": "BBC Hindi",
         "category": "National",
         "examTag": "राष्ट्रीय",
@@ -3175,19 +3175,7 @@
         "description": "इसराइल के विपक्षी नेता गादी आइज़ेनकोट ने अपनी बनने वाली अल्पमत सरकार में शामिल होने के लिए अति-रूढ़िवादी यहूदी पार्टी यूनाइटेड तोराह जूडइज़्म (यूटीजे) के साथ गठबंधन समझौते पर हस्ताक्षर किए हैं.",
         "link": "https://www.bbc.co.uk/hindi/live/cm5y1xk7xe7pt?at_medium=RSS&at_campaign=rss",
         "imageUrl": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f110/live/e4054ca0-f3ec-11f1-a177-cdd300155b36.jpg",
-        "pubTimeMs": 1796847751227,
-        "source": "BBC Hindi",
-        "category": "Geography",
-        "examTag": "भूगोल व पर्यावरण",
-        "isLive": false
-      },
-      {
-        "id": "4f4fcc815f99",
-        "title": "पाकिस्तान ने हिंदू गुरुमाता हासी देवी की याद में जारी किया 200 रुपये का सिक्का, कौन थीं वो?",
-        "description": "पाकिस्तान के केंद्रीय बैंक ने 200 रुपये मूल्य का स्मारक सिक्का जारी किया जो सिंध के ऐतिहासिक शदाणी दरबार की इकलौती गद्दीनशीन रहीं गुरुमाता हासी देवी की स्मृति को समर्पित है.",
-        "link": "https://www.bbc.com/hindi/articles/cm702778r9r3o?at_medium=RSS&at_campaign=rss",
-        "imageUrl": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/fe9d/live/f752c120-efb9-11f1-a716-1bf9cf1a0445.jpg",
-        "pubTimeMs": 1796824725000,
+        "pubTimeMs": 1796854177896,
         "source": "BBC Hindi",
         "category": "Geography",
         "examTag": "भूगोल व पर्यावरण",
@@ -3227,6 +3215,18 @@
         "source": "BBC Hindi",
         "category": "Geography",
         "examTag": "विज्ञान व अंतरिक्ष",
+        "isLive": false
+      },
+      {
+        "id": "4f4fcc815f99",
+        "title": "पाकिस्तान ने हिंदू गुरुमाता हासी देवी की याद में जारी किया 200 रुपये का सिक्का, कौन थीं वो?",
+        "description": "पाकिस्तान के केंद्रीय बैंक ने 200 रुपये मूल्य का स्मारक सिक्का जारी किया जो सिंध के ऐतिहासिक शदाणी दरबार की इकलौती गद्दीनशीन रहीं गुरुमाता हासी देवी की स्मृति को समर्पित है.",
+        "link": "https://www.bbc.com/hindi/articles/cm702778r9r3o?at_medium=RSS&at_campaign=rss",
+        "imageUrl": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/fe9d/live/f752c120-efb9-11f1-a716-1bf9cf1a0445.jpg",
+        "pubTimeMs": 1796824725000,
+        "source": "BBC Hindi",
+        "category": "Geography",
+        "examTag": "भूगोल व पर्यावरण",
         "isLive": false
       },
       {
@@ -3362,18 +3362,6 @@
         "isLive": false
       },
       {
-        "id": "7501d7cebeaf",
-        "title": "जलवायु परिवर्तन: खतरे में पक्षियों की साढ़े छह सौ प्रजातियां",
-        "description": "जलवायु परिवर्तन: खतरे में पक्षियों की साढ़े छह सौ प्रजातियां Prabhat Khabar",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVHdUcWhWZjQ3RWc1YnBVUjBPajJPVUhkNGVZTmEtR0QyS2pERURwQWpKaDQ4YTV0NGNaY1ZsYzdmWlZ1bmx4bGpKd2Voc0F6UkFQcklLYmVmdFFpbVoza3BjeWZtcDIwelhaUlVQUElpN1lZQm9KVTJQZFp5OVpwSXExcmtHaWVIRXpLRHJobzZlak5xLWZUTUVzSDJUSXd6d256NUo2UDhjRUJoNUotakdVN0NXdHc5Y2lWb3lzcHRkSVZM0gHEAUFVX3lxTFBUd1RxaFZmNDdFZzVicFVSME9qMk9VSGQ0ZVlOYS1HRDJLakRFRHBBakpoNDhhNXQ0Y1pjVmxjN2ZaVnVubHhsakp3ZWhzQXpSQVBySUtiZWZ0UWltWjNrcGN5Zm1wMjB6WFpSVVBQSWk3WVlCb0pVMlBkWnk5WnBJcTFya0dpZUhFektEcmhvNmVqTnEtZlRNRXNIMlRJd3p3bno1SjZQOGNFQmg1Si1qR1U3Q1d0dzljaVZveXNwdGRJVkw?oc=5",
-        "imageUrl": "",
-        "pubTimeMs": 1796825167000,
-        "source": "Prabhat Khabar",
-        "category": "Geography",
-        "examTag": "भूगोल व पर्यावरण",
-        "isLive": false
-      },
-      {
         "id": "e5614e746b9b",
         "title": "भारत चिप पावरहाउस बनना चाहता है, लेकिन उसके रास्ते में क्या हैं मुश्किलें",
         "description": "विशेषज्ञों का कहना है कि सरकार की कोशिशों के बावजूद ताइवान और दक्षिण कोरिया की बराबरी करने में भारत को अभी समय लगेगा.",
@@ -3456,6 +3444,18 @@
         "category": "Geography",
         "examTag": "राजव्यवस्था",
         "isLive": false
+      },
+      {
+        "id": "4f53c154b2d6",
+        "title": "परिसीमन-महिला आरक्षण: 14 राज्यों की मंजूरी जुटाने में जुटी केंद्र सरकार, अब तक इन आठ ने दी सहमति; आगे क्या?",
+        "description": "परिसीमन-महिला आरक्षण: 14 राज्यों की मंजूरी जुटाने में जुटी केंद्र सरकार, अब तक इन आठ ने दी सहमति; आगे क्या? 14-state nod in sight women's quota delimitation bill may become law early next week",
+        "link": "https://www.amarujala.com/india-news/14-state-nod-in-sight-women-s-quota-delimitation-bill-may-become-law-early-next-week-2026-12-09",
+        "imageUrl": "",
+        "pubTimeMs": 1796796231000,
+        "source": "Amar Ujala",
+        "category": "Geography",
+        "examTag": "राजव्यवस्था",
+        "isLive": false
       }
     ],
     "Politics": [
@@ -3496,6 +3496,18 @@
         "isLive": false
       },
       {
+        "id": "b4293cea521a",
+        "title": "IPS पंकज चौधरी के जबरन रिटायरमेंट की वजह? दो शादी या गाजी फकीर की हिस्ट्रीशीट",
+        "description": "राजस्थान कैडर के 2009 बैच के आईपीएस पंकज कुमार चौधरी को केंद्र सरकार ने अनिवार्य सेवानिवृत्ति दे दी है. जैसलमेर में एसपी रहते हुए गाजी फकीर की हिस्ट्रीशीट दोबारा खोलकर चर्चा में आए पंकज चौधरी को 2019 में बर्खास्त भी किया गया था.",
+        "link": "https://ndtv.in/career/ips-pankaj-chaudhary-compulsory-retirement-gazi-fakir-history-sheet-controversy-12441832#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/fsf66dkks_ips-pankaj-chaudhary-compulsory-retirement-gazi-fakir-history-sheet-controversy_625x300_09_December_26.jpeg",
+        "pubTimeMs": 1796840640000,
+        "source": "NDTV India",
+        "category": "Politics",
+        "examTag": "राजव्यवस्था",
+        "isLive": false
+      },
+      {
         "id": "909c264b5267",
         "title": "नए विदेश सचिव पवन कपूर कौन हैं? विक्रम मिसरी की लेंगे जगह, अब तक थे अजित डोभाल के साथ",
         "description": "Pavan Kapoor New Foreign Secretary: भारत के नए विदेश सचिव पवन कपूर कौन हैं? 1990 बैच के IFS अधिकारी पवन कपूर फिलहाल उप राष्ट्रीय सुरक्षा सलाहकार हैं. वह 30 दिसंबर 2026 को विक्रम मिस्री की जगह लेंगे. जानिए उनकी नई नियुक्ति और जिम्मेदारियों के बारे में.",
@@ -3514,6 +3526,18 @@
         "link": "https://ndtv.in/india/senior-citizen-railway-concession-restore-demand-bms-letter-ashwini-vaishnaw-12441221#publisher=newsstand",
         "imageUrl": "https://c.ndtvimg.com/2026-12/hicpx9s3n_ashwini-vaishaw_625x300_09_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
         "pubTimeMs": 1796831525000,
+        "source": "NDTV India",
+        "category": "Politics",
+        "examTag": "राजव्यवस्था",
+        "isLive": false
+      },
+      {
+        "id": "823f9b047b7f",
+        "title": "तेलंगाना में निपाह वायरस से 5 मौतें, 294 लोग अस्पतालों में आइसोलेट; कर्नाटक भी अलर्ट मोड पर",
+        "description": "प्रशासन ने हाई-रिस्क संपर्कों को संस्थागत क्वारंटाइन में रखने, होम आइसोलेशन, दैनिक स्वास्थ्य निगरानी और जरूरत पड़ने पर जांच सुनिश्चित करने को कहा है.",
+        "link": "https://ndtv.in/india/telangana-5-deaths-from-nipah-virus-294-people-in-hospital-isolation-12441803#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/7kjl7ypt2_delhi_625x300_09_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "pubTimeMs": 1796840079000,
         "source": "NDTV India",
         "category": "Politics",
         "examTag": "राजव्यवस्था",
@@ -3616,54 +3640,6 @@
         "isLive": false
       },
       {
-        "id": "8d4f245cf327",
-        "title": "80 की हुईं सोनिया गांधी, कांग्रेस की राजनीति में आज भी क्यों हैं धुरी?",
-        "description": "80 साल की हुईं सोनिया गांधी आज भी कांग्रेस की सबसे बड़ी ताकत हैं. कांग्रेस के लिए वो आज भी तुरुप का इक्का हैं.",
-        "link": "https://ndtv.in/india/sonia-gandhi-80th-birthday-congress-trump-card-sharad-pawar-kharge-12440852#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/3wfez8w79_sonia-gandhi_625x300_09_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "pubTimeMs": 1796827227000,
-        "source": "NDTV India",
-        "category": "Politics",
-        "examTag": "राजव्यवस्था",
-        "isLive": false
-      },
-      {
-        "id": "6b540fd65e56",
-        "title": "अखिलेश के सपोर्ट से परहेज नहीं, भाजपा सीएम भी बनाए तो साथ नहीं जाऊंगा, NDTV को लिखकर दे गए चंद्रशेखर आजाद",
-        "description": "चंद्रशेखर आजाद ने यह भी किया कि वह किसी भी हाल में भाजपा के साथ नहीं जाएंगे. उन्होंने कहा कि भाजपा उन्हें सीएम का पद भी दे तो वह साथ नहीं जाएंगे. यह बात उन्होंने लिखकर भी दी है.",
-        "link": "https://ndtv.in/india/chandrashekhar-azad-gives-a-committment-in-written-to-ndtv-on-bjp-and-akhilesh-yadav-12440823#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/rjmbi53o2_chandrashekhar-azad_625x300_09_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "pubTimeMs": 1796826565000,
-        "source": "NDTV India",
-        "category": "Politics",
-        "examTag": "राजव्यवस्था",
-        "isLive": false
-      },
-      {
-        "id": "1ad7422b688f",
-        "title": "9 साल की हरनाज कौर कोहली ने बनाया गिनीज वर्ल्ड रिकॉर्ड, 30 सेकंड में एक पैर पर 78 बार घुमाया हूला हूप",
-        "description": "पंजाब के जालंधर की 9 वर्षीय हरनाज कौर कोहली ने 30 सेकंड में एक पैर पर खड़े होकर हूला हूप के 78 चक्कर पूरे कर गिनीज वर्ल्ड रिकॉर्ड बनाया है. हरनाज ने यूके की एक लड़की का 74 चक्करों का रिकॉर्ड तोड़ा.",
-        "link": "https://ndtv.in/india/nine-year-old-harnaz-kaur-kohli-sets-guinness-world-record-in-hula-hoop-spinning-12440736#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/rmm2piatt_india_625x300_09_December_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "pubTimeMs": 1796825589000,
-        "source": "NDTV India",
-        "category": "Politics",
-        "examTag": "राजव्यवस्था",
-        "isLive": false
-      },
-      {
-        "id": "318880e7fd79",
-        "title": "कबाड़ से 3 महीने में बना दिया इलेक्ट्रिक ट्रैक्टर... जम्मू के 17 साल के लड़के का कमाल",
-        "description": "जम्मू के गजनसू गांव के 17 साल के अंशु भगत ने सिर्फ 3 महीने में कबाड़ से इलेक्ट्रिक ट्रैक्टर बना दिया. अब पूरा गांव इसे देखने आ रहा है.",
-        "link": "https://ndtv.in/india/jammu-17-year-old-boy-anshu-bhagat-electric-tractor-scrap-12440624#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/ynh262tu5_jammu-tractor_625x300_09_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "pubTimeMs": 1796825223000,
-        "source": "NDTV India",
-        "category": "Politics",
-        "examTag": "राजव्यवस्था",
-        "isLive": false
-      },
-      {
         "id": "66c14b713b6f",
         "title": "EWS आरक्षण पर सुप्रीम कोर्ट का बड़ा फैसला, जनरल कैटेगरी के 50 प्रतिशत हिस्से से ही दिया जाना चाहिए 10 प्रतिशत कोटा - 10 percent ews quota from 50 percent general category supreme court verdict",
         "description": "",
@@ -3688,25 +3664,13 @@
         "isLive": false
       },
       {
-        "id": "30c0db0b1b67",
-        "title": "EWS आरक्षण पर सुप्रीम कोर्ट का बड़ा फैसला, SC, ST और OBC वर्ग को 10% कोटे का अलग लाभ नहीं, जानिए क्या है पूरा मामला",
+        "id": "ac1e0869289a",
+        "title": "50% अनारक्षित वर्ग से ही दिया जाएगा EWS आरक्षण, SC, ST और OBC वर्गों को नहीं मिल सकता इसका लाभ: सुप्रीम कोर्ट",
         "description": "",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPN19sTlVkNS1ZdnppVnNiSkwwS203OHhuS0Q0NWNLdFc4NlVpa2NHZkdLcmxnVXpYZGQyTEtXdlp6cEVNbThvTERYaWFZUnA0NFJYeWZ6ZUoyQ0xpbWgyR2hkSmdJaTVmTVpzV1ZJOHN0RkdScm5Qdmlxd203M3dmMlYyc0VnTnBUQ2VNVEkzY0lHR0FDZ1RTM2taY1FvUm5DcjhxcjNmVERsWXpjR3ppMFRXbG1NaXhLdVpReURsRFRrbVZxd0lXeU930gHSAUFVX3lxTE5SUFkyTVpqNEowTm1USU5NQURmUlk2MFAyamY1cE5vV0pBakYwMjA3ZkdUNlhsWXhwYkhCT1pyR1RZTFBsRVJDTXctV2VsSm8ydlZ1RkYwTk9xenE4OUtKbEdwMnZkc2JNeFE1Z1dTRFpGVVhCdThOMmJqNTFLU01sUXo3OE9aaGFHOFBQM2lTZVBxNHpYQWtQc3RYUHc3WWFrMWtvaWUtSEo3cWJsT2NnUGZmYWxyRGJKeUZ5a1ZIV3hCZzFfNjRJT2x4ZUstbmVOZw?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZkVsODdxWGtqTE10SmFqTlhMR1dTMEZOa0FNLXczbGVYYnVnbGN5Q0o3b2FXRjlpT0xEUmZDX3E1bENxc0E2SXk3bENQblo3bWpOUHJnMU9IdDkwRXR0QnZnMDRPUmdaaEotNm56MEZTZDdDaTFBTjZ4eDJOZVJJNUVsSkdMMkxiQ08ydkVHR3p2cDNwTnhpYU5vQXlFQQ?oc=5",
         "imageUrl": "",
-        "pubTimeMs": 1796830680000,
-        "source": "Webdunia",
-        "category": "Politics",
-        "examTag": "राजव्यवस्था",
-        "isLive": false
-      },
-      {
-        "id": "68637eb2a33f",
-        "title": "EWS आरक्षण 50 फीसदी अनारक्षित कोटे से ही, SC/ST-OBC को नहीं मिलेगा दोहरा लाभ: सुप्रीम कोर्ट",
-        "description": "",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcm1nVVRaZDg3aDVYN1otbUVqQXVPN01qYlVnMVJYdy16NE43VUZNcWg0bHBNeXNaV2xBWDJldU42TDQ5WllxT3ZWejVLVzFZejR2QmRWcVQxdlRiRDNnZzNnRWxhV3pDTElVTzV2X0RxdENlRkVpMG9IUGRDZHBWSVZRTkRLbG1JcTZFWVUzQmQ0TnB5Z3Fv?oc=5",
-        "imageUrl": "",
-        "pubTimeMs": 1796802310000,
-        "source": "NDTV India",
+        "pubTimeMs": 1796816938000,
+        "source": "Law Trend",
         "category": "Politics",
         "examTag": "राजव्यवस्था",
         "isLive": false
@@ -3724,30 +3688,6 @@
         "isLive": false
       },
       {
-        "id": "ac1e0869289a",
-        "title": "50% अनारक्षित वर्ग से ही दिया जाएगा EWS आरक्षण, SC, ST और OBC वर्गों को नहीं मिल सकता इसका लाभ: सुप्रीम कोर्ट",
-        "description": "",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZkVsODdxWGtqTE10SmFqTlhMR1dTMEZOa0FNLXczbGVYYnVnbGN5Q0o3b2FXRjlpT0xEUmZDX3E1bENxc0E2SXk3bENQblo3bWpOUHJnMU9IdDkwRXR0QnZnMDRPUmdaaEotNm56MEZTZDdDaTFBTjZ4eDJOZVJJNUVsSkdMMkxiQ08ydkVHR3p2cDNwTnhpYU5vQXlFQQ?oc=5",
-        "imageUrl": "",
-        "pubTimeMs": 1796816938000,
-        "source": "Law Trend",
-        "category": "Politics",
-        "examTag": "राजव्यवस्था",
-        "isLive": false
-      },
-      {
-        "id": "cd01e9f80352",
-        "title": "50% कोटे से ही मिले 10% आरक्षण: सुप्रीम कोर्ट की ईडब्ल्यूएस पर अहम टिप्पणी, कोटे से एससी-एसटी और ओबीसी बाहर",
-        "description": "",
-        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbHg3NUVlNTI4aEtqX0ZjZkljMFBVdl9PMTN5ZkZGdkdQOVdjVExJSG1KT1JnQzlZbG5sMHJZRTFERTJWUm9RTVdHV3FGenhHZU56OXpTZE5zbFM5OFBYanM3QlpSQnpQZjU5RUhJVlBLMVJjV0I4V2JjZHJKRF9kUHM4TWpHMjBmTGdPT1FDSGlON1RzVGI4VmlFc1k3djdHWUJYU3NWb1dqYldiN1VtOFFpWWNZUGliY0VuTVAxdWo5OHdTYVRRY1I4TTM1VUFST3lYTnZyOFFZcVhlampYUHJxNnJSR0hv0gHuAUFVX3lxTE1KaV9jNmtXYkZVMmh0MlZqa1ZERThEYzdGTnBhZURvR3NuQzB0V2lEVUZCRWxBUGZjbEhCb1NHNm1rMngxdGVKU0M1cnlOOWg0Zmw2Y3huWXNRb1ZVYTNveGVCZFNPdmZLbTlkcmNGQ2Y3c2FFRkhwdTVhRzZZX2VtaTR5MVdRSDUteUF5ampVNWdpQTR5ZGh4eWRmUWVSQVYwRjhnYkdwTERWc2tPUDN6ZkNENFllNWR1b2VjT2dfLV9lUXlha2p2cUxsdjRSelJydXZvQlZtUVZId3lmbVM3RFhHNnFxVWlxSFRQTGc?oc=5",
-        "imageUrl": "",
-        "pubTimeMs": 1796799282000,
-        "source": "Amar Ujala",
-        "category": "Politics",
-        "examTag": "राजव्यवस्था",
-        "isLive": false
-      },
-      {
         "id": "2fdfd1c525eb",
         "title": "ईडब्ल्यूएस आरक्षण: सुप्रीम कोर्ट का महत्वपूर्ण निर्णय",
         "description": "ईडब्ल्यूएस आरक्षण: सुप्रीम कोर्ट का महत्वपूर्ण निर्णय The CSR Journal",
@@ -3760,13 +3700,73 @@
         "isLive": false
       },
       {
-        "id": "be7b8f0530c8",
-        "title": "EWS आरक्षण पर सुप्रीम कोर्ट का बड़ा आदेश, SC-ST-OBC को नहीं मिलेगा दोहरा लाभ",
-        "description": "",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdzNnRFhxaXJJWTJvQWVmakoycER3WkQ5TjlrcVBrUjFDM3c5anRxVHJYOWo2TGRhNkxFU1pEZEIzVVFKZzhhZkRnNFVMMFJOMmpqRDFyRXIwcEJSd2xWMlAwcm5WYzZvak5mS0c4MS1SamN6RnNWUXJRWVhQU2huajRSeHZDUnlNZmxoWnRIRjZxeGk0Z1FVeTAxWmRpZG93dDhMVDBmbEJKaVNK?oc=5",
+        "id": "37b2f721eb10",
+        "title": "गोंदिया में सफाई कर्मचारियों के पुनर्वास पर जोर, सरकारी योजनाओं का लाभ दिलाने के निर्देश",
+        "description": "गोंदिया में सफाई कर्मचारियों के पुनर्वास पर जोर, सरकारी योजनाओं का लाभ दिलाने के निर्देश Navbharat Live",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdzNhRFRoUFpIVVFOak9zM0V1cGtuYXBTVnZ3V296Y1Rpb3lzVUZuUFJubnU1U3AxeU90djJrT2hFX1BNOXZWazNsUjZvY1FiRHBYS0FlU0YyTUE4OFRNQUplR0R1VExjRnBveFhkZ3FoMndTdW9mUEtFVjRkV3RDMG9pOXJOYUhnVERwUzh5NFNobHhibkVaQlBVak1OYVhTMWtXang5bnBPd2tucXZhYVloWUtiM1c2RkFTbtIBvAFBVV95cUxPdzNhRFRoUFpIVVFOak9zM0V1cGtuYXBTVnZ3V296Y1Rpb3lzVUZuUFJubnU1U3AxeU90djJrT2hFX1BNOXZWazNsUjZvY1FiRHBYS0FlU0YyTUE4OFRNQUplR0R1VExjRnBveFhkZ3FoMndTdW9mUEtFVjRkV3RDMG9pOXJOYUhnVERwUzh5NFNobHhibkVaQlBVak1OYVhTMWtXang5bnBPd2tucXZhYVloWUtiM1c2RkFTbg?oc=5",
         "imageUrl": "",
-        "pubTimeMs": 1796808420000,
-        "source": "Khabar Fast",
+        "pubTimeMs": 1796809200000,
+        "source": "Navbharat Live",
+        "category": "Politics",
+        "examTag": "राजव्यवस्था",
+        "isLive": false
+      },
+      {
+        "id": "01f620c9b8fb",
+        "title": "10% EWS कोटा 50% अनारक्षित वर्ग से ही होगा, SC-ST-OBC को अतिरिक्त लाभ नहीं: सुप्रीम कोर्ट",
+        "description": "",
+        "link": "https://news.google.com/rss/articles/CBMiogRBVV95cUxNNzlMaVVUNFFfVDU1dEE3akxaRm9KanJuZEJYVG5ZTk5yajI3Y3FkaXpkX0NyZktSVk9qUW5Ka2xjNGwzNGh1NjYyNDA2elhBaC0yU01lTHB2NFNoU1ZvbmQ0SjkySjU2RDgydUJaT2FEaGhVUEZiOTI4VUVLQ3dXU2lRTTBxVnJyMFJMT1BDVmF4a0g2c1pra3B6eFl5N0ExNTlvcFBRc0QyOXp3a1FrUmh1bEhMS0hvc1VNUG1aUFlfb3E3X0g2UnBlUHJHeDFZVmphZHJwLUdEeXd1ZUppNWFmZkdjY0RFNVlqWUotNFAxMzhGenNVa3dyc2Qta1M2Smg1Z0g4a1pCdWxXU1F6c0VZTHIyenJheENNa29WWTJEV2FySnFicE5Rd3pmSEY5RzhKbE9uRkRfNnQwTjkwdVoxVFVYUjhmckhhYUVxcVh6ZG9OS0oyckhTZlM4UVRablRweVpDUWhXbVg3XzhiSnBVdTBGWGJKUTA5M084QmVzUDJ4dzltMWxqUXVCNVcxSk1scUFHeS10cndQa0lyZGFjc09ONzVzYkxYOEcxaWNmOFhpOFZ6TFZzOEVfZDFpTHp5TGtHQ191WkUyRG9DV3pmOERQSlhCTHZMVl8yWXptbFlyeEVfem5ZX1JBbVdMSjBxUEU3eVdoSG5teW1jTEJxSER1UWNRQW9sM3lFWGJzazZRS2VGUy1ZNEg1N0RyeUE?oc=5",
+        "imageUrl": "",
+        "pubTimeMs": 1796824982000,
+        "source": "Inshorts",
+        "category": "Politics",
+        "examTag": "राजव्यवस्था",
+        "isLive": false
+      },
+      {
+        "id": "5b4f4bdbbdb5",
+        "title": "सुप्रीम कोर्ट का बड़ा फैसला: EWS आरक्षण 50% अनारक्षित कोटे से मिलेगा, SC-ST-OBC के हिस्से से नहीं",
+        "description": "सुप्रीम कोर्ट का बड़ा फैसला: EWS आरक्षण 50% अनारक्षित कोटे से मिलेगा, SC-ST-OBC के हिस्से से नहीं Navbharat Times",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdmRRQ1BBMzYyaDllYl9LQ0RxS3hCMXRYNFVEbnFUMWJaaUEtSmExaU95ZHV1VUlGdy1NRW9pODlsMVA2RlpBQUpzOVVzVDFnLWtIakFvSnJYZFdYLWxQQVRRLTdxSmtpV2xwZ3h2d29UQ1B2dXZrTHdWQkVwd3ViMDlzRnpaanRFUTVJa2pTV2doU2xRZHd5OVIyV1ZucTlKeW5yY0pod2VXTDA5R2tPVWFyU3djSlVuN1dhQ2VjUEE4dWZ4c2t1aU85cGt5UdIB0wFBVV95cUxOVUcxMjcyU0xvUk96Z1kwVmNBeE13a2I1eHRWV1FIcmxoWXl5YzNnQTJZbklCMWhyV0RrVjJtdmRjdnJYNjZSNmhhUlNkVmlsaWFWaDh1VFRTRDNXMm8wX3ZxLUFkbjVvRkExNU9nYVZrLVNYSm5PbFBIUVNiNjZNZC1IbGVrV0g4TFpDUnpVUkN0aEhIQUQwMFVkbDFpSnhQLUFSbUtnYm9hN0h1d0x6Tjl6N1M5T0tJRzZjLUgxeXhCM1JNcjVMa1dmNzloa3RHQTdV?oc=5",
+        "imageUrl": "",
+        "pubTimeMs": 1796811876000,
+        "source": "Navbharat Times",
+        "category": "Politics",
+        "examTag": "राजव्यवस्था",
+        "isLive": false
+      },
+      {
+        "id": "68637eb2a33f",
+        "title": "EWS आरक्षण 50 फीसदी अनारक्षित कोटे से ही, SC/ST-OBC को नहीं मिलेगा दोहरा लाभ: सुप्रीम कोर्ट",
+        "description": "",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcm1nVVRaZDg3aDVYN1otbUVqQXVPN01qYlVnMVJYdy16NE43VUZNcWg0bHBNeXNaV2xBWDJldU42TDQ5WllxT3ZWejVLVzFZejR2QmRWcVQxdlRiRDNnZzNnRWxhV3pDTElVTzV2X0RxdENlRkVpMG9IUGRDZHBWSVZRTkRLbG1JcTZFWVUzQmQ0TnB5Z3Fv?oc=5",
+        "imageUrl": "",
+        "pubTimeMs": 1796802310000,
+        "source": "NDTV India",
+        "category": "Politics",
+        "examTag": "राजव्यवस्था",
+        "isLive": false
+      },
+      {
+        "id": "6be304a09693",
+        "title": "EWS का 10 फीसदी आरक्षण जनरल कैटेगरी से ही देना होगा, SC/ST या OBC कोटे से नहीं: सुप्रीम कोर्ट",
+        "description": "EWS का 10 फीसदी आरक्षण जनरल कैटेगरी से ही देना होगा, SC/ST या OBC कोटे से नहीं: सुप्रीम कोर्ट News18 Hindi",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOGZ3d2w0SVlCOUlqSDZ2QXl1U3F2RnhwVHJRb3Y5enU0alJPVEk1MXJQVTVncU03XzVabGZMN05MUnRFYUVkVkhFQk5XYlNPZUJ6cEhIZVRvLVN4NHdTeHhTam1vb2tTUk5BZFRkNUR4TU0zZW13LXhMMFdXMF9RdXh2SDAzLTNVTXhrWGtFMmJRelppaWE2bHJRZ290dlVNaXlNLUVGRTZDMEMyQ1A0RXdnbWRmQ1ZGTUhtbWJKT1N0WGQ1NVZTdTdnUzM3QdIB0wFBVV95cUxObTZqVUtyQlBxYVBNc1dsTkdkbm0wMHlpM3V1dkRnRHBsc3RYcFdWcEJJNUY4VEJJTEctaE5Vb0JnQ2lvenc0d1c2cVlVeGlMLUxHSTJTcEFNVlBJbG5jcnN6QVQxY2RRdkUzc2doWVpmTFV0dGkzSDBNaGphdlliT0hKOXlVMWhDRERFNXJhM1JlVXZyWkE5ZURlUHRBWFVUVlU1SU0xdjBFU1g0aGV6TUJqRmdPX3B1aWFKeXhaNTFKX0FaYVpqNGFfdXJGUjVlbHJ3?oc=5",
+        "imageUrl": "",
+        "pubTimeMs": 1796797736000,
+        "source": "News18 Hindi",
+        "category": "Politics",
+        "examTag": "राजव्यवस्था",
+        "isLive": false
+      },
+      {
+        "id": "cd01e9f80352",
+        "title": "50% कोटे से ही मिले 10% आरक्षण: सुप्रीम कोर्ट की ईडब्ल्यूएस पर अहम टिप्पणी, कोटे से एससी-एसटी और ओबीसी बाहर",
+        "description": "",
+        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbHg3NUVlNTI4aEtqX0ZjZkljMFBVdl9PMTN5ZkZGdkdQOVdjVExJSG1KT1JnQzlZbG5sMHJZRTFERTJWUm9RTVdHV3FGenhHZU56OXpTZE5zbFM5OFBYanM3QlpSQnpQZjU5RUhJVlBLMVJjV0I4V2JjZHJKRF9kUHM4TWpHMjBmTGdPT1FDSGlON1RzVGI4VmlFc1k3djdHWUJYU3NWb1dqYldiN1VtOFFpWWNZUGliY0VuTVAxdWo5OHdTYVRRY1I4TTM1VUFST3lYTnZyOFFZcVhlampYUHJxNnJSR0hv0gHuAUFVX3lxTE1KaV9jNmtXYkZVMmh0MlZqa1ZERThEYzdGTnBhZURvR3NuQzB0V2lEVUZCRWxBUGZjbEhCb1NHNm1rMngxdGVKU0M1cnlOOWg0Zmw2Y3huWXNRb1ZVYTNveGVCZFNPdmZLbTlkcmNGQ2Y3c2FFRkhwdTVhRzZZX2VtaTR5MVdRSDUteUF5ampVNWdpQTR5ZGh4eWRmUWVSQVYwRjhnYkdwTERWc2tPUDN6ZkNENFllNWR1b2VjT2dfLV9lUXlha2p2cUxsdjRSelJydXZvQlZtUVZId3lmbVM3RFhHNnFxVWlxSFRQTGc?oc=5",
+        "imageUrl": "",
+        "pubTimeMs": 1796799282000,
+        "source": "Amar Ujala",
         "category": "Politics",
         "examTag": "राजव्यवस्था",
         "isLive": false
@@ -3858,61 +3858,25 @@
         "isLive": false
       },
       {
-        "id": "ca47f37019f3",
-        "title": "चांद पर जाने वाले नासा के रोवर का पहिया चोरी: फेसबुक पर बेचने की कोशिश की तो पकड़ा गया; अगले साल चांद पर भे...",
-        "description": "चांद पर जाने वाले नासा के रोवर का पहिया चोरी: फेसबुक पर बेचने की कोशिश की तो पकड़ा गया; अगले साल चांद पर भे... Dainik Bhaskar",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWnp4MUR1NWRtdWJubVlfMEpCYVc0QllqcTd2NGFRM2VyN05rbzJaMm9YVF91N1JMQjZCTmhybE5ZaWh0Y3RyOGxEV2pnWlpPMWNhdjlMLWZJWFhIVEN5TkRES2h0Y3hfc19VNUxaWmRERGl6WVNhYWRhVnNFaDA4QV92SVJ5dlRrM0FoYldTS0ZEMEZfaENOOXJSU3pHdnN5NktNRkI3SHkzWXRTQXBPWTJZMktaNkpwZmJwVEpB0gHDAUFVX3lxTE03RVQydzdtTFcybklHWDltQ0FsQm5MR0Q2U29ybkdLR0pKX2F6Mm13c05vSHdscWQ2NTYzMXFSenk0YW43NkNpSjZia1FJV1czaVRVTXNSZTdQaExJUWNwaTJnSHRaN20zSmo4QTNMOS1IZVc1QmpwQTU0c3VjMFlDTlRDa2F6eDJRTTVUalBZWV9Rd2xXWndTdTgxZmVPcWs5eGt3clZBRkg0TzFjWTJEU3BhdHRlVkhiMXI0SHQ4SHZIVQ?oc=5",
-        "imageUrl": "",
-        "pubTimeMs": 1796823692000,
-        "source": "Dainik Bhaskar",
-        "category": "Technology",
-        "examTag": "विज्ञान व अंतरिक्ष",
-        "isLive": false
-      },
-      {
-        "id": "e5ec8d201fa0",
-        "title": "मंगल पर NASA का 25 साल पुराना मिशन खत्म, Mars Odyssey ने खोले लाल ग्रह के कई राज",
+        "id": "a3399066b1ac",
+        "title": "30 करोड़ तारे, विशाल ब्लैक होल और रहस्यमयी आकाशगंगाएं... NASA के नए टेलीस्कोप ने दिखाया ब्रह्मांड का अद्भुत नजारा",
         "description": "",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcVhHU0RIODd3UUMxXzh0dDZhQm9kN3NSM0ZDR3MzMlhlQjV1V0lQTlZhTGpCYU1xYzZTcEhuQ080aTBhc1ZkLWhFaVZublZjRXhLU2lnYTlxTWJUQ0pyRWlSTExrTkZjLWowRmpGNkNOM2dFdkUyTFFBS3FrbHNHYnhVTnAzcm54dHBDUk1QWmdCb0gwajVweVYzaTNUODdvN1NlYUduVGpYdjFkU05ZWjJUQ0RLRDdzdXFweVN5bXJrS3VFREHSAcsBQVVfeXFMTnMzQU9DTnRURHpVbWFYUXJQQnJFRlhMbHhVM1UxbUxPZ2JHUzA0OHV4ZzlpY2Nla0ljYXBnNEJXWTFDYnlkSXdnUUc1R2s2WHF1N1E0ZWU3ZzI4WUdYMUpHWUh0S3QyMUR3U24wNkRwT0dhSnA5M3Vxem5xbmtVYzRhSF8yZ3pScExGd2NiNi1lVU94azJnYWVsMGJmay0wOXp4TWp4Q0ZiZ21fd1ZyRjBvd3EyZEdDSWR2NDI4b25fRExiVVpwWVFSRk0?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaVd0NHR2bHExWkUwZWdJNE91R2JKMThRa1BPNUx6UUF1VmZ6aU9TNDZWZXI5Z1ljODJzSVdHTFhPUzZpV0FNZkZBWTV4X0tGRENBT2p3TGFoem5xYUVTR1libTVMREFLc1dhYm53Sk5acUp0UnllcVJjelQxNk1ManEyNFYycHYybllPWjFiWUt3ZWV2TlRNX09JQV9VQmdveG54R3Z4RHpZVXBmYmNiS0FVUmFfMWZrWW5xQjZkWFduZ2d10gHKAUFVX3lxTE9xdVluYi1JYlEyZzZybkJobXRETlpaY2w3dXFHM0NZRXFnVEdsclZzODVvd05pbC1EcmhzUTd5OXRZNV9kcHh1SHhBSVNFSWptWW9vT0pvcnh2UVlzQWxDTF9jcGFGZHp2T1E3LUhhSFYtb3lNVHdXZVhNNy1TNXplNkRULVNQcTB1TzY3VEpheDNSazA1OElNUzlEbDBHaTYxQTZObk1DY0lNWmpXYkE4RzlfbmdZWWNSRG1tWUJ4aUoyR2NURGg1Nmc?oc=5",
         "imageUrl": "",
-        "pubTimeMs": 1796824766000,
+        "pubTimeMs": 1796691302000,
         "source": "AajTak",
         "category": "Technology",
         "examTag": "विज्ञान व अंतरिक्ष",
         "isLive": false
       },
       {
-        "id": "103b579623ab",
-        "title": "Sirsa News: विज्ञान निबंध प्रतियोगिता के टॉप-10 विद्यार्थी राज्य स्तर पर दिखाएंगे प्रतिभा",
-        "description": "",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSU5NcURzRjliYnNhblljTUlGVHVrd3I5WGRoOTZnUGI0R3ZXUlZNRjA5Y19pa3d1UkNMQWhjTFIzalU5QUstMkhEWkxnNk9LVUh4azg3cUpHWnUxekhtSHJDVE9ZWHNOMDhlU2lZRklFVVJUN3NONnhVbFNPeGltRlBmdTNrODRQUERoRlZYUHNwSHMwT2VFQkpOS0dPbjkyU0NJZmpLUExRa09OSGRsaw?oc=5",
+        "id": "faf3dcf1a7bc",
+        "title": "JSSC Teacher Result: सामाजिक विज्ञान शिक्षक का संशोधित रिजल्ट जारी, पलामू में सबसे अधिक 372 अभ्यर्थी चयनित",
+        "description": "JSSC Teacher Result: सामाजिक विज्ञान शिक्षक का संशोधित रिजल्ट जारी, पलामू में सबसे अधिक 372 अभ्यर्थी चयनित Prabhat Khabar",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQ01YRlgxMkRNYzVZWVFnOWRwdlUxaFJDUkxQVXVqN01OdDF2N1QwR0JkMlc2bFZiYWliNHVRbHNKckxGWVBXNER1UE1JWjIzT3oyUEtUN1dZY3haNXBybHBScDAzWHJyYmZ4QzdsNzhXazF0N2xYMmlweHEwc3VPQThLaEs4WF82YkNCSkRqVnQzUXp2dzVzVTdZLW9NaGlXSDF4NU42N0gxM054VWZXNWxpZ25VSkJELUUwNmw1eXpKMndMaTNrdWRHUk3SAdIBQVVfeXFMTWhDUDZfVTZqTmlHemluTzNmRnJ3dzB3a3ZGbk15TFBZN1N5bnU1VHZXcm9XQTBPdmQtYkFzQ3N0Vm02VFhPbWVlZFBnaW5zN2NuUW4ybG83RmhxZHhpMjBzT3I1WWpmZjFvVDF3TWRRTk5GYXZPcmlMLVQ0a01DUXd4TEI2TFg2RDZlOGdYYWdRWjh0aTlRMFZkQnBuX1R5OWZucTI3TlA5cVRsR1F4WXVOTjQ0cmVzYUxiTy1kRnFkbXFwNUtrNzVFTWJTS3dFMUZ3?oc=5",
         "imageUrl": "",
-        "pubTimeMs": 1796838617000,
-        "source": "Amar Ujala",
-        "category": "Technology",
-        "examTag": "विज्ञान व अंतरिक्ष",
-        "isLive": false
-      },
-      {
-        "id": "7115718d6873",
-        "title": "Kushinagar News: 14 को लगेगी विज्ञान मॉडल प्रदर्शनी, कक्षा 9 से 12 तक के विद्यार्थी दिखाएंगे नवाचार",
-        "description": "",
-        "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNQUZRMGY4ZER1X1Bwa2o1ekc0aHZ0MFp6b1N5ZGhFRzY5ZTR4WnZfNVp0Z09SR05yOEZkX0VQenlYZ0JNUVJDQ1VKTTAtMHdfaHJwT21NLUd5ejZRM3V3T2cyQUFVNWdHOEMzcHYzbEZZMTNzTHZzQUNWUV9naVV3UnNqeV93M2JudmFqYlRMLWI2VFljUUEzYmhIRE8xZ0JUMzBLdk16VnJCYlZzaEVfdmI1UVgxUlk3cTZBc2VlaEh5OEt4b2t3WkhvbnNib3Y2TUpnT3pkeGpTMlV0SlgzMTFtaFNKUVluQUo4Y3p5UVhRWFRkVV9vRG9MZnB4V2M1UUU0dWF1c05FNFNkNld6NjRveUpxb2FnMnl3Y1BhWnMxZDR0Tnh0VFNXemtOQ3dESG93M1IwNnRlbl94cmxhTGhB0gHHAkFVX3lxTE96NlFTaFFRdVgyTmVUWW9BVEhpdlFpZ1ZVdmRmUVotTGw3SGJGaHdCbnRZbWhzc2J5RnRHQUc4UnVLeGFmZGtoSzJURm5mZzRZX05jdWZONHltSDBVaEpqeE1KNmF0U01sdnZHZWNVSzlEMWJhalBnR0ZZU3JRenRGYzhacVAzLTU0RkhkS014ZWc4TzZQSk1JOFA0dFZZVlIzWVFPOW9PVnZjSDZoM2pzS0h6MV84Yk56MlpQNHhTMVdBNWJ0TzFIR09zV19WZFpldGxueWx6VXdnanJnZHN4NWMyc09sNFB6Nko3d3BhS2VLSHY0M1BMNmV0OHRuU3NjcFRQZEhhMzJoTUE1N2VPQkRqYWxFV2ZNTjd6aEZES1lGbjg4ZEdaOWtCdE4yeXJMSG9WZlluY1NkdTk3ZUNjRC1vOU1Ycw?oc=5",
-        "imageUrl": "",
-        "pubTimeMs": 1796847054000,
-        "source": "Amar Ujala",
-        "category": "Technology",
-        "examTag": "विज्ञान व अंतरिक्ष",
-        "isLive": false
-      },
-      {
-        "id": "c9ef60736630",
-        "title": "अप्रेंटिसशिप: फ्रेशर्स के लिए डीआरडीओ में 105 पदों पर भर्ती, 15 हजार तक स्टाइपेंड; कौन कर सकता है आवेदन?",
-        "description": "",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVHVzVTA4cXRaWnUtamtrUDZVcER2MjdqcjQ2cHIwX3BlVXF3YlVvSnFmeWtpUThTNWJOcEh4clptNnppRjZnSkRCLWdMN1pSa1c1ZUxwT2l4bllPWTZ3Znh6RC1pVXZCZV9udGppY08xU3VPY2h4ZnBENGxwRFNOejFGSnZFRzdCRW5mSFJVX210TGkxYlRLcjFqbXV6bjFTNFFEX2lsdmxMdGx5c1ROQkN0VkFlQdIBuwFBVV95cUxQYXlXdEhWelozM1ZvZUN5aVpTY2FobkVxaHZycUFlbkZpbHh1b1hiNTRSX1p5ZS1kemZVRzJKVXRIZEJuaGRCWGNocnM4akZqYkU4ZzB3QTgwb3hKOUpSU2RueWpFSFpTSlJtcDk5Y3QwSGVhTVNkbDNpTlZGNERRMUJ5OWVvckRlODdaREoxS2t1QTZoTFc3aTlySEtSTWQwRkZ3N09DRTBxQm5KcjFMREtrT29XanM3Q21v?oc=5",
-        "imageUrl": "",
-        "pubTimeMs": 1796823319000,
-        "source": "Amar Ujala",
+        "pubTimeMs": 1796848624000,
+        "source": "Prabhat Khabar",
         "category": "Technology",
         "examTag": "विज्ञान व अंतरिक्ष",
         "isLive": false
@@ -3930,13 +3894,13 @@
         "isLive": false
       },
       {
-        "id": "57c1d28a4c2c",
-        "title": "NASA और इटैलियन स्पेस एजेंसी के बीच समझौता, चंद्रमा पर बेस हैबिटेट बनाने की योजना पर करेंगे काम",
-        "description": "",
-        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWURid2pHVFYyb0pVd0tCT2pqanFaREw5c1pQalRvYmRLMmRYLXJYbUZYTXlTWlN2eldKcGlRR2pqVEtWcW1pYVJwdXcteG9LSldmV2M0czJXQ3Z5UEtkYTd6U1JlV183YWJscksxaDA2aTJ2U1VmcUU2Q3h6Tll2N2p3TXgwU1hzamJEZVhOdXZUSkl3bV9QRTB0d2hvM1Zzd1JORGNwd3QwYmpFM2Z4Y2tBenhNSmNLMy1QR3M4SE44Q0liTkJXS3E2RzA0QkJqb2VZX2ZkTG5hWDc4U0wyblJDQWhBUdIB6wFBVV95cUxQLTN1OVhYX2wzX1NsaWJxOVRtalF0V2VrZTMzVGdVVnVuQkpxOVBXSXdTelFKdXhlZVVfc0lLTFRsamZTTjN1YjNZOFRXRVlhWGNMOUtTTUQ1UHlwdzNRZWQ3akh6Mi1NM244N29HcVlobThPeHc5THNoNVROSzM5NDhuTXB0Nk5SZDREYlgxM2E2NC1GZG0wVl9tQVdsNjZsZ05wMG5mb21ZWEVzT3JUTDBNTlhlbHVjQlJyY0lJRzJ1T2FwN1RsQkpGeUFtV0VOOURZamtubk9lcXRBQUVuYzNsSUhJbHdoYk9F?oc=5",
+        "id": "ca47f37019f3",
+        "title": "चांद पर जाने वाले नासा के रोवर का पहिया चोरी: फेसबुक पर बेचने की कोशिश की तो पकड़ा गया; अगले साल चांद पर भे...",
+        "description": "चांद पर जाने वाले नासा के रोवर का पहिया चोरी: फेसबुक पर बेचने की कोशिश की तो पकड़ा गया; अगले साल चांद पर भे... Dainik Bhaskar",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWnp4MUR1NWRtdWJubVlfMEpCYVc0QllqcTd2NGFRM2VyN05rbzJaMm9YVF91N1JMQjZCTmhybE5ZaWh0Y3RyOGxEV2pnWlpPMWNhdjlMLWZJWFhIVEN5TkRES2h0Y3hfc19VNUxaWmRERGl6WVNhYWRhVnNFaDA4QV92SVJ5dlRrM0FoYldTS0ZEMEZfaENOOXJSU3pHdnN5NktNRkI3SHkzWXRTQXBPWTJZMktaNkpwZmJwVEpB0gHDAUFVX3lxTE03RVQydzdtTFcybklHWDltQ0FsQm5MR0Q2U29ybkdLR0pKX2F6Mm13c05vSHdscWQ2NTYzMXFSenk0YW43NkNpSjZia1FJV1czaVRVTXNSZTdQaExJUWNwaTJnSHRaN20zSmo4QTNMOS1IZVc1QmpwQTU0c3VjMFlDTlRDa2F6eDJRTTVUalBZWV9Rd2xXWndTdTgxZmVPcWs5eGt3clZBRkg0TzFjWTJEU3BhdHRlVkhiMXI0SHQ4SHZIVQ?oc=5",
         "imageUrl": "",
-        "pubTimeMs": 1796802069000,
-        "source": "ETV Bharat",
+        "pubTimeMs": 1796823692000,
+        "source": "Dainik Bhaskar",
         "category": "Technology",
         "examTag": "विज्ञान व अंतरिक्ष",
         "isLive": false
@@ -3954,6 +3918,18 @@
         "isLive": false
       },
       {
+        "id": "e5ec8d201fa0",
+        "title": "मंगल पर NASA का 25 साल पुराना मिशन खत्म, Mars Odyssey ने खोले लाल ग्रह के कई राज",
+        "description": "",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcVhHU0RIODd3UUMxXzh0dDZhQm9kN3NSM0ZDR3MzMlhlQjV1V0lQTlZhTGpCYU1xYzZTcEhuQ080aTBhc1ZkLWhFaVZublZjRXhLU2lnYTlxTWJUQ0pyRWlSTExrTkZjLWowRmpGNkNOM2dFdkUyTFFBS3FrbHNHYnhVTnAzcm54dHBDUk1QWmdCb0gwajVweVYzaTNUODdvN1NlYUduVGpYdjFkU05ZWjJUQ0RLRDdzdXFweVN5bXJrS3VFREHSAcsBQVVfeXFMTnMzQU9DTnRURHpVbWFYUXJQQnJFRlhMbHhVM1UxbUxPZ2JHUzA0OHV4ZzlpY2Nla0ljYXBnNEJXWTFDYnlkSXdnUUc1R2s2WHF1N1E0ZWU3ZzI4WUdYMUpHWUh0S3QyMUR3U24wNkRwT0dhSnA5M3Vxem5xbmtVYzRhSF8yZ3pScExGd2NiNi1lVU94azJnYWVsMGJmay0wOXp4TWp4Q0ZiZ21fd1ZyRjBvd3EyZEdDSWR2NDI4b25fRExiVVpwWVFSRk0?oc=5",
+        "imageUrl": "",
+        "pubTimeMs": 1796824766000,
+        "source": "AajTak",
+        "category": "Technology",
+        "examTag": "विज्ञान व अंतरिक्ष",
+        "isLive": false
+      },
+      {
         "id": "d57803735d05",
         "title": "2026-2027 शैक्षणिक वर्ष के लिए प्रांतीय विज्ञान और प्रौद्योगिकी प्रतियोगिता के अंतिम दौर में 183 परियोजनाओं ने भाग लिया।",
         "description": "",
@@ -3961,6 +3937,30 @@
         "imageUrl": "",
         "pubTimeMs": 1796820588000,
         "source": "Vietnam.vn",
+        "category": "Technology",
+        "examTag": "विज्ञान व अंतरिक्ष",
+        "isLive": false
+      },
+      {
+        "id": "0d9aa83ad25a",
+        "title": "विज्ञान-गणित के शिक्षक नहीं मिले तो आधी रात को हॉस्टल की दीवार के छेद से निकले 83 छात्र, पैदल ही चल पड़े जमशेदपुर - 83 eklavya students flee hostel in dumaria over teacher shortage",
+        "description": "",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbGJjTGNUUWNnM3oxQ3VsOURmbzFtNlJSMC1MSVczLU9jUmNQRDZiSEFZRmlsa19GYjh5dDdNc3FqSF82X3BGNVF1SFZjVVIxbm9KRV84Tnk4S2s3R1B4OUZiZENTOWxNdEdIWl9nLVZCTWxUOTJ6YnBGdnRSdjdsdC0wN1ZOd3NqM3hQTTJEclRuRVBpLTQyd3ZQblltMmV6QnFPNmx3cVA1cFBjRFFOcTR2eldYY3RST1JPOFB4SQ?oc=5",
+        "imageUrl": "",
+        "pubTimeMs": 1796805600000,
+        "source": "Jagran",
+        "category": "Technology",
+        "examTag": "विज्ञान व अंतरिक्ष",
+        "isLive": false
+      },
+      {
+        "id": "38272f170576",
+        "title": "खुटौना स्कूल में विद्यार्थियों ने विज्ञान मॉडल पेश किए: पीएम श्री प्लस टू उच्च विद्यालय खुटौना में विज्ञान ...",
+        "description": "खुटौना स्कूल में विद्यार्थियों ने विज्ञान मॉडल पेश किए: पीएम श्री प्लस टू उच्च विद्यालय खुटौना में विज्ञान ... Dainik Bhaskar",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWjd4c1pZQ1l6MFdzWnlmcU9kbmRBV0txV1dyQ1Vla19TdGtEbUxDU0pXQTVyREpGZDB3eExhamgweGpJWTFSc0tWZVZtMXo5anltNFltNGZKb1Bjb2dxS1ppY1NVbFFSTG5oQzdFekdfbXRXc0o1MVlWaktfZTJLVFd2Z2FUSDJaNXBfRzNzdzh2Um5xNXNHcVdVSWRsMkg5Z3Y3aGg1a05zeDNLTEptNGVRaEtKMlVvbWRTTk1JemVoV3FxSXp0SUx2bmRTMXB2NTJ2cdIB2gFBVV95cUxQZ1hySmlYMDFNd2hPek8zZVBsQTMySEJiT0JKNTJCZV80bEhFMXhhZThTb1JKaXMyZ0dfbTZSRF9Ia0dNa1htOEREd1lNV3NXMHNpekZnUFdQRGNnWDNYMzJHVDFaMFAzcFhBMzExQVhuUkJkb2VWaWVETUVMV0lwWnpYRklmM1M1V1lVY1ZHa003Mm5aLVZPZ0RUcEg5ZWVsMy0xZ0dqNC1Jdm5OTzNpcE9oQk53eDJUb09iekRfWGJJRG93Y1c3U1gyZlFNWkxZWUM2XzBCY00tUQ?oc=5",
+        "imageUrl": "",
+        "pubTimeMs": 1796825094000,
+        "source": "Dainik Bhaskar",
         "category": "Technology",
         "examTag": "विज्ञान व अंतरिक्ष",
         "isLive": false
@@ -3978,18 +3978,6 @@
         "isLive": false
       },
       {
-        "id": "f4879d2c2b21",
-        "title": "एक्सप्लेनर: क्या है क्वांटम सिक्योर कम्युनिकेशन? भारत ने तीन साल में 1,000 किमी नेटवर्क को किया सुरक्षित",
-        "description": "India quantum secure communication 1000 km National Quantum Mission quantum technology cybersecurity",
-        "link": "https://www.amarujala.com/technology/tech-diary/india-quantum-secure-communication-1000-km-national-quantum-mission-quantum-technology-cybersecurity-2026-12-09",
-        "imageUrl": "",
-        "pubTimeMs": 1796764078000,
-        "source": "Amar Ujala Tech",
-        "category": "Technology",
-        "examTag": "विज्ञान व अंतरिक्ष",
-        "isLive": false
-      },
-      {
         "id": "19ec88665a2d",
         "title": "रिपोर्ट: आज सुरक्षित है आपका पासवर्ड और डाटा, लेकिन कल नहीं; एआई और क्वांटम कंप्यूटर खोल सकते हैं सारे राज",
         "description": "AI Quantum Computer Cyber Security Data Encryption Privacy Hackers Harvest Now Decrypt Later",
@@ -4002,6 +3990,18 @@
         "isLive": false
       },
       {
+        "id": "edfdb1f67126",
+        "title": "चीन ने जारी किया एस्टेरॉयड से सैंपल इकट्ठा करते हुए स्पेसक्राफ़्ट का वीडियो",
+        "description": "",
+        "link": "https://news.google.com/rss/articles/CBMi8wZBVV95cUxQZHZlNE1nTm5JcWZObFhHZFJkQW0ySTBteFFNSUdpaHlNTklNQmZPRWN2VVdYSEJlaUxmWVlXcS1lTWtmdVdvRmROSmUzcm9lVXNxMXBaLW1XQkp6RnJOTXdyQ29JOEJKVXA4ZnZFNFh2Vm1iSUdGcUdaQklTN1RBbzVUVmRGREpQaFBfaDkyU05WZDZjbkhoc2g4NWczckVuUHhVWEcxU1E4anRlTXBpZlQ0MzlKb2c0Rk5SczFVMmtDOGhhNXl4SXlCWVF5WUl0WDVtVVkxeFFCVTlua0JGcWxhb2stM0dCbFctLTdNbXk4NG5CdUd4bE9Wa3F1b3VBQjZhaUppTU9pT3l3QVBONWNuNkNWRjczMTdtUUxzcnVzTkRfRVVpSGNfUWFIQUotRFNRUElNbk1ucnRCa0hTZkhudTBneW9nV3ZzVDkweS1uQm5xeUM3SzNjTzlJWTNaNTMzM3Zqa091c0NkOFFrQnBieGtvLXNJMDVlYWRpLVJnLUxEUm1mRVlzRHBhMW9Qd1ZNNGxfZ3JtR2E2bXdURnYxdkl1QTIwaEQ5b3pIdUt1c24tdFA3REQwTWJscTh2LTM3V21oY3lUSnFFWm9xMDM4MEFacUxHYmhGVmdpcjIyZE1NLWUybnlXNEZhYVUtUmRMMk9jS3NqSzhYeHF2YUhJS2RvX2RFV3BzMkFOeFRHUC1KZnY1TVRqYWRuNDNFMUxPR1plbnBOWi1EM3o2b3NSTlg2OXNCNTNDeGhWUWx1MnEzc19qeEctWWJkbGREelZYb204RmVDUEJfSFFsakc1dGxESHlUVk1nOW9nNjVkU2h4RjI3YWtFNHV2SHlIRkRXa1I2U2lrMTB3Zm9aX1J5OXFsWEF4R1BBWThINUlobVVOR2h2d0x2RGdNQm93ejdZYVRXV1RQUWdOVnVJckxSdjlJQkRzTFdoaFdwb0RwTkMxUGxuYkNRaWJSVWhLZFV3T2ZnemJTckpOTDd3T0xaTzNyUFZxWS14ZWh4ZHVROE83WUktam1aS3JjLUc0bE1hU3hYalZ0djVtaUdqTkhwRk44SURtRlQ3TUJncDB1dGhPVkZDTGE4Q0ttdTB5bHpBUXVUclpSZ2tacXlZSkh6Ry1ZanMtbGdoNUhnTmF2UDZuaDlXQmtxX1pmX1I4dXVB?oc=5",
+        "imageUrl": "",
+        "pubTimeMs": 1796796007000,
+        "source": "Facebook",
+        "category": "Technology",
+        "examTag": "अंतरराष्ट्रीय",
+        "isLive": false
+      },
+      {
         "id": "2e5425d4558f",
         "title": "एपल ने बढ़ाया सेल्फ सर्विस रिपेयर स्टोर का दायरा: घर बैठे ठीक कर सकेंगे ये गैजेट, क्या भारत में मिलेगी सुविधा?",
         "description": "एपल ने सेल्फ सर्विस रिपेयर स्टोर में कई नए उत्पाद जोड़े। पहली बार मैजिक कीबोर्ड, माउस और ट्रैकपैड की बैटरी मिलेगी। आईपैड मिनी और नए मैकबुक प्रो के पुर्जे और औजार भी आए। सुविधा सिर्फ अमेरिका, कनाडा और यूरोप में है, भारत में नहीं।",
@@ -4011,6 +4011,18 @@
         "source": "Amar Ujala Tech",
         "category": "Technology",
         "examTag": "अंतरराष्ट्रीय",
+        "isLive": false
+      },
+      {
+        "id": "f4879d2c2b21",
+        "title": "एक्सप्लेनर: क्या है क्वांटम सिक्योर कम्युनिकेशन? भारत ने तीन साल में 1,000 किमी नेटवर्क को किया सुरक्षित",
+        "description": "India quantum secure communication 1000 km National Quantum Mission quantum technology cybersecurity",
+        "link": "https://www.amarujala.com/technology/tech-diary/india-quantum-secure-communication-1000-km-national-quantum-mission-quantum-technology-cybersecurity-2026-12-09",
+        "imageUrl": "",
+        "pubTimeMs": 1796764078000,
+        "source": "Amar Ujala Tech",
+        "category": "Technology",
+        "examTag": "विज्ञान व अंतरिक्ष",
         "isLive": false
       },
       {
@@ -4032,18 +4044,6 @@
         "link": "https://www.amarujala.com/technology/tech-diary/spotify-plans-5-workforce-cut-around-400-jobs-risk-amid-ai-piracy-challenges-2026-12-09",
         "imageUrl": "",
         "pubTimeMs": 1796769011000,
-        "source": "Amar Ujala Tech",
-        "category": "Technology",
-        "examTag": "विज्ञान व तकनीक",
-        "isLive": false
-      },
-      {
-        "id": "83f0a1dca9b9",
-        "title": "फोन की स्टोरेज हो गई फुल?: व्हाट्सएप का यह एआई फीचर फालतू स्क्रीनशॉट खोजकर करेगा डीलीट, जानें कैसे करेगा पहचान",
-        "description": "व्हाट्सएप ला रहा है एआई स्टोरेज क्लीनर। स्क्रीनशॉट को खुद पहचान सकेगा एआई। यूजर करेगा डिलीट करने का फैसला। मीडिया हब में मिलेंगी मीडिया फाइल्स।",
-        "link": "https://www.amarujala.com/technology/tech-diary/whatsapp-working-ai-storage-cleaner-find-unwanted-screenshots-media-hub-also-development-2026-12-09",
-        "imageUrl": "",
-        "pubTimeMs": 1796759049000,
         "source": "Amar Ujala Tech",
         "category": "Technology",
         "examTag": "विज्ञान व तकनीक",
@@ -4126,7 +4126,7 @@
       {
         "id": "fb66fb5f9860",
         "title": "FED के फैसले से अमेरिकी शेयर बाजार में हाहाकार, डाउ जोंस 402 अंक टूटा, नैस्डैक भी धड़ाम",
-        "description": "अमेरिकी फेडरल रिजर्व के ब्याज दरों में 0.25 फीसदी की बढ़ोतरी और 2027 में और बढ़ोतरी के संकेत से अमेरिकी शेयर बाजार में गिरावट आई. डाउ जोंस 402 अंक और S&P 500 0.8 फीसदी टूट गया. नैस्डैक में भी गिरावट रही.",
+        "description": "अमेरिकी फेडरल रिजर्व के ब्याज दरों में 0.25 फीसदी की बढ़ोतरी और 2027 में और बढ़ोतरी के संकेत से अमेरिकी शेयर बाजार में गिरावट आई. डाउ जोंस 402 अंक और एसएंडपी 500 0.8 फीसदी टूट गया. नैस्डैक में भी गिरावट रही.",
         "link": "https://ndtv.in/business-news/us-stock-market-falls-fed-interest-rate-hike-dow-jones-nasdaq-12442031#publisher=newsstand",
         "imageUrl": "https://c.ndtvimg.com/2026-12/nm341akjs_us-markets_625x300_10_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
         "pubTimeMs": 1796847215000,
@@ -4438,18 +4438,6 @@
         "isLive": false
       },
       {
-        "id": "122f6a56d379",
-        "title": "शुभमन गिल ने चुने क्रिकेट इतिहास के सबसे शानदार शॉट खेलने वाले बल्लेबाज, सचिन-विराट-युवराज समेत 8 भारतीय और 2 विदेशी खिलाड़ी शामिल",
-        "description": "Shubman Gill Picks Perfect ODI Batter: भारतीय कप्तान शुभमन गिल ने स्टार स्पोर्ट्स पर अपना परफेक्ट वनडे बल्लेबाज तैयार किया. उन्होंने सचिन तेंदुलकर के स्ट्रेट ड्राइव, विराट कोहली के कवर ड्राइव और रिकी पोंटिंग के पुल शॉट को चुना. गिल की पसंद में कुल 10 क्रिकेटर शामिल हैं, जिनमें आठ भारतीय हैं.",
-        "link": "https://ndtv.in/cricket/shubman-gill-picks-top-10-perfect-odi-batter-virat-kohli-cover-drive-sachin-tendulkar-straight-drive-ms-dhoni-hindi-12438887#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/gcgqgfk6m_shubman-gill_625x300_09_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "pubTimeMs": 1796824751000,
-        "source": "NDTV Sports",
-        "category": "Sports",
-        "examTag": "खेल व पुरस्कार",
-        "isLive": false
-      },
-      {
         "id": "a25ea0d963ae",
         "title": "फर्जी हॉकी खिलाड़ी, लाखों रुपये की डील... पाकिस्तान से अमेरिका भेजने के ह्यूमन ट्रैफिकिंग रैकेट का भंडाफोड़",
         "description": "पाकिस्तान की फेडरल इन्वेस्टिगेशन एजेंसी ने एक ह्यूमन ट्रैफिकिंग के एक रैकेट का भंडाफोड़ किया है, जिसमें लोगों को हॉकी का खिलाड़ी बनाकर अमेरिका भेजा जा रहा था.",
@@ -4459,6 +4447,18 @@
         "source": "NDTV Sports",
         "category": "Sports",
         "examTag": "अंतरराष्ट्रीय",
+        "isLive": false
+      },
+      {
+        "id": "122f6a56d379",
+        "title": "शुभमन गिल ने चुने क्रिकेट इतिहास के सबसे शानदार शॉट खेलने वाले बल्लेबाज, सचिन-विराट-युवराज समेत 8 भारतीय और 2 विदेशी खिलाड़ी शामिल",
+        "description": "Shubman Gill Picks Perfect ODI Batter: भारतीय कप्तान शुभमन गिल ने स्टार स्पोर्ट्स पर अपना परफेक्ट वनडे बल्लेबाज तैयार किया. उन्होंने सचिन तेंदुलकर के स्ट्रेट ड्राइव, विराट कोहली के कवर ड्राइव और रिकी पोंटिंग के पुल शॉट को चुना. गिल की पसंद में कुल 10 क्रिकेटर शामिल हैं, जिनमें आठ भारतीय हैं.",
+        "link": "https://ndtv.in/cricket/shubman-gill-picks-top-10-perfect-odi-batter-virat-kohli-cover-drive-sachin-tendulkar-straight-drive-ms-dhoni-hindi-12438887#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/gcgqgfk6m_shubman-gill_625x300_09_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "pubTimeMs": 1796824751000,
+        "source": "NDTV Sports",
+        "category": "Sports",
+        "examTag": "खेल व पुरस्कार",
         "isLive": false
       },
       {
@@ -4752,6 +4752,18 @@
         "isLive": false
       },
       {
+        "id": "f7a0157f09c4",
+        "title": "जेलेंस्की के बयान पर भड़के मार्को रूबियो: बोले- अमेरिका की मदद के लिए आभार जताए यूक्रेन, एहसान न भूलें",
+        "description": "जेलेंस्की के बयान पर भड़के मार्को रूबियो: बोले- अमेरिका की मदद के लिए आभार जताए यूक्रेन, एहसान न भूले Rubio calls Zelenskyy's G20 remarks on Trump ungrateful says Ukraine would not exist without US support",
+        "link": "https://www.amarujala.com/world/rubio-calls-zelenskyy-s-g20-remarks-on-trump-ungrateful-says-ukraine-would-not-exist-without-us-support-2026-12-10",
+        "imageUrl": "",
+        "pubTimeMs": 1796851847000,
+        "source": "Amar Ujala World",
+        "category": "World",
+        "examTag": "अंतरराष्ट्रीय",
+        "isLive": false
+      },
+      {
         "id": "b0e0e215cade",
         "title": "'किसने तैयार किए मुजाहिद?' मुनीर की फौज पर बरसे PAK सांसद, बोले- दूसरों के घर जलाकर अमन नहीं मिल सकता",
         "description": "बलूचिस्तान के रेको डिक हमले के बाद पाकिस्तान की संसद में ANP प्रमुख ऐमल वली खान ने अपनी ही सेना पर निशाना साधा. उन्होंने सवाल उठाया कि अफगान शरणार्थियों को 'मुजाहिदीन' बनाकर ट्रेनिंग किसने दी और क्या इनका इस्तेमाल कश्मीर व अफगानिस्तान में नहीं किया गया था.",
@@ -4908,27 +4920,15 @@
         "isLive": false
       },
       {
-        "id": "c0556b989885",
-        "title": "बलूचिस्तान खदान हमला: पाकिस्तान ने छेड़ा भारत विरोधी अभियान, अमेरिका-यूरोप तक भेजेगा प्रतिनिधिमंडल",
-        "description": "",
-        "link": "https://www.amarujala.com/world/balochistan-mine-attack-pakistan-launches-anti-india-campaign-sends-delegations-to-us-and-europe-2026-12-09",
+        "id": "7510fd51a59f",
+        "title": "एनवीडिया विवाद: चीन को चिप्स भेजने के आरोपों पर मेगास्पीड की सफाई, चीनी कारोबारी से क्या है कनेक्शन?",
+        "description": "एनवीडिया विवाद: चीन को चिप्स भेजने के आरोपों पर मेगास्पीड की सफाई, चीनी कारोबारी से क्या है कनेक्शन? Megaspeed distances itself from Chinese CEO accused in scheme to divert Nvidia chips to China",
+        "link": "https://www.amarujala.com/world/megaspeed-distances-itself-from-chinese-ceo-accused-in-scheme-to-divert-nvidia-chips-to-china-2026-12-10",
         "imageUrl": "",
-        "pubTimeMs": 1796773709000,
+        "pubTimeMs": 1796852072000,
         "source": "Amar Ujala World",
         "category": "World",
         "examTag": "अंतरराष्ट्रीय",
-        "isLive": false
-      },
-      {
-        "id": "eda821f10afc",
-        "title": "उत्तर कोरिया ने दागी बैलिस्टिक मिसाइल: जापान में इमरजेंसी अलर्ट क्यों, प्रधानमंत्री कार्यालय से क्या निर्देश?",
-        "description": "उत्तर कोरिया ने दागी बैलिस्टिक मिसाइल: जापान में इमरजेंसी अलर्ट क्यों, प्रधानमंत्री कार्यालय से क्या निर्देश?- North Korea fires ballistic missile Why emergency alert issued in Japan what instructions came from PM Office",
-        "link": "https://www.amarujala.com/world/vnorth-korea-fires-ballistic-missile-why-emergency-alert-issued-in-japan-what-instructions-came-from-pm-office-2026-12-09",
-        "imageUrl": "",
-        "pubTimeMs": 1796762545000,
-        "source": "Amar Ujala World",
-        "category": "World",
-        "examTag": "विज्ञान व अंतरिक्ष",
         "isLive": false
       },
       {
@@ -4980,15 +4980,15 @@
         "isLive": false
       },
       {
-        "id": "7d3b55b66228",
-        "title": "सऊदी अरब: रियाद में गगनचुंबी इमारत पर हमला, ईरान समर्थित हूती विद्रोहियों ने ली जिम्मेदारी; क्या बढ़ेगा तनाव?",
-        "description": "सऊदी अरब: रियाद में गगनचुंबी इमारत पर हमला, ईरान समर्थित हूती विद्रोहियों ने ली जिम्मेदारी; क्या बढ़ेगा तनाव? houthis-attack-kingdom-tower-riyadh-saudi-arabia-13-injured",
-        "link": "https://www.amarujala.com/world/houthis-attack-kingdom-tower-riyadh-saudi-arabia-13-injured-2026-12-09",
+        "id": "eda821f10afc",
+        "title": "उत्तर कोरिया ने दागी बैलिस्टिक मिसाइल: जापान में इमरजेंसी अलर्ट क्यों, प्रधानमंत्री कार्यालय से क्या निर्देश?",
+        "description": "उत्तर कोरिया ने दागी बैलिस्टिक मिसाइल: जापान में इमरजेंसी अलर्ट क्यों, प्रधानमंत्री कार्यालय से क्या निर्देश?- North Korea fires ballistic missile Why emergency alert issued in Japan what instructions came from PM Office",
+        "link": "https://www.amarujala.com/world/vnorth-korea-fires-ballistic-missile-why-emergency-alert-issued-in-japan-what-instructions-came-from-pm-office-2026-12-09",
         "imageUrl": "",
-        "pubTimeMs": 1796761138000,
+        "pubTimeMs": 1796762545000,
         "source": "Amar Ujala World",
         "category": "World",
-        "examTag": "अंतरराष्ट्रीय",
+        "examTag": "विज्ञान व अंतरिक्ष",
         "isLive": false
       },
       {
@@ -5016,12 +5016,12 @@
         "isLive": false
       },
       {
-        "id": "f429ba81e8b4",
-        "title": "प्रिंसेस डायना की ड्रेस नीलाम: चार्ल्स के कबूलनामे वाले दिन पहनी थी 'रिवेंज ड्रेस', कीमत सुन रह जाएंगे दंग",
-        "description": "Princess Diana's iconic black 'revenge dress' sells at auction for USD 7.2 million, News in Hindi - प्रिंसेस डायना की ड्रेस नीलाम: चार्ल्स के कबूलनामे वाले दिन पहनी थी 'रिवेंज ड्रेस', कीमत सुन रह जाएंगे दंग",
-        "link": "https://www.amarujala.com/world/princess-diana-s-iconic-black-revenge-dress-sells-at-auction-for-usd-7-2-million-news-in-hindi-2026-12-10",
+        "id": "7d3b55b66228",
+        "title": "सऊदी अरब: रियाद में गगनचुंबी इमारत पर हमला, ईरान समर्थित हूती विद्रोहियों ने ली जिम्मेदारी; क्या बढ़ेगा तनाव?",
+        "description": "सऊदी अरब: रियाद में गगनचुंबी इमारत पर हमला, ईरान समर्थित हूती विद्रोहियों ने ली जिम्मेदारी; क्या बढ़ेगा तनाव? houthis-attack-kingdom-tower-riyadh-saudi-arabia-13-injured",
+        "link": "https://www.amarujala.com/world/houthis-attack-kingdom-tower-riyadh-saudi-arabia-13-injured-2026-12-09",
         "imageUrl": "",
-        "pubTimeMs": 1796846115000,
+        "pubTimeMs": 1796761138000,
         "source": "Amar Ujala World",
         "category": "World",
         "examTag": "अंतरराष्ट्रीय",
