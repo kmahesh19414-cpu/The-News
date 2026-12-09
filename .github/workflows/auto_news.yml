@@ -1,0 +1,32 @@
+name: Auto Fetch News
+
+on:
+  schedule:
+    - cron: '0 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-news:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run news fetcher
+        run: python fetch_news.py
+
+      - name: Commit and push news.json
+        run: |
+          git config user.name "The News Bot"
+          git config user.email "bot@thenews.local"
+          git add news.json
+          git diff --staged --quiet || git commit -m "Auto-update news.json"
+          git push
