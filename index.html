@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The News - Latest Updates</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+    body {
+      background: #f4f6f9;
+      color: #1f2937;
+      line-height: 1.6;
+    }
+    header {
+      background: #b91c1c;
+      color: #ffffff;
+      padding: 18px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 28px;
+      letter-spacing: 1px;
+    }
+    header p {
+      font-size: 13px;
+      opacity: 0.9;
+      margin-top: 4px;
+    }
+    nav {
+      background: #111827;
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      padding: 10px;
+      flex-wrap: wrap;
+    }
+    nav button {
+      background: transparent;
+      color: #e5e7eb;
+      border: 1px solid #374151;
+      padding: 6px 14px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    nav button.active,
+    nav button:hover {
+      background: #b91c1c;
+      border-color: #b91c1c;
+      color: #ffffff;
+    }
+    .breaking {
+      background: #fef2f2;
+      border-bottom: 1px solid #fecaca;
+      color: #991b1b;
+      padding: 10px 16px;
+      font-size: 14px;
+      text-align: center;
+      font-weight: 600;
+    }
+    main {
+      max-width: 960px;
+      margin: 24px auto;
+      padding: 0 16px;
+    }
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 18px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .tag {
+      display: inline-block;
+      width: fit-content;
+      background: #fee2e2;
+      color: #991b1b;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 12px;
+    }
+    .card h2 {
+      font-size: 18px;
+      color: #111827;
+    }
+    .card p {
+      font-size: 14px;
+      color: #4b5563;
+    }
+    .date {
+      font-size: 12px;
+      color: #6b7280;
+      margin-top: auto;
+      padding-top: 8px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+      background: #111827;
+      color: #9ca3af;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>THE NEWS</h1>
+    <p>Har zaroori khabar, sabse tez</p>
+  </header>
+
+  <nav>
+    <button class="active" onclick="filterNews('all', this)">All</button>
+    <button onclick="filterNews('india', this)">India</button>
+    <button onclick="filterNews('tech', this)">Tech</button>
+    <button onclick="filterNews('sports', this)">Sports</button>
+  </nav>
+
+  <div class="breaking">
+    Breaking: The News website ab live ho chuki hai!
+  </div>
+
+  <main>
+    <div class="news-grid" id="newsGrid">
+      <article class="card" data-category="india">
+        <span class="tag">India</span>
+        <h2>Digital India mein naye startups ka tezi se vikas</h2>
+        <p>Desh ke chhote shehron se bhi ab naye tech startups ubhar kar samne aa rahe hain aur rozgaar badha rahe hain.</p>
+        <div class="date">Updated today</div>
+      </article>
+
+      <article class="card" data-category="tech">
+        <span class="tag">Tech</span>
+        <h2>AI aur Web Development seekhna hua pehle se aasaan</h2>
+        <p>Free online tools aur GitHub Pages ki madad se students bina kisi kharch ke apni khud ki website bana sakte hain.</p>
+        <div class="date">Updated today</div>
+      </article>
+
+      <article class="card" data-category="sports">
+        <span class="tag">Sports</span>
+        <h2>Cricket season ke liye young players ki zabardast taiyari</h2>
+        <p>Domestic tournaments mein shandaar pradarshan ke baad kai naye khiladiyon par sabki nazrein tiki hui hain.</p>
+        <div class="date">Updated today</div>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 The News. All rights reserved.
+  </footer>
+
+  <script>
+    function filterNews(category, btn) {
+      const buttons = document.querySelectorAll("nav button");
+      buttons.forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+
+      const cards = document.querySelectorAll(".card");
+      cards.forEach(card => {
+        if (category === "all" || card.dataset.category === category) {
+          card.style.display = "flex";
+        } else {
+          card.style.display = "none";
+        }
+      });
+    }
+  </script>
+
+</body>
+</html>
