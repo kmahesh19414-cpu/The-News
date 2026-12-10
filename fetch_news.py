@@ -4,6 +4,7 @@ import email.utils
 import hashlib
 import html
 import json
+import os
 import re
 import ssl
 import time
@@ -131,6 +132,17 @@ SCRIPT_STYLE_PATTERN = re.compile(r"<(script|style)[^>]*>[\s\S]*?</\1>", re.IGNO
 URL_PATTERN = re.compile(r"https?://\S+")
 SPACE_PATTERN = re.compile(r"\s+")
 TOKEN_SPLIT = re.compile(r"[^\w\u0900-\u097F]+")
+
+
+def load_previous_news(path: str = "news.json") -> dict:
+    if not os.path.exists(path):
+        return {}
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+            return data if isinstance(data, dict) else {}
+    except Exception:
+        return {}
 
 
 def google_news_url(query: str, is_hindi: bool, days: int = 3) -> str:
@@ -403,7 +415,7 @@ def fetch_rss(url: str, source_name: str, category: str):
     for elem in root.iter():
         if local_tag(elem.tag) not in ("item", "entry"):
             continue
-        if len(items) >= 22:
+        if len(items) >= 24:
             break
 
         title = ""
@@ -577,9 +589,94 @@ def compute_score(item: dict, category: str, now_ms: int) -> int:
     return score
 
 
-def build_category(category: str, is_hindi: bool, feed_cache: dict):
+def build_category(category: str, is_hindi: bool, feed_cache: dict, prev_items=None):
     now_ms = int(time.time() * 1000)
-    max_age_ms = (7 if category in ("Alwar", "Rajasthan") else 5) * 24 * 60 * 60 * 1000
+    prev_items = prev_items or []
+
+    # Alwar keeps older stories up to 15 days and strictly sorts newest-to-oldest
+    if category == "Alwar":
+        max_age_ms = 15 * 24 * 60 * 60 * 1000
+        prev_img_by_link = {
+            p.get("link", ""): p.get("imageUrl", "")
+            for p in prev_items
+            if p.get("link") and p.get("imageUrl")
+        }
+
+        pool = []
+        for source_name, url in get_feeds(category, is_hindi):
+            for raw_item in feed_cache.get((url, source_name), []):
+                item = dict(raw_item)
+                if not item.get("imageUrl") and item.get("link") in prev_img_by_link:
+                    item["imageUrl"] = prev_img_by_link[item["link"]]
+                pool.append(item)
+
+        for old_item in prev_items:
+            if isinstance(old_item, dict) and old_item.get("title"):
+                pool.append(dict(old_item))
+
+        valid = []
+        for item in pool:
+            title = (item.get("title") or "").strip()
+            desc = (item.get("description") or "").strip()
+            if not title:
+                continue
+            combo = f"{title} {desc}".lower()
+            if any(b in combo for b in BLOCKED_KEYWORDS):
+                continue
+            if is_hindi and not has_devanagari(title):
+                continue
+            pub_ms = int(item.get("pubTimeMs") or 0)
+            if pub_ms > 0 and (now_ms - pub_ms) > max_age_ms:
+                continue
+            if count_hits(title.lower(), desc.lower(), ALWAR_KEYWORDS) == 0:
+                continue
+
+            item["title"] = title
+            item["description"] = desc
+            item["pubTimeMs"] = pub_ms if pub_ms > 0 else now_ms
+            item["imageUrl"] = normalize_image(item.get("imageUrl", ""))
+            item["category"] = "Alwar"
+            item["examTag"] = detect_exam_tag(item, "Alwar", is_hindi)
+            item["isLive"] = False
+            valid.append(item)
+
+        # Prefer image-backed & richer copy when deduplicating identical stories
+        valid.sort(
+            key=lambda it: (
+                1 if it["imageUrl"].startswith("http") else 0,
+                len(it["description"]),
+                it["pubTimeMs"],
+            ),
+            reverse=True,
+        )
+
+        unique = []
+        seen_ids = set()
+        seen_exact = set()
+        seen_tokens = []
+        for item in valid:
+            uid = item.get("id") or hashlib.md5((item.get("link") or item["title"]).encode("utf-8")).hexdigest()[:12]
+            item["id"] = uid
+            short_key = item["title"].lower()[:46]
+            if uid in seen_ids or short_key in seen_exact:
+                continue
+            toks = title_tokens(item["title"])
+            if is_duplicate_title(toks, seen_tokens):
+                continue
+            seen_ids.add(uid)
+            seen_exact.add(short_key)
+            seen_tokens.append(toks)
+            unique.append(item)
+
+        # Final order: STRICTLY newest on top, oldest at bottom
+        unique.sort(key=lambda it: it["pubTimeMs"], reverse=True)
+        result = unique[:60]
+        for idx in range(min(2, len(result))):
+            result[idx]["isLive"] = True
+        return result
+
+    # Standard categories
+    max_age_ms = (7 if category == "Rajasthan" else 5) * 24 * 60 * 60 * 1000
     candidates = []
 
     for source_name, url in get_feeds(category, is_hindi):
@@ -593,16 +690,11 @@ def build_category(category: str, is_hindi: bool, feed_cache: dict):
                 continue
 
             item = dict(raw_item)
-            if category == "Alwar":
-                # Keep Alwar feed laser-focused on Alwar & nearby tehsils
-                if count_hits(item["title"].lower(), item["description"].lower(), ALWAR_KEYWORDS) == 0:
-                    continue
-
             item["category"] = category
             item["examTag"] = detect_exam_tag(item, category, is_hindi)
+            item["isLive"] = False
             candidates.append((compute_score(item, category, now_ms), item))
 
-    # Sort best quality + freshest + image-backed articles first, then deduplicate
     candidates.sort(key=lambda x: (x[0], x[1]["pubTimeMs"]), reverse=True)
 
     result = []
@@ -627,7 +719,6 @@ def build_category(category: str, is_hindi: bool, feed_cache: dict):
 
 
 def build_balanced_all(lang_map: dict, is_hindi: bool):
-    # Mix top Alwar + Rajasthan local stories with National/World/Economy/Tech/Sports
     picks = []
     seen_ids = set()
     seen_tokens = []
@@ -656,12 +747,12 @@ def build_balanced_all(lang_map: dict, is_hindi: bool):
             seen_tokens.append(toks)
             copy_art = dict(art)
             copy_art["category"] = cat
+            copy_art["isLive"] = False
             picks.append(copy_art)
             added += 1
             if added >= limit:
                 break
 
-    # Sort by latest timestamp while keeping top Alwar stories highly visible
     picks.sort(key=lambda a: (1 if a["category"] == "Alwar" else 0, a["pubTimeMs"]), reverse=True)
     final_all = picks[:32]
     for idx in range(min(2, len(final_all))):
@@ -674,13 +765,14 @@ def enrich_missing_images(payload: dict):
     seen_links = set()
     for lang in ("hi", "en"):
         for cat in ("Alwar", "Rajasthan", "National", "Politics", "Economy", "Technology", "World", "Sports"):
-            for item in payload[lang].get(cat, [])[:10]:
+            limit = 15 if cat == "Alwar" else 8
+            for item in payload[lang].get(cat, [])[:limit]:
                 link = item.get("link", "")
                 if not item.get("imageUrl") and link.startswith("http") and "news.google.com" not in link.lower():
                     if link not in seen_links:
                         seen_links.add(link)
                         targets.append(link)
-                if len(targets) >= 24:
+                if len(targets) >= 28:
                     break
 
     if not targets:
@@ -709,6 +801,8 @@ def enrich_missing_images(payload: dict):
 
 
 def main():
+    prev_data = load_previous_news("news.json")
+
     unique_tasks = {}
     for is_hindi in (False, True):
         for cat in CATEGORIES:
@@ -730,8 +824,17 @@ def main():
             except Exception:
                 feed_cache[key] = []
 
-    en_map = {cat: build_category(cat, False, feed_cache) for cat in CATEGORIES if cat != "All"}
-    hi_map = {cat: build_category(cat, True, feed_cache) for cat in CATEGORIES if cat != "All"}
+    prev_en = prev_data.get("en", {}) if isinstance(prev_data.get("en"), dict) else {}
+    prev_hi = prev_data.get("hi", {}) if isinstance(prev_data.get("hi"), dict) else {}
+
+    en_map = {
+        cat: build_category(cat, False, feed_cache, prev_en.get(cat, []))
+        for cat in CATEGORIES if cat != "All"
+    }
+    hi_map = {
+        cat: build_category(cat, True, feed_cache, prev_hi.get(cat, []))
+        for cat in CATEGORIES if cat != "All"
+    }
 
     en_map["All"] = build_balanced_all(en_map, False)
     hi_map["All"] = build_balanced_all(hi_map, True)
