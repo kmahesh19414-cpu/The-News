@@ -1,392 +1,1122 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The News - Latest Updates</title>
+  <title>THE NEWS — Alwar, Rajasthan & India Live Updates</title>
   <style>
+    :root {
+      --bg: #f6f7f9;
+      --surface: #ffffff;
+      --surface-alt: #eef0f4;
+      --text: #0f172a;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --accent: #111827;
+      --accent-fg: #ffffff;
+      --live: #dc2626;
+      --live-soft: #fee2e2;
+      --shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
+      --radius: 16px;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0b0d11;
+      --surface: #151821;
+      --surface-alt: #1f2430;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --border: #252b38;
+      --accent: #ffffff;
+      --accent-fg: #0b0d11;
+      --live: #ef4444;
+      --live-soft: rgba(239, 68, 68, 0.16);
+      --shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+    }
+
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
-      font-family: system-ui, -apple-system, sans-serif;
+      -webkit-tap-highlight-color: transparent;
     }
+
     body {
-      background: #f4f6f9;
-      color: #1f2937;
-      line-height: 1.6;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.55;
+      transition: background 0.2s ease, color 0.2s ease;
     }
-    header {
-      background: #b91c1c;
-      color: #ffffff;
-      padding: 18px 20px;
-      text-align: center;
+
+    /* Sticky Top Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(10px);
     }
-    header h1 {
-      font-size: 28px;
-      letter-spacing: 1px;
-    }
-    header p {
-      font-size: 13px;
-      opacity: 0.9;
-      margin-top: 4px;
-    }
-    nav {
-      background: #111827;
+
+    .topbar-inner {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 12px 16px;
       display: flex;
-      justify-content: center;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
       gap: 10px;
-      padding: 10px;
-      flex-wrap: wrap;
+      text-decoration: none;
     }
-    nav button {
-      background: transparent;
-      color: #e5e7eb;
-      border: 1px solid #374151;
-      padding: 6px 14px;
-      border-radius: 20px;
-      cursor: pointer;
-      font-size: 14px;
+
+    .logo-badge {
+      background: var(--accent);
+      color: var(--accent-fg);
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 800;
+      font-size: 16px;
+      letter-spacing: 2px;
+      padding: 6px 13px;
+      border-radius: 6px;
+      white-space: nowrap;
     }
-    nav button.active,
-    nav button:hover {
-      background: #b91c1c;
-      border-color: #b91c1c;
-      color: #ffffff;
-    }
-    .breaking {
-      background: #fee2e2;
-      border-bottom: 1px solid #fecaca;
-      color: #991b1b;
-      padding: 10px 16px;
-      text-align: center;
-      font-size: 14px;
+
+    .brand-sub {
+      font-size: 12px;
+      color: var(--muted);
       font-weight: 600;
+      display: none;
     }
+
+    @media (min-width: 640px) {
+      .brand-sub { display: inline-block; }
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .ctrl-btn {
+      background: var(--surface-alt);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 7px 13px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: transform 0.12s ease, background 0.15s ease;
+    }
+
+    .ctrl-btn:active {
+      transform: scale(0.95);
+    }
+
+    .ctrl-btn.icon-only {
+      padding: 7px 10px;
+      font-size: 14px;
+    }
+
+    /* Breaking News Strip */
+    .breaking-strip {
+      background: var(--live-soft);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .breaking-inner {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 9px 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13.5px;
+    }
+
+    .live-pill {
+      background: var(--live);
+      color: #ffffff;
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 0.7px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .live-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #ffffff;
+      animation: pulse 1.4s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+
+    .breaking-text {
+      color: var(--text);
+      font-weight: 600;
+      text-decoration: none;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      flex: 1;
+    }
+
+    .breaking-text:hover {
+      color: var(--live);
+    }
+
+    /* Search & Meta Bar */
+    .toolbar {
+      max-width: 1160px;
+      margin: 14px auto 0;
+      padding: 0 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .search-wrap {
+      flex: 1;
+      min-width: 240px;
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .search-input {
+      width: 100%;
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 10px 36px 10px 14px;
+      font-size: 14px;
+      outline: none;
+      transition: border-color 0.15s ease;
+    }
+
+    .search-input:focus {
+      border-color: var(--live);
+    }
+
+    .search-clear {
+      position: absolute;
+      right: 10px;
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      font-size: 16px;
+      cursor: pointer;
+      display: none;
+      padding: 4px;
+    }
+
+    .sync-meta {
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Scrollable Category Pills */
+    .cat-bar {
+      max-width: 1160px;
+      margin: 12px auto 0;
+      padding: 4px 16px 8px;
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .cat-bar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .cat-pill {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 8px 16px;
+      font-size: 13.5px;
+      font-weight: 600;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .cat-pill:hover {
+      border-color: var(--accent);
+    }
+
+    .cat-pill.alwar-pill {
+      border-color: rgba(220, 38, 38, 0.45);
+    }
+
+    .cat-pill.active {
+      background: var(--accent);
+      color: var(--accent-fg);
+      border-color: var(--accent);
+    }
+
+    .cat-pill.alwar-pill.active {
+      background: var(--live);
+      color: #ffffff;
+      border-color: var(--live);
+    }
+
+    /* Main Content */
     main {
-      max-width: 1100px;
-      margin: 24px auto;
+      max-width: 1160px;
+      margin: 12px auto 32px;
       padding: 0 16px;
     }
-    .news-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-      gap: 18px;
+
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin: 6px 0 14px;
+      gap: 10px;
     }
-    .card {
-      background: #ffffff;
-      border-radius: 10px;
-      padding: 18px;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+
+    .section-title {
+      font-size: 20px;
+      font-weight: 800;
+    }
+
+    .section-count {
+      font-size: 12.5px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    /* Featured Hero Story */
+    .hero-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      margin-bottom: 20px;
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+
+    @media (min-width: 780px) {
+      .hero-card {
+        grid-template-columns: 1.15fr 1fr;
+      }
+    }
+
+    .hero-img-wrap {
+      position: relative;
+      min-height: 220px;
+      max-height: 340px;
+      background: var(--surface-alt);
+    }
+
+    .hero-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .hero-body {
+      padding: 20px;
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 12px;
+      justify-content: center;
     }
+
+    .hero-body h2 {
+      font-size: 22px;
+      line-height: 1.32;
+      font-weight: 800;
+    }
+
+    .hero-body h2 a {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .hero-body h2 a:hover {
+      color: var(--live);
+    }
+
+    .hero-body p {
+      color: var(--muted);
+      font-size: 14.5px;
+    }
+
+    /* News Grid */
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(295px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+    }
+
+    .card-img-wrap {
+      width: 100%;
+      height: 176px;
+      background: var(--surface-alt);
+      overflow: hidden;
+    }
+
     .card-img {
       width: 100%;
-      height: 170px;
+      height: 100%;
       object-fit: cover;
-      border-radius: 6px;
-      background: #e5e7eb;
+      display: block;
     }
+
+    .card-content {
+      padding: 15px 16px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      flex: 1;
+    }
+
+    .tag-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
     .tag {
       display: inline-block;
-      width: fit-content;
-      background: #fee2e2;
-      color: #b91c1c;
-      font-size: 12px;
-      font-weight: 600;
+      background: var(--live-soft);
+      color: var(--live);
+      font-size: 11px;
+      font-weight: 700;
       padding: 3px 10px;
-      border-radius: 12px;
-      text-transform: capitalize;
+      border-radius: 999px;
     }
-    .card h2 {
-      font-size: 18px;
-      line-height: 1.35;
-    }
-    .card h2 a {
-      color: #111827;
-      text-decoration: none;
-    }
-    .card h2 a:hover {
-      color: #b91c1c;
-    }
-    .card p {
-      font-size: 14px;
-      color: #4b5563;
-    }
-    .card-footer {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-top: auto;
-      padding-top: 8px;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-    .date {
-      font-size: 12px;
-      color: #6b7280;
-    }
-    .read-more {
-      font-size: 13px;
+
+    .time-ago {
+      font-size: 11.5px;
+      color: var(--muted);
       font-weight: 600;
-      color: #b91c1c;
+      white-space: nowrap;
+    }
+
+    .card h3 {
+      font-size: 16.5px;
+      line-height: 1.38;
+      font-weight: 700;
+    }
+
+    .card h3 a {
+      color: var(--text);
       text-decoration: none;
     }
-    .read-more:hover {
-      text-decoration: underline;
+
+    .card h3 a:hover {
+      color: var(--live);
     }
-    .status-msg {
-      text-align: center;
-      color: #4b5563;
-      padding: 40px 16px;
+
+    .card p {
+      font-size: 13.5px;
+      color: var(--muted);
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .card-footer {
+      margin-top: auto;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .source-name {
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 600;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      max-width: 50%;
+    }
+
+    .card-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .wa-btn {
+      background: #16a34a;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .wa-btn:hover {
+      opacity: 0.9;
+    }
+
+    .read-btn {
+      background: var(--surface-alt);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .read-btn:hover {
+      background: var(--accent);
+      color: var(--accent-fg);
+    }
+
+    .status-box {
       grid-column: 1 / -1;
-    }
-    footer {
       text-align: center;
-      padding: 20px;
-      margin-top: 30px;
-      background: #111827;
-      color: #e5e7eb;
+      padding: 48px 18px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      text-align: center;
+      padding: 20px 16px;
+      color: var(--muted);
       font-size: 13px;
     }
   </style>
 </head>
 <body>
-  <header>
-    <h1>THE NEWS</h1>
-    <p>Har zaroori khabar, sabse tez</p>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top" onclick="selectCategory('All'); return false;">
+        <span class="logo-badge">THE NEWS</span>
+        <span class="brand-sub" id="brandSub">अलवर • राजस्थान • भारत</span>
+      </a>
+      <div class="controls">
+        <button class="ctrl-btn" id="langBtn" onclick="toggleLanguage()">English</button>
+        <button class="ctrl-btn icon-only" id="refreshBtn" title="Refresh" onclick="loadNews(true)">↻</button>
+        <button class="ctrl-btn icon-only" id="themeBtn" title="Theme" onclick="toggleTheme()">🌙</button>
+      </div>
+    </div>
   </header>
 
-  <nav id="categoryNav">
-    <button class="active" onclick="filterNews('all', this)">All</button>
-    <button onclick="filterNews('india', this)">India</button>
-    <button onclick="filterNews('tech', this)">Tech</button>
-    <button onclick="filterNews('sports', this)">Sports</button>
-  </nav>
-
-  <div class="breaking" id="breakingBar">
-    Breaking: Latest news load ho rahi hai...
+  <div class="breaking-strip">
+    <div class="breaking-inner">
+      <span class="live-pill"><span class="live-dot"></span><span id="liveBadgeText">ब्रेकिंग</span></span>
+      <a class="breaking-text" id="breakingLink" href="#" target="_blank" rel="noopener noreferrer">
+        ताज़ा खबरें लोड हो रही हैं...
+      </a>
+    </div>
   </div>
 
+  <div class="toolbar">
+    <div class="search-wrap">
+      <input
+        type="text"
+        id="searchInput"
+        class="search-input"
+        placeholder="अलवर, भिवाड़ी, सरिस्का, राजस्थान या कोई भी खबर खोजें..."
+        autocomplete="off"
+      />
+      <button id="searchClear" class="search-clear" onclick="clearSearch()">✕</button>
+    </div>
+    <div class="sync-meta" id="syncMeta">अपडेट हो रहा है...</div>
+  </div>
+
+  <nav class="cat-bar" id="categoryNav" aria-label="News Categories"></nav>
+
   <main>
+    <div class="section-head">
+      <h1 class="section-title" id="sectionTitle">ताज़ा खबरें</h1>
+      <span class="section-count" id="sectionCount"></span>
+    </div>
+
+    <div id="heroHost"></div>
+
     <section class="news-grid" id="newsGrid">
-      <p class="status-msg">Taaza khabrein load ho rahi hain...</p>
+      <div class="status-box">ताज़ा खबरें लोड हो रही हैं...</div>
     </section>
   </main>
 
   <footer>
-    <p>&copy; 2026 The News. All rights reserved.</p>
+    <p id="footerText">&copy; 2026 THE NEWS • अलवर, राजस्थान और देश-दुनिया की विश्वसनीय खबरें</p>
   </footer>
 
   <script>
-    let currentCategory = "all";
+    const CATEGORY_ORDER = [
+      "All",
+      "Alwar",
+      "Rajasthan",
+      "National",
+      "Politics",
+      "Economy",
+      "Technology",
+      "Geography",
+      "Sports",
+      "World"
+    ];
 
-    function extractArticles(data) {
-      if (Array.isArray(data)) {
-        return data;
+    const CAT_LABELS_HI = {
+      All: "सभी",
+      Alwar: "📍 अलवर",
+      Rajasthan: "राजस्थान",
+      National: "देश",
+      Politics: "राजनीति",
+      Economy: "अर्थव्यवस्था",
+      Technology: "टेक्नोलॉजी",
+      Geography: "भूगोल व मौसम",
+      Sports: "खेल",
+      World: "दुनिया"
+    };
+
+    const CAT_LABELS_EN = {
+      All: "All",
+      Alwar: "📍 Alwar",
+      Rajasthan: "Rajasthan",
+      National: "India",
+      Politics: "Politics",
+      Economy: "Economy",
+      Technology: "Tech & Sci",
+      Geography: "Geography",
+      Sports: "Sports",
+      World: "World"
+    };
+
+    let rawData = null;
+    let currentLang = localStorage.getItem("thenews_lang") || "hi";
+    let currentCategory = "All";
+    let searchQuery = "";
+
+    function isHindi() {
+      return currentLang === "hi";
+    }
+
+    function t(en, hi) {
+      return isHindi() ? hi : en;
+    }
+
+    function safeUrl(url) {
+      if (!url || typeof url !== "string") return "";
+      const u = url.trim();
+      return /^https?:\/\//i.test(u) ? u : "";
+    }
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute("data-theme", theme);
+      localStorage.setItem("thenews_theme", theme);
+      document.getElementById("themeBtn").textContent = theme === "dark" ? "☀️" : "🌙";
+    }
+
+    function toggleTheme() {
+      const cur = document.documentElement.getAttribute("data-theme") || "light";
+      applyTheme(cur === "dark" ? "light" : "dark");
+    }
+
+    function toggleLanguage() {
+      currentLang = isHindi() ? "en" : "hi";
+      localStorage.setItem("thenews_lang", currentLang);
+      updateStaticUiText();
+      renderCategories();
+      renderNews();
+    }
+
+    function updateStaticUiText() {
+      document.documentElement.lang = currentLang;
+      document.getElementById("langBtn").textContent = isHindi() ? "English" : "हिन्दी";
+      document.getElementById("brandSub").textContent = t(
+        "Alwar • Rajasthan • India",
+        "अलवर • राजस्थान • भारत"
+      );
+      document.getElementById("liveBadgeText").textContent = t("BREAKING", "ब्रेकिंग");
+      document.getElementById("searchInput").placeholder = t(
+        "Search Alwar, Bhiwadi, Sariska, Rajasthan or any topic...",
+        "अलवर, भिवाड़ी, सरिस्का, राजस्थान या कोई भी खबर खोजें..."
+      );
+      document.getElementById("footerText").textContent = t(
+        "© 2026 THE NEWS • Trusted Local & National News from Alwar, Rajasthan",
+        "© 2026 THE NEWS • अलवर, राजस्थान और देश-दुनिया की विश्वसनीय खबरें"
+      );
+    }
+
+    function formatTimeAgo(ms) {
+      if (!ms) return t("Today", "आज");
+      const diff = Date.now() - ms;
+      if (diff < 0) return t("Just now", "अभी");
+      const mins = Math.floor(diff / 60000);
+      const hrs = Math.floor(mins / 60);
+      const days = Math.floor(hrs / 24);
+
+      if (mins < 2) return t("Just now", "अभी");
+      if (mins < 60) return isHindi() ? `${mins} मि. पहले` : `${mins}m ago`;
+      if (hrs < 24) return isHindi() ? `${hrs} घंटे पहले` : `${hrs}h ago`;
+      if (days < 7) return isHindi() ? `${days} दिन पहले` : `${days}d ago`;
+
+      const d = new Date(ms);
+      return d.toLocaleDateString(isHindi() ? "hi-IN" : "en-IN", {
+        day: "numeric",
+        month: "short"
+      });
+    }
+
+    function formatUpdatedTime(ms) {
+      if (!ms) return t("Live feed active", "लाइव फीड चालू है");
+      const d = new Date(ms);
+      const timeStr = d.toLocaleTimeString("en-IN", {
+        hour: "numeric",
+        minute: "2-digit",
+        hour12: true
+      });
+      return t(`Updated: ${timeStr}`, `ताज़ा अपडेट: ${timeStr}`);
+    }
+
+    function getLangMap() {
+      if (!rawData) return {};
+      if (rawData[currentLang] && typeof rawData[currentLang] === "object") {
+        return rawData[currentLang];
       }
+      return rawData.en || rawData.hi || {};
+    }
 
-      if (data && data.en && typeof data.en === "object") {
-        const articles = [];
+    function getArticlesForView() {
+      const langMap = getLangMap();
+      const q = searchQuery.trim().toLowerCase();
+
+      if (q) {
+        const merged = [];
         const seen = new Set();
-        const keys = Object.keys(data.en);
-        const orderedKeys = [
-          ...keys.filter((k) => k.toLowerCase() !== "all"),
-          ...keys.filter((k) => k.toLowerCase() === "all")
-        ];
-
-        orderedKeys.forEach((key) => {
-          if (Array.isArray(data.en[key])) {
-            data.en[key].forEach((item) => {
-              const uniqueKey = item.id || item.link || item.title;
-              if (uniqueKey && !seen.has(uniqueKey)) {
-                seen.add(uniqueKey);
-                articles.push({
-                  ...item,
-                  _section: key
-                });
-              }
-            });
-          }
+        const keys = CATEGORY_ORDER.filter((k) => k !== "All");
+        Object.keys(langMap).forEach((k) => {
+          if (!keys.includes(k) && k !== "All") keys.push(k);
         });
 
-        return articles;
-      }
-
-      return (data && (data.articles || data.news || data.items)) || [];
-    }
-
-    function formatDate(item) {
-      if (item.pubTimeMs) {
-        const d = new Date(item.pubTimeMs);
-        if (!isNaN(d.getTime())) {
-          return d.toLocaleDateString("en-IN", {
-            day: "numeric",
-            month: "short",
-            year: "numeric"
+        keys.forEach((cat) => {
+          (langMap[cat] || []).forEach((item) => {
+            const key = item.id || item.link || item.title;
+            if (!key || seen.has(key)) return;
+            const hay = `${item.title || ""} ${item.description || ""} ${item.source || ""} ${cat} ${item.examTag || ""}`.toLowerCase();
+            if (hay.includes(q)) {
+              seen.add(key);
+              merged.push({ ...item, _cat: cat });
+            }
           });
-        }
+        });
+        return merged.sort((a, b) => (b.pubTimeMs || 0) - (a.pubTimeMs || 0));
       }
-      return item.date || item.published || item.publishedAt || item.time || "Updated today";
+
+      if (currentCategory === "All") {
+        const directAll = langMap.All;
+        if (Array.isArray(directAll) && directAll.length > 0) {
+          return directAll.map((item) => ({ ...item, _cat: item.category || "All" }));
+        }
+        const merged = [];
+        const seen = new Set();
+        Object.keys(langMap).forEach((cat) => {
+          if (cat === "All") return;
+          (langMap[cat] || []).forEach((item) => {
+            const key = item.id || item.link || item.title;
+            if (key && !seen.has(key)) {
+              seen.add(key);
+              merged.push({ ...item, _cat: cat });
+            }
+          });
+        });
+        return merged.sort((a, b) => (b.pubTimeMs || 0) - (a.pubTimeMs || 0));
+      }
+
+      const list = langMap[currentCategory] || [];
+      return list.map((item) => ({ ...item, _cat: currentCategory }));
     }
 
-    async function loadNews() {
+    function renderCategories() {
+      const nav = document.getElementById("categoryNav");
+      nav.innerHTML = "";
+      const labels = isHindi() ? CAT_LABELS_HI : CAT_LABELS_EN;
+
+      CATEGORY_ORDER.forEach((cat) => {
+        const btn = document.createElement("button");
+        btn.className = "cat-pill" + (cat === "Alwar" ? " alwar-pill" : "") + (currentCategory === cat ? " active" : "");
+        btn.textContent = labels[cat] || cat;
+        btn.onclick = () => selectCategory(cat);
+        nav.appendChild(btn);
+      });
+    }
+
+    function selectCategory(cat) {
+      currentCategory = cat;
+      if (searchQuery) {
+        searchQuery = "";
+        document.getElementById("searchInput").value = "";
+        document.getElementById("searchClear").style.display = "none";
+      }
+      renderCategories();
+      renderNews();
+    }
+
+    function clearSearch() {
+      searchQuery = "";
+      document.getElementById("searchInput").value = "";
+      document.getElementById("searchClear").style.display = "none";
+      renderNews();
+    }
+
+    function buildWhatsAppUrl(title, url) {
+      const text = url
+        ? `${title}\n\n${url}\n\n— THE NEWS`
+        : `${title}\n\n— THE NEWS`;
+      return `https://wa.me/?text=${encodeURIComponent(text)}`;
+    }
+
+    function buildHeroCard(item) {
+      const url = safeUrl(item.link || item.url);
+      const imgUrl = safeUrl(item.imageUrl || item.image);
+      const title = item.title || t("Untitled News", "शीर्षक उपलब्ध नहीं");
+      const desc = item.description || item.summary || "";
+      const tagLabel = item.examTag || (isHindi() ? CAT_LABELS_HI[item._cat] : CAT_LABELS_EN[item._cat]) || item._cat || "News";
+
+      const hero = document.createElement("article");
+      hero.className = "hero-card";
+
+      if (imgUrl) {
+        const imgWrap = document.createElement("div");
+        imgWrap.className = "hero-img-wrap";
+        const img = document.createElement("img");
+        img.src = imgUrl;
+        img.alt = title;
+        img.onerror = () => imgWrap.remove();
+        imgWrap.appendChild(img);
+        hero.appendChild(imgWrap);
+      }
+
+      const body = document.createElement("div");
+      body.className = "hero-body";
+
+      const tagRow = document.createElement("div");
+      tagRow.className = "tag-row";
+
+      const tagEl = document.createElement("span");
+      tagEl.className = "tag";
+      tagEl.textContent = tagLabel;
+      tagRow.appendChild(tagEl);
+
+      const timeEl = document.createElement("span");
+      timeEl.className = "time-ago";
+      timeEl.textContent = formatTimeAgo(item.pubTimeMs);
+      tagRow.appendChild(timeEl);
+      body.appendChild(tagRow);
+
+      const h2 = document.createElement("h2");
+      if (url) {
+        const a = document.createElement("a");
+        a.href = url;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        a.textContent = title;
+        h2.appendChild(a);
+      } else {
+        h2.textContent = title;
+      }
+      body.appendChild(h2);
+
+      if (desc) {
+        const p = document.createElement("p");
+        p.textContent = desc;
+        body.appendChild(p);
+      }
+
+      const footer = document.createElement("div");
+      footer.className = "card-footer";
+
+      const src = document.createElement("span");
+      src.className = "source-name";
+      src.textContent = item.source || "The News";
+      footer.appendChild(src);
+
+      const actions = document.createElement("div");
+      actions.className = "card-actions";
+
+      const wa = document.createElement("a");
+      wa.className = "wa-btn";
+      wa.href = buildWhatsAppUrl(title, url);
+      wa.target = "_blank";
+      wa.rel = "noopener noreferrer";
+      wa.textContent = t("Share", "शेयर");
+      actions.appendChild(wa);
+
+      if (url) {
+        const read = document.createElement("a");
+        read.className = "read-btn";
+        read.href = url;
+        read.target = "_blank";
+        read.rel = "noopener noreferrer";
+        read.textContent = t("Read →", "पढ़ें →");
+        actions.appendChild(read);
+      }
+
+      footer.appendChild(actions);
+      body.appendChild(footer);
+      hero.appendChild(body);
+      return hero;
+    }
+
+    function buildNewsCard(item) {
+      const url = safeUrl(item.link || item.url);
+      const imgUrl = safeUrl(item.imageUrl || item.image);
+      const title = item.title || t("Untitled News", "शीर्षक उपलब्ध नहीं");
+      const desc = item.description || item.summary || "";
+      const tagLabel = item.examTag || (isHindi() ? CAT_LABELS_HI[item._cat] : CAT_LABELS_EN[item._cat]) || item._cat || "News";
+
+      const card = document.createElement("article");
+      card.className = "card";
+
+      if (imgUrl) {
+        const imgWrap = document.createElement("div");
+        imgWrap.className = "card-img-wrap";
+        const img = document.createElement("img");
+        img.className = "card-img";
+        img.src = imgUrl;
+        img.alt = title;
+        img.loading = "lazy";
+        img.onerror = () => imgWrap.remove();
+        imgWrap.appendChild(img);
+        card.appendChild(imgWrap);
+      }
+
+      const content = document.createElement("div");
+      content.className = "card-content";
+
+      const tagRow = document.createElement("div");
+      tagRow.className = "tag-row";
+
+      const tagEl = document.createElement("span");
+      tagEl.className = "tag";
+      tagEl.textContent = tagLabel;
+      tagRow.appendChild(tagEl);
+
+      const timeEl = document.createElement("span");
+      timeEl.className = "time-ago";
+      timeEl.textContent = formatTimeAgo(item.pubTimeMs);
+      tagRow.appendChild(timeEl);
+      content.appendChild(tagRow);
+
+      const h3 = document.createElement("h3");
+      if (url) {
+        const a = document.createElement("a");
+        a.href = url;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        a.textContent = title;
+        h3.appendChild(a);
+      } else {
+        h3.textContent = title;
+      }
+      content.appendChild(h3);
+
+      if (desc) {
+        const p = document.createElement("p");
+        p.textContent = desc;
+        content.appendChild(p);
+      }
+
+      const footer = document.createElement("div");
+      footer.className = "card-footer";
+
+      const src = document.createElement("span");
+      src.className = "source-name";
+      src.textContent = item.source || "The News";
+      footer.appendChild(src);
+
+      const actions = document.createElement("div");
+      actions.className = "card-actions";
+
+      const wa = document.createElement("a");
+      wa.className = "wa-btn";
+      wa.href = buildWhatsAppUrl(title, url);
+      wa.target = "_blank";
+      wa.rel = "noopener noreferrer";
+      wa.textContent = t("Share", "शेयर");
+      actions.appendChild(wa);
+
+      if (url) {
+        const read = document.createElement("a");
+        read.className = "read-btn";
+        read.href = url;
+        read.target = "_blank";
+        read.rel = "noopener noreferrer";
+        read.textContent = t("Read →", "पढ़ें →");
+        actions.appendChild(read);
+      }
+
+      footer.appendChild(actions);
+      content.appendChild(footer);
+      card.appendChild(content);
+      return card;
+    }
+
+    function renderNews() {
       const grid = document.getElementById("newsGrid");
-      const breakingBar = document.getElementById("breakingBar");
+      const heroHost = document.getElementById("heroHost");
+      const titleEl = document.getElementById("sectionTitle");
+      const countEl = document.getElementById("sectionCount");
+      const breakingLink = document.getElementById("breakingLink");
+
+      heroHost.innerHTML = "";
+      grid.innerHTML = "";
+
+      if (!rawData) return;
+
+      const articles = getArticlesForView();
+      const labels = isHindi() ? CAT_LABELS_HI : CAT_LABELS_EN;
+
+      if (searchQuery.trim()) {
+        titleEl.textContent = t(`Search: "${searchQuery.trim()}"`, `खोज: "${searchQuery.trim()}"`);
+      } else if (currentCategory === "All") {
+        titleEl.textContent = t("Top Headlines & Alwar Updates", "ताज़ा खबरें और अलवर अपडेट्स");
+      } else {
+        titleEl.textContent = labels[currentCategory] || currentCategory;
+      }
+
+      countEl.textContent = articles.length
+        ? t(`${articles.length} stories`, `${articles.length} खबरें`)
+        : "";
+
+      // Update Breaking Bar from top Alwar or All headline
+      const langMap = getLangMap();
+      const topPool = (langMap.Alwar && langMap.Alwar.length) ? langMap.Alwar : (langMap.All || articles);
+      if (topPool && topPool.length > 0) {
+        breakingLink.textContent = topPool[0].title || "";
+        const bUrl = safeUrl(topPool[0].link || topPool[0].url);
+        breakingLink.href = bUrl || "#";
+      }
+
+      if (!articles.length) {
+        const box = document.createElement("div");
+        box.className = "status-box";
+        box.textContent = searchQuery.trim()
+          ? t("No matching news found. Try another word.", "इस खोज से जुड़ी कोई खबर नहीं मिली।")
+          : t("No news in this section yet. Updates refresh every hour.", "इस श्रेणी में खबरें अगले ऑटो-अपडेट में जुड़ जाएंगी।");
+        grid.appendChild(box);
+        return;
+      }
+
+      let listForGrid = articles;
+      // Show top photo-backed story as Hero Card when not searching
+      if (!searchQuery.trim() && articles.length >= 3) {
+        const heroIdx = articles.findIndex((a) => safeUrl(a.imageUrl || a.image));
+        const chosenIdx = heroIdx >= 0 ? heroIdx : 0;
+        heroHost.appendChild(buildHeroCard(articles[chosenIdx]));
+        listForGrid = articles.filter((_, idx) => idx !== chosenIdx);
+      }
+
+      listForGrid.forEach((item) => {
+        grid.appendChild(buildNewsCard(item));
+      });
+    }
+
+    async function loadNews(manual = false) {
+      const grid = document.getElementById("newsGrid");
+      const syncMeta = document.getElementById("syncMeta");
+      const refreshBtn = document.getElementById("refreshBtn");
+
+      if (manual) {
+        refreshBtn.textContent = "…";
+      }
 
       try {
-        const response = await fetch("news.json?t=" + Date.now());
-        if (!response.ok) {
-          throw new Error("news.json load nahi hui");
-        }
-
-        const data = await response.json();
-        const articles = extractArticles(data);
-
-        if (!articles.length) {
-          grid.innerHTML = `<p class="status-msg">Abhi koi news available nahi hai.</p>`;
-          breakingBar.textContent = "Breaking: The News website live hai!";
-          return;
-        }
-
-        const firstTitle = articles[0].title || articles[0].headline || "Latest updates live hain!";
-        breakingBar.textContent = "Breaking: " + firstTitle;
-
+        const res = await fetch("news.json?t=" + Date.now());
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        rawData = await res.json();
+        syncMeta.textContent = formatUpdatedTime(rawData.updatedMs);
+        renderNews();
+      } catch (err) {
+        console.error(err);
         grid.innerHTML = "";
-
-        articles.forEach((item) => {
-          const displayTag =
-            (item._section && item._section.toLowerCase() !== "all" ? item._section : "") ||
-            (item.category && item.category.toLowerCase() !== "all" ? item.category : "") ||
-            item.examTag ||
-            item.tag ||
-            "General";
-
-          const title = item.title || item.headline || "Untitled News";
-          const summary = item.description || item.summary || item.content || "";
-          const dateText = formatDate(item);
-          const sourceText = item.source ? `${item.source} • ${dateText}` : dateText;
-          const url = item.link || item.url || "";
-          const imageUrl = item.imageUrl || item.image || "";
-
-          const searchableText = [
-            item._section,
-            item.category,
-            item.examTag,
-            item.tag,
-            item.source,
-            title
-          ]
-            .filter(Boolean)
-            .join(" ")
-            .toLowerCase();
-
-          const card = document.createElement("article");
-          card.className = "card";
-          card.dataset.category = searchableText;
-
-          if (imageUrl) {
-            const imgEl = document.createElement("img");
-            imgEl.className = "card-img";
-            imgEl.src = imageUrl;
-            imgEl.alt = title;
-            imgEl.loading = "lazy";
-            imgEl.onerror = function () {
-              this.remove();
-            };
-            card.appendChild(imgEl);
-          }
-
-          const tagEl = document.createElement("span");
-          tagEl.className = "tag";
-          tagEl.textContent = displayTag;
-          card.appendChild(tagEl);
-
-          const titleEl = document.createElement("h2");
-          if (url) {
-            const titleLink = document.createElement("a");
-            titleLink.href = url;
-            titleLink.target = "_blank";
-            titleLink.rel = "noopener noreferrer";
-            titleLink.textContent = title;
-            titleEl.appendChild(titleLink);
-          } else {
-            titleEl.textContent = title;
-          }
-          card.appendChild(titleEl);
-
-          if (summary) {
-            const descEl = document.createElement("p");
-            descEl.textContent = summary;
-            card.appendChild(descEl);
-          }
-
-          const footerEl = document.createElement("div");
-          footerEl.className = "card-footer";
-
-          const dateEl = document.createElement("span");
-          dateEl.className = "date";
-          dateEl.textContent = sourceText;
-          footerEl.appendChild(dateEl);
-
-          if (url) {
-            const moreLink = document.createElement("a");
-            moreLink.className = "read-more";
-            moreLink.href = url;
-            moreLink.target = "_blank";
-            moreLink.rel = "noopener noreferrer";
-            moreLink.textContent = "Padhein ->";
-            footerEl.appendChild(moreLink);
-          }
-
-          card.appendChild(footerEl);
-          grid.appendChild(card);
-        });
-
-        applyFilter(currentCategory);
-      } catch (error) {
-        console.error(error);
-        grid.innerHTML = `<p class="status-msg">News load karne mein error aaya. Thodi der baad refresh karein.</p>`;
-        breakingBar.textContent = "Breaking: News fetch nahi ho payi.";
+        const box = document.createElement("div");
+        box.className = "status-box";
+        box.textContent = t(
+          "Could not load news right now. Please tap Refresh.",
+          "खबरें लोड नहीं हो पाईं। कृपया ऊपर रिफ्रेश बटन दबाएं।"
+        );
+        grid.appendChild(box);
+        syncMeta.textContent = t("Offline", "कनेक्शन त्रुटि");
+      } finally {
+        refreshBtn.textContent = "↻";
       }
     }
 
-    function applyFilter(category) {
-      const grid = document.getElementById("newsGrid");
-      const cards = document.querySelectorAll(".card");
-      let visibleCount = 0;
+    // Search input listener
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      searchQuery = e.target.value || "";
+      document.getElementById("searchClear").style.display = searchQuery ? "block" : "none";
+      renderNews();
+    });
 
-      cards.forEach((card) => {
-        if (category === "all" || card.dataset.category.includes(category)) {
-          card.style.display = "flex";
-          visibleCount++;
-        } else {
-          card.style.display = "none";
-        }
-      });
-
-      const oldMsg = document.getElementById("emptyFilterMsg");
-      if (oldMsg) oldMsg.remove();
-
-      if (cards.length > 0 && visibleCount === 0) {
-        const msg = document.createElement("p");
-        msg.id = "emptyFilterMsg";
-        msg.className = "status-msg";
-        msg.textContent = "Is category mein abhi koi news available nahi hai.";
-        grid.appendChild(msg);
-      }
-    }
-
-    function filterNews(category, btn) {
-      currentCategory = category;
-      const buttons = document.querySelectorAll("nav button");
-      buttons.forEach((b) => b.classList.remove("active"));
-      btn.classList.add("active");
-      applyFilter(category);
-    }
-
+    // Init theme, language & data
+    applyTheme(localStorage.getItem("thenews_theme") || "light");
+    updateStaticUiText();
+    renderCategories();
     loadNews();
   </script>
 </body>
