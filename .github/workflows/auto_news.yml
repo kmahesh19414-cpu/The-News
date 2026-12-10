@@ -2,7 +2,7 @@ name: Auto Fetch News
 
 on:
   schedule:
-    - cron: '0 * * * *'
+    - cron: '7,27,47 * * * *'
   workflow_dispatch:
 
 permissions:
