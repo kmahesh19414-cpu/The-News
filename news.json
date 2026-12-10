@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-10 04:40 UTC",
-  "updatedMs": 1796877657549,
+  "updatedAt": "2026-12-10 04:46 UTC",
+  "updatedMs": 1796878005715,
   "en": {
     "All": [
       {
@@ -40,18 +40,6 @@
         "isLive": false
       },
       {
-        "id": "448972f5de39",
-        "title": "Tigress spotted with two cubs in Sariska",
-        "description": "Tigress spotted with two cubs in Sariska The Times of India",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRG5uS3lWLWpSemdiOWZFZklIRDNqcFpLN0tPNndiZXpvVzlDTEY3cXN5SzN0VjJ6MlFyUGstclFldUE0UERHVmN1eXNJZGlha3doWk9vUWNlY3ZpZ0FpTkNFbUItb2NydmU1Nzh4cHJJejlWQjVvQk90LVp6aEtOYTdPWEhpVUpFNDBKNUhsRHk3OXdWeWpGS2pCX01wV2NfM1FRNjlpS0VIVzJSQ2xiM2cxcWtQZk9xcHfSAboBQVVfeXFMT0Rubkt5Vi1qUnpnYjlmRWZJSEQzanBaSzdLTzZ3YmV6b1c5Q0xGN3FzeUszdFYyejJRclBrLXJRZXVBNFBER1ZjdXlzSWRpYWt3aFpPb1FjZWN2aWdBaU5DRW1CLW9jcnZlNTc4eHBySXo5VkI1b0JPdC1aemhLTmE3T1hIaVVKRTQwSjVIbER5Nzl3VnlqRktqQl9NcFdjXzNRUTY5aUtFSFcyUkNsYjNnMXFrUGZPcXB3?oc=5",
-        "imageUrl": "",
-        "pubTimeMs": 1796832360000,
-        "source": "The Times of India",
-        "category": "Alwar",
-        "examTag": "Alwar Local",
-        "isLive": false
-      },
-      {
         "id": "bfe131812ecf",
         "title": "Too weak to eat, too hurt to hunt, it harmed no one: Sariska tiger cub with maggot-infested face dies aft",
         "description": "Too weak to eat, too hurt to hunt, it harmed no one: Sariska tiger cub with maggot-infested face dies aft The Times of India",
@@ -76,6 +64,18 @@
         "isLive": true
       },
       {
+        "id": "c53fe2beedf2",
+        "title": "Tiger Injured In Territorial Fight At Sariska Reserve Succumbs In Jaipur",
+        "description": "",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQa0F0Wlo5a2pEOF9pN2VDdE4zR2tPVUJVaG82LWRYQS1icXU5Xzh4WnBnV2VXZ3k1SDNGWFhHQ283LW41Mm1LbGsxUjlkRzdMdFMydVBRRWZlNVo5Y1BlYU1CdmlhU1o3OGpjeEZzMXhkR3pmWEVSdkVQd2o5eGRQN3EteU5FTk04SnRsTkZ0bGVZVWpxaUNMTXh6SXluckN3bEV6WGxDUU5EcnhQTkZ5S1JFOGRvNVEtSGVGMFJBc9IBxAFBVV95cUxNN1Z6QXlfY0diUWJrdXpITU1sVk9McmEtQ1NmemR0eEpSV041OWQ0Nm9yb2l6RUJhQngtWWtwTjZJcGI4TVBud05uZ29CcHBETml2djJVbHJha2R4dFQyZmQ0dFZMNzRDLWdpaUdVODFNTFQ5czViRUFOSE9qd0cwd0F5Q1QxUDJ4ZjBkNy04WWcxU2xIMnVBMjVZYWFQc2k4ZXZvUnUzN2hmRF9Rb0tFNjRTZ3pncl9pSmpaVkxYbUVZSkpE?oc=5",
+        "imageUrl": "",
+        "pubTimeMs": 1796637114000,
+        "source": "ETV Bharat",
+        "category": "Alwar",
+        "examTag": "Alwar Local",
+        "isLive": false
+      },
+      {
         "id": "c331ebc84d5b",
         "title": "3-year-old Sariska tiger rescued from Alwar village dies during treatment in Jaipur | India News",
         "description": "",
@@ -85,6 +85,18 @@
         "source": "Hindustan Times",
         "category": "Alwar",
         "examTag": "Alwar Local",
+        "isLive": true
+      },
+      {
+        "id": "475d3656503b",
+        "title": "Will deepen India's strategic, economic ties: PM Modi kicks off four-nation tour",
+        "description": "In his departure statement, the Prime Minister said he is looking forward to sharing India's perspectives on growth, energy and innovation and working with fellow G20 members at the summit in Miami, U.S.",
+        "link": "https://www.thehindu.com/news/national/pm-modi-four-nation-tour-departure-statement-czech-us-canada-belgium/article71798197.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/6iif8m/article71798280.ece/alternates/LANDSCAPE_1200/PTI06_06_2026_000190B.jpg",
+        "pubTimeMs": 1796876747000,
+        "source": "The Hindu",
+        "category": "National",
+        "examTag": "Economy",
         "isLive": true
       },
       {
@@ -112,6 +124,30 @@
         "isLive": true
       },
       {
+        "id": "db95c8d91e21",
+        "title": "Boomer Esiason Points To Troy Aikman's Contract Demands As One Reason His ESPN Return Could Go Either Way",
+        "description": "Boomer Esiason sees a possible way for Troy Aikman to stay at ESPN, but could his contract demands decide the future of his partnership with Joe Buck?",
+        "link": "https://sports.ndtv.com/us/nfl/boomer-esiason-points-to-troy-aikmans-contract-demands-as-one-reason-his-espn-return-could-go-either-way-12442844#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/dyvy68t6t_troy-aikman_625x300_10_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+        "pubTimeMs": 1796876231000,
+        "source": "NDTV Sports",
+        "category": "Sports",
+        "examTag": "Polity & Schemes",
+        "isLive": false
+      },
+      {
+        "id": "cf9ff586ec8a",
+        "title": "Virat Kohli lands in Visakhapatnam ahead of India-Sri Lanka first ODI",
+        "description": "The arrival of the former India captain has added to the growing cricket fever in the city, with fans eagerly awaiting an opportunity to see him in action",
+        "link": "https://www.thehindu.com/news/cities/Visakhapatnam/virat-kohli-lands-in-visakhapatnam-ahead-of-india-sri-lanka-first-odi/article71798225.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/q99ou4/article71798288.ece/alternates/LANDSCAPE_1200/HZJL7OpaYAApNWX.jpg",
+        "pubTimeMs": 1796875956000,
+        "source": "The Hindu",
+        "category": "Politics",
+        "examTag": "Polity",
+        "isLive": false
+      },
+      {
         "id": "eaedb9df269b",
         "title": "Ganga Water Treaty should not become a casualty of India-Bangladesh political differences: Deve Gowda",
         "description": "Former Prime Minister H.D. Deve Gowda, who had signed the treaty in 1996, said it should be renewed for 30 years after taking into consideration the “changing circumstances”",
@@ -122,18 +158,6 @@
         "category": "National",
         "examTag": "International",
         "isLive": false
-      },
-      {
-        "id": "475d3656503b",
-        "title": "Will deepen India's strategic, economic ties: PM Modi kicks off four-nation tour",
-        "description": "In his departure statement, the Prime Minister said he is looking forward to sharing India's perspectives on growth, energy and innovation and working with fellow G20 members at the summit in Miami, U.S.",
-        "link": "https://www.thehindu.com/news/national/pm-modi-four-nation-tour-departure-statement-czech-us-canada-belgium/article71798197.ece",
-        "imageUrl": "https://th-i.thgim.com/public/incoming/6iif8m/article71798280.ece/alternates/LANDSCAPE_1200/PTI06_06_2026_000190B.jpg",
-        "pubTimeMs": 1796875319000,
-        "source": "The Hindu",
-        "category": "National",
-        "examTag": "Economy",
-        "isLive": true
       },
       {
         "id": "b1d966e797b1",
@@ -178,8 +202,8 @@
         "link": "https://www.thehindu.com/news/national/pavan-kapoor-vikram-misri-who-is-new-foreign-secretary-of-india/article71798181.ece",
         "imageUrl": "https://th-i.thgim.com/public/todays-paper/tp-national/5spf3g/article71797648.ece/alternates/LANDSCAPE_1200/TH09-Suhasini-PG5VGTN5DM.3.jpg.jpg",
         "pubTimeMs": 1796872295000,
-        "source": "The Hindu World",
-        "category": "World",
+        "source": "The Hindu",
+        "category": "Politics",
         "examTag": "International",
         "isLive": false
       },
@@ -196,18 +220,6 @@
         "isLive": false
       },
       {
-        "id": "77edbbdd32b4",
-        "title": "Vaibhav Sooryavanshi Dominates India's 2026 Google Search, Gatecrashes Global Sports Top 10",
-        "description": "Vaibhav Sooryavanshi didn't just dominate Google search in India in 2026 but also breached into the list of 10 most searched sportspersons across the globe.",
-        "link": "https://sports.ndtv.com/cricket/vaibhav-sooryavanshi-dominates-indias-2026-google-search-gatecrashes-global-sports-top-10-12442608#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/dh3slmz5r_vaibhav-sooryavanshi_625x300_10_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "pubTimeMs": 1796871007000,
-        "source": "NDTV Sports",
-        "category": "Sports",
-        "examTag": "International",
-        "isLive": false
-      },
-      {
         "id": "cfc10cba5894",
         "title": "Nipah not airborne like Covid, but highly fatal; hygiene is key, says scientist",
         "description": "People should avoid close contact with infected individuals as the virus can spread through body fluids",
@@ -215,7 +227,7 @@
         "imageUrl": "https://th-i.thgim.com/public/incoming/z2fw9f/article71796873.ece/alternates/LANDSCAPE_1200/DSC3388.jpg",
         "pubTimeMs": 1796868746000,
         "source": "The Hindu",
-        "category": "Politics",
+        "category": "National",
         "examTag": "Sci & Space",
         "isLive": false
       },
@@ -242,18 +254,6 @@
         "category": "World",
         "examTag": "Polity & Schemes",
         "isLive": true
-      },
-      {
-        "id": "d36265eb99f9",
-        "title": "SC judge says custodial violence, encounter killings are anti-national",
-        "description": "‘Such taking over of law into their own hands is anti-rule of law — it is anti-judiciary, it is anti-constitutional as well,’ Justice Ujjal Bhuyan says in the Fifth Justice Rajinder Sachar Memorial Lecture on the subject ‘Custodial Violence: Negation of the Rule of Law’",
-        "link": "https://www.thehindu.com/news/national/sc-judge-says-custodial-violence-encounter-killings-are-anti-national/article71796682.ece",
-        "imageUrl": "https://th-i.thgim.com/public/incoming/3d0kk7/article71796889.ece/alternates/LANDSCAPE_1200/PTI08_08_2026_000326A.jpg",
-        "pubTimeMs": 1796865513000,
-        "source": "The Hindu",
-        "category": "Politics",
-        "examTag": "Polity & Schemes",
-        "isLive": false
       },
       {
         "id": "f40964759a65",
@@ -286,8 +286,8 @@
         "link": "https://www.thehindu.com/news/international/us-state-secretary-rubio-on-trade-deal-with-india/article71797393.ece",
         "imageUrl": "https://th-i.thgim.com/public/incoming/c2j9kp/article71797394.ece/alternates/LANDSCAPE_1200/Rubio_6894_.jpg",
         "pubTimeMs": 1796857623000,
-        "source": "The Hindu",
-        "category": "National",
+        "source": "The Hindu World",
+        "category": "World",
         "examTag": "Economy",
         "isLive": false
       },
@@ -352,6 +352,18 @@
         "isLive": true
       },
       {
+        "id": "306fb112f568",
+        "title": "Rajasthan High Court suspends 20-year POCSO sentence, finds victim's school-record age unsupported",
+        "description": "",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa1EwN1pwRzhYcG03ZEpadTRfVUlucTJFRV85bzZITHFnbURWVGRrOGhDVTl6QVlDMVlNZ1BKRUVOR3hNWUJqUkVKX0xQaVhzM0pOTXRjMlFid3czaGp0ZHlKVE9LckdNMG5pdS1jazJpUjhoV2UtQ3VhSHVZWUxmUFFOeVRqbGNfRjFLazBrQkZEVExsTlNTMnZ5VldIcVdDRE0xVTVoZTM2emJseVY0ODhLbGhwRjdmS3poY3R5LVRfQzlo?oc=5",
+        "imageUrl": "",
+        "pubTimeMs": 1796834204000,
+        "source": "The PinkCity Post",
+        "category": "Rajasthan",
+        "examTag": "Rajasthan",
+        "isLive": false
+      },
+      {
         "id": "e5ccffef27b1",
         "title": "World Chess Championships: I just couldn’t have played it worse, admits Gukesh after his game 12 loss",
         "description": "",
@@ -374,18 +386,6 @@
         "category": "Economy",
         "examTag": "Economy",
         "isLive": false
-      },
-      {
-        "id": "3fd029ebe945",
-        "title": "Rajasthan: CM Bhajanlal Sharma performs groundbreaking ceremony for Jaipur Metro Phase-2",
-        "description": "",
-        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWFoyYU02UXJIblY3Q2pKV3NPaW5WYkozTElZel9VaEdWenhsRUh5ckpQSmY2cS1IcjRXTmtzNk01RFN1TWxYZ0FaSGwtNGU1RjBjUHpxVzhlVHhQRzd0aWxHX0NBZDJZTW9DOGJXOEV5d1IwWUprVlhNVFJjVU5FMGd6dGZvamJhTmxoejNUbXJSM3E1M0dVTjBXWmsxaGJUbF9VTDFHb1l2MVFfS09RbzJtSnpHVkpmTlltZHNlZUZNWW5OeWpLdENldUozUVAzUjJCWXlwc3NJelZjSnEwSEczWmdjNjk1VUdxQnIwUdIB7wFBVV95cUxOWFoyYU02UXJIblY3Q2pKV3NPaW5WYkozTElZel9VaEdWenhsRUh5ckpQSmY2cS1IcjRXTmtzNk01RFN1TWxYZ0FaSGwtNGU1RjBjUHpxVzhlVHhQRzd0aWxHX0NBZDJZTW9DOGJXOEV5d1IwWUprVlhNVFJjVU5FMGd6dGZvamJhTmxoejNUbXJSM3E1M0dVTjBXWmsxaGJUbF9VTDFHb1l2MVFfS09RbzJtSnpHVkpmTlltZHNlZUZNWW5OeWpLdENldUozUVAzUjJCWXlwc3NJelZjSnEwSEczWmdjNjk1VUdxQnIwUQ?oc=5",
-        "imageUrl": "",
-        "pubTimeMs": 1796817941000,
-        "source": "ANI News",
-        "category": "Rajasthan",
-        "examTag": "Rajasthan",
-        "isLive": true
       }
     ],
     "Alwar": [
@@ -445,18 +445,6 @@
         "imageUrl": "",
         "pubTimeMs": 1796848170000,
         "source": "Kotak Neo",
-        "category": "Alwar",
-        "examTag": "Alwar Local",
-        "isLive": false
-      },
-      {
-        "id": "448972f5de39",
-        "title": "Tigress spotted with two cubs in Sariska",
-        "description": "Tigress spotted with two cubs in Sariska The Times of India",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRG5uS3lWLWpSemdiOWZFZklIRDNqcFpLN0tPNndiZXpvVzlDTEY3cXN5SzN0VjJ6MlFyUGstclFldUE0UERHVmN1eXNJZGlha3doWk9vUWNlY3ZpZ0FpTkNFbUItb2NydmU1Nzh4cHJJejlWQjVvQk90LVp6aEtOYTdPWEhpVUpFNDBKNUhsRHk3OXdWeWpGS2pCX01wV2NfM1FRNjlpS0VIVzJSQ2xiM2cxcWtQZk9xcHfSAboBQVVfeXFMT0Rubkt5Vi1qUnpnYjlmRWZJSEQzanBaSzdLTzZ3YmV6b1c5Q0xGN3FzeUszdFYyejJRclBrLXJRZXVBNFBER1ZjdXlzSWRpYWt3aFpPb1FjZWN2aWdBaU5DRW1CLW9jcnZlNTc4eHBySXo5VkI1b0JPdC1aemhLTmE3T1hIaVVKRTQwSjVIbER5Nzl3VnlqRktqQl9NcFdjXzNRUTY5aUtFSFcyUkNsYjNnMXFrUGZPcXB3?oc=5",
-        "imageUrl": "",
-        "pubTimeMs": 1796832360000,
-        "source": "The Times of India",
         "category": "Alwar",
         "examTag": "Alwar Local",
         "isLive": false
@@ -568,18 +556,6 @@
         "category": "Alwar",
         "examTag": "Alwar Local",
         "isLive": false
-      },
-      {
-        "id": "f7f5efd9a34f",
-        "title": "Alwar Accident: Two Killed as Three Cars Overturn on Delhi-Mumbai Expressway After Car Hits Animal",
-        "description": "",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcGd5U2lGdTR3ZVMwaHZ0UXFGb1Q3N0xsemJvdUJiNGQ4eGNSU0RBR2ptSkpYeE9pbUZZckxWQlEzeEhUYVJWM3J0aEhNdENETWJXeVFrX3kyVVF1ZEZ6VEt4RVhHMGZQRHJydF9tXzVYRGt6YnVLVDVvYzF0cWE3Y2w4SkkzRktWanQzYVlqYllUMlByNjVEdTdJSzd0cF9Qbmtscl9rNkpGOGk5bko2SUVGUDNuOWtzdENr0gHAAUFVX3lxTFB3aGgybnB1d0p6cUFMRDVGalRMUVdMQTlZckZpVGtVbFUyVmdFOC04bUhmZkZtZGlQcVBia2lobWxodTdWVzBJZVdrSmpDNDZqVHJpVzRxbVFVVVl4a21pczdWVVN6SnFwYWRldTJUSER3eTlqb045TFhoRXFCRzUxOTJCS0J5eFVuT3prenl3S0FrVlVEdDhnaUJ3RUZkNEVNSlpWdnNmSTlKNUZvRUlvbC1vbzNJVkE3ZjFCV3BqNA?oc=5",
-        "imageUrl": "",
-        "pubTimeMs": 1796375450000,
-        "source": "Patrika News",
-        "category": "Alwar",
-        "examTag": "Alwar Local",
-        "isLive": false
       }
     ],
     "Rajasthan": [
@@ -620,6 +596,18 @@
         "isLive": false
       },
       {
+        "id": "306fb112f568",
+        "title": "Rajasthan High Court suspends 20-year POCSO sentence, finds victim's school-record age unsupported",
+        "description": "",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa1EwN1pwRzhYcG03ZEpadTRfVUlucTJFRV85bzZITHFnbURWVGRrOGhDVTl6QVlDMVlNZ1BKRUVOR3hNWUJqUkVKX0xQaVhzM0pOTXRjMlFid3czaGp0ZHlKVE9LckdNMG5pdS1jazJpUjhoV2UtQ3VhSHVZWUxmUFFOeVRqbGNfRjFLazBrQkZEVExsTlNTMnZ5VldIcVdDRE0xVTVoZTM2emJseVY0ODhLbGhwRjdmS3poY3R5LVRfQzlo?oc=5",
+        "imageUrl": "",
+        "pubTimeMs": 1796834204000,
+        "source": "The PinkCity Post",
+        "category": "Rajasthan",
+        "examTag": "Rajasthan",
+        "isLive": false
+      },
+      {
         "id": "1555e36d593f",
         "title": "Rajasthan civic polls: Repoll ordered at Sanganer booth in Jaipur after 110 deleted voters cast ballots",
         "description": "",
@@ -651,6 +639,18 @@
         "imageUrl": "https://th-i.thgim.com/public/incoming/q2w6a0/article71775907.ece/alternates/LANDSCAPE_1200/iStock-1603729912.jpg",
         "pubTimeMs": 1796365078000,
         "source": "The Hindu RJ",
+        "category": "Rajasthan",
+        "examTag": "Rajasthan",
+        "isLive": false
+      },
+      {
+        "id": "2b647c980dc0",
+        "title": "Coal India shares in focus as it bags Rs 8,000-cr solar-plus-storage project in Rajasthan",
+        "description": "Coal India shares in focus as it bags Rs 8,000-cr solar-plus-storage project in Rajasthan The Economic Times",
+        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQYWtNTEhTVGFBT0lpby1oSndLMmUtRmdRNDl4OWRKTGFCSVpGWl9FM1BPT19lUFF0T1gyenAwU1JZb2sxT1hfcFQzSlptRHlwVlZ2bUlOdEpmZ0NZWVRiSUktbjJnVXlUZGJiRUV6d21ZdTU5cVlGblBESHBqVFA2VTFWRG1VdWh2UVdSQk9IOXplWjlNS0l2TEJ5X3RsMU50YjhVRzIwblVjRTl5U3FmdjRNZmc2ZkF6cVEwS1p6b3AzXzB0UkNUOXlCVTNuelB2c0dLb0NndmNocXlodE03YUYtX2FEY3d3aHN2Y0NUdUs3cTZM0gH6AUFVX3lxTFBYQnY0bXl0ektHUkhtOWcwRVpUc1psemJsZ1EyVWFGbEdNeFZzRWVPUXUzTFNIai1taWdDTUdKQjdkU1kwdGlNZkRYQ1FNVEFMRDhiS2h5bkdIZ3RfZlhRV3VJTUhnUVljUF92RThNUUFyU2w3SWZqWmV6RlpENHJzLVhUWUJxT0NFUlVNN2d3WjdkXy01eDNFVWsyZk9aMXNEMXNkWHNxRlFGdTBWT3hMS3NiTWRZcWlLRU10VUJ1UnAzZnVCSjBJdjc0UlhfSmZucGE5bTBNRVdlMTcwN3dEeHNKaHM4NjJieTFBZDNabDBlbWlDQTNDbnc?oc=5",
+        "imageUrl": "",
+        "pubTimeMs": 1796873994000,
+        "source": "The Economic Times",
         "category": "Rajasthan",
         "examTag": "Rajasthan",
         "isLive": false
@@ -723,18 +723,6 @@
         "imageUrl": "",
         "pubTimeMs": 1796831328000,
         "source": "The New Indian Express",
-        "category": "Rajasthan",
-        "examTag": "Rajasthan",
-        "isLive": false
-      },
-      {
-        "id": "c02bafa45e9b",
-        "title": "Exclusive | Yashasvi Jaiswal IPL trade: Delhi Capitals, Rajasthan Royals in a huddle over multi-player de",
-        "description": "Exclusive | Yashasvi Jaiswal IPL trade: Delhi Capitals, Rajasthan Royals in a huddle over multi-player de The Times of India",
-        "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPcU4yN1lkcnE5d3FyZUtHZHMwVUg4U0hvQXlCQWx3dDJ2SnNaVi1fWk1JM1g2WVRHYm5uU3FwU1NQY0xIRkdwWHZ4NXhIdXFqbC1IbTEzMUZzcVF3Z2tDelZDc2xMd0tMTjVBcnZFWUNITnl5YnA2dGhNSnFRQlpBQldPbEVuZDhuU0ZuTHdPQXJMai1iU1ZEWHdiakpxSjhwcmR0RXVnenB6NWxNR1pILWdwREZYSGdMRVROYk54RFNScndQcXZsNWxsdS1vVXFwNEk0WWxScG5id1B1UTBwanFwRVZaQ2s2UEhCRUR3WlpBQTJOR29sY1ZtQTl4cldtelQ0NTFXRTJZMTRCVk5IMlJ5d1RrV1BiSVNHdnJn0gGjAkFVX3lxTE1YOWJ2WVJjVm9oTTZHOVRDWlA0QkxUUUEzTk84VWktbnplaTc3ME83RGJ1eV81bFFIVWlPakhWUFN6VnZqM0dkSW96Q2I1QnY1VkFLN1Ixdy15V042aG5uaE1zN2J4NlN2LUE5MlB5Z3RJQlpvdXlGTUZqTnMwSFd3Tm15OXduVGlmRmZhY1hnQ0ZEUm9BS25tdmJicWV3Rk4yTVlxdk52eUxST1pYSEhkQXdpdWtSNEdMeEJkTzY0UXRlS1F6WVNqNzlWTjJGTUFES3pZZERZUU16dmdaWHIzcFh0V0w1Y3B3THVOd1M5RXY4Y0hOUVF5Sl8tNXN3NnpIcl9Uc1BLU0hVd0lFck1kNVdZNGwyQnAyY25xZEMxSEJqZw?oc=5",
-        "imageUrl": "",
-        "pubTimeMs": 1796825400000,
-        "source": "The Times of India",
         "category": "Rajasthan",
         "examTag": "Rajasthan",
         "isLive": false
@@ -824,18 +812,6 @@
         "isLive": false
       },
       {
-        "id": "785260a18c2d",
-        "title": "'Results a wake-up call': Rajasthan CM Bhajan Lal pulls up MLAs over panchayat poll defeat",
-        "description": "'Results a wake-up call': Rajasthan CM Bhajan Lal pulls up MLAs over panchayat poll defeat The New Indian Express",
-        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZktONU5SWjhFQ2pBWlVYYVFRSEw2ZmZLWDRlaTdnUk9qbktydVZRWXdtMU1aOWN1ckRvVkNaZmtrbFJRY2w5a0NoTVYzVGtUSm5yTndteVUzTUs0b3QyTzNTVUthUGpBSGJ1VEkyUW1CanJPc2l4TUFZT2VQQWQ3YXRjYUxXMzJ6czJfWXlSMFk1V3R5dVZqVy1wbjFUTm0zUzdOYzVuaVBLemFoTUg2UXM0WlNOS1ZnOFE0eUVJTENNMUJIM2ZuWXAtNlQyY1dTVVIwOGVVMUs1cjlGQXlNR0pqY9IB8AFBVV95cUxNcVBkQ2VaTGJyN3M3a3VCVmQ1dGJtWnFNT2V4MWt5TFdKejBJOWR4YXNTQXRsdnFOcW9yRDBEWVFfam9tSjl1VzFEemhKdVUxcVd1ZFktcmJTNmp2dUdqWDhxX2EtZTdxLXkwZHVYRmZKMUktSThDVTkzMkZSeWUwTW5jeHp6OXNBT2RGT041Unh0Q3BYQVlmY1Q2dF81NTdZdnd3anJSeFpyQ2l4cHQ0NVdMc1owa3N1LXM5M2RxRzcyci12SUxMVG9rZDFKWXVtRWEyVkxjSERldWxqejR1TVBpRWVYeFd5NFBtUzFPQVg?oc=5",
-        "imageUrl": "",
-        "pubTimeMs": 1796806918000,
-        "source": "The New Indian Express",
-        "category": "Rajasthan",
-        "examTag": "Rajasthan",
-        "isLive": false
-      },
-      {
         "id": "6170dd2a6e27",
         "title": "BJP wants to draw new map of India through delimitation: Kharge",
         "description": "Congress president says the BJP had spent thousands of crores of rupees to create divisions in the Opposition parties and secure a majority to pass the delimitation Bill in Parliament",
@@ -843,6 +819,18 @@
         "imageUrl": "https://th-i.thgim.com/public/newsletter/the-evening-wrap/mev7iw/article71780751.ece/alternates/LANDSCAPE_1200/thvli%20Mallikarjun%20Kharge.jpg",
         "pubTimeMs": 1796486017000,
         "source": "The Hindu RJ",
+        "category": "Rajasthan",
+        "examTag": "Rajasthan",
+        "isLive": false
+      },
+      {
+        "id": "4ef8435063ce",
+        "title": "Rajasthan to inaugurate Rs 1 lakh crore projects, break ground on more",
+        "description": "",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR25EYm9VYW5xN2lxSmNmRFNxSi0tZDRBYXQ3bkZiSDZQbEU0OFFrNGxsTHRsQXFIdVR0WTFQWmxIejhiR3hUM1NtcTBfeWp5cnRvX2ttWjJPblFuQXpvNnVBaFZoa3FHVDVSLU1PX1hFS001aDJ1bDFraE42czJ1QVozYUpHb2ZqVFFsVlFXaXZtT1NKSWl6d2dYeXR2RE5j?oc=5",
+        "imageUrl": "",
+        "pubTimeMs": 1796836735000,
+        "source": "The News Mill",
         "category": "Rajasthan",
         "examTag": "Rajasthan",
         "isLive": false
@@ -896,18 +884,6 @@
         "isLive": false
       },
       {
-        "id": "c3c014e42b75",
-        "title": "Raj slips to 6th in rooftop solar adoption in country",
-        "description": "Raj slips to 6th in rooftop solar adoption in country The Times of India",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdTRSVW1yX0ptWlUxYUtZWDFWekdhQXEtSVVPM0tvSnY0aWVna0QtSGxMT1IyVzUtaC0temRpZmVOQXNoakRaUTh0N0ZSRlRCaGs4bUtReHpJa1F3Q2dLeTh2eXRqb0xITGUwWWFfYkt4dlpwRU9RUGREdzNMUXN3X0k5NmU5UlhEVGFBa1h0QTFrU1BoR3RXUEhEMzFxeGgtT2NBek15Qy1odWdIMmRhR2R2QlJuN085ci02ejlhVEdRQUNldEHSAcsBQVVfeXFMT19haWxUTG9HcWp2Z3ZKblZBaXp0akwxakliWG5TXzE5Y09xeDhMbEVjVjVwWTlOeFFaZ1JhTmZLVVc2QTkyRDZHRDhkTTJoeVRGQ2N4ZEdhQUJRU0ZYMFM5ajVlcEdHSXJaN2Z0dG9WVTlmeGFydXBmZC1sMWc4RU1hU2VDY2QwZEZ3OW1oS3YxYXdrMlRpczZ4b1FGdU1EQ01PV0dRLXc1VDh6ZFh3S29VT3h5aUVyZ3BXYzVHWUFkaG9qS0pSUDFKSGc?oc=5",
-        "imageUrl": "",
-        "pubTimeMs": 1796847660000,
-        "source": "The Times of India",
-        "category": "Rajasthan",
-        "examTag": "Rajasthan",
-        "isLive": false
-      },
-      {
         "id": "c59084ecbd3d",
         "title": "Cong questions Narmada water arrangement with Guj, says Raj interests compromised",
         "description": "Cong questions Narmada water arrangement with Guj, says Raj interests compromised The Times of India",
@@ -939,7 +915,7 @@
         "description": "In his departure statement, the Prime Minister said he is looking forward to sharing India's perspectives on growth, energy and innovation and working with fellow G20 members at the summit in Miami, U.S.",
         "link": "https://www.thehindu.com/news/national/pm-modi-four-nation-tour-departure-statement-czech-us-canada-belgium/article71798197.ece",
         "imageUrl": "https://th-i.thgim.com/public/incoming/6iif8m/article71798280.ece/alternates/LANDSCAPE_1200/PTI06_06_2026_000190B.jpg",
-        "pubTimeMs": 1796875319000,
+        "pubTimeMs": 1796876747000,
         "source": "The Hindu",
         "category": "National",
         "examTag": "Economy",
@@ -970,18 +946,6 @@
         "isLive": false
       },
       {
-        "id": "6247abc36d6c",
-        "title": "Not scheduled to announce trade deal with India at G20 in Miami: U.S. State Secretary Rubio",
-        "description": "“I think the impediments standing in the way are not insurmountable. They just require a few more weeks of attention, but I am optimistic we are going to have a trade deal with India,” Mr. Rubio said.",
-        "link": "https://www.thehindu.com/news/international/us-state-secretary-rubio-on-trade-deal-with-india/article71797393.ece",
-        "imageUrl": "https://th-i.thgim.com/public/incoming/c2j9kp/article71797394.ece/alternates/LANDSCAPE_1200/Rubio_6894_.jpg",
-        "pubTimeMs": 1796857623000,
-        "source": "The Hindu",
-        "category": "National",
-        "examTag": "Economy",
-        "isLive": false
-      },
-      {
         "id": "eaedb9df269b",
         "title": "Ganga Water Treaty should not become a casualty of India-Bangladesh political differences: Deve Gowda",
         "description": "Former Prime Minister H.D. Deve Gowda, who had signed the treaty in 1996, said it should be renewed for 30 years after taking into consideration the “changing circumstances”",
@@ -1006,18 +970,6 @@
         "isLive": false
       },
       {
-        "id": "d36265eb99f9",
-        "title": "SC judge says custodial violence, encounter killings are anti-national",
-        "description": "‘Such taking over of law into their own hands is anti-rule of law — it is anti-judiciary, it is anti-constitutional as well,’ Justice Ujjal Bhuyan says in the Fifth Justice Rajinder Sachar Memorial Lecture on the subject ‘Custodial Violence: Negation of the Rule of Law’",
-        "link": "https://www.thehindu.com/news/national/sc-judge-says-custodial-violence-encounter-killings-are-anti-national/article71796682.ece",
-        "imageUrl": "https://th-i.thgim.com/public/incoming/3d0kk7/article71796889.ece/alternates/LANDSCAPE_1200/PTI08_08_2026_000326A.jpg",
-        "pubTimeMs": 1796865513000,
-        "source": "The Hindu",
-        "category": "National",
-        "examTag": "Polity & Schemes",
-        "isLive": false
-      },
-      {
         "id": "9b5fc3208f6a",
         "title": "\"We're In Opposition\": NCP (SP) Leader Rejects Speculation Of Joining NDA",
         "description": "Buzz about the Sharad Pawar-led party joining the BJP-led NDA has been growing ever since it supported the Constitutional amendment related to delimitation and women's reservation.",
@@ -1036,18 +988,6 @@
         "link": "https://www.thehindu.com/news/cities/Visakhapatnam/virat-kohli-lands-in-visakhapatnam-ahead-of-india-sri-lanka-first-odi/article71798225.ece",
         "imageUrl": "https://th-i.thgim.com/public/incoming/q99ou4/article71798288.ece/alternates/LANDSCAPE_1200/HZJL7OpaYAApNWX.jpg",
         "pubTimeMs": 1796875956000,
-        "source": "The Hindu",
-        "category": "National",
-        "examTag": "National",
-        "isLive": false
-      },
-      {
-        "id": "170003948062",
-        "title": "India, Oman Coast Guards discuss enhanced maritime cooperation in Arabian Sea",
-        "description": "According to Ministry of defence, the discussions took place during the 7th India Coast Guard–Royal Oman Police Coast Guard (ICG–ROPCG) High-Level Meeting held at the Coast Guard Headquarters in New Delhi",
-        "link": "https://www.thehindu.com/news/national/coast-guards-of-india-oman-discuss-ways-to-bolster-maritime-cooperation/article71795718.ece",
-        "imageUrl": "https://th-i.thgim.com/public/news/national/w3f9d8/article71795773.ece/alternates/LANDSCAPE_1200/IND%20OMN.jpg",
-        "pubTimeMs": 1796860859000,
         "source": "The Hindu",
         "category": "National",
         "examTag": "National",
@@ -1097,6 +1037,30 @@
         "imageUrl": "https://c.ndtvimg.com/2026-12/u5yp9nq5l_3-indian-antiquities-repatriated-from-australia_625x300_10_December_26.jpeg",
         "pubTimeMs": 1796869155000,
         "source": "NDTV India",
+        "category": "National",
+        "examTag": "National",
+        "isLive": false
+      },
+      {
+        "id": "58f1112769fe",
+        "title": "Cashew can turn barren land into profitable farms, say experts",
+        "description": "Karnataka has set a target of accounting for 35% of India’s cashew value addition by 2030",
+        "link": "https://www.thehindu.com/news/national/karnataka/cashew-can-turn-barren-land-into-profitable-farms-say-experts/article71795972.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/f62jkt/article71796609.ece/alternates/LANDSCAPE_1200/10258_9_12_2026_19_11_46_2_KLB_CASHEW_EXHIBITION_1.JPEG",
+        "pubTimeMs": 1796877690000,
+        "source": "The Hindu",
+        "category": "National",
+        "examTag": "National",
+        "isLive": false
+      },
+      {
+        "id": "32f80e7b7045",
+        "title": "Malayalam film world: Breaking conventions, finding new vistas",
+        "description": "Malayalam cinema, now being discovered and garnering praise from the unlikeliest of places, became what it is today through multi-layered churns over the years, both within the industry and in the larger Kerala society.",
+        "link": "https://www.thehindu.com/news/national/kerala/malayalam-film-world-breaking-conventions-finding-new-vistas/article70506650.ece",
+        "imageUrl": "https://th-i.thgim.com/public/news/39eox7/article70506648.ece/alternates/LANDSCAPE_1200/collage_1.jpg",
+        "pubTimeMs": 1796876894000,
+        "source": "The Hindu",
         "category": "National",
         "examTag": "National",
         "isLive": false
@@ -1252,6 +1216,18 @@
         "link": "https://www.thehindu.com/news/national/irctc-allows-passengers-to-opt-out-of-meals-on-39-vande-bharat-trains-rolls-back-compulsory-charges/article71798164.ece",
         "imageUrl": "https://th-i.thgim.com/public/incoming/xxl5d7/article71798165.ece/alternates/LANDSCAPE_1200/10505_14_11_2026_12_47_18_2_IMG_6504.JPEG",
         "pubTimeMs": 1796867424000,
+        "source": "The Hindu",
+        "category": "National",
+        "examTag": "National",
+        "isLive": false
+      },
+      {
+        "id": "75cbc915c6e6",
+        "title": "How secure is the open-source code powering India’s digital systems? | Explained",
+        "description": "CERT-In’s software inventory guidelines aim to improve visibility into software components, but experts say identifying vulnerabilities, securing applications and monitoring them throughout development remain major challenges",
+        "link": "https://www.thehindu.com/news/national/how-secure-is-the-open-source-code-powering-indias-digital-systems-explained/article71796735.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/1dieyo/article71798169.ece/alternates/LANDSCAPE_1200/iStock-913588342.jpg",
+        "pubTimeMs": 1796867388000,
         "source": "The Hindu",
         "category": "National",
         "examTag": "National",
@@ -1615,7 +1591,7 @@
         "description": "In his departure statement, the Prime Minister said he is looking forward to sharing India's perspectives on growth, energy and innovation and working with fellow G20 members at the summit in Miami, U.S.",
         "link": "https://www.thehindu.com/news/national/pm-modi-four-nation-tour-departure-statement-czech-us-canada-belgium/article71798197.ece",
         "imageUrl": "https://th-i.thgim.com/public/incoming/6iif8m/article71798280.ece/alternates/LANDSCAPE_1200/PTI06_06_2026_000190B.jpg",
-        "pubTimeMs": 1796875319000,
+        "pubTimeMs": 1796876747000,
         "source": "The Hindu",
         "category": "Politics",
         "examTag": "Economy",
@@ -1646,18 +1622,6 @@
         "isLive": false
       },
       {
-        "id": "6247abc36d6c",
-        "title": "Not scheduled to announce trade deal with India at G20 in Miami: U.S. State Secretary Rubio",
-        "description": "“I think the impediments standing in the way are not insurmountable. They just require a few more weeks of attention, but I am optimistic we are going to have a trade deal with India,” Mr. Rubio said.",
-        "link": "https://www.thehindu.com/news/international/us-state-secretary-rubio-on-trade-deal-with-india/article71797393.ece",
-        "imageUrl": "https://th-i.thgim.com/public/incoming/c2j9kp/article71797394.ece/alternates/LANDSCAPE_1200/Rubio_6894_.jpg",
-        "pubTimeMs": 1796857623000,
-        "source": "The Hindu",
-        "category": "Politics",
-        "examTag": "Economy",
-        "isLive": false
-      },
-      {
         "id": "eaedb9df269b",
         "title": "Ganga Water Treaty should not become a casualty of India-Bangladesh political differences: Deve Gowda",
         "description": "Former Prime Minister H.D. Deve Gowda, who had signed the treaty in 1996, said it should be renewed for 30 years after taking into consideration the “changing circumstances”",
@@ -1682,18 +1646,6 @@
         "isLive": false
       },
       {
-        "id": "d36265eb99f9",
-        "title": "SC judge says custodial violence, encounter killings are anti-national",
-        "description": "‘Such taking over of law into their own hands is anti-rule of law — it is anti-judiciary, it is anti-constitutional as well,’ Justice Ujjal Bhuyan says in the Fifth Justice Rajinder Sachar Memorial Lecture on the subject ‘Custodial Violence: Negation of the Rule of Law’",
-        "link": "https://www.thehindu.com/news/national/sc-judge-says-custodial-violence-encounter-killings-are-anti-national/article71796682.ece",
-        "imageUrl": "https://th-i.thgim.com/public/incoming/3d0kk7/article71796889.ece/alternates/LANDSCAPE_1200/PTI08_08_2026_000326A.jpg",
-        "pubTimeMs": 1796865513000,
-        "source": "The Hindu",
-        "category": "Politics",
-        "examTag": "Polity & Schemes",
-        "isLive": false
-      },
-      {
         "id": "9b5fc3208f6a",
         "title": "\"We're In Opposition\": NCP (SP) Leader Rejects Speculation Of Joining NDA",
         "description": "Buzz about the Sharad Pawar-led party joining the BJP-led NDA has been growing ever since it supported the Constitutional amendment related to delimitation and women's reservation.",
@@ -1712,18 +1664,6 @@
         "link": "https://www.thehindu.com/news/cities/Visakhapatnam/virat-kohli-lands-in-visakhapatnam-ahead-of-india-sri-lanka-first-odi/article71798225.ece",
         "imageUrl": "https://th-i.thgim.com/public/incoming/q99ou4/article71798288.ece/alternates/LANDSCAPE_1200/HZJL7OpaYAApNWX.jpg",
         "pubTimeMs": 1796875956000,
-        "source": "The Hindu",
-        "category": "Politics",
-        "examTag": "Polity",
-        "isLive": false
-      },
-      {
-        "id": "170003948062",
-        "title": "India, Oman Coast Guards discuss enhanced maritime cooperation in Arabian Sea",
-        "description": "According to Ministry of defence, the discussions took place during the 7th India Coast Guard–Royal Oman Police Coast Guard (ICG–ROPCG) High-Level Meeting held at the Coast Guard Headquarters in New Delhi",
-        "link": "https://www.thehindu.com/news/national/coast-guards-of-india-oman-discuss-ways-to-bolster-maritime-cooperation/article71795718.ece",
-        "imageUrl": "https://th-i.thgim.com/public/news/national/w3f9d8/article71795773.ece/alternates/LANDSCAPE_1200/IND%20OMN.jpg",
-        "pubTimeMs": 1796860859000,
         "source": "The Hindu",
         "category": "Politics",
         "examTag": "Polity",
@@ -1773,6 +1713,30 @@
         "imageUrl": "https://c.ndtvimg.com/2026-12/u5yp9nq5l_3-indian-antiquities-repatriated-from-australia_625x300_10_December_26.jpeg",
         "pubTimeMs": 1796869155000,
         "source": "NDTV India",
+        "category": "Politics",
+        "examTag": "Polity",
+        "isLive": false
+      },
+      {
+        "id": "58f1112769fe",
+        "title": "Cashew can turn barren land into profitable farms, say experts",
+        "description": "Karnataka has set a target of accounting for 35% of India’s cashew value addition by 2030",
+        "link": "https://www.thehindu.com/news/national/karnataka/cashew-can-turn-barren-land-into-profitable-farms-say-experts/article71795972.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/f62jkt/article71796609.ece/alternates/LANDSCAPE_1200/10258_9_12_2026_19_11_46_2_KLB_CASHEW_EXHIBITION_1.JPEG",
+        "pubTimeMs": 1796877690000,
+        "source": "The Hindu",
+        "category": "Politics",
+        "examTag": "Polity",
+        "isLive": false
+      },
+      {
+        "id": "32f80e7b7045",
+        "title": "Malayalam film world: Breaking conventions, finding new vistas",
+        "description": "Malayalam cinema, now being discovered and garnering praise from the unlikeliest of places, became what it is today through multi-layered churns over the years, both within the industry and in the larger Kerala society.",
+        "link": "https://www.thehindu.com/news/national/kerala/malayalam-film-world-breaking-conventions-finding-new-vistas/article70506650.ece",
+        "imageUrl": "https://th-i.thgim.com/public/news/39eox7/article70506648.ece/alternates/LANDSCAPE_1200/collage_1.jpg",
+        "pubTimeMs": 1796876894000,
+        "source": "The Hindu",
         "category": "Politics",
         "examTag": "Polity",
         "isLive": false
@@ -1928,6 +1892,18 @@
         "link": "https://www.thehindu.com/news/national/irctc-allows-passengers-to-opt-out-of-meals-on-39-vande-bharat-trains-rolls-back-compulsory-charges/article71798164.ece",
         "imageUrl": "https://th-i.thgim.com/public/incoming/xxl5d7/article71798165.ece/alternates/LANDSCAPE_1200/10505_14_11_2026_12_47_18_2_IMG_6504.JPEG",
         "pubTimeMs": 1796867424000,
+        "source": "The Hindu",
+        "category": "Politics",
+        "examTag": "Polity",
+        "isLive": false
+      },
+      {
+        "id": "75cbc915c6e6",
+        "title": "How secure is the open-source code powering India’s digital systems? | Explained",
+        "description": "CERT-In’s software inventory guidelines aim to improve visibility into software components, but experts say identifying vulnerabilities, securing applications and monitoring them throughout development remain major challenges",
+        "link": "https://www.thehindu.com/news/national/how-secure-is-the-open-source-code-powering-indias-digital-systems-explained/article71796735.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/1dieyo/article71798169.ece/alternates/LANDSCAPE_1200/iStock-913588342.jpg",
+        "pubTimeMs": 1796867388000,
         "source": "The Hindu",
         "category": "Politics",
         "examTag": "Polity",
@@ -2636,6 +2612,30 @@
         "isLive": true
       },
       {
+        "id": "db95c8d91e21",
+        "title": "Boomer Esiason Points To Troy Aikman's Contract Demands As One Reason His ESPN Return Could Go Either Way",
+        "description": "Boomer Esiason sees a possible way for Troy Aikman to stay at ESPN, but could his contract demands decide the future of his partnership with Joe Buck?",
+        "link": "https://sports.ndtv.com/us/nfl/boomer-esiason-points-to-troy-aikmans-contract-demands-as-one-reason-his-espn-return-could-go-either-way-12442844#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/dyvy68t6t_troy-aikman_625x300_10_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+        "pubTimeMs": 1796876231000,
+        "source": "NDTV Sports",
+        "category": "Sports",
+        "examTag": "Polity & Schemes",
+        "isLive": false
+      },
+      {
+        "id": "cf86113ff933",
+        "title": "Cleveland Browns Quarterback Shedeur Sanders Matches Buffalo Bills Quarterback Josh Allen's Rare Feat",
+        "description": "Shedeur Sanders of the Cleveland Browns joined Josh Allen, Lamar Jackson and Jalen Hurts in a rare stat club, while Allen's Buffalo Bills search for answers.",
+        "link": "https://sports.ndtv.com/us/nfl/cleveland-browns-quarterback-shedeur-sanders-matches-buffalo-bills-quarterback-josh-allens-rare-feat-12442813#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/99jsjpe8e_shedeur-sanders_625x300_10_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+        "pubTimeMs": 1796875615000,
+        "source": "NDTV Sports",
+        "category": "Sports",
+        "examTag": "Polity & Schemes",
+        "isLive": false
+      },
+      {
         "id": "77edbbdd32b4",
         "title": "Vaibhav Sooryavanshi Dominates India's 2026 Google Search, Gatecrashes Global Sports Top 10",
         "description": "Vaibhav Sooryavanshi didn't just dominate Google search in India in 2026 but also breached into the list of 10 most searched sportspersons across the globe.",
@@ -2648,27 +2648,39 @@
         "isLive": false
       },
       {
-        "id": "0d490b287c1f",
-        "title": "Stefon Diggs Gets Major Relief As Police Confirm No Active Investigation Into Alleged Assault",
-        "description": "Stefon Diggs gets a major legal update as Maryland police confirm they are not investigating the alleged assault, while the civil lawsuit against him remains ongoing.",
-        "link": "https://sports.ndtv.com/us/nfl/stefon-diggs-gets-major-relief-as-police-confirm-no-active-investigation-into-alleged-assault-12442397#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/9mrufv891_stefon-diggs_625x300_10_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
-        "pubTimeMs": 1796868449000,
+        "id": "74b8e38bee4b",
+        "title": "Patrick Mahomes Gets Joe Burrow’s Attention As Cincinnati Bengals Star Makes Feelings Clear Before Kansas City Chiefs Showdown",
+        "description": "Burrow praised Mahomes for toughness and Brady for consistency ahead of Sunday's Week 14 game in Cincinnati. Mahomes called the rivalry big on the field and tied it to the AFC Championship history. Burrow leads the series 3-2.",
+        "link": "https://sports.ndtv.com/us/nfl/patrick-mahomes-gets-joe-burrow-s-attention-as-cincinnati-bengals-star-makes-feelings-clear-before-kansas-city-chiefs-showdown-12442845#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/2lwznipxp_joe-burrow-breaks-silence-on-patrick-mahomes_625x300_10_December_26.png?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+        "pubTimeMs": 1796876227000,
         "source": "NDTV Sports",
         "category": "Sports",
-        "examTag": "Polity & Schemes",
+        "examTag": "Sports & Awards",
         "isLive": false
       },
       {
-        "id": "5cb6533a9758",
-        "title": "Ikem Ekwonu Returns To Practice As Panthers Target Activation Before Regular Season Ends",
-        "description": "Ikem Ekwonu practiced Wednesday for the first time this season, with Dave Canales planning to activate the Panthers tackle before the regular season ends.",
-        "link": "https://sports.ndtv.com/us/nfl/ikem-ekwonu-returns-to-practice-as-panthers-target-activation-before-regular-season-ends-12442254#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/t2v6njoyr_ikem-ekwonu-returns-as-panthers-plan-lateseason-activation_625x300_10_December_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "pubTimeMs": 1796867876000,
+        "id": "09ba9d1e2eef",
+        "title": "Los Angeles Lakers Get Another Unsettling Luka Doncic Injury Update With His Availability Still Under Question",
+        "description": "Luka Doncic will miss Thursday's game against the Utah Jazz with a right calf contusion. A knee to the calf in Sunday's win over the Oklahoma City Thunder caused the injury, and Doncic has missed practice since.",
+        "link": "https://sports.ndtv.com/us/nba/los-angeles-lakers-get-another-unsettling-luka-doncic-injury-update-with-his-availability-still-under-question-12442766#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/z4hf94gj8_luka-doncic-injury-watch-takes-another-turn-as-lakers-star-fails-to-return-to-practice_625x300_10_December_26.png?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+        "pubTimeMs": 1796874479000,
         "source": "NDTV Sports",
         "category": "Sports",
-        "examTag": "Polity & Schemes",
+        "examTag": "Sports & Awards",
+        "isLive": false
+      },
+      {
+        "id": "2e3454ebc66c",
+        "title": "Inside Neymar's Vantara Visit: From Eating Aloo Paratha To Performing Aarti",
+        "description": "Former Barcelona star Neymar Jr visited Vantara wildlife rescue centre in Gujarat, India, exploring conservation efforts and local traditions during his trip.",
+        "link": "https://sports.ndtv.com/football/inside-neymars-vantara-visit-from-eating-aloo-paratha-to-performing-aarti-12442765#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/l8820t8wb_neymar-jr_625x300_10_December_26.jpeg",
+        "pubTimeMs": 1796874312000,
+        "source": "NDTV Sports",
+        "category": "Sports",
+        "examTag": "Sports & Awards",
         "isLive": false
       },
       {
@@ -2696,24 +2708,60 @@
         "isLive": false
       },
       {
-        "id": "31ec17ecef77",
-        "title": "Real Madrid Beat Arsenal In 6-Goal Thriller, Liverpool Stunned By Porto In Champions League",
-        "description": "Liverpool conceded two late goals in a 2-1 loss against Porto at Anfield and Borussia Dortmund won 2-1 at home to Inter Milan.",
-        "link": "https://sports.ndtv.com/football/real-madrid-beat-arsenal-in-6-goal-thriller-liverpool-stunned-by-porto-in-champions-league-12442312#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/gb6qhn1h2_mbappe-konsa-afp_625x300_10_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "pubTimeMs": 1796868125000,
+        "id": "d84377b66063",
+        "title": "Russell Wilson And Ciara Reveal What Matters Most In Their New Family Home",
+        "description": "The couple gives Architectural Digest a look at their 19-acre home, revealing the personal touches that make it special.",
+        "link": "https://sports.ndtv.com/us/nfl/russell-wilson-and-ciara-reveal-what-matters-most-in-their-new-family-home-12442783#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/795cwli7g_russell-wilson-with-his-family_625x300_10_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+        "pubTimeMs": 1796876710000,
         "source": "NDTV Sports",
         "category": "Sports",
         "examTag": "Sports & Awards",
         "isLive": false
       },
       {
-        "id": "0f64ddae7900",
-        "title": "How The Kansas City Chiefs Turned Tyreek Hill’s $120 Million Exit Into A Super Bowl-Winning Move",
-        "description": "The Chiefs’ decision to trade Tyreek Hill in March 2022 paid off as Kansas City drafted Trent McDuffie and won Super Bowl LVII just 11 months later.",
-        "link": "https://sports.ndtv.com/us/nfl/how-the-kansas-city-chiefs-turned-tyreek-hill-s-120-million-exit-into-a-super-bowl-winning-move-12442385#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/8g8y95c4h_tyreek-hill_625x300_10_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
-        "pubTimeMs": 1796867911000,
+        "id": "cd819b362764",
+        "title": "Can The Detroit Lions Keep Their Season On Track Without Jahmyr Gibbs Against The Tennessee Titans?",
+        "description": "Dan Campbell remains unsure about Gibbs' availability against the Tennessee Titans, putting the Lions' plans and the running back's record chase in focus.",
+        "link": "https://sports.ndtv.com/us/nfl/can-the-detroit-lions-keep-their-season-on-track-without-jahmyr-gibbs-against-the-tennessee-titans-12442864#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/zmit9m02d_jahmyr-gibbs_625x300_10_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+        "pubTimeMs": 1796876701000,
+        "source": "NDTV Sports",
+        "category": "Sports",
+        "examTag": "Sports & Awards",
+        "isLive": false
+      },
+      {
+        "id": "88340341ce70",
+        "title": "KL Rahul Set To Be Named Delhi Captain As Capitals Make Leadership Change: Report",
+        "description": "KL Rahul is currently the third-highest-paid player at DC, having been acquired by the franchise for Rs 14 crore at the 2025 mega auction. Axar Patel, valued at Rs 16.5 crore, remains DC's highest-paid player.",
+        "link": "https://sports.ndtv.com/cricket/kl-rahul-set-for-third-ipl-captaincy-stint-as-delhi-capitals-prepare-leadership-change-12442757#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/lcc7ov5lm_axar-patel-kl-rahul-afp_625x300_10_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "pubTimeMs": 1796876510000,
+        "source": "NDTV Sports",
+        "category": "Sports",
+        "examTag": "Sports & Awards",
+        "isLive": false
+      },
+      {
+        "id": "5aad1b944add",
+        "title": "Jalen Brunson's Mother Sandra Opens Up About Her Frustration With Victor Wembanyama After NBA Finals",
+        "description": "Sandra Brunson watched Victor Wembanyama shove her son in the Finals and didn't hold back. Her pre-Game 4 text to Jalen, though, was all calm: rise above it and win.",
+        "link": "https://sports.ndtv.com/us/nba/jalen-brunsons-mother-sandra-opens-up-about-her-frustration-with-victor-wembanyama-after-nba-finals-12442764#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/dy4tk70zm_jalen-brunson-and-victor-wembanyama_625x300_10_December_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+        "pubTimeMs": 1796874475000,
+        "source": "NDTV Sports",
+        "category": "Sports",
+        "examTag": "Sports & Awards",
+        "isLive": false
+      },
+      {
+        "id": "9a7c0884d152",
+        "title": "Joe Burrow Reveals The One Thing About Tom Brady's NFL Career He Wants For Himself",
+        "description": "Joe Burrow has a clear reason to admire Tom Brady, and it goes beyond his seven Super Bowl wins. The Cincinnati Bengals quarterback reveals the one quality he hopes to carry into his own NFL career.",
+        "link": "https://sports.ndtv.com/us/nfl/joe-burrow-reveals-the-one-thing-about-tom-bradys-nfl-career-he-wants-for-himself-12442759#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/47bowjgf6_joe-burrow_625x300_10_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+        "pubTimeMs": 1796874472000,
         "source": "NDTV Sports",
         "category": "Sports",
         "examTag": "Sports & Awards",
@@ -2804,66 +2852,6 @@
         "isLive": false
       },
       {
-        "id": "71bdbbef9369",
-        "title": "Will Tyreek Hill Ever Get The NFL Comeback He Has Spent A Year Working Toward?",
-        "description": "After more than a year of knee rehab, Tyreek Hill was getting closer to playing again, with the Chiefs and Rams among the teams linked to him. But his comeback plans have changed, leaving the 32-year-old receiver facing questions",
-        "link": "https://sports.ndtv.com/us/nfl/will-tyreek-hill-ever-get-the-nfl-comeback-he-has-spent-a-year-working-toward-12442517#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/t2t1nhzxl_tyreek-hill_625x300_10_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-        "pubTimeMs": 1796868314000,
-        "source": "NDTV Sports",
-        "category": "Sports",
-        "examTag": "Sports & Awards",
-        "isLive": false
-      },
-      {
-        "id": "619fbf596c07",
-        "title": "Taylor Swift And Travis Kelce's Wedding Featured A Surprise Duet As Julian Edelman Reveals What the Groom Sang",
-        "description": "Julian Edelman reveals that Taylor Swift and Travis Kelce performed a surprise duet at their July wedding, with the NFL star impressing guests by singing a Barry White song.",
-        "link": "https://sports.ndtv.com/us/nfl/taylor-swift-and-travis-kelces-wedding-featured-a-surprise-duet-as-julian-edelman-reveals-what-the-groom-sang-12442391#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/te9m7q148_travis-kelce-taylor-swift_625x300_10_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
-        "pubTimeMs": 1796867915000,
-        "source": "NDTV Sports",
-        "category": "Sports",
-        "examTag": "Sports & Awards",
-        "isLive": false
-      },
-      {
-        "id": "e4c5b5dbc109",
-        "title": "Jason Kelce Gets Emotional During Christmas Debut At Disney World’s EPCOT Candlelight Processional",
-        "description": "Jason Kelce gets emotional and struggles to finish his speech during his Christmas debut at EPCOT’s Candlelight Processional as the audience responds with heartfelt applause.",
-        "link": "https://sports.ndtv.com/us/nfl/jason-kelce-gets-emotional-during-christmas-debut-at-disney-world-s-epcot-candlelight-processional-12442382#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/j671rdqub_jason-kelce_625x300_10_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
-        "pubTimeMs": 1796867889000,
-        "source": "NDTV Sports",
-        "category": "Sports",
-        "examTag": "Sports & Awards",
-        "isLive": false
-      },
-      {
-        "id": "3980c0fdce86",
-        "title": "\"A Disaster\": Justin Herbert’s Career-Worst Season Takes Another Turn As Madison Beer Gets Blammed",
-        "description": "Chad Johnson blames Justin Herbert’s relationship with Madison Beer for his 2026 NFL slump, sparking controversy as the Chargers quarterback struggles through a disappointing season.",
-        "link": "https://sports.ndtv.com/us/nfl/a-disaster-justin-herbert-s-career-worst-season-takes-another-turn-as-madison-beer-gets-blammed-12442378#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/cs1q66k71_justin-herbert-and-madison-beer_625x300_10_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
-        "pubTimeMs": 1796867884000,
-        "source": "NDTV Sports",
-        "category": "Sports",
-        "examTag": "Sports & Awards",
-        "isLive": false
-      },
-      {
-        "id": "77072d6fdf1b",
-        "title": "Travis Kelce Reveals How Taylor Swift Went From Knowing Nothing About Football To Critiquing NFL Referees",
-        "description": "Travis Kelce recalls Taylor Swift’s early football days, revealing she had no idea what a first down was when they first started talking in 2023.",
-        "link": "https://sports.ndtv.com/us/nfl/travis-kelce-reveals-how-taylor-swift-went-from-knowing-nothing-about-football-to-critiquing-nfl-referees-12442373#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/myf46t4gv_travis-kelce-taylor-swift_625x300_10_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
-        "pubTimeMs": 1796867880000,
-        "source": "NDTV Sports",
-        "category": "Sports",
-        "examTag": "Sports & Awards",
-        "isLive": false
-      },
-      {
         "id": "50a7484a2a02",
         "title": "Decoding the Samson enigma",
         "description": "His tendency to blow hot and cold has been one of the great unsolved mysteries of Indian cricket; when he is on song, the stylish right-hander makes batting look ridiculously easy, but when he spirals into a series of low scores, it makes one wonder how someone so gifted and so hard-working can also be so loose and careless",
@@ -2933,18 +2921,6 @@
         "source": "The Hindu Sport",
         "category": "Sports",
         "examTag": "Sports & Awards",
-        "isLive": false
-      },
-      {
-        "id": "d91117ea0af6",
-        "title": "Indian Super League: Bengaluru FC edges Mohun Bagan, climbs to the summit",
-        "description": "",
-        "link": "https://www.thehindu.com/sport/football/bengaluru-fc-edges-mohun-bagan-climbs-to-the-summit/article71797085.ece",
-        "imageUrl": "https://th-i.thgim.com/public/incoming/tgoh9a/article71797090.ece/alternates/LANDSCAPE_1200/ISL%20Mohun%20Bagan%20vs%20Bengaluru%20FC%2003.jpg",
-        "pubTimeMs": 1796838728000,
-        "source": "The Hindu Sport",
-        "category": "Sports",
-        "examTag": "International",
         "isLive": false
       }
     ],
@@ -3226,18 +3202,6 @@
         "isLive": false
       },
       {
-        "id": "05288ab40767",
-        "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-        "description": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
-        "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
-        "imageUrl": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e598/live/d39fd210-f3db-11f1-a11e-7d1d67700488.jpg",
-        "pubTimeMs": 1796852494000,
-        "source": "BBC World",
-        "category": "World",
-        "examTag": "International",
-        "isLive": false
-      },
-      {
         "id": "3eb2ff7bb196",
         "title": "Macron-Zelensky Meeting In France Postponed",
         "description": "French President Emmanuel Macron's plans to host talks on Thursday with Ukraine's President Volodymyr Zelenskiy have been postponed, said Macron's Elysee office.",
@@ -3281,6 +3245,18 @@
         "imageUrl": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b19d/live/75a18410-f426-11f1-98bd-7b8833281694.jpg",
         "pubTimeMs": 1796871864000,
         "source": "BBC World",
+        "category": "World",
+        "examTag": "International",
+        "isLive": false
+      },
+      {
+        "id": "67bcace1af1a",
+        "title": "2.9 Watt-Electricity, 1 Ml-Water: The Hidden Cost Of A Single ChatGPT Query",
+        "description": "OpenAI said that the average electricity consumption per query was nearly nine times the median, reflecting how energy requirements varied depending on the type of request.",
+        "link": "https://www.ndtv.com/world-news/openai-reveals-how-much-water-and-electricity-chatgpt-uses-12442509#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/5g12u3v8g_chatgpt_625x300_10_December_26.jpeg",
+        "pubTimeMs": 1796871371000,
+        "source": "NDTV World",
         "category": "World",
         "examTag": "International",
         "isLive": false
@@ -3379,7 +3355,7 @@
         "description": "कंपनी ने यह भी चेतावनी दी है कि अमेरिका के निर्यात प्रतिबंधों के संभावित उल्लंघन के मामले में उन्हें भारी जुर्माना भरना पड़ सकता है. कंपनी की नई फ़ाइलिंग में यह जानकारी सामने आई है.",
         "link": "https://www.bbc.co.uk/hindi/live/c5rmg0w0mkget?at_medium=RSS&at_campaign=rss",
         "imageUrl": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/134e/live/31e65e80-f453-11f1-8195-9b194497d3ab.jpg",
-        "pubTimeMs": 1796877647857,
+        "pubTimeMs": 1796877996062,
         "source": "BBC Hindi",
         "category": "Geography",
         "examTag": "भूगोल व पर्यावरण",
@@ -3856,18 +3832,6 @@
         "isLive": false
       },
       {
-        "id": "681ba698bedf",
-        "title": "Alwar News: पानी है या बीमारी का न्योता? अलवर के इस इलाके में नलों से आ रहा बदबूदार पानी, शिकायतों के बाद भ...",
-        "description": "",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNk9ILVE2QjBlZWhBR1N3a1ZlSkdFdjE3QzVreXJhUVhEOTZrZGxWNlJRNGtPOVQzVjRMVjZNdXZPdXp2aFpWclVhdTd1YjBrUTNXZWVVUlM2RVRjVzVrYkpVNDNUSTA2V3duX3Jrd2xrSVYzSE9iZmtjT254V21pc1BKTXdNajVzaXZucXktMjM3NExZTGRmRFBWRUNPV0hsT2VGOHAtQkhYLWhlSzB1MlIwZUJxaldxemVCYTJB0gHDAUFVX3lxTE5kc0Zvd284VjhPSDdjSUFKSEJFSnNGT25EbHF1WFNobE9yTFlvYWlRMnFMTGt4Q2RxVUFPVFU3X19fSzlCbFBlUjJBUjA0cHVqWUJzYXdVMTl2T1p2YnlNTzRQVnhSeFg3T2tUQmJBRjhFUWxLT2U3WUtpV3NzZEgxSjl3cFhkWDg3ZjNsTVlmSzl2RHhLUXdGUnR3czNtc1NOdl96bDNSaTFxczVxd2RNc1dIRXREV21sZEl2V3ROMlVfbw?oc=5",
-        "imageUrl": "",
-        "pubTimeMs": 1796383991000,
-        "source": "News18 Hindi",
-        "category": "Alwar",
-        "examTag": "अलवर विशेष",
-        "isLive": false
-      },
-      {
         "id": "10c69d7314ad",
         "title": "Alwar: अलवर में 50 बीघा कृषि भूमि पर अवैध प्लॉटिंग, यूआईटी की टीम देख भागे भूमाफिया",
         "description": "",
@@ -3875,18 +3839,6 @@
         "imageUrl": "",
         "pubTimeMs": 1796363319000,
         "source": "Patrika News",
-        "category": "Alwar",
-        "examTag": "अलवर विशेष",
-        "isLive": false
-      },
-      {
-        "id": "1c665f13d4ba",
-        "title": "अलवर में पोक्सो के आरोपी को 3 महीने बाद पकड़ा: पुलिस ने साइबर ठग और मोबाइल चोर को गिरफ्तार किया",
-        "description": "",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNajFzcHZHM3BncVZ4TzVJS3JUQjZHNzdlMGhITlVTenVPQ0FKeXpJUnRUNDZ1TUpTRG5FM2w2eVFsMkFuVWl3ZEpWb3pPR1dteFUwd0xYUTFRS1VvcDlnSXp0aTl6QnZScW5DVnFDQU9uV1lvX1V0WHVrWDk5TW9aQW9fZHRvZjlBMFVRTXluMXJQY1BIZFJjak5VbWJUNm8xUmZCRGZ2Mm1aTkZqeHI3NUk5c0ZROU9aekhtcEc2Z0JLZTTSAcgBQVVfeXFMUExMYW56dUEzbmJPWDR1OTNuaU1wODY2U3NiZXVpS2xrZzE2dlYxdkR5MmIyQU5rTEJvSV9pc3NoRjNRVmhTSExYZ0R1T2NvaENLcUY5OEVveWp6Y2NCVDdzU0Q0R3lLUXg1YnhWNGwtRjVUdXJzSld2Q3VKdG55a2VyS2Nha0xSdjNERTNOb19YUlZfWllnbUhabmMzRXlnLWNobV8zNzN2N0xWY2R2Mk45cl9PYllQbk9oWmdMZElnS0FNRkphSjI?oc=5",
-        "imageUrl": "",
-        "pubTimeMs": 1796851926000,
-        "source": "Dainik Bhaskar",
         "category": "Alwar",
         "examTag": "अलवर विशेष",
         "isLive": false
@@ -3976,18 +3928,6 @@
         "isLive": false
       },
       {
-        "id": "e45363f368c8",
-        "title": "सरिस्का में टेरिटरी की लड़ाई में टाइगर की मौत: जयपुर में इलाज के दौरान तोड़ा दम, चेहरे पर थी चोट; गांव में ब...",
-        "description": "",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcHZGdVBkcmFGdFItUmkzMlE4OHNJbFNfekpkV1B3ODhUSEtmdmZxRGhSaFZjcXp1VExOMnBrWlBPZ1ZqcXRhU01ReU1FYUhpTHFZLW5uMktiRUVwQ1Bia0dxcFRUMkVzaGNWbVdRUHM0dEwzdUxMYVR2WEpMVDRubEE2Y0ZDUkNVNXpESFcxemhuRnJDUTFDSkhrZXlRWExaV2traENmb2FFY1RGc2tScUp4RFZLVmtJNnZVb9IBwgFBVV95cUxNbWNPQnEwM01IYVFIVkk5QWFyOWRXMktmazg2cEZuNV82TmRsU2E4OEZ4RXRWalRERkt6NW5MLVlNdVlDQXNCRmtXc21mcGlScWItOEdCNjZ3dFI5dzlNenp2VHlqTEgtVWc2dDIyNU11M2lBMTlxamhrU2tMelk0VUJCbEpBcFZEb0pZcWFjUVBJWVBhb3gzUzNPcXFYZmNVakdfdEhvRU9oOWE5X3JhV3RJaVBxc2JILUktR1lGNEdvUQ?oc=5",
-        "imageUrl": "",
-        "pubTimeMs": 1796614885000,
-        "source": "Dainik Bhaskar",
-        "category": "Alwar",
-        "examTag": "अलवर विशेष",
-        "isLive": false
-      },
-      {
         "id": "f95d23e6d0b7",
         "title": "अलवर में भैंसों के बाड़े में घुसा घायल टाइगर: बिना शिकार किए घूमता रहा, टेरिटरी को लेकर दूसरे बाघ से भिड़ने...",
         "description": "",
@@ -4006,6 +3946,42 @@
         "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd2ktREdid0RGS0oyOUtxVEhtVTFzaWFlQnFiUUVlMHpSN3A3ZldsaWw0QVlWMjJSZ3R3d2t2ZWx3OVNQMkc0YlJKU2pPb1lscEVtYlpJTkRaR2ktSGJGNlBuSndRNDFJSUhCSW5lY2ZXTEN3b2FYMnE2VC02UWtEcUZsOWJaQnp1TjNXdTAxbzVfVEJRcFppMW9QMmJ0SlAyRHZ4SFlCcGVrMEp5TjdkUEVxaW0zVEdIUjZvdFFnNWs5clZnN1dz0gHMAUFVX3lxTE1GZjlMbDJRQVVydWg1X2FkUUprc0tpd2NoWWtZMmR5UXFGTkdkeUJJbHpiYWJ3S0czcV9MdzJDaW9tTjI5TmZxMEQ5cGw1MHZBU3RiOV9paVVvbmdCQS1IVnhaUjU0cEQwUlVyZUdOVnRLWnZhVElGMFM0V3p4TjIxa1pzMlI4eU5paWFBdEVldjBkM2pXQUZlUFY5anQwYXhRaGVKS2djdHd0TXQ5VnhfLWtCSkpCN1E5a0lINWxLZmRWMl9uand4Y1VDYQ?oc=5",
         "imageUrl": "",
         "pubTimeMs": 1796807746000,
+        "source": "Dainik Bhaskar",
+        "category": "Alwar",
+        "examTag": "अलवर विशेष",
+        "isLive": false
+      },
+      {
+        "id": "b5563db742a0",
+        "title": "अलवर- घर में घुसकर युवक से मारपीट, गहने लूटे: दो लैपटॉप 3.5 तोला सोने की चूड़ियां लेकर फरार, घटना का सीसीटीव...",
+        "description": "",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd2o1OVNSZjJhZzhTMmhyQWhaTDhHZjVSZVM5TUYwR1NLV2Y0U0tSa2hrVnB1SzZOOXlEYzktendVcW1fblpBT0xPWHRVamR6NzdXT2p5Y1BqU1BHckZWRURVX2pLZzF0Z0EtdDMwZm9pMXhrWTJ6bk1kR1BtTEwzM1hyTHRseXJWSHlGTTZoRmZYR0RrVDJLcE5lWm9rZ2dEZFlwSmoyVWJUd3dPSlhpYmtVd3lhWkhVY3FBUNIBwgFBVV95cUxQZ3dzVGZYeGwtYUJfeG1mb3piZlNwc0JiUW1EN2ltSE1CRk5hZkxhNW5qc3dDR3ZXcXlOQnZ3UmlkQ2JLVnhjVl83a1dKWmxWbWhrbTNTbW9qbUhjV0tyN3NaWkRYeHRWdlRHcHdFRm04WWhmUDhieUh3WHptenBpSDA2bUNRcDlWVmpSVkwxZ2xuTjFmX1llYnhfaVBqVEhnTG4yRVI5SklMdG5NU1o2LURBLVlVNnhNLWxBSWFvWUREdw?oc=5",
+        "imageUrl": "",
+        "pubTimeMs": 1796803032000,
+        "source": "Dainik Bhaskar",
+        "category": "Alwar",
+        "examTag": "अलवर विशेष",
+        "isLive": false
+      },
+      {
+        "id": "fb7f0c36bf46",
+        "title": "अलवर-MG मोटर्स के कर्मचारियों को युवक ने कहा चोर: कंपनी की साख खराब करने का प्रयास; मैनेजर ने दर्ज कराई FIR",
+        "description": "",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaUdFaHpJWlBzWW94UWRWRmktYXhhbG10Y2lwalVnbUZWWTh3bHdaVHhhSFJMQk0tRy14MUxkZkFiZnoxdnVldzR6NUdkN1ltX2p6NmdDRWFTVmlfYTlDYVFJYkFZZ053VnZUdGNvRDE4UHdWbVVhQlRhUWpnMFhmY0pWM3hpNWNYN0hVT1FndUF1N0p4djFhZ1ZsYTljeTJYU1VRc2w0MVNsY2FxMzE2NFkyZ2tnU01pTm1MSWp0MG5nUk1m0gHKAUFVX3lxTE82UWlqS05sTExoRzk3dm5WUUxMWTJpSWN3WXMtUmZVUlhBU0hGc1ppUXJUNm9VYmZvaHRPNUVpSDRzS05obUZiOEVaX0NkWXJnZzBKSTkyOUg0cUVFVVVxNy1WTl9Ya0IyN1ZWdVFhdU8yUVpYdUtnaHpwa05Qd3dSMFBTbTc5OS1UVVJUcVBUWGlENVRVOHdsVTdQQVRUajRDZVBPRnctMERfUWg1aWFoSFZhUU4weEMzT3lfUnZMRVExYTBUNFVqakE?oc=5",
+        "imageUrl": "",
+        "pubTimeMs": 1796800897000,
+        "source": "Dainik Bhaskar",
+        "category": "Alwar",
+        "examTag": "अलवर विशेष",
+        "isLive": false
+      },
+      {
+        "id": "3d61a551ef26",
+        "title": "सरिस्का- टाइगर की मौत के बाघ ST-18 जंगल में दिखा: शरीर पर चोट के निशान नहीं मिले, विभाग को डर-किसी और टाइगर...",
+        "description": "",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOV2xDbE1CTEJmbnY1SE5GdGI1SHd0TVpzSWg0bV9sZ0t5VGhFUXg4VklqY19YYXUtQUJMbXdfSDRZdkRGT3dySGxibHB4QUtldW9pNDZXWjVmQ1NGUjRXbF9PemJHckUza2IxWHFESlhkWU02bGp6Q0JzdmFWOXNkUDc3eHpBV2NMVjRUMm5OdmdLYjZnbkkyZ2ZhM2VuVmhqM2VTSVAxSXhhNnJRaTVaVEtDSVNzMVNBUU5JZV9B0gHDAUFVX3lxTE05TnpldWg5SHFwWXJ5eFdkV1gxUzRCZU5QYzZJSGN4UUw3b01LVkFMUW1vRU10M1BlMXd4eDNQM2pydXhRdWhNeVpPX0ppQ3FIM1BvZ0I2YUhDYm1TVWFmQnRDQVJ1cUlzNUVrcmpqY3V2aF9NWnh4ZWZXTXZnNWhZU3Z2YWwtZGJCZEhTRDA4M3VOanI1a1RjSTB6RGJCenR2QzUtQTZacENCaFJuUVZyLXR1c0ZxX0ItZU1QeDVVUk41dw?oc=5",
+        "imageUrl": "",
+        "pubTimeMs": 1796799898000,
         "source": "Dainik Bhaskar",
         "category": "Alwar",
         "examTag": "अलवर विशेष",
@@ -4069,6 +4045,18 @@
         "imageUrl": "",
         "pubTimeMs": 1796772183000,
         "source": "News18 Hindi",
+        "category": "Rajasthan",
+        "examTag": "राजस्थान",
+        "isLive": false
+      },
+      {
+        "id": "c8aa93334f32",
+        "title": "प्रवासी राजस्थानी दिवस पर विशेष कार्यक्रम, 1 लाख करोड़ से ज्यादा के प्रोजेक्ट्स का होगा शिलान्यास | Pravasi Rajasthani Diwas to be held today; over Rs 1 lakh cr investment projects to be unveiled",
+        "description": "",
+        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZmJkbkx0STBZazRzWUxJVlpoQVJNUHZmMUZOS0VaNHpMLXQxTEJyMWxHV1ZGcGhhZENORkpmTDE5ZnhtWmlQdE1nWU1GR3VTNWFPNnBmalJfaWx0SGZNZlNzN0hxUUQ4dGVUN1ZWdGxINXRPZ1RMRFNEb2pUWTJEQnNvbjRUaGF1NlJnM3FRNkJCOGFBemJ3TVlhLVRKNElxNVBGUnRKcWR2Z21ldGVkODNwSVFvNm1SU0lSVUtQb2N0TUhaTXhJUTdqZFNXc0E0NktRU2RUdWJOQTB0UW9TZWJPbTBUUFFDSkJLb0FqRQ?oc=5",
+        "imageUrl": "",
+        "pubTimeMs": 1796869492000,
+        "source": "bhaskarhindi.com",
         "category": "Rajasthan",
         "examTag": "राजस्थान",
         "isLive": false
@@ -4336,18 +4324,6 @@
         "category": "Rajasthan",
         "examTag": "राजस्थान",
         "isLive": false
-      },
-      {
-        "id": "e97565c49d30",
-        "title": "दूसरे राज्य की कोर्ट से सजायाफ्ता कैदी को राजस्थान के नियमों से पैरोल का हक नहीं",
-        "description": "",
-        "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPOXBkcGdwVExPOWZWMngtVlZhSk93YlZhNDVXaV9GcFN0Ul9DbjJaTDNzYTQzZVFGZUVtcVJuWGR1cGJrckR4U0NRVzR2RVlkdnJ1M1k4V0dTWGZWLWJfUDlzNWpzdVh3QUMxd09zY081LXZXQXRtckNEalh1amJTZGVFd2ZnY0tiZ2VTVDlMV1pDbEZDd25LTUczYjZoWFBoTFFySUViNHlkZXdxQmUyb2I2UmVFaml3am1OS0tTaUxWNHBHNEFpdW4taHZBaUFhWmJJNnA5bHMzZnA3Q3RWbUV6LTBSTEJBSE9laDY3eU11dXVZTFFzX1Q4TnTSAYICQVVfeXFMTnBpd0xGLXNsN0tmQVRSLTBBeXJtRk56S1BQblQxVVZhaFFUS1B6ZEQtdExxbFhDclhLd1dJZVdUOXpqUFpTRW1leVBmam9QTm8xNGg4YXUzMEJoNXB0MDkxWnFQZU1SOHVTaFoxWHVXc3IxQ0VGSVZoNW1aQm9obzlXamhXSk1VYjNxcGlTbkZySnRiSmtKSEcwZHoyYnl4RVhqQnB0SjF6ZFlsVjF3Q2RNSlhNUkg4b3Uta0FCWnYxeXBmMEtlTXh1TmYwRFhFTkpEdmpnTXowc0NXbGM2Umx5cEhvdVJ5cndNYnVDRUpLdjd5QmtvbzJVOVpNZlhqMS1R?oc=5",
-        "imageUrl": "",
-        "pubTimeMs": 1796860800000,
-        "source": "Dainik Bhaskar",
-        "category": "Rajasthan",
-        "examTag": "राजस्थान",
-        "isLive": false
       }
     ],
     "National": [
@@ -4429,7 +4405,7 @@
         "description": "कंपनी ने यह भी चेतावनी दी है कि अमेरिका के निर्यात प्रतिबंधों के संभावित उल्लंघन के मामले में उन्हें भारी जुर्माना भरना पड़ सकता है. कंपनी की नई फ़ाइलिंग में यह जानकारी सामने आई है.",
         "link": "https://www.bbc.co.uk/hindi/live/c5rmg0w0mkget?at_medium=RSS&at_campaign=rss",
         "imageUrl": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/134e/live/31e65e80-f453-11f1-8195-9b194497d3ab.jpg",
-        "pubTimeMs": 1796877647857,
+        "pubTimeMs": 1796877996062,
         "source": "BBC Hindi",
         "category": "National",
         "examTag": "राष्ट्रीय",
@@ -4616,18 +4592,6 @@
         "isLive": false
       },
       {
-        "id": "f62928b030c6",
-        "title": "क्या भारत और बांग्लादेश के बीच गंगा के पानी को लेकर बढ़ेगी टेंशन?",
-        "description": "भारत और बांग्लादेश के बीच गंगा का पानी बांटने के लिए हुई 30 साल की संधि के तहत कैसे पानी का बंटवारा होता था? 12 दिसंबर को इसकी मियाद ख़त्म होने के बाद क्या होगा?",
-        "link": "https://www.bbc.com/hindi/articles/cj20q2616xgxo?at_medium=RSS&at_campaign=rss",
-        "imageUrl": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/e3de/live/98536750-f2f8-11f1-b2f5-7586a7efd2e4.jpg",
-        "pubTimeMs": 1796809419000,
-        "source": "BBC Hindi",
-        "category": "National",
-        "examTag": "राष्ट्रीय",
-        "isLive": false
-      },
-      {
         "id": "807776ea1669",
         "title": "महाराष्ट्र में सियासी हलचल तेज़, शरद पवार की पार्टी के सरकार में शामिल होने पर आज हो सकता है फ़ैसला",
         "description": "एक दिसंबर को लोकसभा में परिसीमन विधेयक के पक्ष में मतदान करने के बाद, दो दिसंबर को सुप्रिया सुले ने स्पष्ट किया कि था वे अभी भी विपक्ष में ही हैं.",
@@ -4686,6 +4650,18 @@
         "category": "National",
         "examTag": "राष्ट्रीय",
         "isLive": false
+      },
+      {
+        "id": "15bc498ecb3c",
+        "title": "एक फ़ेक व्हाट्सऐप मैसेज ने कैसे भड़काए इतने ख़ूनी दंगे, 64 लोगों की मौत",
+        "description": "व्हाट्सऐप पर भेजे गए एक वॉइस नोट ने एक शहर में ऐसी हिंसा भड़काई कि कम से कम 64 लोगों की मौत हो गई और 11 हज़ार से ज़्यादा लोगों को अपना घर छोड़ना पड़ा.",
+        "link": "https://www.bbc.com/hindi/articles/ckq6epj49q81o?at_medium=RSS&at_campaign=rss",
+        "imageUrl": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/514d/live/bb48ea10-f3c9-11f1-b69c-7967aa6eaa8e.jpg",
+        "pubTimeMs": 1796818624000,
+        "source": "BBC Hindi",
+        "category": "National",
+        "examTag": "राष्ट्रीय",
+        "isLive": false
       }
     ],
     "Geography": [
@@ -4731,7 +4707,7 @@
         "description": "कंपनी ने यह भी चेतावनी दी है कि अमेरिका के निर्यात प्रतिबंधों के संभावित उल्लंघन के मामले में उन्हें भारी जुर्माना भरना पड़ सकता है. कंपनी की नई फ़ाइलिंग में यह जानकारी सामने आई है.",
         "link": "https://www.bbc.co.uk/hindi/live/c5rmg0w0mkget?at_medium=RSS&at_campaign=rss",
         "imageUrl": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/134e/live/31e65e80-f453-11f1-8195-9b194497d3ab.jpg",
-        "pubTimeMs": 1796877647857,
+        "pubTimeMs": 1796877996062,
         "source": "BBC Hindi",
         "category": "Geography",
         "examTag": "भूगोल व पर्यावरण",
@@ -4756,18 +4732,6 @@
         "link": "https://www.bbc.com/hindi/articles/cmkgkp5vxeyyo?at_medium=RSS&at_campaign=rss",
         "imageUrl": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/7bd7/live/8e72a290-f3df-11f1-b3ea-7d6e4c523b25.jpg",
         "pubTimeMs": 1796870048000,
-        "source": "BBC Hindi",
-        "category": "Geography",
-        "examTag": "भूगोल व पर्यावरण",
-        "isLive": false
-      },
-      {
-        "id": "f62928b030c6",
-        "title": "क्या भारत और बांग्लादेश के बीच गंगा के पानी को लेकर बढ़ेगी टेंशन?",
-        "description": "भारत और बांग्लादेश के बीच गंगा का पानी बांटने के लिए हुई 30 साल की संधि के तहत कैसे पानी का बंटवारा होता था? 12 दिसंबर को इसकी मियाद ख़त्म होने के बाद क्या होगा?",
-        "link": "https://www.bbc.com/hindi/articles/cj20q2616xgxo?at_medium=RSS&at_campaign=rss",
-        "imageUrl": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/e3de/live/98536750-f2f8-11f1-b2f5-7586a7efd2e4.jpg",
-        "pubTimeMs": 1796809419000,
         "source": "BBC Hindi",
         "category": "Geography",
         "examTag": "भूगोल व पर्यावरण",
@@ -4843,6 +4807,18 @@
         "source": "BBC Hindi",
         "category": "Geography",
         "examTag": "विज्ञान व अंतरिक्ष",
+        "isLive": false
+      },
+      {
+        "id": "f62928b030c6",
+        "title": "क्या भारत और बांग्लादेश के बीच गंगा के पानी को लेकर बढ़ेगी टेंशन?",
+        "description": "भारत और बांग्लादेश के बीच गंगा का पानी बांटने के लिए हुई 30 साल की संधि के तहत कैसे पानी का बंटवारा होता था? 12 दिसंबर को इसकी मियाद ख़त्म होने के बाद क्या होगा?",
+        "link": "https://www.bbc.com/hindi/articles/cj20q2616xgxo?at_medium=RSS&at_campaign=rss",
+        "imageUrl": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/e3de/live/98536750-f2f8-11f1-b2f5-7586a7efd2e4.jpg",
+        "pubTimeMs": 1796809419000,
+        "source": "BBC Hindi",
+        "category": "Geography",
+        "examTag": "भूगोल व पर्यावरण",
         "isLive": false
       },
       {
@@ -4930,18 +4906,6 @@
         "isLive": false
       },
       {
-        "id": "7e9c371e3e67",
-        "title": "कीर्तिवर्धन सिंह ने फ्रांस के मंत्री से की मुलाकात, जलवायु और जैव विविधता पर सहयोग बढ़ाने पर चर्चा",
-        "description": "",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTjczVjZPWUY3TnRhbmkwVmxRdnhQZDExdHhadGVHQkVxbGgxRmpJcFVUZExrN3FteEx1ZF85VHVscU9HS0F3QUtBMVJvMlZjNGZPUjdkRGlseTlDLUxpSW9DWGNlZThvclhRZmYybmdOc3FCT3laN09ZUlV3LXZsOUc4cTBLS3c5cnBCak1pRmFFOGRPTE1waldBejdIQ1BaY2JYd29ja1l0TjktNEtFNDkwSHFBVlN6WWhWUjlVSUJCdXUyTng0?oc=5",
-        "imageUrl": "",
-        "pubTimeMs": 1796842262000,
-        "source": "DD News",
-        "category": "Geography",
-        "examTag": "भूगोल व पर्यावरण",
-        "isLive": false
-      },
-      {
         "id": "3392e1d3399e",
         "title": "यूएपीए में बंद डॉक्‍यूमेंट्री फ़िल्ममेकर विशाल सिंह की मौत, जेल अफ़सर के अनुरोध के बाद भी क्यों नहीं दी गई ज़मानत",
         "description": "मथुरा के रहने वाले विशाल को एनआईए ने साल 2023 के एक मामले में प‍िछले साल गिरफ़्तार किया था. यह मामला प्रतिबंधित भारतीय कम्युनिस्ट पार्टी (माओवादी) को उत्तर भारत में फिर सक्रिय करने की कथित कोशिशों से जुड़ा है.",
@@ -5023,6 +4987,18 @@
         "source": "Amar Ujala",
         "category": "Geography",
         "examTag": "भूगोल व पर्यावरण",
+        "isLive": false
+      },
+      {
+        "id": "94a1b595ae15",
+        "title": "शाम को लापता हुई बच्ची: रात में झाड़ियों में मिला शव; पांडिचेरी विश्वविद्यालय की सुरक्षा पर क्यों उठ रहे सवाल?",
+        "description": "शाम को लापता हुई बच्ची: रात में झाड़ियों में मिला शव; पांडिचेरी विश्वविद्यालय की सुरक्षा पर क्यों उठ रहे सवाल?- Daughter of Pondicherry University employee found dead on campus assault suspected police began investigation",
+        "link": "https://www.amarujala.com/india-news/daughter-of-pondicherry-university-employee-found-dead-on-campus-assault-suspected-police-began-investigation-2026-12-10",
+        "imageUrl": "",
+        "pubTimeMs": 1796874799000,
+        "source": "Amar Ujala",
+        "category": "Geography",
+        "examTag": "विज्ञान व अंतरिक्ष",
         "isLive": false
       }
     ],
@@ -5254,114 +5230,6 @@
         "category": "Politics",
         "examTag": "राजव्यवस्था",
         "isLive": false
-      },
-      {
-        "id": "35101c871308",
-        "title": "10% EWS कोटा 50% अनारक्षित वर्ग से ही होगा, SC-ST-OBC को अतिरिक्त लाभ नहीं: सुप्रीम कोर्ट",
-        "description": "10% EWS कोटा 50% अनारक्षित वर्ग से ही होगा, SC-ST-OBC को अतिरिक्त लाभ नहीं: सुप्रीम कोर्ट Moneycontrol Hindi",
-        "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQNTI5Sm5rRUpMYS1oV3pKQWxiUmRxSEdCLUFHR3UxTzUycTlGeGJZUnVIaXJiNzI1cTZ1ckRfM3pDbHlTUVpMMVR3QzAwcFlSRzVWdjdQaGMtcTBPYzNrQ1dMYWt6NEI0VXRDMjU1QzJsSG40OGtjNldRMWJyaHI4NEpPQWU2WW1CdzlhMUVSYkx0Wmg0U3dwRzN6VlBOQUlJUG5wYU1ZTjN3LU4wSjJnOVoyeWZQQ01lNFhYOFdXRnNtU2o1ZnkzR0M3ODFmaWkxZFJEQnlUZzQwTGFkYk9IOEdmdV9XUkl4MnhMM2MyYnRXbm9DMjc5enpIc3JCM0Fj0gGGAkFVX3lxTE8wRzZkQm1yVTdUOWh1cHFwQXlTdXBIMk5mRUs3elJHT05iV3JFMXdlRWpBVVlWeWxLZmV2Sm16QkxLbXVvSFJrejdndVhOQ0E5aGlHbjZmX0tVaXJsT0kzeHlLODZYbVBuOC1FeHV1ZzZQTlVNZHlJaHlsb1k3YTFqQUZWeTJmdG1yVnBMdGxYUW02b0tVdEQyRGN3UmdxNUQ5aTA5anNwQ0N4ekxBdHphbG1LVzdEQzNTS3dOckVYWVZOYUN3cE0wSGJVcEpRRVg1MmpaN1gzQWJyQXhVa3ZGNUVRdnoyUjUwVFhkdWZjdmlXc25yRlFkbmNaUlhhZ0hXWUluRnc?oc=5",
-        "imageUrl": "",
-        "pubTimeMs": 1796813553000,
-        "source": "Moneycontrol Hindi",
-        "category": "Politics",
-        "examTag": "राजस्थान",
-        "isLive": false
-      },
-      {
-        "id": "c20b89c6868c",
-        "title": "'जनरल कैटेगरी से मिलेगा 10 परसेंट EWS आरक्षण', सुप्रीम कोर्ट बोला- SC, ST और OBC को पहले से ही लाभ; पढ़ें पूरा फैसला",
-        "description": "",
-        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTXYwT2dFVnFVVlpTaGVBVEVKYnBXc0sySUJ1TWV5dE8wRGJjbDVJVHo5Ykoydk5fVlU0eUg0N3YybHhtOEEzOGp1NklmTm1pdW94UmY3SHJMVzR3TmZuNlFjZ1ZoRi1BRGduTENQMmJRN3BUQXFWaER0aE1PQnk0S2I2YW9BYm1DYloxYS1yb2Z6dk1yaWdrczlUemFMaDZFYXAwelRMZWdSQXNpaE9RQW4tM1lfcmxWbXpkclg3alo1U1F0aFNjMEJ0ZmF4cGhWYkVWTzF6NzZKQ25DMFFGZHF2cnJwZWs?oc=5",
-        "imageUrl": "",
-        "pubTimeMs": 1796836466000,
-        "source": "DNA India",
-        "category": "Politics",
-        "examTag": "राजव्यवस्था",
-        "isLive": false
-      },
-      {
-        "id": "105bbfc4b6df",
-        "title": "EWS आरक्षण का 10% कोटा आखिर कहां से आएगा? सुप्रीम कोर्ट ने समझाया सामान्य वर्ग के 50% हिस्से का गणित",
-        "description": "",
-        "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQTDUyTGl5cEVtcHNGWi00cUF6aHRNcmI1cWVjN1RfYndXR25NNHpmbk5acC1aQ3hJa25XSmREcHRjZmxONkViQ2txNkRkQ0RiUml0N253Y2lNTUVremJfRzBnN1ZRTjFqT1Voak84M0hWVHRhSFFNTUlYelBaNTUxY2pldXl6cHpDV3pQN2dWRVlnOTdHUXA3clFlR2NPTmU4WU1PX3NJUVRlejJxWTRpcFlueG9udlpHaUx5QXpxcGZJdXA1RTdGdXJrcnBaY0piNGZGb0pzOThGa2tUQjFmeGliNDJvcTNoVnB4QmJkenBTNFp3VnV5MVdkVnkzS2JQV3d4OHl0T2R3SC1iZTkwTVFvanQyLWloR2F4VkF3TkZuaXc1X3BSZWxB0gGvAkFVX3lxTE93RnctT192MkIyancwZWliQlR3UFZka1RPWEtCWGZHNk81OWtEdDcxd3NwZi12SkJNZGhwUWEyQ2ZfSzVTZU13dXdIVi1XWjFFOU1leDZXVmx6XzAzT083ZVVUcTJTNk5YSnFsTmlHZnUyMGZiZ2lMMVJBaUhZMkI5cldOOVNsVVhPVEpRcTN4NG5WdFNMZGgyY0FEWldQak8tVHBIZDVHVmlab2lGV3I5MURtLVpSaENrdVZFaktOQ0REeDBGNWhYLWkwYjdyend4VzNjTWxQZEpRUGV5SGIyZnF0RlF2Q2ppSXVDeUtkcFRJZ0xkREQ1TUJqbzl0RjY5YlU5Y3dzZ0FocWtIM3NJZ2xMalItczdDMDBWMU9DaUE0SUk4ZG1UTWF4WjlKdw?oc=5",
-        "imageUrl": "",
-        "pubTimeMs": 1796823826000,
-        "source": "Navbharat Times",
-        "category": "Politics",
-        "examTag": "राजस्थान",
-        "isLive": false
-      },
-      {
-        "id": "6e9d14a693e3",
-        "title": "सुप्रीम कोर्ट बोला- EWS कोटे से SC-ST और OBC बाहर: इन्हें पहले से आरक्षण का लाभ; अनारक्षित वर्ग को 10% आरक्...",
-        "description": "",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMGZYTDhXWXZRYlF2d1NjSi1TNll4SEM0OW1OTmxUUmpfeGJaRVJXQm93cXdweVFvNmFRc2ZJQXZwRTE2R1FrdjcwWGM1emp4UjNsazZWS2Q5ZW96TnBWcTdNOXAtQUpxOWNRRVppVnlPek1uZVYtbk9Vb0ZWTXRfb2JILXpjdktjZTE2X29HNUMxWmFIZzExb1QyQm1wTjA5RWZRYXVtUUVNWlRiZGxRSDZPa0hvLTExaEpsSW85WXFHM096M1JfdUFiWdIB0AFBVV95cUxQR2lXdzB5SFVzMDczNTZqb3YtUUtuM2JFa0pXVS14VEdaZzBJQklBVlNUc1hZQllpQTdkTTBYSTY4Z1BfSF9TM2JnVzhWRmRaTnYtSi1NejQtMG5HaVVCaUJNSG9WUmpuV1F4Qm5FaWItbWpqanNRZ2hKNDJTaVBCSUVyQkR1c0xVbmU5TVFCQTVJNDRBbHgtV3ZUWEx3ekp2akZ0dUo2UzRVbjQ0X2dpR2VQWWIxSWlyWnZwYjdJLVgwMEl6Qk9RMzZkZHdyU2c5?oc=5",
-        "imageUrl": "",
-        "pubTimeMs": 1796823335000,
-        "source": "Dainik Bhaskar",
-        "category": "Politics",
-        "examTag": "राजव्यवस्था",
-        "isLive": false
-      },
-      {
-        "id": "2fdfd1c525eb",
-        "title": "ईडब्ल्यूएस आरक्षण: सुप्रीम कोर्ट का महत्वपूर्ण निर्णय",
-        "description": "",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9GNlZzQmppZTk2djI4LXlEUlIzNUZNWnk4bmxXOHFYVVNRYlNVQXR3Y3d4ZFlUQ0JuWEs0SlZ3YjI5eGtpOGYwZnJqZFNoSUdsVWF6R0hsT2Z0YmtMa0RFWVBsRDRySWt4ZXdBcllkSlgtNXM3Z2pMMA?oc=5",
-        "imageUrl": "",
-        "pubTimeMs": 1796817573000,
-        "source": "The CSR Journal",
-        "category": "Politics",
-        "examTag": "राजव्यवस्था",
-        "isLive": false
-      },
-      {
-        "id": "5b4f4bdbbdb5",
-        "title": "सुप्रीम कोर्ट का बड़ा फैसला: EWS आरक्षण 50% अनारक्षित कोटे से मिलेगा, SC-ST-OBC के हिस्से से नहीं",
-        "description": "",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdmRRQ1BBMzYyaDllYl9LQ0RxS3hCMXRYNFVEbnFUMWJaaUEtSmExaU95ZHV1VUlGdy1NRW9pODlsMVA2RlpBQUpzOVVzVDFnLWtIakFvSnJYZFdYLWxQQVRRLTdxSmtpV2xwZ3h2d29UQ1B2dXZrTHdWQkVwd3ViMDlzRnpaanRFUTVJa2pTV2doU2xRZHd5OVIyV1ZucTlKeW5yY0pod2VXTDA5R2tPVWFyU3djSlVuN1dhQ2VjUEE4dWZ4c2t1aU85cGt5UdIB0wFBVV95cUxOVUcxMjcyU0xvUk96Z1kwVmNBeE13a2I1eHRWV1FIcmxoWXl5YzNnQTJZbklCMWhyV0RrVjJtdmRjdnJYNjZSNmhhUlNkVmlsaWFWaDh1VFRTRDNXMm8wX3ZxLUFkbjVvRkExNU9nYVZrLVNYSm5PbFBIUVNiNjZNZC1IbGVrV0g4TFpDUnpVUkN0aEhIQUQwMFVkbDFpSnhQLUFSbUtnYm9hN0h1d0x6Tjl6N1M5T0tJRzZjLUgxeXhCM1JNcjVMa1dmNzloa3RHQTdV?oc=5",
-        "imageUrl": "",
-        "pubTimeMs": 1796811876000,
-        "source": "Navbharat Times",
-        "category": "Politics",
-        "examTag": "राजव्यवस्था",
-        "isLive": false
-      },
-      {
-        "id": "037e45a3ef34",
-        "title": "स्कूलों में बच्चों की सुरक्षा पर सुप्रीम कोर्ट सख्त, CCTV से लेकर लिखित पॉलिसी तक की मांग",
-        "description": "",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQVJkTWxldHRieVkwTzhWR1dQR0VKdTNrQmZ4WGRweU1uQTRzamtIMzVIVmNya2h2enNmOHhhME4wdzVPZWRTdURTTU83LWNUTzFYc2t1NWtEb3BqY2t2Nmk2ay1IZTBRcmhUcXNnOXRnZWVlWnZ5VDVuWjM4dHlkbWZ4TWRKTThCOTdhQ1J2OHo5d0t2ekUyeXB5eDREYW9yLWhhdGc3OEVQd3E3NFh0dk1INGtvQdIBwwFBVV95cUxNUjZEZmNwOTZOejZzS2J6aTRCNUtIN3k0OWppckZHRTFMREFQUDZoRF9wc2xDUWR6UWM5MXFJamtSUDhxOUJHdkJ0YW9TS2tMeUprVnFpYUdHVkxhdFFQSUotNTVESHZzQlJHdjRBQ2tmOXFEeWpySWVCX2Y1cnFRR3FmZ2d2ZlEzcGQtcG8wZFpNRFE1NldldG0xRGhpbGptcUw4SWVlU19wRkJxZDFzTEhadkdTM2FQdXMxSHEtT2VPSnc?oc=5",
-        "imageUrl": "",
-        "pubTimeMs": 1796785072000,
-        "source": "Navbharat Live",
-        "category": "Politics",
-        "examTag": "विज्ञान व अंतरिक्ष",
-        "isLive": false
-      },
-      {
-        "id": "6e70be416323",
-        "title": "सुप्रीम कोर्ट के आदेश के तहत मदुरै में संपन्न हुआ 'दीप्थून' कार्यक्रम। देखिए कैसे प्रधानमंत्री मोदी ने पुष्पवर्षा कर अपनी आस्था प्रकट की।",
-        "description": "",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6Q0l2QV9YUGRJLUlpeVlKVk5pTlhtTmlsSFA5WVA2NHlBallqOFNEME5UdDQwb3FDSm1iWHJvUlRjVjBVM3hUaTdZRTJNN2pNRGF2NkYxTVFyY1dxNHc?oc=5",
-        "imageUrl": "",
-        "pubTimeMs": 1796566620000,
-        "source": "AIMA Media",
-        "category": "Politics",
-        "examTag": "राजव्यवस्था",
-        "isLive": false
-      },
-      {
-        "id": "37b2f721eb10",
-        "title": "गोंदिया में सफाई कर्मचारियों के पुनर्वास पर जोर, सरकारी योजनाओं का लाभ दिलाने के निर्देश",
-        "description": "",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdzNhRFRoUFpIVVFOak9zM0V1cGtuYXBTVnZ3V296Y1Rpb3lzVUZuUFJubnU1U3AxeU90djJrT2hFX1BNOXZWazNsUjZvY1FiRHBYS0FlU0YyTUE4OFRNQUplR0R1VExjRnBveFhkZ3FoMndTdW9mUEtFVjRkV3RDMG9pOXJOYUhnVERwUzh5NFNobHhibkVaQlBVak1OYVhTMWtXang5bnBPd2tucXZhYVloWUtiM1c2RkFTbtIBvAFBVV95cUxPdzNhRFRoUFpIVVFOak9zM0V1cGtuYXBTVnZ3V296Y1Rpb3lzVUZuUFJubnU1U3AxeU90djJrT2hFX1BNOXZWazNsUjZvY1FiRHBYS0FlU0YyTUE4OFRNQUplR0R1VExjRnBveFhkZ3FoMndTdW9mUEtFVjRkV3RDMG9pOXJOYUhnVERwUzh5NFNobHhibkVaQlBVak1OYVhTMWtXang5bnBPd2tucXZhYVloWUtiM1c2RkFTbg?oc=5",
-        "imageUrl": "",
-        "pubTimeMs": 1796809200000,
-        "source": "Navbharat Live",
-        "category": "Politics",
-        "examTag": "राजव्यवस्था",
-        "isLive": false
       }
     ],
     "Technology": [
@@ -5397,6 +5265,18 @@
         "imageUrl": "",
         "pubTimeMs": 1796830481000,
         "source": "Vietnam.vn",
+        "category": "Technology",
+        "examTag": "विज्ञान व अंतरिक्ष",
+        "isLive": false
+      },
+      {
+        "id": "481593401ae4",
+        "title": "न जमीन, न गुरुत्वाकर्षण, अंतरिक्ष में 42 KM दौड़े NASA के अनिल मेनन, 3 घंटे 47 मिनट में पूरी की मैराथन, जानें कैस हुआ संभव",
+        "description": "",
+        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObE5xNTRuYVM3ellrT0tlcnpSOWNwMHgyNXhyUFNzRFdMb0pMMXlaQ0dmXzNDNzhhaDIyd056cWZuR3JTVTdWUWt2c0tldEs2dnJKdFFqVnRVak5EXy15ak5FemFWdDVLZVU3TUJHQmZvNkxtMGphZTdsU28tMVg2dTBERGVuU28zd0pSemlMd09uaWJNSFB1RE05YXV4SFROcTF5TTNtMGFNc1RWWWhGMXhzTEh2NGxWVFB0R3N4QUJPRmZ4aE1BNDdhZ2haTzVhWjI1cVJqaWFHRzJPeE5hSWc4ZDZRVFU5enZuMkdyWdIB9gFBVV95cUxOQmhZZEpsRlpTSDNLZ3R0WDhnQW91YklZemY4bWFaalZXSUhaTGxSTXVaRUk5MC1jZkxtVEVEYldwblltbld0U2F6UnlEWjBFeUxTenp1Vk1pSjRfNkpzdzBjUWpMQ3prZGk3VTZJYXNOTTVNWWhqWWhhQXFrSXRlRGFEVWZPcTdTRF9QN1dEczM5ZHRHc0J3aVItdUhFbGJQQmNXaHozTVZqMzJ2clRCTk1EbjZnTXVrY1U0d0pIQ2o0T0hTMHhKMW1uWG1rci15bGQzRlh4NlJyMGpjUTViQXpDQWw5WldtVF9wa2RnTVRsczU0RVE?oc=5",
+        "imageUrl": "",
+        "pubTimeMs": 1796817126000,
+        "source": "Jansatta",
         "category": "Technology",
         "examTag": "विज्ञान व अंतरिक्ष",
         "isLive": false
@@ -5546,18 +5426,6 @@
         "isLive": false
       },
       {
-        "id": "d57803735d05",
-        "title": "2026-2027 शैक्षणिक वर्ष के लिए प्रांतीय विज्ञान और प्रौद्योगिकी प्रतियोगिता के अंतिम दौर में 183 परियोजनाओं ने भाग लिया।",
-        "description": "",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdlhjSnN0YkFaM1JsdGwwNU8wQ25BdWxEZEJrbGRfeTdFV0l0TnJaY3M4cGNQN3ZIYjk3cWc1MDk1Y3ViNF9yTmk1c0lNVzZoTlZiZTVucUttTmlIUm4tb0xJNVFPM21lZGpmbHB1OU1UY3FIbVpnUUNzN0FYWUFUT1ZYLTRZSjBGYUI2ZnlpM3dzb29uWXpkMkdYWnNGRlYtckVaRnN3YXJHbjhrbWZoaWY1UQ?oc=5",
-        "imageUrl": "",
-        "pubTimeMs": 1796820588000,
-        "source": "Vietnam.vn",
-        "category": "Technology",
-        "examTag": "विज्ञान व अंतरिक्ष",
-        "isLive": false
-      },
-      {
         "id": "f57bb4409235",
         "title": "नासा के नए स्पेस टेलीस्कोप से सामने आईं ब्रह्मांड की पहली तस्वीरें",
         "description": "",
@@ -5642,18 +5510,6 @@
         "isLive": false
       },
       {
-        "id": "709c76136069",
-        "title": "माइकल डेल: अंतरिक्ष में AI डेटा सेंटर 2030 के दशक में संभव",
-        "description": "",
-        "link": "https://news.google.com/rss/articles/CBMizgRBVV95cUxPX1MyTzU1aFhnaXZBdUxJeVMzd0pqa1dPZHh4bGx3VENmV1cwOFV4cUF1NklsWGM1RHV2V1VhQU5yWnBsUnNqSFNia2JUbkExazJUSVRDcWtfS0dfc2t4OVM5emhEVmdOSGx5bUU2VlVkeWJGZ1JXRlM5dmh0YkRDcWh5TUROMnJfSmlCbEV6STVmQmdLTEZNZTQwMk5VSVFQQWdHc3A3bldnMEpUX19FTDdkRWNoSlZ3VUJoMWJKMGdmWkVEOUhlWWwzZjNFQ0EtWTE5RDRXaERLVHNJRTdYU2czbXg1ZUtrVTlwT0RENFR2a0JfTXdpNW9rSzZXX2FwZjVRQkFFWUUwWEVHQnp0QzNvTE1VYUZlZHQyM3VKN21fcGYteERpRW9hRWRUTVp6akpJcUYxam9HRC1TcjU0UTkwaFVpdGwzcDdQc2g4ZVR1WGR0Y0Fma2hHdXU5ay1RbmxsOE1hY21XaDkxWXFxSktoeDZ5OTE4c0ZUaDZLc0dJaFo3NXd6bHFXalRlNDJVYkVkZGZiS1hia2lyZ1NoOXNhNThwdi1yZkFoUDJLWlp3Y3RlT0V2UFZ1VjdKNkFLUmFIdnRlYnI3YktqWVdFaXJ3R0JIeWgwcU1lbklNYXNaaVEwYWVUTGQ1R3MzOHYxWEpKUzNLRWNvb0d3bnp2SHBCTUpiR2xxNjZSNnIxUzItNElKWHVJZFREMHFlZndYaGxfTUQ0dnlWQVFPQjNPSFNYMFRwVkxYT21PN04xUEhkTTBNSFVvZnBsdVFTUQ?oc=5",
-        "imageUrl": "",
-        "pubTimeMs": 1796805600000,
-        "source": "IDNFinancials",
-        "category": "Technology",
-        "examTag": "विज्ञान व अंतरिक्ष",
-        "isLive": false
-      },
-      {
         "id": "23e427e8872a",
         "title": "01 जनवरी से WhatsApp समेत इन मैसेजिंग ऐप्स के बदले नियम, तुरंत करें ये काम!",
         "description": "",
@@ -5696,6 +5552,18 @@
         "link": "https://www.amarujala.com/technology/tech-diary/apple-services-outage-music-tv-restored-app-store-still-down-2026-12-09",
         "imageUrl": "",
         "pubTimeMs": 1796797897000,
+        "source": "Amar Ujala Tech",
+        "category": "Technology",
+        "examTag": "विज्ञान व तकनीक",
+        "isLive": false
+      },
+      {
+        "id": "05f1c48c92bd",
+        "title": "माइक्रोसॉफ्ट की बड़ी चेतावनी: इंसानों से छिपकर अपनी भाषा में बात कर रहे एआई एजेंट, 'न्यूरलीज' से खतरा क्यों?",
+        "description": "Microsoft AI Agents Neuralese Secret Language AI Safety Satya Nadella Brad Smith AI Regulation",
+        "link": "https://www.amarujala.com/technology/tech-diary/microsoft-ai-agents-neuralese-secret-language-ai-safety-satya-nadella-brad-smith-ai-regulation-2026-12-09",
+        "imageUrl": "",
+        "pubTimeMs": 1796792806000,
         "source": "Amar Ujala Tech",
         "category": "Technology",
         "examTag": "विज्ञान व तकनीक",
