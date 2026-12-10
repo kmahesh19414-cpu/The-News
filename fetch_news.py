@@ -1,6 +1,7 @@
+import base64
 import concurrent.futures
-import datetime
 import email.utils
+import gzip
 import hashlib
 import html
 import json
@@ -8,853 +9,1038 @@ import os
 import re
 import ssl
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
 
-CATEGORIES = [
-    "All",
-    "Alwar",
-    "Rajasthan",
-    "National",
-    "Geography",
-    "Politics",
-    "Technology",
-    "Economy",
-    "Sports",
-    "World",
-]
+OUTPUT_FILE = "news.json"
+USER_AGENT = (
+    "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36"
+)
 
-BLOCKED_KEYWORDS = [
-    "बॉलीवुड", "अभिनेता", "अभिनेत्री", "सेंसर बोर्ड", "फिल्म", "बॉक्स ऑफिस",
-    "रियलिटी शो", "बिग बॉस", "राशिफल", "ज्योतिष", "कुंडली", "पंचांग", "तलाक", "लव लाइफ",
-    "अफेयर", "बिकिनी", "वायरल वीडियो", "सीरियल", "ट्रेलर", "टीजर", "हनीमून",
-    "रेप", "कत्ल", "खुदकुशी", "मर्डर", "हत्याकांड", "बलात्कार", "सुसाइड",
-    "सट्टा", "मटका", "ड्रीम11", "फैंटेसी टीम", "बेस्ट ऑफर", "बंपर छूट",
-    "स्मार्टफोन", "गेमिंग", "वीडियो गेम", "जीटीए", "पबजी", "फ्री फायर",
-    "रिचार्ज", "प्रीपेड", "पोस्टपेड", "ब्रॉडबैंड", "एयरफाइबर", "स्मार्ट टीवी",
-    "ईयरबड्स", "स्मार्टवॉच", "आईफोन", "वनप्लस", "रेडमी", "रियलमी", "वीवो", "ओप्पो",
-    "bollywood", "bigg boss", "box office", "celebrity", "actress", "actor",
-    "horoscope", "astrology", "zodiac", "panchang", "trailer", "teaser", "gossip",
-    "viral video", "reality show", "tv serial", "divorce", "dating",
-    "wedding pics", "fashion week", "bikini", "murder", "rape", "suicide",
-    "satta", "matka", "dream11", "fantasy team", "betting tips",
-    "movie review", "ott release", "gta 6", "video game", "playstation",
-    "samsung galaxy", "iphone", "oneplus", "redmi", "realme", "recharge plan",
-    "prepaid plan", "smart tv", "earbuds", "smartwatch", "unboxing", "sale offer",
-]
+SSL_CTX = ssl.create_default_context()
+SSL_CTX.check_hostname = False
+SSL_CTX.verify_mode = ssl.CERT_NONE
+
+# ---------------------------------------------------------------------------
+# RSS FEEDS CONFIGURATION (Hindi + English, Alwar & Rajasthan Priority)
+# ---------------------------------------------------------------------------
+FEEDS = {
+    "hi": {
+        "Alwar": [
+            "https://news.google.com/rss/search?q=%E0%A4%85%E0%A4%B2%E0%A4%B5%E0%A4%B0+when:7d&hl=hi&gl=IN&ceid=IN:hi",
+            "https://news.google.com/rss/search?q=%E0%A4%85%E0%A4%B2%E0%A4%B5%E0%A4%B0+%E0%A4%A6%E0%A5%88%E0%A4%A8%E0%A4%BF%E0%A4%95+%E0%A4%AD%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%B0+when:7d&hl=hi&gl=IN&ceid=IN:hi",
+            "https://news.google.com/rss/search?q=%E0%A4%AD%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%A1%E0%A4%BC%E0%A5%80+OR+%E0%A4%AC%E0%A4%B9%E0%A4%B0%E0%A5%8B%E0%A4%A1%E0%A4%BC+OR+%E0%A4%A8%E0%A5%80%E0%A4%AE%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%BE+OR+%E0%A4%B8%E0%A4%B0%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BE+when:7d&hl=hi&gl=IN&ceid=IN:hi",
+            "https://news.google.com/rss/search?q=%E0%A4%96%E0%A5%88%E0%A4%B0%E0%A4%A5%E0%A4%B2+%E0%A4%A4%E0%A4%BF%E0%A4%9C%E0%A4%BE%E0%A4%B0%E0%A4%BE+OR+%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%97%E0%A4%A2%E0%A4%BC+%E0%A4%85%E0%A4%B2%E0%A4%B5%E0%A4%B0+when:7d&hl=hi&gl=IN&ceid=IN:hi",
+        ],
+        "Rajasthan": [
+            "https://hindi.news18.com/commonfeeds/v1/hin/rss/rajasthan.xml",
+            "https://www.amarujala.com/rss/rajasthan.xml",
+            "https://news.google.com/rss/search?q=%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A4%BE%E0%A4%A8+%E0%A4%A8%E0%A5%8D%E0%A4%AF%E0%A5%82%E0%A4%9C+when:3d&hl=hi&gl=IN&ceid=IN:hi",
+        ],
+        "National": [
+            "https://feeds.feedburner.com/ndtvkhabar-latest",
+            "https://hindi.news18.com/commonfeeds/v1/hin/rss/nation.xml",
+            "https://www.amarujala.com/rss/india-news.xml",
+            "https://feeds.bbci.co.uk/hindi/rss.xml",
+        ],
+        "World": [
+            "https://www.amarujala.com/rss/world.xml",
+            "https://hindi.news18.com/commonfeeds/v1/hin/rss/world.xml",
+        ],
+        "Economy": [
+            "https://www.amarujala.com/rss/business.xml",
+            "https://hindi.news18.com/commonfeeds/v1/hin/rss/business.xml",
+        ],
+        "Sports": [
+            "https://www.amarujala.com/rss/sports.xml",
+            "https://hindi.news18.com/commonfeeds/v1/hin/rss/sports.xml",
+        ],
+        "Technology": [
+            "https://www.amarujala.com/rss/technology.xml",
+            "https://hindi.news18.com/commonfeeds/v1/hin/rss/tech.xml",
+        ],
+        "Entertainment": [
+            "https://www.amarujala.com/rss/entertainment.xml",
+        ],
+    },
+    "en": {
+        "Alwar": [
+            "https://news.google.com/rss/search?q=Alwar+Rajasthan+when:7d&hl=en-IN&gl=IN&ceid=IN:en",
+            "https://news.google.com/rss/search?q=Bhiwadi+OR+Neemrana+OR+Sariska+OR+Behror+OR+Khairthal+when:7d&hl=en-IN&gl=IN&ceid=IN:en",
+        ],
+        "Rajasthan": [
+            "https://news.google.com/rss/search?q=Rajasthan+news+when:3d&hl=en-IN&gl=IN&ceid=IN:en",
+            "https://timesofindia.indiatimes.com/rssfeeds/3012544.cms",
+        ],
+        "National": [
+            "https://feeds.feedburner.com/ndtvnews-india-news",
+            "https://www.thehindu.com/news/national/feeder/default.rss",
+            "https://indianexpress.com/section/india/feed/",
+        ],
+        "World": [
+            "https://feeds.bbci.co.uk/news/world/rss.xml",
+            "https://www.thehindu.com/news/international/feeder/default.rss",
+        ],
+        "Economy": [
+            "https://www.livemint.com/rss/economy",
+            "https://feeds.feedburner.com/ndtvprofit-latest",
+        ],
+        "Technology": [
+            "https://feeds.feedburner.com/gadgets360-latest",
+            "https://www.thehindu.com/sci-tech/technology/feeder/default.rss",
+        ],
+        "Sports": [
+            "https://feeds.feedburner.com/ndtvsports-latest",
+            "https://www.thehindu.com/sport/feeder/default.rss",
+        ],
+        "Science": [
+            "https://www.thehindu.com/sci-tech/science/feeder/default.rss",
+        ],
+    },
+}
 
 ALWAR_KEYWORDS = [
     "अलवर", "भिवाड़ी", "नीमराणा", "बहरोड़", "तिजारा", "सरिस्का", "रामगढ़",
     "खैरथल", "राजगढ़", "थानागाजी", "मुंडावर", "बानसूर", "कठूमर", "लक्ष्मणगढ़",
-    "किशनगढ़ बास", "कोटकासिम", "टपूकड़ा", "मालाखेड़ा", "उमरैण", "बाला किला",
-    "सिलीसेढ़", "गोविंदगढ़", "रैणी", "शाहजहांपुर", "नौगांवा", "बड़ौदामेव",
+    "किशनगढ़ बास", "कोटकासिम", "टपूकड़ा", "मालाखेड़ा", "सिलीसेढ़", "गोविंदगढ़",
     "alwar", "bhiwadi", "neemrana", "behror", "tijara", "sariska", "ramgarh",
     "khairthal", "rajgarh", "thanagazi", "mundawar", "bansur", "kathumar",
-    "laxmangarh", "kishangarh bas", "kotkasim", "tapukara", "malakhera",
-    "bala qila", "siliserh", "govindgarh", "shahjahanpur",
+    "laxmangarh", "kishangarh bas", "kotkasim", "tapukara", "malakhera", "siliserh",
 ]
 
-RAJASTHAN_KEYWORDS = [
-    "राजस्थान", "जयपुर", "जोधपुर", "उदयपुर", "कोटा", "अजमेर", "बीकानेर",
-    "भरतपुर", "सीकर", "झुंझुनू", "दौसा", "करौली", "सवाई माधोपुर", "भीलवाड़ा",
-    "पाली", "नागौर", "चूरू", "हनुमानगढ़", "श्रीगंगानगर", "बाड़मेर", "जैसलमेर",
-    "भजनलाल शर्मा", "राजस्थान सरकार", "जयपुर हाईकोर्ट", "आरपीएससी", "रीट",
-    "rajasthan", "jaipur", "jodhpur", "udaipur", "kota", "ajmer", "bikaner",
-    "bharatpur", "sikar", "jhunjhunu", "dausa", "bhilwara", "jaisalmer",
-    "bhajanlal sharma", "rajasthan government", "rpsc", "rajasthan high court",
+# Phrases that indicate paywall/lock banners, app promos, or unrelated widgets
+JUNK_PHRASES = [
+    "पढ़ें पूरी खबर दैनिक भास्कर ऐप पर",
+    "दैनिक भास्कर ऐप पर पढ़ें",
+    "दैनिक भास्कर ऐप डाउनलोड",
+    "भास्कर ऐप डाउनलोड",
+    "पूरी खबर पढ़ने के लिए",
+    "खबरें और भी हैं",
+    "ये भी पढ़ें",
+    "यह भी पढ़ें",
+    "ये भी पढ़ें",
+    "यह भी पढ़ें",
+    "और पढ़ें",
+    "ताजा खबरों के लिए",
+    "व्हाट्सएप चैनल",
+    "टेलीग्राम चैनल",
+    "गूगल न्यूज़ पर",
+    "ऐप डाउनलोड करें",
+    "सब्सक्राइब करें",
+    "डिस्क्लेमर",
+    "अस्वीकरण",
+    "कॉपीराइट",
+    "फॉलो करें",
+    "इमेज कैप्शन",
+    "इमेज स्रोत",
+    "also read",
+    "read also",
+    "must read",
+    "click here",
+    "download the app",
+    "download app",
+    "subscribe to",
+    "all rights reserved",
+    "copyright ©",
+    "follow us on",
+    "join our whatsapp",
+    "join whatsapp",
+    "google news",
+    "privacy policy",
+    "terms of use",
+    "cookie policy",
+    "advertisement",
+    "disclaimer:",
+    "image source,",
+    "image caption,",
+    "skip to content",
 ]
 
-GEO_KEYWORDS = [
-    "भूगोल", "नदी", "पर्वत", "हिमालय", "अरावली", "जलवायु", "मानसून", "चक्रवात", "भूकंप",
-    "ज्वालामुखी", "ग्लेशियर", "पर्यावरण", "वन्यजीव", "राष्ट्रीय उद्यान", "महासागर",
-    "प्रदूषण", "वायु गुणवत्ता", "बाढ़", "सूखा", "मौसम विभाग", "रामसर", "जैव विविधता",
-    "geography", "river", "mountain", "himalaya", "aravalli", "climate", "monsoon", "cyclone",
-    "earthquake", "volcano", "glacier", "environment", "wildlife", "national park",
-    "ocean", "forest", "biodiversity", "wetland", "ramsar", "weather", "pollution", "aqi",
+BAD_IMAGE_TOKENS = [
+    "favicon", "logo", "sprite", "icon", "avatar", "author", "profile",
+    "1x1", "pixel", "blank", "placeholder", "spacer", "loader", "spinner",
+    "badge", "emoji", "whatsapp", "facebook", "twitter", "instagram", "youtube",
+    "telegram", "share", "play-store", "app-store", "google-news", "doubleclick",
+    "googlesyndication", "ads/", "/ads", "adservice", "tracking", "scorecard",
+    "grey-placeholder", "default-img", "no-image", "newsletter", "subscribe",
+    "lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc",
+    "gstatic.com",
 ]
 
-POLITY_KEYWORDS = [
-    "संविधान", "सुप्रीम कोर्ट", "उच्च न्यायालय", "हाईकोर्ट", "संसद", "लोकसभा",
-    "राज्यसभा", "विधेयक", "अधिनियम", "राष्ट्रपति", "प्रधानमंत्री", "चुनाव आयोग",
-    "राज्यपाल", "सरकारी योजना", "मंत्रालय", "कैबिनेट", "नीति आयोग", "अनुच्छेद",
-    "केंद्र सरकार", "संशोधन", "कानून", "अध्यादेश",
-    "constitution", "supreme court", "high court", "parliament", "lok sabha",
-    "rajya sabha", "bill", "act", "president", "prime minister", "election commission",
-    "governor", "scheme", "yojana", "ministry", "cabinet", "niti aayog", "amendment",
-    "judiciary", "policy", "governance",
+UNRELATED_JSON_KEYS = {
+    "related", "relatedstories", "relatednews", "morenews", "recommendations",
+    "recommended", "trending", "popular", "latestnews", "sidebar", "footer",
+    "header", "navigation", "menu", "nextstory", "prevstory", "alsosee",
+    "morefrom", "topstories", "breakingnews", "playlist", "upnext",
+}
+
+TITLE_STOP_WORDS = {
+    "the", "and", "for", "with", "from", "that", "this", "into", "over", "after",
+    "news", "breaking", "live", "update", "updates", "india", "hindi", "alwar", "rajasthan",
+    "और", "के", "की", "का", "में", "से", "को", "पर", "ने", "है", "हैं", "था", "थी", "थे",
+    "लिए", "किया", "कहा", "हुआ", "हुई", "रहा", "रही", "नहीं", "अब", "तक", "बाद", "साथ",
+    "एक", "दो", "तीन", "इस", "उस", "भी", "ही", "तो", "या", "कि", "गया", "गई", "गए", "अलवर", "न्यूज़",
+}
+
+# Precompiled regexes
+LD_JSON_RE = re.compile(r'<script[^>]*type=["\']application/ld\+json["\'][^>]*>([\s\S]*?)</script>', re.I)
+NEXT_DATA_RE = re.compile(r'<script[^>]*id=["\']__NEXT_DATA__["\'][^>]*>([\s\S]*?)</script>', re.I)
+ARTICLE_TAG_RE = re.compile(r'<article\b[^>]*>([\s\S]*?)</article>', re.I)
+MAIN_TAG_RE = re.compile(r'<main\b[^>]*>([\s\S]*?)</main>', re.I)
+NOISE_BLOCK_RE = re.compile(
+    r'<(script|style|noscript|header|footer|nav|aside|form|svg|iframe|button|figcaption)\b[^>]*>[\s\S]*?</\1>',
+    re.I,
+)
+P_TAG_RE = re.compile(r'<p\b[^>]*>([\s\S]*?)</p>', re.I)
+IMG_TAG_RE = re.compile(r'<img\b[^>]*>', re.I)
+IMG_ATTR_RES = [
+    re.compile(r'\bdata-src=["\']([^"\']+)["\']', re.I),
+    re.compile(r'\bdata-original=["\']([^"\']+)["\']', re.I),
+    re.compile(r'\bdata-lazy-src=["\']([^"\']+)["\']', re.I),
+    re.compile(r'\bdata-img-src=["\']([^"\']+)["\']', re.I),
+    re.compile(r'\bsrc=["\']([^"\']+)["\']', re.I),
 ]
-
-SCITECH_KEYWORDS = [
-    "इसरो", "नासा", "अंतरिक्ष", "उपग्रह", "रॉकेट", "मिसाइल", "डीआरडीओ", "टेलीस्कोप",
-    "वैज्ञानिक", "विज्ञान", "कृत्रिम बुद्धिमत्ता", "सैटेलाइट", "चंद्रयान", "गगनयान",
-    "रक्षा", "नौसेना", "वायुसेना", "थलसेना", "परमाणु", "सौर ऊर्जा", "सेमीकंडक्टर",
-    "isro", "nasa", "space", "satellite", "rocket", "missile", "drdo", "telescope",
-    "science", "scientist", "quantum", "artificial intelligence", "spacecraft",
-    "defence", "defense", "navy", "air force", "nuclear", "solar", "renewable",
-    "vaccine", "semiconductor", "cyber", "orbit",
+WIDTH_RE = re.compile(r'\bwidth=["\']?(\d+)', re.I)
+HEIGHT_RE = re.compile(r'\bheight=["\']?(\d+)', re.I)
+OG_IMG_RES = [
+    re.compile(r'<meta[^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\'][^>]+content=["\']([^"\']+)["\']', re.I),
+    re.compile(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\']', re.I),
 ]
-
-ECONOMY_KEYWORDS = [
-    "आरबीआई", "रिजर्व बैंक", "बजट", "जीडीपी", "मुद्रास्फीति", "महंगाई", "अर्थव्यवस्था",
-    "निर्यात", "आयात", "जीएसटी", "आयकर", "रेपो रेट", "व्यापार", "निवेश", "शेयर बाजार",
-    "विश्व बैंक", "आईएमएफ", "यूपीआई", "रुपया", "सेबी", "बैंकिंग", "सेंसेक्स", "निफ्टी",
-    "rbi", "reserve bank", "budget", "gdp", "inflation", "economy", "economic",
-    "export", "import", "gst", "income tax", "repo rate", "trade", "investment",
-    "world bank", "imf", "upi", "rupee", "fiscal", "sebi", "monetary", "banking",
+OG_VIDEO_RES = [
+    re.compile(r'<meta[^>]+(?:property|name)=["\'](?:og:video:secure_url|og:video:url|og:video)["\'][^>]+content=["\']([^"\']+)["\']', re.I),
+    re.compile(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name)=["\'](?:og:video:secure_url|og:video:url|og:video)["\']', re.I),
 ]
-
-WORLD_KEYWORDS = [
-    "संयुक्त राष्ट्र", "यूनेस्को", "जी20", "ब्रिक्स", "नाटो", "शिखर सम्मेलन",
-    "द्विपक्षीय", "संधि", "विदेश नीति", "अंतरराष्ट्रीय", "विदेश मंत्री", "अमेरिका",
-    "चीन", "रूस", "यूरोप", "जापान", "इजरायल", "ईरान", "यूक्रेन", "क्वाड",
-    "united nations", "unesco", "g20", "g7", "brics", "nato", "quad", "asean",
-    "summit", "treaty", "bilateral", "diplomatic", "foreign", "global",
-    "international", "geopolitics", "ukraine", "russia", "china", "europe",
-]
-
-SPORTS_KEYWORDS = [
-    "पुरस्कार", "नोबेल", "भारत रत्न", "पद्मश्री", "पद्म भूषण", "ओलंपिक",
-    "एशियाई खेल", "विश्व कप", "चैंपियन", "स्वर्ण पदक", "खेल रत्न", "अर्जुन पुरस्कार",
-    "शतरंज", "एथलेटिक्स", "हॉकी", "बैडमिंटन", "क्रिकेट", "बीसीसीआई", "आईसीसी", "फीफा",
-    "award", "nobel", "bharat ratna", "padma", "olympic", "asian games", "world cup",
-    "championship", "gold medal", "chess", "athletics", "hockey", "badminton",
-    "cricket", "fifa", "icc", "trophy", "tournament",
-]
-
-IMG_PATTERN = re.compile(r'<img[^>]+(?:src|data-src)=["\']([^"\']+)["\']', re.IGNORECASE)
-OG_IMG_PATTERNS = [
-    re.compile(r'<meta[^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\'][^>]+content=["\']([^"\']+)["\']', re.IGNORECASE),
-    re.compile(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\']', re.IGNORECASE),
-]
-TAG_PATTERN = re.compile(r"<[^>]+>")
-SCRIPT_STYLE_PATTERN = re.compile(r"<(script|style)[^>]*>[\s\S]*?</\1>", re.IGNORECASE)
-URL_PATTERN = re.compile(r"https?://\S+")
-SPACE_PATTERN = re.compile(r"\s+")
-TOKEN_SPLIT = re.compile(r"[^\w\u0900-\u097F]+")
+VIDEO_SRC_RE = re.compile(r'(?:src|data-src|contentUrl)["\']?\s*[:=]\s*["\'](https?://[^"\'\s<>]+?(?:\.mp4|\.m3u8)(?:\?[^"\'\s<>]*)?)["\']', re.I)
+TAG_STRIP_RE = re.compile(r'<[^>]+>')
+URL_RE = re.compile(r'https?://\S+')
+DEVANAGARI_RE = re.compile(r'[\u0900-\u097F]')
 
 
-def load_previous_news(path: str = "news.json") -> dict:
-    if not os.path.exists(path):
-        return {}
+# ---------------------------------------------------------------------------
+# HTTP HELPERS
+# ---------------------------------------------------------------------------
+def http_get(url, timeout=10, headers=None, max_bytes=450_000):
+    hdrs = {
+        "User-Agent": USER_AGENT,
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "hi-IN,hi;q=0.9,en-IN;q=0.8,en;q=0.7",
+        "Accept-Encoding": "gzip",
+    }
+    if headers:
+        hdrs.update(headers)
+    req = urllib.request.Request(url, headers=hdrs)
+    with urllib.request.urlopen(req, timeout=timeout, context=SSL_CTX) as resp:
+        final_url = resp.geturl()
+        raw = resp.read(max_bytes)
+        enc = (resp.headers.get("Content-Encoding") or "").lower()
+        if "gzip" in enc:
+            try:
+                raw = gzip.decompress(raw)
+            except Exception:
+                pass
+        return final_url, raw.decode("utf-8", errors="ignore")
+
+
+def http_post(url, data_bytes, timeout=10, headers=None):
+    hdrs = {
+        "User-Agent": USER_AGENT,
+        "Accept-Encoding": "gzip",
+    }
+    if headers:
+        hdrs.update(headers)
+    req = urllib.request.Request(url, data=data_bytes, headers=hdrs, method="POST")
+    with urllib.request.urlopen(req, timeout=timeout, context=SSL_CTX) as resp:
+        raw = resp.read(300_000)
+        enc = (resp.headers.get("Content-Encoding") or "").lower()
+        if "gzip" in enc:
+            try:
+                raw = gzip.decompress(raw)
+            except Exception:
+                pass
+        return raw.decode("utf-8", errors="ignore")
+
+
+# ---------------------------------------------------------------------------
+# GOOGLE NEWS URL RESOLVER (Base64 + Modern batchexecute)
+# ---------------------------------------------------------------------------
+def resolve_google_news_url(url):
+    if not url or "news.google.com" not in url:
+        return url
+
+    # Extract article token from /rss/articles/<token> or /articles/<token>
+    m = re.search(r'/(?:rss/)?articles/([^/?]+)', url)
+    if not m:
+        return url
+    token = m.group(1)
+
+    # Method 1: Fast legacy base64 protobuf decode
     try:
-        with open(path, "r", encoding="utf-8") as f:
-            data = json.load(f)
-            return data if isinstance(data, dict) else {}
+        padded = token + "=" * (-len(token) % 4)
+        decoded = base64.urlsafe_b64decode(padded)
+        text = decoded.decode("latin-1", errors="ignore")
+        url_match = re.search(r'https?://[^\x00-\x20\x7f-\xff"\'<>]+', text)
+        if url_match:
+            cand = url_match.group(0)
+            if "news.google.com" not in cand and "AU_yqL" not in cand:
+                return cand
     except Exception:
-        return {}
+        pass
 
+    # Method 2: Modern Google News batchexecute decode
+    try:
+        page_url = f"https://news.google.com/articles/{token}?hl=hi&gl=IN&ceid=IN:hi"
+        final_u, page_html = http_get(page_url, timeout=8, max_bytes=250_000)
+        if final_u and "news.google.com" not in final_u and "consent.google." not in final_u:
+            return final_u
 
-def google_news_url(query: str, is_hindi: bool, days: int = 3) -> str:
-    encoded = urllib.parse.quote_plus(f"{query} when:{days}d")
-    if is_hindi:
-        return f"https://news.google.com/rss/search?q={encoded}&hl=hi&gl=IN&ceid=IN:hi"
-    return f"https://news.google.com/rss/search?q={encoded}&hl=en-IN&gl=IN&ceid=IN:en"
+        sg_m = re.search(r'data-n-a-sg="([^"]+)"', page_html)
+        ts_m = re.search(r'data-n-a-ts="([^"]+)"', page_html)
+        if sg_m and ts_m:
+            sg = sg_m.group(1)
+            ts = int(ts_m.group(1))
+            inner_payload = [
+                "garturlreq",
+                [
+                    ["X", "X", ["X", "X"], None, None, 1, 1, "IN:hi", None, 1, None, None, None, None, None, 0, 1],
+                    "X", "X", 1, [1, 1, 1], 1, 1, None, 0, 0, None, 0,
+                ],
+                token,
+                ts,
+                sg,
+            ]
+            f_req = json.dumps([[["Fbv4je", json.dumps(inner_payload), None, "generic"]]])
+            body = urllib.parse.urlencode({"f.req": f_req}).encode("utf-8")
+            resp_txt = http_post(
+                "https://news.google.com/_/DotsSplashUi/data/batchexecute",
+                body,
+                timeout=8,
+                headers={
+                    "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8",
+                    "Referer": "https://news.google.com/",
+                },
+            )
+            for line in resp_txt.splitlines():
+                line = line.strip()
+                if not line.startswith("["):
+                    continue
+                try:
+                    outer = json.loads(line)
+                    for entry in outer:
+                        if isinstance(entry, list) and len(entry) >= 3 and entry[0] == "wrb.fr" and entry[2]:
+                            inner_res = json.loads(entry[2])
+                            if isinstance(inner_res, list) and len(inner_res) >= 2 and isinstance(inner_res[1], str):
+                                resolved = inner_res[1].strip()
+                                if resolved.startswith("http") and "news.google.com" not in resolved:
+                                    return resolved
+                except Exception:
+                    continue
+    except Exception:
+        pass
 
-
-def get_feeds(category: str, is_hindi: bool):
-    if is_hindi:
-        mapping = {
-            "Alwar": [
-                ("Alwar Live", google_news_url("अलवर समाचार OR अलवर जिला OR अलवर शहर", True, days=7)),
-                ("Alwar Local", google_news_url("अलवर OR सरिस्का OR भिवाड़ी OR नीमराणा OR बहरोड़ OR तिजारा OR खैरथल", True, days=7)),
-                ("Alwar Portals", google_news_url("अलवर site:patrika.com OR site:bhaskar.com OR site:amarujala.com OR site:livehindustan.com OR site:news18.com", True, days=7)),
-                ("Amar Ujala RJ", "https://www.amarujala.com/rss/rajasthan.xml"),
-                ("Zee Rajasthan", "https://zeenews.india.com/hindi/india/rajasthan.xml"),
-            ],
-            "Rajasthan": [
-                ("Amar Ujala RJ", "https://www.amarujala.com/rss/rajasthan.xml"),
-                ("Zee Rajasthan", "https://zeenews.india.com/hindi/india/rajasthan.xml"),
-                ("Rajasthan Live", google_news_url("राजस्थान समाचार OR जयपुर OR अलवर OR राजस्थान सरकार", True, days=4)),
-                ("Rajasthan Jobs & Schemes", google_news_url("राजस्थान योजना OR RPSC OR जयपुर हाईकोर्ट OR राजस्थान मौसम", True, days=5)),
-            ],
-            "National": [
-                ("NDTV India", "https://feeds.feedburner.com/ndtvkhabar-india"),
-                ("Navbharat", "https://navbharattimes.indiatimes.com/rssfeeds/1564454.cms"),
-                ("Amar Ujala", "https://www.amarujala.com/rss/india-news.xml"),
-                ("BBC Hindi", "https://feeds.bbci.co.uk/hindi/rss.xml"),
-            ],
-            "Geography": [
-                ("Zee Science", "https://zeenews.india.com/hindi/science.xml"),
-                ("BBC Hindi", "https://feeds.bbci.co.uk/hindi/rss.xml"),
-                ("Amar Ujala", "https://www.amarujala.com/rss/india-news.xml"),
-                ("Geo Fresh", google_news_url("भूगोल OR पर्यावरण OR जलवायु OR मानसून OR भूकंप OR सरिस्का भारत", True, days=4)),
-            ],
-            "Politics": [
-                ("NDTV India", "https://feeds.feedburner.com/ndtvkhabar-india"),
-                ("Zee India", "https://zeenews.india.com/hindi/india.xml"),
-                ("Navbharat", "https://navbharattimes.indiatimes.com/rssfeeds/1564454.cms"),
-                ("Polity Fresh", google_news_url("सुप्रीम कोर्ट OR संसद OR संविधान OR सरकारी योजना", True, days=4)),
-            ],
-            "Technology": [
-                ("Zee Science", "https://zeenews.india.com/hindi/science.xml"),
-                ("Amar Ujala Tech", "https://www.amarujala.com/rss/technology.xml"),
-                ("Navbharat Tech", "https://navbharattimes.indiatimes.com/rssfeeds/18285060.cms"),
-                ("Sci Fresh", google_news_url("इसरो OR नासा OR अंतरिक्ष OR डीआरडीओ OR विज्ञान", True, days=4)),
-            ],
-            "Economy": [
-                ("NDTV Business", "https://feeds.feedburner.com/ndtvkhabar-business"),
-                ("Navbharat Biz", "https://navbharattimes.indiatimes.com/rssfeeds/2279786.cms"),
-                ("Amar Ujala Biz", "https://www.amarujala.com/rss/business.xml"),
-                ("Zee Business", "https://zeenews.india.com/hindi/business.xml"),
-            ],
-            "Sports": [
-                ("NDTV Sports", "https://feeds.feedburner.com/ndtvkhabar-sports"),
-                ("Navbharat Sports", "https://navbharattimes.indiatimes.com/rssfeeds/2279790.cms"),
-                ("Amar Ujala Sports", "https://www.amarujala.com/rss/sports.xml"),
-                ("Zee Sports", "https://zeenews.india.com/hindi/sports.xml"),
-            ],
-            "World": [
-                ("NDTV World", "https://feeds.feedburner.com/ndtvkhabar-world"),
-                ("Navbharat World", "https://navbharattimes.indiatimes.com/rssfeeds/2279801.cms"),
-                ("Amar Ujala World", "https://www.amarujala.com/rss/world.xml"),
-                ("Zee World", "https://zeenews.india.com/hindi/world.xml"),
-            ],
-        }
-        return mapping.get(
-            category,
-            [
-                ("Alwar Live", google_news_url("अलवर समाचार OR अलवर जिला OR अलवर शहर", True, days=7)),
-                ("Amar Ujala RJ", "https://www.amarujala.com/rss/rajasthan.xml"),
-                ("NDTV India", "https://feeds.feedburner.com/ndtvkhabar-india"),
-                ("NDTV World", "https://feeds.feedburner.com/ndtvkhabar-world"),
-                ("NDTV Business", "https://feeds.feedburner.com/ndtvkhabar-business"),
-                ("BBC Hindi", "https://feeds.bbci.co.uk/hindi/rss.xml"),
-                ("Navbharat", "https://navbharattimes.indiatimes.com/rssfeeds/1564454.cms"),
-            ],
-        )
-    else:
-        mapping = {
-            "Alwar": [
-                ("Alwar News", google_news_url("Alwar OR \"Alwar Rajasthan\" OR \"Alwar district\"", False, days=7)),
-                ("Alwar NCR & Sariska", google_news_url("Sariska OR Bhiwadi OR Neemrana OR Behror OR Tijara OR Khairthal Rajasthan", False, days=7)),
-                ("The Hindu RJ", "https://www.thehindu.com/news/national/rajasthan/feeder/default.rss"),
-            ],
-            "Rajasthan": [
-                ("The Hindu RJ", "https://www.thehindu.com/news/national/rajasthan/feeder/default.rss"),
-                ("Rajasthan Live", google_news_url("Rajasthan news OR Jaipur OR Alwar OR \"Rajasthan government\"", False, days=4)),
-            ],
-            "National": [
-                ("The Hindu", "https://www.thehindu.com/news/national/feeder/default.rss"),
-                ("NDTV India", "https://feeds.feedburner.com/ndtvnews-india-news"),
-            ],
-            "Geography": [
-                ("The Hindu Env", "https://www.thehindu.com/sci-tech/energy-and-environment/feeder/default.rss"),
-                ("BBC Env & Sci", "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"),
-            ],
-            "Politics": [
-                ("The Hindu", "https://www.thehindu.com/news/national/feeder/default.rss"),
-                ("NDTV India", "https://feeds.feedburner.com/ndtvnews-india-news"),
-            ],
-            "Technology": [
-                ("The Hindu Sci", "https://www.thehindu.com/sci-tech/science/feeder/default.rss"),
-                ("BBC Science", "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"),
-                ("The Hindu Tech", "https://www.thehindu.com/sci-tech/technology/feeder/default.rss"),
-            ],
-            "Economy": [
-                ("The Hindu Econ", "https://www.thehindu.com/business/Economy/feeder/default.rss"),
-                ("NDTV Profit", "https://feeds.feedburner.com/ndtvprofit-latest"),
-            ],
-            "Sports": [
-                ("The Hindu Sport", "https://www.thehindu.com/sport/feeder/default.rss"),
-                ("NDTV Sports", "https://feeds.feedburner.com/ndtvsports-latest"),
-            ],
-            "World": [
-                ("BBC World", "https://feeds.bbci.co.uk/news/world/rss.xml"),
-                ("The Hindu World", "https://www.thehindu.com/news/international/feeder/default.rss"),
-                ("NDTV World", "https://feeds.feedburner.com/ndtvnews-world-news"),
-            ],
-        }
-        return mapping.get(
-            category,
-            [
-                ("Alwar News", google_news_url("Alwar OR \"Alwar Rajasthan\" OR \"Alwar district\"", False, days=7)),
-                ("The Hindu RJ", "https://www.thehindu.com/news/national/rajasthan/feeder/default.rss"),
-                ("The Hindu", "https://www.thehindu.com/news/national/feeder/default.rss"),
-                ("The Hindu Env", "https://www.thehindu.com/sci-tech/energy-and-environment/feeder/default.rss"),
-                ("The Hindu Econ", "https://www.thehindu.com/business/Economy/feeder/default.rss"),
-                ("BBC World", "https://feeds.bbci.co.uk/news/world/rss.xml"),
-            ],
-        )
-
-
-def clean_html(raw: str) -> str:
-    if not raw:
-        return ""
-    text = SCRIPT_STYLE_PATTERN.sub(" ", raw)
-    for _ in range(2):
-        text = html.unescape(text)
-        text = TAG_PATTERN.sub(" ", text)
-    text = text.replace("\u00a0", " ")
-    text = URL_PATTERN.sub(" ", text)
-    text = SPACE_PATTERN.sub(" ", text).strip()
-
-    for marker in ["यह भी पढ़ें", "ये भी पढ़ें", "Read Also", "Also Read", "Must Read", "Read more"]:
-        idx = text.lower().find(marker.lower())
-        if idx > 25:
-            text = text[:idx].strip()
-
-    if len(text) > 360:
-        cut = text[:360]
-        last_end = max(cut.rfind("।"), cut.rfind(". "), cut.rfind("! "), cut.rfind("? "))
-        text = (cut[: last_end + 1] if last_end > 120 else cut.rsplit(" ", 1)[0] + "...").strip()
-    return text
-
-
-def normalize_image(url: str) -> str:
-    if not url:
-        return ""
-    url = html.unescape(url.strip())
-    if url.startswith("//"):
-        url = "https:" + url
-    if not url.startswith("http"):
-        return ""
-    low = url.lower()
-    bad_markers = ("favicon", "1x1", "pixel", "spacer", "placeholder", "default_logo", "google.com/images")
-    if any(b in low for b in bad_markers):
-        return ""
-    if "ichef.bbci.co.uk" in low and "/240/" in url:
-        url = url.replace("/240/", "/800/")
     return url
 
 
-def fetch_og_image(article_url: str) -> str:
-    if not article_url or not article_url.startswith("http"):
+# ---------------------------------------------------------------------------
+# TEXT, IMAGE & VIDEO CLEANING / EXTRACTION
+# ---------------------------------------------------------------------------
+def clean_text(raw):
+    if not raw:
         return ""
-    if "news.google.com" in article_url.lower():
-        return ""
-    try:
-        req = urllib.request.Request(
-            article_url,
-            headers={
-                "User-Agent": "Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 Chrome/124.0 Mobile Safari/537.36",
-                "Accept": "text/html,application/xhtml+xml,*/*",
-            },
-        )
-        ctx = ssl.create_default_context()
-        with urllib.request.urlopen(req, timeout=5, context=ctx) as resp:
-            ctype = (resp.headers.get("Content-Type") or "").lower()
-            if "html" not in ctype and "xml" not in ctype:
-                return ""
-            chunk = resp.read(65536).decode("utf-8", errors="ignore")
-        for pat in OG_IMG_PATTERNS:
-            m = pat.search(chunk)
-            if m:
-                img = normalize_image(m.group(1))
-                if img:
-                    return img
-    except Exception:
-        pass
-    return ""
+    s = html.unescape(str(raw))
+    s = TAG_STRIP_RE.sub(" ", s)
+    s = html.unescape(s)
+    s = s.replace("\u00A0", " ")
+    s = URL_RE.sub(" ", s)
+    s = re.sub(r'\s+', ' ', s).strip()
+    return s
 
 
-def has_devanagari(text: str) -> bool:
-    return sum(1 for ch in text if "\u0900" <= ch <= "\u097F") >= 3
-
-
-def parse_pub_ms(date_str: str) -> int:
-    now_ms = int(time.time() * 1000)
-    if not date_str:
-        return now_ms
-    date_str = date_str.strip()
-    try:
-        dt = email.utils.parsedate_to_datetime(date_str)
-        if dt.tzinfo is None:
-            dt = dt.replace(tzinfo=datetime.timezone.utc)
-        return int(dt.timestamp() * 1000)
-    except Exception:
-        pass
-    try:
-        dt = datetime.datetime.fromisoformat(date_str.replace("Z", "+00:00"))
-        return int(dt.timestamp() * 1000)
-    except Exception:
-        return now_ms
-
-
-def local_tag(tag: str) -> str:
-    return tag.split("}")[-1].lower() if tag else ""
-
-
-def title_tokens(title: str) -> set:
-    return {w for w in TOKEN_SPLIT.split(title.lower()) if len(w) >= 2}
-
-
-def is_duplicate_title(tokens: set, seen_token_sets: list) -> bool:
-    if not tokens:
-        return False
-    for prev in seen_token_sets:
-        if not prev:
-            continue
-        inter = len(tokens & prev)
-        if inter == 0:
-            continue
-        smaller = min(len(tokens), len(prev))
-        union = len(tokens | prev)
-        if (inter / union) >= 0.54 or (smaller >= 4 and (inter / smaller) >= 0.72):
+def is_junk_text(line, title=""):
+    low = line.lower().strip()
+    if not low or len(low) < 18:
+        return True
+    for phrase in JUNK_PHRASES:
+        if phrase in low:
             return True
+    t_low = title.lower().strip()
+    if len(t_low) >= 18 and (low == t_low or low.startswith(t_low[:36])):
+        return True
     return False
 
 
-def fetch_rss(url: str, source_name: str, category: str):
+def is_relevant_text(candidate, title, summary=""):
+    if not candidate or len(candidate) < 80:
+        return False
+
+    # Hindi headline must contain Hindi text (prevents English wrong-article leakage)
+    if DEVANAGARI_RE.search(title):
+        dev = len(DEVANAGARI_RE.findall(candidate))
+        lat = len(re.findall(r'[A-Za-z]', candidate))
+        total = dev + lat
+        if total > 30 and (dev * 100 // total) < 28:
+            return False
+
+    ref_tokens = [
+        w for w in re.split(r'[^\w\u0900-\u097F]+', f"{title} {summary}".lower())
+        if len(w) >= 3 and w not in TITLE_STOP_WORDS
+    ]
+    ref_tokens = list(dict.fromkeys(ref_tokens))[:14]
+    if len(ref_tokens) >= 3:
+        cand_low = candidate.lower()
+        hits = sum(1 for tok in ref_tokens if tok in cand_low)
+        req = 2 if len(ref_tokens) >= 6 else 1
+        if hits < req:
+            return False
+    return True
+
+
+def format_paragraphs(raw_text, title=""):
+    if not raw_text:
+        return ""
+    text = raw_text.replace("\r\n", "\n").replace("\r", "\n").strip()
+    blocks = [
+        re.sub(r'\s+', ' ', b).strip()
+        for b in re.split(r'\n{2,}', text)
+    ]
+    blocks = [b for b in blocks if len(b) >= 24 and not is_junk_text(b, title)]
+    if len(blocks) >= 2:
+        return "\n\n".join(blocks[:14])
+
+    single = re.sub(r'\s+', ' ', text).strip()
+    sentences = [
+        s.strip() for s in re.split(r'(?<=[।.!?])\s+', single)
+        if len(s.strip()) >= 12 and not is_junk_text(s, title)
+    ]
+    if len(sentences) <= 3:
+        return " ".join(sentences) if sentences else ""
+
+    out = []
+    cur = []
+    cur_len = 0
+    total_len = 0
+    for sent in sentences:
+        cur.append(sent)
+        cur_len += len(sent)
+        total_len += len(sent)
+        if len(cur) >= 3 or cur_len >= 280:
+            out.append(" ".join(cur).strip())
+            cur = []
+            cur_len = 0
+        if total_len >= 4000 or len(out) >= 13:
+            break
+    if cur and len(out) < 14:
+        out.append(" ".join(cur).strip())
+    return "\n\n".join(out)
+
+
+def is_valid_image_url(u):
+    if not u:
+        return False
+    u = u.strip()
+    if not u.startswith(("http://", "https://")):
+        return False
+    low = u.lower()
+    if low.endswith((".svg", ".gif")) or ".svg?" in low or ".gif?" in low:
+        return False
+    for tok in BAD_IMAGE_TOKENS:
+        if tok in low:
+            return False
+    return True
+
+
+def is_valid_video_url(u):
+    if not u:
+        return False
+    u = u.strip()
+    if not u.startswith(("http://", "https://")):
+        return False
+    low = u.lower()
+    if not (".mp4" in low or ".m3u8" in low):
+        return False
+    for bad in ("doubleclick", "googlesyndication", "/ads", "adservice", "promo", "teaser-logo"):
+        if bad in low:
+            return False
+    return True
+
+
+def normalize_url(raw_u, base_url):
+    if not raw_u:
+        return ""
+    u = html.unescape(raw_u.strip())
+    if u.startswith("data:"):
+        return ""
+    if u.startswith("//"):
+        u = "https:" + u
+    elif not u.startswith(("http://", "https://")):
+        try:
+            u = urllib.parse.urljoin(base_url, u)
+        except Exception:
+            return ""
+    return u
+
+
+def extract_from_next_data(page_html, base_url, title):
+    """
+    Extracts clean free text, photos, and main video from Next.js sites
+    like Dainik Bhaskar (bhaskar.com), strictly ignoring related-news blocks.
+    """
+    m = NEXT_DATA_RE.search(page_html)
+    if not m:
+        return "", [], ""
+
+    try:
+        data = json.loads(m.group(1))
+    except Exception:
+        return "", [], ""
+
+    paragraphs = []
+    images = []
+    videos = []
+    seen_p = set()
+    seen_img = set()
+
+    def walk(node, depth=0):
+        if depth > 14 or len(paragraphs) >= 16:
+            return
+        if isinstance(node, dict):
+            # Look for explicit story body / paragraph / media fields
+            for k, v in node.items():
+                kl = k.lower()
+                if kl in UNRELATED_JSON_KEYS:
+                    continue
+
+                if isinstance(v, str):
+                    if kl in ("body", "articlebody", "storybody", "content", "text", "para", "paragraph", "description", "shortdesc"):
+                        txt = clean_text(v)
+                        if len(txt) >= 35 and not is_junk_text(txt, title):
+                            key = txt.lower()[:55]
+                            if key not in seen_p:
+                                seen_p.add(key)
+                                paragraphs.append(txt)
+                    elif kl in ("videourl", "video_url", "hlsurl", "mp4url", "streamurl", "mediaurl", "contenturl"):
+                        vu = normalize_url(v, base_url)
+                        if is_valid_video_url(vu) and vu not in videos:
+                            videos.append(vu)
+                    elif kl in ("image", "imageurl", "img", "imgurl", "media", "url", "src", "poster", "thumbnail"):
+                        iu = normalize_url(v, base_url)
+                        if is_valid_video_url(iu) and iu not in videos:
+                            videos.append(iu)
+                        elif is_valid_image_url(iu):
+                            dk = iu.lower().split("?")[0]
+                            if dk not in seen_img and len(images) < 5:
+                                seen_img.add(dk)
+                                images.append(iu)
+                elif isinstance(v, (dict, list)):
+                    walk(v, depth + 1)
+        elif isinstance(node, list):
+            for item in node[:28]:
+                walk(item, depth + 1)
+
+    # Start from pageProps if present so navigation/layout noise is skipped
+    start = data.get("props", {}).get("pageProps", data) if isinstance(data, dict) else data
+    walk(start, 0)
+
+    joined = "\n\n".join(paragraphs[:14])
+    video_url = videos[0] if videos else ""
+    return joined, images, video_url
+
+
+def extract_json_ld(page_html, base_url, title):
+    bodies = []
+    images = []
+    videos = []
+
+    def walk_ld(node):
+        if isinstance(node, dict):
+            typ = str(node.get("@type", "")).lower()
+            if "videoobject" in typ:
+                cu = normalize_url(node.get("contentUrl", ""), base_url)
+                if is_valid_video_url(cu):
+                    videos.append(cu)
+            body = node.get("articleBody")
+            if isinstance(body, str) and len(body.strip()) >= 140:
+                hl = node.get("headline") or node.get("name") or ""
+                bodies.append((clean_text(hl), clean_text(body)))
+            img_field = node.get("image")
+            if isinstance(img_field, str):
+                u = normalize_url(img_field, base_url)
+                if is_valid_image_url(u):
+                    images.append(u)
+            elif isinstance(img_field, dict):
+                u = normalize_url(img_field.get("url", ""), base_url)
+                if is_valid_image_url(u):
+                    images.append(u)
+            elif isinstance(img_field, list):
+                for item in img_field[:5]:
+                    if isinstance(item, str):
+                        u = normalize_url(item, base_url)
+                        if is_valid_image_url(u):
+                            images.append(u)
+                    elif isinstance(item, dict):
+                        u = normalize_url(item.get("url", ""), base_url)
+                        if is_valid_image_url(u):
+                            images.append(u)
+            for v in node.values():
+                if isinstance(v, (dict, list)):
+                    walk_ld(v)
+        elif isinstance(node, list):
+            for item in node:
+                walk_ld(item)
+
+    for m in LD_JSON_RE.findAll(page_html) if hasattr(LD_JSON_RE, "findAll") else LD_JSON_RE.finditer(page_html):
+        raw = m.group(1).strip()
+        if not raw:
+            continue
+        try:
+            walk_ld(json.loads(raw))
+        except Exception:
+            continue
+
+    best_body = ""
+    if bodies:
+        ref_tokens = [
+            w for w in re.split(r'[^\w\u0900-\u097F]+', title.lower())
+            if len(w) >= 3 and w not in TITLE_STOP_WORDS
+        ]
+        scored = []
+        for hl, bd in bodies:
+            if not is_relevant_text(bd, title):
+                continue
+            comb = f"{hl} {bd}".lower()
+            ov = sum(1 for tok in ref_tokens if tok in comb)
+            scored.append((ov * 1000 + min(len(bd), 4000), bd))
+        if scored:
+            scored.sort(key=lambda x: x[0], reverse=True)
+            best_body = format_paragraphs(scored[0][1], title)
+
+    return best_body, images, (videos[0] if videos else "")
+
+
+def extract_page_media_and_text(final_url, page_html, title, fallback_summary, existing_img):
+    if not page_html:
+        imgs = [existing_img] if is_valid_image_url(existing_img) else []
+        return fallback_summary, imgs, ""
+
+    images = []
+    seen_img = set()
+
+    def add_img(u):
+        if len(images) >= 5:
+            return
+        nu = normalize_url(u, final_url)
+        if not is_valid_image_url(nu):
+            return
+        dk = nu.lower().split("?")[0].split("://", 1)[-1]
+        if dk not in seen_img:
+            seen_img.add(dk)
+            images.append(nu)
+
+    if is_valid_image_url(existing_img):
+        add_img(existing_img)
+
+    # 1. og:image / twitter:image
+    head_part = page_html[:50_000]
+    for rx in OG_IMG_RES:
+        m = rx.search(head_part)
+        if m:
+            add_img(m.group(1))
+
+    # 2. JSON-LD
+    ld_text, ld_imgs, ld_video = extract_json_ld(page_html, final_url, title)
+    for u in ld_imgs:
+        add_img(u)
+
+    # 3. __NEXT_DATA__ (especially great for Dainik Bhaskar)
+    next_text, next_imgs, next_video = extract_from_next_data(page_html, final_url, title)
+    for u in next_imgs:
+        add_img(u)
+
+    # 4. <article> / <main> HTML paragraphs and inline photos
+    stripped = NOISE_BLOCK_RE.sub(" ", page_html)
+    art_m = ARTICLE_TAG_RE.search(stripped)
+    main_m = MAIN_TAG_RE.search(stripped)
+    primary_scope = (art_m.group(1) if art_m else None) or (main_m.group(1) if main_m else None) or stripped
+
+    html_paras = []
+    seen_p = set()
+    for pm in P_TAG_RE.finditer(primary_scope):
+        txt = clean_text(pm.group(1))
+        if len(txt) < 36 or is_junk_text(txt, title):
+            continue
+        k = txt.lower()[:55]
+        if k in seen_p:
+            continue
+        seen_p.add(k)
+        html_paras.append(txt)
+        if len(html_paras) >= 15:
+            break
+    html_text = "\n\n".join(html_paras)
+
+    # Inline images strictly inside <article> / <main>
+    img_scope = (art_m.group(1) if art_m else None) or (main_m.group(1) if main_m else None) or ""
+    if img_scope:
+        for im in IMG_TAG_RE.finditer(img_scope):
+            if len(images) >= 5:
+                break
+            tag = im.group(0)
+            wm = WIDTH_RE.search(tag)
+            hm = HEIGHT_RE.search(tag)
+            if (wm and int(wm.group(1)) < 180) or (hm and int(hm.group(1)) < 110):
+                continue
+            for arx in IMG_ATTR_RES:
+                am = arx.search(tag)
+                if am and not am.group(1).strip().startswith("data:"):
+                    add_img(am.group(1))
+                    break
+
+    # 5. Main story direct video (.mp4 / .m3u8)
+    video_url = ld_video or next_video
+    if not video_url:
+        for vrx in OG_VIDEO_RES:
+            vm = vrx.search(head_part)
+            if vm:
+                cand = normalize_url(vm.group(1), final_url)
+                if is_valid_video_url(cand):
+                    video_url = cand
+                    break
+    if not video_url and img_scope:
+        vm = VIDEO_SRC_RE.search(img_scope)
+        if vm:
+            cand = normalize_url(vm.group(1), final_url)
+            if is_valid_video_url(cand):
+                video_url = cand
+
+    # 6. Pick the cleanest, longest relevant full text
+    candidates = [t for t in (ld_text, html_text, format_paragraphs(next_text, title)) if t and is_relevant_text(t, title, fallback_summary)]
+    best_text = max(candidates, key=len) if candidates else fallback_summary
+    if len(best_text) < len(fallback_summary):
+        best_text = fallback_summary
+
+    return best_text, images, video_url
+
+
+def enrich_article(article):
+    """
+    Resolves Google News links and extracts real image(s), clean fullText, and main videoUrl.
+    """
+    url = article.get("link", "").strip()
+    if not url or not url.startswith("http"):
+        return article
+
+    try:
+        resolved_url = resolve_google_news_url(url)
+        if resolved_url and "news.google.com" not in resolved_url:
+            article["link"] = resolved_url
+        else:
+            return article
+
+        final_url, page_html = http_get(article["link"], timeout=9, max_bytes=420_000)
+        if not final_url or "news.google.com" in final_url or "consent.google." in final_url:
+            return article
+
+        article["link"] = final_url
+        full_text, images, video_url = extract_page_media_and_text(
+            final_url=final_url,
+            page_html=page_html,
+            title=article.get("title", ""),
+            fallback_summary=article.get("description", ""),
+            existing_img=article.get("imageUrl", ""),
+        )
+
+        if images:
+            article["imageUrl"] = images[0]
+            article["images"] = images
+        if full_text and len(full_text) > len(article.get("fullText", "")):
+            article["fullText"] = full_text
+            # Keep short clean description for 2-column grid cards
+            if not article.get("description") or len(article["description"]) < 45:
+                first_para = full_text.split("\n\n")[0]
+                article["description"] = first_para[:260].strip()
+        if video_url:
+            article["videoUrl"] = video_url
+    except Exception:
+        pass
+
+    return article
+
+
+# ---------------------------------------------------------------------------
+# RSS FETCHING & PARSING
+# ---------------------------------------------------------------------------
+def parse_pub_time_ms(pub_str):
+    if not pub_str:
+        return int(time.time() * 1000)
+    try:
+        dt = email.utils.parsedate_to_datetime(pub_str)
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return int(dt.timestamp() * 1000)
+    except Exception:
+        pass
+    try:
+        dt = datetime.fromisoformat(pub_str.replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return int(dt.timestamp() * 1000)
+    except Exception:
+        return int(time.time() * 1000)
+
+
+def extract_rss_image(item_el, raw_desc):
+    # media:content / media:thumbnail / enclosure
+    for child in item_el:
+        tag = child.tag.lower()
+        if tag.endswith("content") or tag.endswith("thumbnail") or tag.endswith("enclosure"):
+            u = child.attrib.get("url") or child.attrib.get("href") or ""
+            if is_valid_image_url(u):
+                return u.strip()
+    if raw_desc:
+        m = re.search(r'<img[^>]+src=["\']([^"\']+)["\']', raw_desc, re.I)
+        if m and is_valid_image_url(m.group(1)):
+            return html.unescape(m.group(1).strip())
+    return ""
+
+
+def fetch_rss_feed(feed_url, category):
     items = []
     try:
-        req = urllib.request.Request(
-            url,
-            headers={
-                "User-Agent": "Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 Chrome/124.0 Mobile Safari/537.36",
-                "Accept": "application/rss+xml, application/xml, text/xml, */*",
-            },
-        )
-        ctx = ssl.create_default_context()
-        with urllib.request.urlopen(req, timeout=11, context=ctx) as resp:
-            raw_xml = resp.read()
-        root = ET.fromstring(raw_xml)
+        _, xml_text = http_get(feed_url, timeout=12, max_bytes=750_000)
+        root = ET.fromstring(xml_text.encode("utf-8", errors="ignore"))
     except Exception:
         return items
 
-    for elem in root.iter():
-        if local_tag(elem.tag) not in ("item", "entry"):
-            continue
-        if len(items) >= 24:
-            break
+    channel_title = ""
+    ch = root.find("channel")
+    if ch is not None and ch.find("title") is not None and ch.find("title").text:
+        channel_title = clean_text(ch.find("title").text)
 
-        title = ""
-        desc = ""
-        link = ""
-        image_url = ""
-        pub_date = ""
-        item_source = source_name
+    rss_items = root.findall(".//item")
+    if not rss_items:
+        # Atom fallback
+        rss_items = root.findall(".//{http://www.w3.org/2005/Atom}entry")
 
-        for child in elem:
-            t = local_tag(child.tag)
-            txt = (child.text or "").strip()
+    for el in rss_items[:28]:
+        def get_tag(name):
+            node = el.find(name)
+            if node is None:
+                node = el.find(f"{{http://www.w3.org/2005/Atom}}{name}")
+            return (node.text or "").strip() if node is not None else ""
 
-            if t == "title" and not title:
-                title = txt
-            elif t == "source" and txt:
-                item_source = clean_html(txt) or item_source
-            elif t in ("description", "summary", "encoded"):
-                if not image_url and txt:
-                    m = IMG_PATTERN.search(html.unescape(txt))
-                    if m:
-                        image_url = m.group(1)
-                cleaned = clean_html(txt)
-                if not desc or (len(cleaned) > len(desc) and len(desc) < 45):
-                    desc = cleaned
-            elif t == "link" and not link:
-                href = child.attrib.get("href", "").strip()
-                link = href if href else txt
-            elif t in ("pubdate", "published", "updated", "date") and not pub_date:
-                pub_date = txt
-            elif t in ("storyimage", "fullimage", "thumbimage", "image_url") and not image_url:
-                if txt.startswith("http"):
-                    image_url = txt
-            elif t in ("content", "thumbnail", "enclosure", "image") and not image_url:
-                u = child.attrib.get("url", "").strip()
-                tp = child.attrib.get("type", "").strip().lower()
-                if u.startswith("http") and (
-                    not tp
-                    or tp.startswith("image")
-                    or any(ext in u.lower() for ext in (".jpg", ".jpeg", ".png", ".webp", "ichef.bbci"))
-                ):
-                    image_url = u
-
-        clean_title = clean_html(title)
-        if not clean_title:
+        raw_title = clean_text(get_tag("title"))
+        if not raw_title or len(raw_title) < 8:
             continue
 
-        dash_idx = clean_title.rfind(" - ")
-        if dash_idx > 18:
-            pub = clean_title[dash_idx + 3 :].strip()
-            if 2 <= len(pub) <= 34:
-                item_source = pub
-                clean_title = clean_title[:dash_idx].strip()
+        link = get_tag("link")
+        if not link:
+            ln = el.find("{http://www.w3.org/2005/Atom}link")
+            if ln is not None:
+                link = ln.attrib.get("href", "").strip()
+        if not link:
+            continue
 
-        if desc.lower() == clean_title.lower() or (
-            len(desc) <= len(clean_title) + 18 and desc.lower().startswith(clean_title[:24].lower())
-        ):
+        source = ""
+        src_el = el.find("source")
+        if src_el is not None and src_el.text:
+            source = clean_text(src_el.text)
+
+        # Clean Google News "Headline - Publisher Name" format
+        title = raw_title
+        if " - " in raw_title and ("news.google.com" in feed_url or not source):
+            parts = raw_title.rsplit(" - ", 1)
+            if len(parts[1]) <= 42 and len(parts[0]) >= 12:
+                title = parts[0].strip()
+                if not source:
+                    source = parts[1].strip()
+        if not source:
+            source = channel_title.split("|")[0].split("-")[0].strip() or "The News"
+
+        raw_desc = get_tag("description") or get_tag("summary")
+        desc = clean_text(raw_desc)
+        # Drop useless Google News description that merely repeats title + source
+        if desc.lower().startswith(title.lower()[:35]) and len(desc) <= len(title) + 55:
             desc = ""
 
-        pub_ms = parse_pub_ms(pub_date)
-        uid = hashlib.md5((link or clean_title).encode("utf-8")).hexdigest()[:12]
-        items.append(
-            {
-                "id": uid,
-                "title": clean_title,
-                "description": desc,
-                "link": link,
-                "imageUrl": normalize_image(image_url),
-                "pubTimeMs": pub_ms,
-                "source": item_source,
-                "category": category,
-                "examTag": "",
-                "isLive": False,
-            }
-        )
+        pub_raw = get_tag("pubDate") or get_tag("published") or get_tag("updated")
+        pub_ms = parse_pub_time_ms(pub_raw)
+        img_url = extract_rss_image(el, raw_desc)
+
+        uid_seed = link if "news.google.com" not in link else f"{title.lower()[:60]}|{source.lower()}"
+        art_id = hashlib.md5(uid_seed.encode("utf-8", errors="ignore")).hexdigest()[:16]
+
+        items.append({
+            "id": art_id,
+            "title": title,
+            "description": desc,
+            "fullText": "",
+            "category": category,
+            "source": source,
+            "link": link,
+            "imageUrl": img_url,
+            "images": [img_url] if img_url else [],
+            "videoUrl": "",
+            "pubTimeMs": pub_ms,
+            "date": pub_raw,
+        })
+
     return items
 
 
-def count_hits(title: str, desc: str, keywords) -> int:
-    hits = 0
-    for kw in keywords:
-        if kw in title:
-            hits += 3
-        elif kw in desc:
-            hits += 1
-    return hits
+# ---------------------------------------------------------------------------
+# MERGE, ARCHIVE & DEDUPLICATION
+# ---------------------------------------------------------------------------
+def is_alwar_item(art):
+    if art.get("category", "").lower() == "alwar":
+        return True
+    blob = f"{art.get('title', '')} {art.get('description', '')}".lower()
+    return any(kw in blob for kw in ALWAR_KEYWORDS)
 
 
-def detect_exam_tag(item: dict, category: str, is_hindi: bool) -> str:
-    t = item["title"].lower()
-    d = item["description"].lower()
-
-    if count_hits(t, d, ALWAR_KEYWORDS) >= 1:
-        return "अलवर विशेष" if is_hindi else "Alwar Local"
-    if category == "Rajasthan" or count_hits(t, d, RAJASTHAN_KEYWORDS) >= 2:
-        return "राजस्थान" if is_hindi else "Rajasthan"
-
-    scores = [
-        ("GEO", count_hits(t, d, GEO_KEYWORDS)),
-        ("SCI", count_hits(t, d, SCITECH_KEYWORDS)),
-        ("ECON", count_hits(t, d, ECONOMY_KEYWORDS)),
-        ("POL", count_hits(t, d, POLITY_KEYWORDS)),
-        ("WORLD", count_hits(t, d, WORLD_KEYWORDS)),
-        ("SPORT", count_hits(t, d, SPORTS_KEYWORDS)),
-    ]
-    top_key, top_val = max(scores, key=lambda x: x[1])
-    if top_val >= 2:
-        labels = {
-            "GEO": ("Geography & Env", "भूगोल व पर्यावरण"),
-            "SCI": ("Sci & Space", "विज्ञान व अंतरिक्ष"),
-            "ECON": ("Economy", "अर्थव्यवस्था"),
-            "POL": ("Polity & Schemes", "राजव्यवस्था"),
-            "WORLD": ("International", "अंतरराष्ट्रीय"),
-            "SPORT": ("Sports & Awards", "खेल व पुरस्कार"),
-        }
-        return labels[top_key][1] if is_hindi else labels[top_key][0]
-
-    fallback = {
-        "Alwar": ("Alwar Local", "अलवर विशेष"),
-        "Rajasthan": ("Rajasthan", "राजस्थान"),
-        "Geography": ("Geography & Env", "भूगोल व पर्यावरण"),
-        "Economy": ("Economy", "अर्थव्यवस्था"),
-        "Sports": ("Sports & Awards", "खेल व पुरस्कार"),
-        "World": ("International", "अंतरराष्ट्रीय"),
-        "Technology": ("Sci & Tech", "विज्ञान व तकनीक"),
-        "Politics": ("Polity", "राजव्यवस्था"),
-        "National": ("National", "राष्ट्रीय"),
-    }
-    en, hi = fallback.get(category, ("Current Affairs", "करेंट अफेयर्स"))
-    return hi if is_hindi else en
+def load_existing_json():
+    if not os.path.exists(OUTPUT_FILE):
+        return {}
+    try:
+        with open(OUTPUT_FILE, "r", encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return {}
 
 
-def compute_score(item: dict, category: str, now_ms: int) -> int:
-    t = item["title"].lower()
-    d = item["description"].lower()
-    score = 34 if item["imageUrl"].startswith("http") else 0
-    if len(item["description"]) >= 65:
-        score += 10
-
-    age_hrs = max(0, (now_ms - item["pubTimeMs"]) // 3600000)
-    if age_hrs <= 6:
-        score += 30
-    elif age_hrs <= 18:
-        score += 24
-    elif age_hrs <= 36:
-        score += 16
-    elif age_hrs <= 72:
-        score += 9
-    elif age_hrs <= 120:
-        score += 4
-
-    alwar_hits = count_hits(t, d, ALWAR_KEYWORDS)
-    raj_hits = count_hits(t, d, RAJASTHAN_KEYWORDS)
-
-    if category == "Alwar":
-        score += alwar_hits * 18
-        score += raj_hits * 3
-    elif category == "Rajasthan":
-        score += alwar_hits * 10
-        score += raj_hits * 10
-    elif category == "All":
-        score += alwar_hits * 8
-        score += raj_hits * 4
-
-    score += count_hits(t, d, GEO_KEYWORDS) * (5 if category == "Geography" else 2)
-    score += count_hits(t, d, POLITY_KEYWORDS) * (5 if category in ("Politics", "National") else 2)
-    score += count_hits(t, d, SCITECH_KEYWORDS) * (5 if category == "Technology" else 2)
-    score += count_hits(t, d, ECONOMY_KEYWORDS) * (5 if category == "Economy" else 2)
-    score += count_hits(t, d, WORLD_KEYWORDS) * (5 if category == "World" else 2)
-    score += count_hits(t, d, SPORTS_KEYWORDS) * (5 if category == "Sports" else 2)
-    return score
-
-
-def build_category(category: str, is_hindi: bool, feed_cache: dict, prev_items=None):
+def dedup_and_sort(items, max_items=40, max_age_days=7):
     now_ms = int(time.time() * 1000)
-    prev_items = prev_items or []
+    max_age_ms = max_age_days * 24 * 60 * 60 * 1000
 
-    # Alwar keeps older stories up to 15 days and strictly sorts newest-to-oldest
-    if category == "Alwar":
-        max_age_ms = 15 * 24 * 60 * 60 * 1000
-        prev_img_by_link = {
-            p.get("link", ""): p.get("imageUrl", "")
-            for p in prev_items
-            if p.get("link") and p.get("imageUrl")
-        }
+    # Prefer items that already have resolved URLs, images, and fullText when deduplicating
+    ranked = sorted(
+        items,
+        key=lambda a: (
+            1 if a.get("link") and "news.google.com" not in a.get("link", "") else 0,
+            1 if is_valid_image_url(a.get("imageUrl", "")) else 0,
+            len(a.get("fullText", "")),
+            a.get("pubTimeMs", 0),
+        ),
+        reverse=True,
+    )
 
-        pool = []
-        for source_name, url in get_feeds(category, is_hindi):
-            for raw_item in feed_cache.get((url, source_name), []):
-                item = dict(raw_item)
-                if not item.get("imageUrl") and item.get("link") in prev_img_by_link:
-                    item["imageUrl"] = prev_img_by_link[item["link"]]
-                pool.append(item)
-
-        for old_item in prev_items:
-            if isinstance(old_item, dict) and old_item.get("title"):
-                pool.append(dict(old_item))
-
-        valid = []
-        for item in pool:
-            title = (item.get("title") or "").strip()
-            desc = (item.get("description") or "").strip()
-            if not title:
-                continue
-            combo = f"{title} {desc}".lower()
-            if any(b in combo for b in BLOCKED_KEYWORDS):
-                continue
-            if is_hindi and not has_devanagari(title):
-                continue
-            pub_ms = int(item.get("pubTimeMs") or 0)
-            if pub_ms > 0 and (now_ms - pub_ms) > max_age_ms:
-                continue
-            if count_hits(title.lower(), desc.lower(), ALWAR_KEYWORDS) == 0:
-                continue
-
-            item["title"] = title
-            item["description"] = desc
-            item["pubTimeMs"] = pub_ms if pub_ms > 0 else now_ms
-            item["imageUrl"] = normalize_image(item.get("imageUrl", ""))
-            item["category"] = "Alwar"
-            item["examTag"] = detect_exam_tag(item, "Alwar", is_hindi)
-            item["isLive"] = False
-            valid.append(item)
-
-        # Prefer image-backed & richer copy when deduplicating identical stories
-        valid.sort(
-            key=lambda it: (
-                1 if it["imageUrl"].startswith("http") else 0,
-                len(it["description"]),
-                it["pubTimeMs"],
-            ),
-            reverse=True,
-        )
-
-        unique = []
-        seen_ids = set()
-        seen_exact = set()
-        seen_tokens = []
-        for item in valid:
-            uid = item.get("id") or hashlib.md5((item.get("link") or item["title"]).encode("utf-8")).hexdigest()[:12]
-            item["id"] = uid
-            short_key = item["title"].lower()[:46]
-            if uid in seen_ids or short_key in seen_exact:
-                continue
-            toks = title_tokens(item["title"])
-            if is_duplicate_title(toks, seen_tokens):
-                continue
-            seen_ids.add(uid)
-            seen_exact.add(short_key)
-            seen_tokens.append(toks)
-            unique.append(item)
-
-        # Final order: STRICTLY newest on top, oldest at bottom
-        unique.sort(key=lambda it: it["pubTimeMs"], reverse=True)
-        result = unique[:60]
-        for idx in range(min(2, len(result))):
-            result[idx]["isLive"] = True
-        return result
-
-    # Standard categories
-    max_age_ms = (7 if category == "Rajasthan" else 5) * 24 * 60 * 60 * 1000
-    candidates = []
-
-    for source_name, url in get_feeds(category, is_hindi):
-        for raw_item in feed_cache.get((url, source_name), []):
-            combo = f"{raw_item['title']} {raw_item['description']}".lower()
-            if any(b in combo for b in BLOCKED_KEYWORDS):
-                continue
-            if is_hindi and not has_devanagari(raw_item["title"]):
-                continue
-            if raw_item["pubTimeMs"] > 0 and (now_ms - raw_item["pubTimeMs"]) > max_age_ms:
-                continue
-
-            item = dict(raw_item)
-            item["category"] = category
-            item["examTag"] = detect_exam_tag(item, category, is_hindi)
-            item["isLive"] = False
-            candidates.append((compute_score(item, category, now_ms), item))
-
-    candidates.sort(key=lambda x: (x[0], x[1]["pubTimeMs"]), reverse=True)
-
-    result = []
-    seen_exact = set()
-    seen_tokens = []
-    for _, item in candidates:
-        short_key = item["title"].lower()[:46]
-        if short_key in seen_exact:
-            continue
-        toks = title_tokens(item["title"])
-        if is_duplicate_title(toks, seen_tokens):
-            continue
-        seen_exact.add(short_key)
-        seen_tokens.append(toks)
-        result.append(item)
-        if len(result) >= 28:
-            break
-
-    for idx in range(min(2, len(result))):
-        result[idx]["isLive"] = True
-    return result
-
-
-def build_balanced_all(lang_map: dict, is_hindi: bool):
-    picks = []
+    unique = []
     seen_ids = set()
-    seen_tokens = []
+    seen_titles = set()
+    for art in ranked:
+        title = (art.get("title") or "").strip()
+        if not title:
+            continue
+        pub_ms = int(art.get("pubTimeMs") or 0)
+        if pub_ms > 0 and (now_ms - pub_ms) > max_age_ms:
+            continue
 
-    quotas = [
-        ("Alwar", 7),
-        ("Rajasthan", 5),
-        ("National", 6),
-        ("Politics", 3),
-        ("Economy", 3),
-        ("Technology", 3),
-        ("Geography", 2),
-        ("Sports", 3),
-        ("World", 4),
-    ]
+        aid = art.get("id") or ""
+        t_key = re.sub(r'\W+', '', title.lower())[:42]
+        if aid in seen_ids or (t_key and t_key in seen_titles):
+            continue
+        seen_ids.add(aid)
+        if t_key:
+            seen_titles.add(t_key)
+        unique.append(art)
 
-    for cat, limit in quotas:
-        added = 0
-        for art in lang_map.get(cat, []):
-            if art["id"] in seen_ids:
-                continue
-            toks = title_tokens(art["title"])
-            if is_duplicate_title(toks, seen_tokens):
-                continue
-            seen_ids.add(art["id"])
-            seen_tokens.append(toks)
-            copy_art = dict(art)
-            copy_art["category"] = cat
-            copy_art["isLive"] = False
-            picks.append(copy_art)
-            added += 1
-            if added >= limit:
-                break
-
-    picks.sort(key=lambda a: (1 if a["category"] == "Alwar" else 0, a["pubTimeMs"]), reverse=True)
-    final_all = picks[:32]
-    for idx in range(min(2, len(final_all))):
-        final_all[idx]["isLive"] = True
-    return final_all
-
-
-def enrich_missing_images(payload: dict):
-    targets = []
-    seen_links = set()
-    for lang in ("hi", "en"):
-        for cat in ("Alwar", "Rajasthan", "National", "Politics", "Economy", "Technology", "World", "Sports"):
-            limit = 15 if cat == "Alwar" else 8
-            for item in payload[lang].get(cat, [])[:limit]:
-                link = item.get("link", "")
-                if not item.get("imageUrl") and link.startswith("http") and "news.google.com" not in link.lower():
-                    if link not in seen_links:
-                        seen_links.add(link)
-                        targets.append(link)
-                if len(targets) >= 28:
-                    break
-
-    if not targets:
-        return
-
-    found = {}
-    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
-        fmap = {pool.submit(fetch_og_image, u): u for u in targets}
-        for fut in concurrent.futures.as_completed(fmap):
-            u = fmap[fut]
-            try:
-                img = fut.result()
-                if img:
-                    found[u] = img
-            except Exception:
-                pass
-
-    if not found:
-        return
-
-    for lang in ("hi", "en"):
-        for items in payload[lang].values():
-            for item in items:
-                if not item.get("imageUrl") and item.get("link") in found:
-                    item["imageUrl"] = found[item["link"]]
+    # Strictly latest on top, oldest at bottom
+    unique.sort(key=lambda a: int(a.get("pubTimeMs") or 0), reverse=True)
+    return unique[:max_items]
 
 
 def main():
-    prev_data = load_previous_news("news.json")
+    existing = load_existing_json()
+    output = {
+        "updatedAt": datetime.now(timezone.utc).isoformat(),
+        "hi": {},
+        "en": {},
+    }
 
-    unique_tasks = {}
-    for is_hindi in (False, True):
-        for cat in CATEGORIES:
-            if cat == "All":
-                continue
-            for source_name, url in get_feeds(cat, is_hindi):
-                unique_tasks[(url, source_name)] = cat
+    # 1. Fetch all RSS feeds in parallel
+    tasks = []
+    with concurrent.futures.ThreadPoolExecutor(max_workers=10) as pool:
+        for lang, cat_map in FEEDS.items():
+            for cat, urls in cat_map.items():
+                for u in urls:
+                    tasks.append((lang, cat, pool.submit(fetch_rss_feed, u, cat)))
 
-    feed_cache = {}
-    with concurrent.futures.ThreadPoolExecutor(max_workers=14) as pool:
-        future_map = {
-            pool.submit(fetch_rss, url, src, cat): (url, src)
-            for (url, src), cat in unique_tasks.items()
-        }
-        for fut in concurrent.futures.as_completed(future_map):
-            key = future_map[fut]
+        raw_by_lang = {"hi": {}, "en": {}}
+        for lang, cat, fut in tasks:
             try:
-                feed_cache[key] = fut.result()
+                fetched = fut.result()
             except Exception:
-                feed_cache[key] = []
+                fetched = []
+            raw_by_lang[lang].setdefault(cat, []).extend(fetched)
 
-    prev_en = prev_data.get("en", {}) if isinstance(prev_data.get("en"), dict) else {}
-    prev_hi = prev_data.get("hi", {}) if isinstance(prev_data.get("hi"), dict) else {}
+    # 2. Merge existing 15-day Alwar archive + collect Rajasthan/other Alwar matches
+    for lang in ("hi", "en"):
+        old_alwar = existing.get(lang, {}).get("Alwar", [])
+        if isinstance(old_alwar, list):
+            raw_by_lang[lang].setdefault("Alwar", []).extend(old_alwar)
 
-    en_map = {
-        cat: build_category(cat, False, feed_cache, prev_en.get(cat, []))
-        for cat in CATEGORIES if cat != "All"
-    }
-    hi_map = {
-        cat: build_category(cat, True, feed_cache, prev_hi.get(cat, []))
-        for cat in CATEGORIES if cat != "All"
-    }
+        # Also copy any Alwar-related story found in Rajasthan feed into Alwar section
+        for art in list(raw_by_lang[lang].get("Rajasthan", [])):
+            if is_alwar_item(art):
+                copy_art = dict(art)
+                copy_art["category"] = "Alwar"
+                raw_by_lang[lang]["Alwar"].append(copy_art)
 
-    en_map["All"] = build_balanced_all(en_map, False)
-    hi_map["All"] = build_balanced_all(hi_map, True)
+        # Deduplicate & sort every category
+        for cat, items in raw_by_lang[lang].items():
+            if cat == "Alwar":
+                output[lang][cat] = dedup_and_sort(items, max_items=60, max_age_days=15)
+            else:
+                output[lang][cat] = dedup_and_sort(items, max_items=30, max_age_days=5)
 
-    now_utc = datetime.datetime.now(datetime.timezone.utc)
-    payload = {
-        "updatedAt": now_utc.strftime("%Y-%m-%d %H:%M UTC"),
-        "updatedMs": int(now_utc.timestamp() * 1000),
-        "en": {cat: en_map[cat] for cat in CATEGORIES},
-        "hi": {cat: hi_map[cat] for cat in CATEGORIES},
-    }
+    # 3. Enrich articles (resolve Google News URLs + fetch photos, fullText & videos)
+    to_enrich = []
+    for lang in ("hi", "en"):
+        # Priority 1: Alwar stories needing resolution / photo / fullText
+        for art in output[lang].get("Alwar", [])[:40]:
+            needs = (
+                "news.google.com" in art.get("link", "")
+                or not is_valid_image_url(art.get("imageUrl", ""))
+                or len(art.get("fullText", "")) < 180
+            )
+            if needs:
+                to_enrich.append(art)
 
-    enrich_missing_images(payload)
+        # Priority 2: Top stories from Rajasthan, National, World & other sections
+        for cat in ("Rajasthan", "National", "World", "Economy", "Technology", "Sports", "Science", "Entertainment"):
+            limit = 16 if cat in ("Rajasthan", "National", "World") else 10
+            for art in output[lang].get(cat, [])[:limit]:
+                needs = (
+                    "news.google.com" in art.get("link", "")
+                    or not is_valid_image_url(art.get("imageUrl", ""))
+                    or len(art.get("fullText", "")) < 180
+                )
+                if needs:
+                    to_enrich.append(art)
 
-    with open("news.json", "w", encoding="utf-8") as f:
-        json.dump(payload, f, ensure_ascii=False, indent=2)
+    # Cap total network enrichments per run so GitHub Actions stays super fast (~45-75s)
+    to_enrich = to_enrich[:160]
+    with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
+        futs = [pool.submit(enrich_article, art) for art in to_enrich]
+        for f in concurrent.futures.as_completed(futs):
+            try:
+                f.result()
+            except Exception:
+                pass
+
+    # Re-sort Alwar strictly latest-to-oldest after enrichment
+    for lang in ("hi", "en"):
+        if "Alwar" in output[lang]:
+            output[lang]["Alwar"] = dedup_and_sort(output[lang]["Alwar"], max_items=60, max_age_days=15)
+
+    with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
+        json.dump(output, f, ensure_ascii=False, indent=2)
 
     print(
-        f"news.json updated: HI Alwar={len(payload['hi']['Alwar'])}, "
-        f"HI Raj={len(payload['hi']['Rajasthan'])}, EN Alwar={len(payload['en']['Alwar'])}"
+        f"Done! HI Alwar={len(output['hi'].get('Alwar', []))}, "
+        f"EN Alwar={len(output['en'].get('Alwar', []))}, "
+        f"Enriched={len(to_enrich)}"
     )
 
 
