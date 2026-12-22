@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T22:05:25.800992+00:00",
+  "updatedAt": "2026-12-22T22:45:12.861715+00:00",
   "hi": {
     "Alwar": [
       {
@@ -139,10 +139,10 @@
         "imageUrl": "https://images10.gaadi.com/usedcar_image/5779627/original/532b355a-0d42-42d6-a761-a31b7f860b8e.png",
         "images": [
           "https://images10.gaadi.com/usedcar_image/5779627/original/532b355a-0d42-42d6-a761-a31b7f860b8e.png",
-          "https://images10.gaadi.com/usedcar_image/5776738/original/processed_processed_processed_processed_686d6bac-f8fe-4d2d-8264-f8ba31a97d1c.jpeg",
-          "https://images10.gaadi.com/usedcar_image/5798743/original/11b564d29cb9deab7473ac996224a973.jpeg",
-          "https://images10.gaadi.com/usedcar_image/5808899/original/processed_d68ea804-ef1c-452e-9ae1-257fb583e1ce.jpg",
-          "https://images10.gaadi.com/usedcar_image/5808972/original/925c554a-aea5-48ed-b177-640e02c98ce7.png"
+          "https://images10.gaadi.com/usedcar_image/5717132/original/processed_7dad874a-cd1f-403c-89ae-527786900d4d.jpeg",
+          "https://images10.gaadi.com/usedcar_image/5746063/hero_image/33da2f9b-2f65-4d3e-9cca-a96d304589e3.jpg",
+          "https://images10.gaadi.com/usedcar_image/5799585/original/processed_fe50fbeaacb8ac1216ce90c7d47b86f8.jpeg",
+          "https://images10.gaadi.com/usedcar_image/5801744/original/processed_fdd615c6-f949-4fd3-9638-d1c19b38c54a.jpeg"
         ],
         "videoUrl": "",
         "pubTimeMs": 1797903079000,
@@ -301,7 +301,7 @@
           "https://images10.gaadi.com/usedcar_image/5805089/original/processed_1b59fe26-6b35-495d-818f-56d2e97747e3.jpg",
           "https://images10.gaadi.com/usedcar_image/5804579/original/processed_c6246532-c77d-4c7e-a1a6-8dc9acccf4d2.jpg",
           "https://images10.gaadi.com/usedcar_image/5805088/original/processed_d77f908e-70cd-4fc8-80f6-312aea9d52f7.jpg",
-          "https://images10.gaadi.com/usedcar_image/5808570/original/processed_4228a9fb-4e11-4eb3-9465-f3113c789b9c.jpg"
+          "https://images10.gaadi.com/usedcar_image/5751340/original/processed_323ec0a0-6cb6-4b6f-a814-4c60b151663d.jpg"
         ],
         "videoUrl": "",
         "pubTimeMs": 1797846556000,
@@ -587,7 +587,7 @@
           "https://images10.gaadi.com/usedcar_image/5811779/original/processed_d6fec818-c5e8-486f-ba98-b6a8f5911add.jpg",
           "https://images10.gaadi.com/usedcar_image/5773095/original/processed_70c90c9b-1285-480a-9045-bad29b61a635.jpg",
           "https://images10.gaadi.com/usedcar_image/5779716/original/21e0243244a0c477a510b7fe76a3340b.JPG",
-          "https://images10.gaadi.com/usedcar_image/5750634/original/processed_db6d7216-32c4-4cc6-ab58-bb4ac00f39bc.jpg"
+          "https://images10.gaadi.com/usedcar_image/5714317/original/43ae1e016c999c9ff38ee0faa9a9fe57.jpeg"
         ],
         "videoUrl": "",
         "pubTimeMs": 1797779470000,
@@ -1443,6 +1443,20 @@
         "date": "Tue, 22 Dec 2026 10:30:56 GMT"
       },
       {
+        "id": "e4fa6d61918ed7c3",
+        "title": "'हमारे दुश्मन तैयार रहें, सबका नंबर आएगा...', अजमेर कोर्ट में डबल मर्डर, गोदारा ग्रुप के नाम से पोस्ट वायरल",
+        "description": "",
+        "fullText": "",
+        "category": "Rajasthan",
+        "source": "NDTV India",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNWotcUFTVXhoX3lqWTdWOW9xV2I0TkFkNW5RTjgzdTJqalRtb0VGRlRiNHh3MHlKQ0F6bDdxd3RvMUx3QjBUZFFZUzhNRFFJc0ZBc2RIdEM4UnV6U0dqVktKc1VWYnFKMmJOcXo2UzRpVnFxTGFOVG9maDVmcktMTk9GR1FXNGwtOW9WXzdubmF2ZzZkbHM4aDFaSFBFTF9wdWxISE9SN0EyREE5U29jZG1raW9mZHM5T29GNVRZOFVXeGZqcXhkU3NzZw?oc=5",
+        "imageUrl": "",
+        "images": [],
+        "videoUrl": "",
+        "pubTimeMs": 1797935207000,
+        "date": "Tue, 22 Dec 2026 10:26:47 GMT"
+      },
+      {
         "id": "e46b688ad4874957",
         "title": "राजस्थान पंचायत चुनाव में करारी हार के बाद बीजेपी की डैमेज कंट्रोल की कोशिश, मंत्री से लेकर संतरी तक सब होंगे एक्टिव",
         "description": "Rajasthan Political News : राजस्थान पंचायत चुनाव में करारी हार के बाद अब बीजेपी डैमेज कंट्रोल में जुटी है. इसके लिए मंत्री से लेकर संतरी तक को एक्टिव किया जा रहा है. मंत्रियों को उनके प्रभार वाले जिलों के गांवों में जाकर ग्राम विकास चौपाल करने के निर्देश दिए गए हैं. मंत्री भी अब गांव-गांव घूमने लगे हैं. पंचायत चुनाव के परिणामों ने सरकार के तीन साल पूरे होने के जश्न पर पानी फेर दिया है. पंचायत चुनाव की हार को लेकर भजनलाल सरकार के कैबिनेट मंत्री किरोड़ीलाल मीणा ने जनादेश स्वीकार करने के साथ ही खुलकर इस मसले पर अपनी बात रखी है. जानें मीणा ने क्या-क्या कहा?",
@@ -1497,20 +1511,6 @@
         "videoUrl": "",
         "pubTimeMs": 1797933606000,
         "date": "Tue, 22 Dec 2026 15:30:06 +0530"
-      },
-      {
-        "id": "711da43f277bf97c",
-        "title": "Jaipur News: 64 विला खरीद मामले में शिखर अग्रवाल की याचिका खारिज, राजस्थान हाईकोर्ट ने सुनाया बड़ा फैसला",
-        "description": "Jaipur News: जयपुर से राजस्थान हाईकोर्ट से जुड़ी बड़ी खबर सामने आई है. सीनियर IAS अधिकारी शिखर अग्रवाल की आपराधिक याचिका हाईकोर्ट ने खारिज कर दी है. यह याचिका 64 विला खरीद मामले में चल रही जांच से संबंधित थी. मामले में 3 दिसंबर को सुनवाई हुई थी, जिसके बाद अदालत ने अपना फैसला सुरक्षित रख लिया था. अब हाईकोर्ट ने याचिका खारिज करने का निर्णय सुनाया है. इस फैसले को 64 विला खरीद मामले की जांच के लिहाज से महत्वपूर्ण माना जा रहा है.",
-        "fullText": "",
-        "category": "Rajasthan",
-        "source": "राजस्थान News in Hindi, राजस्थान Latest News, राजस्थान News",
-        "link": "https://hindi.news18.com/news/rajasthan/jaipur-shikhar-agrawal-ias-petition-dismissed-rajasthan-high-court-64-villas-case-jaipur-news-ws-k-11076651.html",
-        "imageUrl": "",
-        "images": [],
-        "videoUrl": "",
-        "pubTimeMs": 1797932626000,
-        "date": "Tue, 22 Dec 2026 15:13:46 +0530"
       }
     ],
     "National": [
@@ -1563,7 +1563,7 @@
           "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/12/22/31ca513e-0e63-42ef-aac8-833d4824d085.jpg.webp"
         ],
         "videoUrl": "",
-        "pubTimeMs": 1797977126324,
+        "pubTimeMs": 1797979513622,
         "date": ""
       },
       {
@@ -1578,13 +1578,29 @@
         "images": [
           "https://staticimg.amarujala.com/assets/images/2025/11/18/breaking-news-live_691c0b2ddafce.jpeg?w=1200&dpr=1.0",
           "https://staticimg.amarujala.com/assets/images/2021/04/15/live-story-desk_1618488062.jpeg",
-          "https://staticimg.amarujala.com/assets/images/2026/12/23/1_6125e548e3dafd5aa95c768fe00ee80c.jpeg",
-          "https://staticimg.amarujala.com/assets/images/2026/12/23/1_395a96b6d574797330e4e930fe2b5411.jpeg",
-          "https://staticimg.amarujala.com/assets/images/4cplus/2026/12/23/rathhal-ma-aayajata-saema-kamal-yajana-dama-caka-vataranae-ma-upa-sathata-mahale-va-anaya-sarata-vabhaga_b90bc18a7ca970a4ad42469fc3d6bfac.jpeg"
+          "https://staticimg.amarujala.com/assets/images/2024/07/04/bsamata-caval_32e03ef423021af90360a80642c470ab.jpeg",
+          "https://staticimg.amarujala.com/assets/images/2025/04/09/rbi-mpc-updates_8f724e92ee9931f6d664856266603768.jpeg",
+          "https://staticimg.amarujala.com/assets/images/2026/12/23/tarique-rahman-india-visit_3585a2dc7617b2fa4afa6c7065a6405c.jpeg"
         ],
         "videoUrl": "",
-        "pubTimeMs": 1797976813000,
-        "date": "Wed, 23 Dec 2026 03:30:13 +0530"
+        "pubTimeMs": 1797978624000,
+        "date": "Wed, 23 Dec 2026 04:00:24 +0530"
+      },
+      {
+        "id": "eb457278fa258621",
+        "title": "Aaj Ka Panchang 23 December 2026: आज मार्गशीर्ष चतुर्दशी और पूर्णिमा, जानें राहुकाल और दिशाशूल से कैसे बचें?",
+        "description": "Aaj Ka Panchang 23 December 2026: बुधवार को पूजा-पाठ या कोई नया काम शुरू करने की सोच रहे हैं? जानिए आज की तिथि, अमृत काल, राहुकाल, यमगंड काल, गुलिक काल और दिशाशूल का समय, ताकि आप सही समय पर फैसला ले सकें.",
+        "fullText": "Aaj Ka Panchang 23 December 2026 : हिंदू धर्म में पंचांग का काफी महत्व होता है. कोई भी शुभ कार्य, यात्रा, निवेश या पूजा-पाठ करने से पहले पंचांग जरूर देखा जाता है. पंचांग हिंदू काल-गणना की एक पद्धति है, जो सूर्य, चंद्रमा और अन्य ग्रहों की स्थिति पर आधारित है. मार्गशीर्ष माह (अगहन) के शुक्ल पक्ष की चतुर्दशी तिथि 22 दिसंबर की दोपहर 2:24 बजे से शुरू होकर अगले दिन 23 दिसंबर सुबह 10:47 बजे तक रहेगी. इसके बाद शुक्ल पक्ष की पूर्णिमा तिथि लग जाएगी, जो 24 दिसंबर की सुबह 6:58 बजे तक रहेगी. बुधवार को सुबह 7:14 बजे सूर्योदय और शाम 5:24 बजे सूर्यास्त होगा.\n\nबुधवार को अमृत काल रात 9:12 बजे से 10:36 बजे तक रहेगा. ज्योतिष और पंचांग के अनुसार, अमृत काल एक अत्यंत शुभ, मंगलकारी और पाज़िटिव एनर्जी से भरपूर मुहूर्त है. इसे अमृत के समान उत्तम फल देने वाला माना जाता है. इस दौरान किए गए कार्यों में सफलता की संभावना सबसे अधिक होती है. यह समय नए व्यापाार , निवेश, पूजा-पाठ और महत्वपूर्ण यात्रा के लिए अच्छा माना जाता है.\n\nइस दिन राहुकाल दोपहर 12:20 बजे से 1:36 बजे तक रहेगा. ज्योतिष शास्त्र के अनुसार, राहुकाल दिन का वह समय होता है, जिसे किसी भी नए या शुभ कार्य की शुरुआत के लिए अशुभ माना जाता है. इस दौरान कोई नया काम शुरू नहीं करना चाहिए, लेकिन जो काम पहले से चल रहे हैं, उन्हें जारी रखा जा सकता है.\n\nबुधवार को यमगंड काल सुबह 8:31 बजे से 9:47 बजे तक रहेगा. यह समय यमराज से जुड़ा माना जाता है. इस समय के दौरान स्वास्थ्य, दीर्घायु या सामान्य दुर्भाग्य से संबंधित बाधाओं का सामना करना पड़ सकता है. इस काल को नए कार्यों की शुरुआत के लिए अशुभ माना जाता है. इसलिए नया व्यापार या नया काम शुरू करने से बचना चााहिए. इतना ही नहीं, इस दौरान किसी यात्रा पर निकलने और पैसों के लेन-देन से भी बचना चाहिए.\n\nइस दिन गुलिक काल 11:03 बजे से दोपहर 12:20 बजे तक रहेगा. गुलिक काल को 'विषैला समय' भी कहा जाता है. ऐसा माना जाता है कि इस काल में किए गए काम नेगटिव रिजल्ट देते हैं. इस काल में कोई नया काम शुरू करने से बचना चाहिए, लेकिन जो काम पहले से चल रहे हैं, उन्हें जारी रखा जा सकता है, जो काम बार-बार करने हों, वे इस काल में किए जा सकते हैं. बैंक में पैसे जमा करना, दान देनाा या निवेश करना इस काल में अच्छा माना जाता है.\n\nबुधवार को सूर्य देव धनु राशि में रहेंगे. सूर्य देव 14 जनवरी 2027 तक इसी राशि में रहेंगे. सूर्य के इस राशि में प्रवेश करने से खरमास चल रहा है. इस दौरान करीब एक महीने तक विवाह, गृह प्रवेश जैसे शुभ कार्य रुक जाते हैं. ज्योतिष में सूर्य आत्मविश्वास, नेतृत्व, मान-सम्मान और करियर का कारक माना जाता है, और गुरु की अग्नि तत्व राशि धनु में आने से एनर्जी, सीखने की इच्छा और व्यापक सोच को बढ़ावा मिलता है.\n\nइस दिन चंद्र देव वृषभ राशि में रहेंगे, शाम को मिथुन राशि में प्रवेश करेंगे. पंचांग के अनुसार, वृषभ राशि में चंद्रमा को उच्च माना जाता है, इसलिए इसका असर स्थिरता, भावनात्मक संतुलन, धैर्य और सुख-सुविधाओं की ओर झुकाव के रूप में देखा जा सकता है. व्यक्ति में सहनशीलता, विश्वसनीयता, व्यावहारिकता और कला/सौंदर्य के प्रति लगाव बढ़ता है. परिवार, संपत्ति, बचत और आरामदाायक जीवनशैली को महत्व मिलता है.\n\nबुधवार को दिशाशूल उत्तर दिशा में रहेगा, ज्योतिष और वास्तु के अनुसार, दिशाशूल उस दिशा को कहते हैं, जिसमें किसी खास दिन यात्रा करना या निकलना अशुभ माना जाता है. अगर बहुत जरूरी हो तो निकलने से पहले कोई पारंपरिक उपाय कर लेने चाहिए. घर से निकलने से पहले तिल या धनिया खााकर निकलने की सलाह दी जाती है.\n\nNDTV.in पर ताज़ातरीन ख़बरों को ट्रैक करें, व देश के कोने-कोने से और दुनियाभर से न्यूज़ अपडेट पाएं",
+        "category": "National",
+        "source": "NDTV India",
+        "link": "https://ndtv.in/faith/aaj-ka-panchang-23-december-2026-today-margashirsha-chaturdashi-and-purnima-time-sunrise-abhijit-muhurat-and-rahu-kaal-12498413#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/h42v605du_x_625x300_22_December_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "images": [
+          "https://c.ndtvimg.com/2026-12/h42v605du_x_625x300_22_December_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1797978601000,
+        "date": "Wed, 23 Dec 2026 04:00:01 +0530"
       },
       {
         "id": "b1a8de0872be0f75",
@@ -1773,7 +1789,7 @@
         "id": "a1841b0afbcc18c7",
         "title": "बिहार में मुजफ्फरपुर-नरकटियागंज रेलखंड पर 11 दिन का मेगा ब्लॉक, पैसेंजर और एक्सप्रेस ट्रेन होगी प्रभावित",
         "description": "पूर्व मध्य रेलवे ने मुजफ्फरपुर, मोतिहारी, रक्सौल और नरकटियागंज रेलखंड पर गर्डर लॉन्चिंग के काम के चलते 22 दिसंबर 2026 से 1 जनवरी 2027 तक 11 दिनों का पावर और ट्रैफिक ब्लॉक तय किया है.",
-        "fullText": "उत्तर बिहार के रेल यात्रियों को 11 दिन परेशानी होने वाली है. पूर्व मध्य रेलवे ने मुजफ्फरपुर, मोतिहारी, रक्सौल और नरकटियागंज रेलखंड पर गर्डर लॉन्चिंग के काम के चलते 22 दिसंबर 2026 से 1 जनवरी 2027 तक 11 दिनों का पावर और ट्रैफिक ब्लॉक तय किया है. इस इंजीनियरिंग विंडो के दौरान कई पैसेंजर और एक्सप्रेस ट्रेनों के संचालन पर असर पड़ेगा. रेलवे अधिकारियों के मुताबिक इस दौरान कुछ ट्रेनें आंशिक रूप से रद्द या शॉर्ट-टर्मिनेट हो सकती हैं, जबकि कई गाड़ियों को रास्ते में रेगुलेट कर चलाया जाएगा.\n\n22 और 23 दिसंबर को बापूधाम मोतिहारी-मेहसी सेक्शन पर दोपहर 1:30 से शाम 5:30 बजे तक चार घंटे का ब्लॉक रहेगा, जिससे 15216 नरकटियागंज-मुजफ्फरपुर एक्सप्रेस और 63309 मुजफ्फरपुर-नरकटियागंज पैसेंजर 60-60 मिनट रेगुलेट होंगी. वहीं 24 दिसंबर को रेगुलेशन के कारण 15052 गोरखपुर-कोलकाता एक्सप्रेस तय समय से 30 मिनट पीछे चल सकती है.\n\n25 दिसंबर को 12211 मुजफ्फरपुर-आनंद विहार गरीब रथ एक्सप्रेस को 30 मिनट रेगुलेट किया जाएगा. जबकि 26 दिसंबर को कोई ब्लॉक प्रस्तावित नहीं है, इसलिए सामान्य परिचालन की उम्मीद है.\n\nयह मार्ग मध्य उत्तर बिहार को पश्चिमी चंपारण से जोड़ता है और साल के अंत की छुट्टियों में दफ्तर जाने वालों, व्यापारियों व परिवारों के लिए अहम है. साइट की स्थिति के अनुसार अन्य यात्री और मालगाड़ियां भी नियंत्रित हो सकती हैं.\n\nयात्रियों को सलाह दी गई है कि स्टेशन जाने से पहले नेशनल ट्रेन एन्क्वायरी सिस्टम (NTES) या रेलवे के आधिकारिक माध्यमों पर लाइव रनिंग स्टेटस जरूर जांच लें. प्रभावित टिकटों पर रिफंड, ऑटोमैटिक कैंसिलेशन या वैकल्पिक बोर्डिंग से जुड़े नियमों की पुष्टि भी समय रहते कर लें.\n\nNDTV.in पर ताज़ातरीन ख़बरों को ट्रैक करें, व देश के कोने-कोने से और दुनियाभर से न्यूज़ अपडेट पाएं",
+        "fullText": "",
         "category": "National",
         "source": "NDTV India",
         "link": "https://ndtv.in/utility-news/bihar-muzaffarpur-narkatiaganj-rail-section-11-day-mega-block-several-trains-cancelled-from-december-22-to-january-1-12501136#publisher=newsstand",
@@ -1988,22 +2004,6 @@
         "videoUrl": "",
         "pubTimeMs": 1797956454000,
         "date": "Tue, 22 Dec 2026 21:50:54 +0530"
-      },
-      {
-        "id": "6b165ca1a07afc2e",
-        "title": "'हम सभी 182 सीटें जीतेंगे': गुजरात विधानसभा चुनाव 2027 से पहले नए बीजेपी अध्यक्ष अजयभाई ब्रह्मभट्ट का दावा",
-        "description": "गुजरात बीजेपी के नए अध्यक्ष अजयभाई ब्रह्मभट्ट ने NDTV से बातचीत में सभी 182 विधानसभा सीटें जीतने का लक्ष्य रखा है. पार्टी नेतृत्व में अचानक हुए बदलाव के बाद उन्होंने आगामी चुनाव को लेकर अपनी रणनीति बताई.",
-        "fullText": "",
-        "category": "National",
-        "source": "NDTV India",
-        "link": "https://ndtv.in/india/gujarat-assembly-election-2027-bjp-president-ajaybhai-brahmbhatt-182-seats-claim-12500754#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/jx1jr6c0i_gujaratassemblyelection2027_625x300_22_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "images": [
-          "https://c.ndtvimg.com/2026-12/jx1jr6c0i_gujaratassemblyelection2027_625x300_22_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1797956380000,
-        "date": "Tue, 22 Dec 2026 21:49:40 +0530"
       }
     ],
     "World": [
@@ -2022,6 +2022,22 @@
         "videoUrl": "",
         "pubTimeMs": 1798008367000,
         "date": "Wed, 23 Dec 2026 12:16:07 +0530"
+      },
+      {
+        "id": "e8e67c7736fc2b33",
+        "title": "बांग्लादेश के पीएम तारिक रहमान आएंगे भारत! क्या शेख हसीना विवाद के बीच सुधरेंगे रिश्ते?",
+        "description": "भारत और बांग्लादेश, दो पड़ोसी देश, जिनके रिश्ते पिछले कुछ समय से लगातार तनाव के दौर से गुजर रहे हैं। कभी शेख हसीना के प्रत्यर्पण की मांग, कभी सीमा पर तनाव, तो कभी गंगा जल समझौते को लेकर खींचतान दोनों देशों के बीच दूरियां बढ़ती चली गईं।",
+        "fullText": "भारत और बांग्लादेश, दो पड़ोसी देश, जिनके रिश्ते पिछले कुछ समय से लगातार तनाव के दौर से गुजर रहे हैं। कभी शेख हसीना के प्रत्यर्पण की मांग, कभी सीमा पर तनाव, तो कभी गंगा जल समझौते को लेकर खींचतान दोनों देशों के बीच दूरियां बढ़ती चली गईं।",
+        "category": "World",
+        "source": "Latest And Breaking Hindi News Headlines, News In Hindi",
+        "link": "https://www.amarujala.com/video/world/will-bangladesh-s-pm-tarique-rahman-visit-india-amid-the-sheikh-hasina-controversy-will-relations-improve-2026-12-23",
+        "imageUrl": "https://staticimg.amarujala.com/assets/images/2026/12/23/tarique-rahman-india-visit_3585a2dc7617b2fa4afa6c7065a6405c.jpeg?w=1200&dpr=1.0",
+        "images": [
+          "https://staticimg.amarujala.com/assets/images/2026/12/23/tarique-rahman-india-visit_3585a2dc7617b2fa4afa6c7065a6405c.jpeg?w=1200&dpr=1.0"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1797977474000,
+        "date": "Wed, 23 Dec 2026 03:41:14 +0530"
       },
       {
         "id": "0b3412f133c25edf",
@@ -2295,18 +2311,12 @@
         "id": "772fcddab10b20d9",
         "title": "साड़ी की दुकान में स्पीड से घुसी बेकाबू कार, रास्ते में जो आया उसे घसीट ले गई, ढाका से सामने आया दर्दनाक वीडियो",
         "description": "ढाका के मीरपुर में एक तेज रफ्तार कार बेकाबू होकर साड़ी की दुकान में जा घुसी. ये कार इतनी स्पीड में थी की इसके सामने जो भी आया, उसे घसीटते हुए ले गई. बाहर एक युवती को बुरी तरह रौदते हुए इस कार ने साड़ी की दुकान के अंदर बैठे ग्राहकों को भी नहीं छोड़ा. पुलिस के मुताबिक, कार का मालिक खुद गाड़ी चला रहा था. उसे हिरासत में लेकर पूछताछ हो रही है. हादसे का वीडियो सामने आने के बाद लोग भड़क गए हैं.",
-        "fullText": "An appalling road accident occurred in the famous and crowded Mirpur area of Bangladesh's capital, Dhaka, which has left anyone who saw it thoroughly shaken. In Banani Palli, people were busy with their shopping in broad daylight as usual when suddenly a speeding private car completely lost control. Mowing down people walking along the roadside, the car crashed straight into a saree shop. Following this horrific collision, cries and screams began to echo throughout the market. What is also surprising is that the lane where this car was speeding was extremely narrow and packed with crowds. What happened in the market of Dhaka? According to the police, this heart-wrenching accident took place on December 21 at around 3:32 PM. At that time, the market was fairly crowded, and customers were constantly coming and going outside the shops. The scene of the incident was the famous 'Banarasi Palli', located in the Mirpur area of Dhaka, which is known for traditional sarees and wedding shopping. Rickshaws, bikes, pedestrians, and shoppers crowd this place all day long. The out-of-control car crashed directly into a saree shop named 'Jamdani Kuthi'. The speed of the car was so high that it dragged everything and everyone in its path right inside. The video of this accident that surfaced on social media has left people shaken, as it shows how a speeding car turned everything upside down in a single second. Tragic death of 17-year-old Aqsa outside the saree shop! The 17-year-old young woman who lost her life in this horrific accident has been identified as Aqsa. Aqsa was passing right in front of the shop when that car, arriving like death, caught her in its grip. According to eyewitnesses, people did not even get a chance to react. The impact of the car was so severe that Aqsa was badly injured. The people present there rushed her and the other injured to the hospital, but despite all the efforts of the doctors, Aqsa could not be saved and succumbed to her injuries during treatment. Customer inside the shop also caught in the impact, two others admitted to the hospital Not only people walking on the street fell victim to this accident, but a customer quietly looking at sarees inside the shop was also caught in it. According to the information received from the police, two women walking in front of the shop and a customer present inside were seriously injured in this collision. Following Aqsa's death, the other two injured are undergoing treatment at the hospital. Their identities have not immediately come to light, but doctors are continuously monitoring their condition. The goods, racks, and clothes kept inside the shop were badly scattered in this collision, and traders also suffered heavy losses due to the vandalism. Car owner himself was driving the vehicle, police took him into custody! Giving important information regarding this entire matter, Pallabi police station officer-in-charge Jalal Uddin confirmed the incident to 'The Business Standard'. He stated that at the time of the accident, there was no driver, and the owner of the car himself was driving the vehicle. Due to excessive speed, he suddenly lost control of the vehicle and such a major accident occurred. Taking prompt action, the police have taken the accused car owner into custody and he is being questioned. The investigation is also looking into whether he was under any kind of pressure or intoxicated while driving. Rampage of speed in crowded markets, major questions raised on security In a place like Mirpur in Dhaka, where there is a heavy crowd of shoppers and especially women at all times, a vehicle going out of control and entering a shop like this raises big questions on road safety arrangements. Local residents and shopkeepers say that there should be strict restrictions on the speed of vehicles in market areas, so that a small negligence by any driver does not take the life of an innocent like Aqsa. Many people believe that strong barricades, speed breakers, and traffic monitoring arrangements outside narrow and busy lanes should be made even stricter. Currently, the police are investigating this entire matter as to what caused the car to go out of control, whether it was merely the result of overspeeding, or if there was some technical glitch behind it such as brake failure or jammed steering. Accident in Dhaka market - Photo grab - EremNews X Video Demand for justice for the victim's family and strict action Traders of Banarasi Palli have been terrified ever since the incident. Many shopkeepers say that if the vehicle had gone a little further inside, the lives of the staff and other customers present inside could also have been in danger. Local citizens are demanding the administration take the strictest legal action against the accused so that no one dares to drive with such recklessness in the future. In addition, talks of providing all possible help and compensation to Aqsa's family are also being raised.\n\nढाका के मीरपुर में एक तेज रफ्तार कार बेकाबू होकर साड़ी की दुकान में जा घुसी. ये कार इतनी स्पीड में थी की इसके सामने जो भी आया, उसे घसीटते हुए ले गई. बाहर एक युवती को बुरी तरह रौदते हुए इस कार ने साड़ी की दुकान के अंदर बैठे ग्राहकों को भी नहीं छोड़ा. पुलिस के मुताबिक, कार का मालिक खुद गाड़ी चला रहा था. उसे हिरासत में लेकर पूछताछ हो रही है. हादसे का वीडियो सामने आने के बाद लोग भड़क गए हैं.\n\nबांग्लादेश की राजधानी ढाका के मशहूर और भीड़भाड़ वाले मीरपुर इलाके में एक ऐसा खौफनाक सड़क हादसा हुआ है, जिसने देखने वाले की रूह कंपा दी है. बनारसी पल्ली में लोग भरी दोपहर में रोजाना की तरह अपनी खरीदारी में व्यस्त थे तभी अचानक एक तेज रफ्तार प्राइवेट कार पूरी तरह बेकाबू हो गई. ये कार सड़क किनारे चल रहे लोगों को रौंदती हुई सीधे एक साड़ी की दुकान में जा घुसी. इस भयानक टक्कर के बाद पूरे बाजार में चीख-पुकार की आवाजें गूंजने लगीं. हैरानी की बात ये भी है कि जहां ये कार स्पीडिंग कर रही थी वो गली बेहद पतली और भीड़-भाड़ से भरी थी. ढाका के बाजार में हुआ क्या? पुलिस के मुताबिक, यह दिल दहला देने वाला हादसा 21 दिसंबर की दोपहर करीब 3:32 बजे हुआ. उस वक्त बाजार में अच्छी-खासी भीड़ थी और दुकानों के बाहर ग्राहकों का आना-जाना लगा हुआ था. घटनास्थल ढाका के मीरपुर इलाके में स्थित मशहूर ‘बनारसी पल्ली’ का था, जिसे पारंपरिक साड़ियों और शादी-ब्याह की खरीदारी के लिए जाना जाता है. यहां दिन भर रिक्शे, बाइक, पैदल चलने वाले और खरीदारों का दबाव रहता है. बेकाबू कार सीधे ‘जामदानी कुठी’ नाम की एक साड़ी की दुकान के अंदर घुस गई. कार की रफ्तार इतनी ज्यादा थी कि वह रास्ते में आने वाली हर चीज और इंसान को अपने साथ घसीटती हुई अंदर तक चली गई. सोशल मीडिया पर सामने आए इस हादसे के वीडियो ने लोगों को झकझोर कर रख दिया है, क्योंकि इसमें दिख रहा है कि एक तेज रफ्तार कार ने कैसे एक पल में सब कुछ तहस-नहस कर दिया. साड़ी की दुकान के बाहर 17 साल की अक्सा की दर्दनाक मौत! इस भयावह हादसे में जिस 17 साल की युवती की जान गई, उसकी पहचान अक्सा के रूप में हुई है. अक्सा उस वक्त दुकान के ठीक सामने से गुजर रही थी, जब मौत बनकर आई उस कार ने उसे अपनी चपेट में ले लिया. चश्मदीदों के मुताबिक, लोगों को संभलने का मौका तक नहीं मिला. कार की टक्कर इतनी जोरदार थी कि अक्सा बुरी तरह घायल हो गई. वहां मौजूद लोगों ने आनन-फानन में उसे और बाकी घायलों को अस्पताल पहुंचाया, लेकिन डॉक्टरों की तमाम कोशिशों के बावजूद अक्सा को बचाया नहीं जा सका और इलाज के दौरान उसने दम तोड़ दिया. दुकान के अंदर ग्राहक भी आया चपेट में, दो अन्य लोग अस्पताल में भर्ती इस हादसे का शिकार सिर्फ सड़क पर चल रहे लोग ही नहीं हुए, बल्कि दुकान के अंदर शांति से साड़ियां देख रहा एक ग्राहक भी इसकी चपेट में आ गया. पुलिस से मिली जानकारी के अनुसार, दुकान के सामने चल रही दो महिलाएं और अंदर मौजूद एक ग्राहक इस टक्कर में बुरी तरह जख्मी हुए हैं. अक्सा की मौत के बाद, बाकी दोनों घायलों का अस्पताल में इलाज चल रहा है. उनकी पहचान फिलहाल तुरंत सामने नहीं आ सकी है, लेकिन उनकी हालत पर डॉक्टर लगातार नजर बनाए हुए हैं. दुकान के भीतर रखा सामान, रैक और कपड़े भी इस टक्कर में बुरी तरह बिखर गए, तोड़-फोड़ की वजह से व्यापारियों को भी भारी नुकसान झेलना पड़ा. कार का मालिक खुद चला रहा था गाड़ी, पुलिस ने लिया हिरासत में! इस पूरे मामले पर पल्लबी पुलिस स्टेशन के ऑफिसर-इन-चार्ज जलाल उद्दीन ने ‘द बिजनेस स्टैंडर्ड’ को घटना की पुष्टि करते हुए अहम जानकारी दी है. उन्होंने बताया कि हादसे के वक्त कोई ड्राइवर नहीं, बल्कि खुद कार का मालिक ही गाड़ी चला रहा था. रफ्तार ज्यादा होने की वजह से वो अचानक गाड़ी से अपना कंट्रोल खो बैठा और इतना बड़ा हादसा हो गया. पुलिस ने तुरंत कार्रवाई करते हुए आरोपी कार मालिक को हिरासत में ले लिया है और उससे पूछताछ की जा रही है. जांच में ये भी देखा जा रहा है कि क्या गाड़ी चलाते वक्त वो किसी तरह के प्रेशर में था या नशे की हालत में तो नहीं था. भीड़भाड़ वाले बाजारों में रफ्तार का कहर, सुरक्षा पर उठे बड़े सवाल ढाका के मीरपुर जैसी जगह, जहां हर वक्त खरीदारों और खासकर महिलाओं की भारी भीड़ होती है, वहां इस तरह एक गाड़ी का बेकाबू होकर दुकान के अंदर घुस जाना सड़क सुरक्षा के इंतजामों पर बड़ा सवाल खड़ा करता है. स्थानीय लोगों और दुकानदारों का कहना है कि बाजार वाले इलाकों में गाड़ियों की रफ्तार पर सख्त पाबंदी होनी चाहिए, ताकि किसी भी चालक की एक छोटी सी लापरवाही अक्सा जैसी किसी मासूम की जान न ले सके. कई लोगों का मानना है कि संकरी और व्यस्त गलियों के बाहर मजबूत बैरिकेडिंग, स्पीड ब्रेकर और ट्रैफिक निगरानी के इंतजाम और सख्त होने चाहिए. फिलहाल पुलिस इस पूरे मामले की जांच कर रही है कि आखिर कार किस वजह से बेकाबू हुई, क्या यह महज ओवरस्पीडिंग का नतीजा था, या इसके पीछे ब्रेक फेल होने या स्टीयरिंग जाम होने जैसी कोई तकनीकी खराबी थी. ढाका के बाजार में हुआ एक्सिडेंट- फोटो ग्रैब- EremNews X Video पीड़ित परिवार को न्याय और सख्त कार्रवाई की मांग घटना के बाद से बनारसी पल्ली के कारोबारी डरे हुए हैं. कई दुकानदारों का कहना है कि अगर गाड़ी थोड़ी और भीतर तक जाती, तो भीतर मौजूद कर्मचारियों और दूसरे ग्राहकों की जान भी जा सकती थी. स्थानीय नागरिक प्रशासन से मांग कर रहे हैं कि आरोपी के खिलाफ सख्त से सख्त कानूनी कार्रवाई हो, ताकि भविष्य में कोई भी इस तरह बेपरवाही से गाड़ी चलाने की हिम्मत न करे. इसके अलावा अक्सा के परिवार को हर संभव मदद और मुआवजा देने की बात भी उठ रही है.\n\nढाका के बाजार में हुआ एक्सिडेंट- फोटो ग्रैब- EremNews X Video",
+        "fullText": "",
         "category": "World",
         "source": "दुनिया News in Hindi, दुनिया Latest News, दुनिया News",
         "link": "https://hindi.news18.com/world/south-asia-dhaka-car-crash-video-speeding-car-rams-into-saree-shop-in-mirpur-17-year-old-killed-2-injured-11076938.html",
-        "imageUrl": "https://hindi.news18.com/world/assets/images/utkarsha srivastava.jpg",
-        "images": [
-          "https://hindi.news18.com/world/assets/images/utkarsha srivastava.jpg",
-          "https://hindi.news18.com/",
-          "https://hindi.news18.com/news/nation/",
-          "https://hindi.news18.com/cricket/",
-          "https://hindi.news18.com/world/"
-        ],
+        "imageUrl": "",
+        "images": [],
         "videoUrl": "",
         "pubTimeMs": 1797936680000,
         "date": "Tue, 22 Dec 2026 16:21:20 +0530"
@@ -2492,20 +2502,6 @@
         "videoUrl": "",
         "pubTimeMs": 1797913563000,
         "date": "Tue, 22 Dec 2026 09:56:03 +0530"
-      },
-      {
-        "id": "6d1a1a4cbb405653",
-        "title": "दुनिया की खबरें: सर्बिया में भ्रष्टाचार के खिलाफ बड़ी कार्रवाई, पूर्व पीएम के बाद अब राजधानी के मेयर गिरफ्तार",
-        "description": "",
-        "fullText": "",
-        "category": "World",
-        "source": "Latest And Breaking Hindi News Headlines, News In Hindi",
-        "link": "https://www.amarujala.com/world/today-world-news-donald-trump-usa-online-fraud-britain-2026-12-22",
-        "imageUrl": "",
-        "images": [],
-        "videoUrl": "",
-        "pubTimeMs": 1797912716000,
-        "date": "Tue, 22 Dec 2026 09:41:56 +0530"
       }
     ],
     "Economy": [
@@ -2524,6 +2520,54 @@
         "videoUrl": "",
         "pubTimeMs": 1798010400000,
         "date": "Wed, 23 Dec 2026 12:50:00 +0530"
+      },
+      {
+        "id": "a4edb78a01adefb2",
+        "title": "अमेरिका से वापस क्यों लौट रहे हैं भारतीय?: 2026 में 14 हजार टेक पेशेवरों की वतन वापसी; जानिए क्या है वजह",
+        "description": "दुनिया भर के कुशल पेशेवरों को अपनी ओर खींचने वाला अमेरिकन ड्रीम अब कई भारतीय टेक पेशेवरों के लिए अनिश्चितता का सबब बन चुका है। बदलती अमेरिकी आव्रजन नीतियों, एच-1बी वीजा के संकट और टेक सेक्टर में लगातार हो रही छंटनियों ने हजारों भारतीयों को अपने भविष्य पर नए सि",
+        "fullText": "दुनिया भर के कुशल पेशेवरों को अपनी ओर खींचने वाला अमेरिकन ड्रीम अब कई भारतीय टेक पेशेवरों के लिए अनिश्चितता का सबब बन चुका है। बदलती अमेरिकी आव्रजन नीतियों, एच-1बी वीजा के संकट और टेक सेक्टर में लगातार हो रही छंटनियों ने हजारों भारतीयों को अपने भविष्य पर नए सिरे से सोचने को मजबूर कर दिया है।\n\nटीमलीज के आंकड़ों के मुताबिक, दिसंबर 2026 तक अनुमानित 13 से 14 हजार भारतीय टेक पेशेवर अमेरिका से भारत लौट चुके हैं। इससे पहले 2024 से 2025 के बीच घर लौटने वाले इन पेशेवरों की संख्या में करीब 56% की बढ़ोतरी दर्ज की गई थी, तब यह आंकड़ा लगभग 9,700 से बढ़कर15,100 पर पहुंच गया था। नीतियों को लेकर असमंजस पेशेवरों की इस घर वापसी के पीछे केवल एक नहीं, बल्कि कई कारण काम कर रहे हैं।\n\nटीमलीज डिजिटल की सीईओ नीति शर्मा के अनुसार, मौजूदा वीजा प्रतिबंधों और भविष्य की आव्रजन नीतियों को लेकर असमंजस ही वापसी की सबसे बड़ी वजह बन गया है। पेशेवर इस बात से चिंतित हैं कि आगे नियम क्या करवट लेंगे। अमेरिकी टेक्नोलॉजी सेक्टर में बार-बार हो रही छंटनियों ने नौकरी की सुरक्षा को कमजोर किया है, जिसके चलते पेशेवर अब घर के करीब स्थिरता तलाश रहे हैं।\n\nव्यक्तिगत कारणों के अलावा नीतिगत माहौल का भी असर है। क्या भारत में मिल सकेंगे बेहतर कॅरिअर अवसर? एक दशक पहले की तुलना में भारत का जॉब मार्केट आज काफी बदल चुका है।\n\nनेटवर्किंग प्लेटफॉर्म अपना डॉट कॉम के सीईओ कार्तिक नारायण के मुताबिक, अब भारत में रहकर भी वैश्विक कॅरियर से जुड़े रहना संभव है। भारत में बहुराष्ट्रीय कंपनियों के ग्लोबल कैपेबिलिटी सेंटर्स, टेक प्रोडक्ट कंपनियां और भारतीय उद्यम अब बेहद जटिल और वैश्विक स्तर का काम कर रहे हैं। स्वदेश लौटने का मतलब यह नहीं है कि पेशेवर को इंटरनेशनल कॅरिअर छोड़ना पड़ेगा।\n\nवे भारत में रहकर भी ग्लोबल प्रोजेक्ट्स और उत्पादों पर काम कर सकते हैं। हालांकि, भविष्य में दोबारा अमेरिका जाने की संभावना व्यक्तिगत वीजा पात्रता और एम्प्लॉयर स्पॉन्सरशिप पर निर्भर करेगी। वेतन और डॉलर की देनदारियों का पेचीदा गणित अमेरिका से भारत लौटने वाले परिवारों के लिए यह बदलाव सिर्फ कम वेतन का नहीं, बल्कि घर खर्च, बच्चों की शिक्षा और रिटायरमेंट प्लानिंग को फिर से संभालने की चुनौती है।\n\nबंगलूरू और हैदराबाद जैसे टेक हब में कम जीवनयापन लागत वेतन कटौती की आंशिक भरपाई कर सकती है। हालांकि, जिन परिवारों पर डॉलर में लंबी वित्तीय देनदारियां हैं, उनके लिए वापसी का यह समायोजन काफी कठिन साबित हो सकता है। क्या भारतीय कंपनियां दे पाएंगी अमेरिकी सैलरी?\n\nलौटती प्रतिभा को समाहित करना और अमेरिकी स्तर का वेतन देना अलग चुनौतियां हैं। कार्तिक नारायण के अनुसार, भारत में सैलरी विदेशी कमाई के बजाय घरेलू श्रम बाजार और खास स्किल्स की मांग से तय होती है। सीनियर या दुर्लभ टेक भूमिकाओं को छोड़ दें तो अमेरिकी पैकेज व्यावहारिक नहीं है।\n\nपेशेवरों को सीधे कन्वर्जन के बजाय क्रय शक्ति, लागत और कॅरिअर विकास देखना चाहिए, जबकि भारत को पर्याप्त अवसर देने होंगे।",
+        "category": "Economy",
+        "source": "Latest And Breaking Hindi News Headlines, News In Hindi",
+        "link": "https://www.amarujala.com/business/bonus/why-indians-are-returning-from-us-know-the-reason-2026-12-23",
+        "imageUrl": "https://staticimg.amarujala.com/assets/images/2025/01/17/h1b-visa_c966c40eae7d9cf20baaa593e8e4d8ab.jpeg?w=1200&dpr=1.0",
+        "images": [
+          "https://staticimg.amarujala.com/assets/images/2025/01/17/h1b-visa_c966c40eae7d9cf20baaa593e8e4d8ab.jpeg?w=1200&dpr=1.0"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1797978773000,
+        "date": "Wed, 23 Dec 2026 04:02:53 +0530"
+      },
+      {
+        "id": "211edc2646480549",
+        "title": "अमेरिका ने बनाया नया कानून: भारतीय बासमती के बाजार पर संकट; क्या छिन जाएगी खास पहचान?",
+        "description": "वैश्विक व्यापार में भारतीय बासमती चावल की पहचान और विशिष्टता एक बार फिर बड़े कानूनी व कूटनीतिक मोर्चे पर घिरती दिख रही है। अमेरिकी सीनेट ने कृषि, खाद्यान्न और राष्ट्रीय सुरक्षा (एफएफएनएस) अधिनियम, 2026 को मंजूरी दे दी है, जिससे 1997 का पुराना टेक्समाटी विवाद ए",
+        "fullText": "वैश्विक व्यापार में भारतीय बासमती चावल की पहचान और विशिष्टता एक बार फिर बड़े कानूनी व कूटनीतिक मोर्चे पर घिरती दिख रही है। अमेरिकी सीनेट ने कृषि, खाद्यान्न और राष्ट्रीय सुरक्षा (एफएफएनएस) अधिनियम, 2026 को मंजूरी दे दी है, जिससे 1997 का पुराना टेक्समाटी विवाद एक बार फिर चर्चा में आ गया है।\n\nइस कदम का सीधा उद्देश्य वैश्विक बाजारों में भारत को बासमती के लिए विशिष्ट मार्केटिंग अधिकार और जीआई सुरक्षा मिलने से रोकना माना जा रहा है। यह पूरा विवाद 1997 के उस दौर की याद दिलाता है, जब अमेरिकी कंपनी राइसटेक ने बासमती से जुड़े पेटेंट के जरिये दबाव बनाया था और भारत के कड़े विरोध के बाद उसे आंशिक रूप से पीछे हटना पड़ा था।\n\nअमेरिका लंबे समय से बासमती को थाईलैंड के जैस्मिन चावल की तरह सामान्य नाम बताता रहा है और एफएफएनएस एक्ट में इसे बुर्राटा, चेडर व पार्मेसन जैसे यूरोपीय उत्पादों के साथ रखकर अमेरिका-यूरोप जीआई व्यापार विवाद से भी जोड़ा गया है। कानून में क्या-क्या बदला? अमेरिकी कानून की धारा 3202 में सामान्य नाम की जगह प्रायोरिटी शब्द लाया गया है, जिससे अमेरिका की बाजार-पहुंच रणनीति को नया रूप मिला है।\n\nअमेरिकी कृषि विभाग डिजिटल प्लेटफॉर्म पर बासमती शब्द के इस्तेमाल की निगरानी करेगा और अनुपालन सुनिश्चित कराएगा। यह कानून इंडोनेशिया, मलयेशिया और कंबोडिया जैसे साझेदार देशों को भारत के पक्ष में बासमती को विशिष्ट जीआई दर्जा देने से रोकने की कोशिश करता है। अमेरिका के इस नए कानून से तत्काल लगभग 2.5 लाख टन का निर्यात प्रभावित होगा।\n\nदीर्घकालिक तौर पर भारत के करीब 6 अरब डॉलर के बासमती निर्यात पर खतरा मंडरा रहा है। जीआई उत्पादों का वैश्विक निर्यात करीब 11.73 अरब डॉलर आंका गया है। क्या है आगे की राह?\n\nबासमती से जुड़े हितधारक कानूनी रणनीति और कूटनीतिक प्रयास मजबूत करने की जरूरत बता रहे हैं। विशेषज्ञों ने सरकार से कानून के असर का आकलन कर जल्द कार्ययोजना बनाने को कहा है। भारत के लिए ब्रांड संरक्षण की चुनौती अब भारत को अमेरिका में बासमती का जीआई दर्जा मिलने की राह कठिन हो सकती है और तीसरे देशों में भी इसे जीआई से वंचित रखने की कोशिशें तेज हो सकती हैं।\n\nइससे निर्यात बाजारों में ब्रांड-संरक्षण कमजोर पड़ने का जोखिम है। दूसरी बड़ी चुनौती व्यावसायिक प्रतिस्पर्धा की है। इस कानूनी ढांचे के सहारे अमेरिका में उगाए जाने वाले सुगंधित चावल को अंतरराष्ट्रीय बाजारों में भारतीय बासमती के समानांतर खड़े होने और सीधी प्रतिस्पर्धा का मौका मिल सकता है।\n\nयदि खरीदारों के बीच मूल क्षेत्र और सुगंध की विशिष्टता को लेकर भ्रम बढ़ता है, तो प्रीमियम कीमत बनाए रखना मुश्किल होगा",
+        "category": "Economy",
+        "source": "Latest And Breaking Hindi News Headlines, News In Hindi",
+        "link": "https://www.amarujala.com/business/bonus/us-new-law-poses-threat-to-indian-basmati-market-2026-12-23",
+        "imageUrl": "https://staticimg.amarujala.com/assets/images/2024/07/04/bsamata-caval_32e03ef423021af90360a80642c470ab.jpeg?w=1200&dpr=1.0",
+        "images": [
+          "https://staticimg.amarujala.com/assets/images/2024/07/04/bsamata-caval_32e03ef423021af90360a80642c470ab.jpeg?w=1200&dpr=1.0"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1797978156000,
+        "date": "Wed, 23 Dec 2026 03:52:36 +0530"
+      },
+      {
+        "id": "a3973e030da13eec",
+        "title": "आरबीआई का निर्देश: ऑडिट जैसे अहम काम बाहर से न कराएं बैंक; जोखिम प्रबंधन पर भी रोक; क्या हैं नए नियम?",
+        "description": "भारतीय रिजर्व बैंक (आरबीआई) ने बैंकों को जोखिम प्रबंधन, अनुपालन और आंतरिक लेखा परीक्षा कार्यों (ऑडिट) को बाहर से न करवाने (आउटसोर्स) का निर्देश दिया है। केंद्रीय बैंक ने कहा कि ये मुख्य गतिविधियां हैं। बैंकों को इन तीनों नियंत्रण वाले कार्यों के लिए अलग-अलग व्",
+        "fullText": "भारतीय रिजर्व बैंक (आरबीआई) ने बैंकों को जोखिम प्रबंधन, अनुपालन और आंतरिक लेखा परीक्षा कार्यों (ऑडिट) को बाहर से न करवाने (आउटसोर्स) का निर्देश दिया है। केंद्रीय बैंक ने कहा कि ये मुख्य गतिविधियां हैं। बैंकों को इन तीनों नियंत्रण वाले कार्यों के लिए अलग-अलग व्यवस्था बनानी होगी।\n\nइसके साथ ही इनके प्रमुखों तथा कर्मचारियों का पारिश्रमिक वित्तीय प्रदर्शन या कारोबारी लक्ष्यों से जुड़ा नहीं होना चाहिए। वाणिज्यिक बैंकों के लिए संशोधित दिशानिर्देश 1 अप्रैल 2027 से लागू होंगे। इनकी कमान क्रमशः सीआरओ, सीसीओ और एचआईए के पास रहेगी।\n\nआरबीआई ने स्वायत्तता और हितों के टकराव से बचाव पर जोर दिया है। ये इकाइयां राजस्व सृजन से दूर रहेंगी और इनके प्रमुखों व कर्मचारियों का वेतन बैंक के वित्तीय प्रदर्शन या कारोबारी लक्ष्यों से नहीं जुड़ेगा। बोर्ड से स्वीकृत नीतियां और आवधिक समीक्षा अनिवार्य होगी।",
+        "category": "Economy",
+        "source": "Latest And Breaking Hindi News Headlines, News In Hindi",
+        "link": "https://www.amarujala.com/business/business-diary/rbi-directs-banks-not-to-outsource-critical-functions-like-audit-2026-12-23",
+        "imageUrl": "https://staticimg.amarujala.com/assets/images/2025/04/09/rbi-mpc-updates_8f724e92ee9931f6d664856266603768.jpeg?w=1200&dpr=1.0",
+        "images": [
+          "https://staticimg.amarujala.com/assets/images/2025/04/09/rbi-mpc-updates_8f724e92ee9931f6d664856266603768.jpeg?w=1200&dpr=1.0"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1797977581000,
+        "date": "Wed, 23 Dec 2026 03:43:01 +0530"
       },
       {
         "id": "249792f99300a34e",
@@ -2649,18 +2693,12 @@
         "id": "c3533e9ce6b8b92b",
         "title": "Gold-Silver rate Today : 14 महीने के निचले स्तर पर पहुंची चांदी, सोना भी आज हुआ सस्‍ता, जानिए आज के ताजा भाव",
         "description": "Gold-Silver Rate Today : भारतीय सर्राफा बाजार में आज, मंगलवार 22 दिसंबर को सोना और चांदी के रेट टूट गए. आज की गिरावट के साथ चांदी 14 महीने के निचले स्‍तर के बेहद करीब आ गई तो सोना भी एक महीने के लो के करीब पहुंच गया. डॉलर मजबूत होने, बॉन्‍ड यील्‍ड बढ़ने और कमजोर औद्योगिक मांग की वजह से दोनों कीमती धातुएं दबाव में आ गई हैं.",
-        "fullText": "Gold-Silver Rate Today : भारतीय सर्राफा बाजार में आज, मंगलवार 22 दिसंबर को सोना और चांदी के रेट टूट गए. आज की गिरावट के साथ चांदी 14 महीने के निचले स्‍तर के बेहद करीब आ गई तो सोना भी एक महीने के लो के करीब पहुंच गया. डॉलर मजबूत होने, बॉन्‍ड यील्‍ड बढ़ने और कमजोर औद्योगिक मांग की वजह से दोनों कीमती धातुएं दबाव में आ गई हैं.\n\nनई दिल्ली. वैश्विक बाजारों में कमजोरी की वजह से आज, मंगलवार 22 दिसंबर को दिल्ली के सर्राफा बाजार में चांदी में जोरदार गिरावट आई और भाव 14 महीने के निचले स्‍तर पर पहुंच गया. इसी तरह आज सोने का भाव भी टूटा और गोल्‍ड अपने एक महीने के निचले लो लेवल के करीब पहुंच गया. विदेशी बाजारों में हाजिर सोना करीब 1 फीसदी गिरकर 3,590.36 डॉलर प्रति औंस पर आ गया, जबकि चांदी 2.35 फीसदी टूटकर 41.11 डॉलर प्रति औंस पर कारोबार करती दिखी. मंगलवार को चांदी सोमवार के ₹1.54 लाख प्रति किलोग्राम के बंद भाव से ₹5,000 टूटकर ₹1.49 लाख प्रति किलोग्राम (सभी करों सहित) पर आ गई. इससे पहले चांदी 3 अक्टूबर 2025 को इस स्तर के आसपास दिखी थी. 24 कैरेट सोना भी ₹1,200 सस्ता होकर ₹1,27,600 प्रति 10 ग्राम (सभी करों सहित) पर आ गया. पिछले कारोबारी सत्र में गोल्‍ड का भाव ₹1,28,800 प्रति 10 ग्राम था. ये पढ़ें : 6 लाख गोल्ड लोन खातों में बांटा ₹9,292 करोड़ कैश, आयकर विभाग ने IIFL फाइनेंस से मांगा जवाब आज इतनी क्‍यों लुढ़की चांदी? विशेषज्ञों के मुताबिक, चांदी में आई इस भारी गिरावट के पीछे कई कारण हैं. अमेरिका की सख्त मौद्रिक नीति और डॉलर की मजबूती चांदी पर दबाव बनाए हुए हैं. इसके अलावा सोलर और आर्टिफिशियल इंटेलिजेंस (AI) से जुड़े हार्डवेयर सेक्टर में कम होती डिमांड ने भी सिल्‍वर के तेवर ढीले कर दिए हैं. निवेशकों की ओर से लीवरेज्ड और ईटीएफ पोजीशन में बड़े पैमाने पर की गई बिकवाली की वजह से भी चांदी टूटी है. डॉलर और बॉन्ड यील्ड ने सोने पर बनाया दबाव एचडीएफसी सिक्योरिटीज में कमोडिटी के सीनियर रिसर्च एनालिस्ट दिलीप परमार का कहना है कि सोना इस समय कच्चे तेल की बढ़ती कीमतों और ऊंची ब्याज दरों के दबाव के बीच फंसा हुआ है. पश्चिम एशिया में बढ़ते तनाव ने कच्चे तेल को महंगा किया है, जिससे महंगाई की चिंताएं फिर से बढ़ गई हैं और अमेरिकी बॉन्ड यील्ड में उछाल आया है. अमेरिकी ट्रेजरी यील्ड में बढ़ोतरी और मजबूत डॉलर के दोहरे दबाव ने निवेशकों के लिए सोने का आकर्षण कम कर दिया है. परमार का कहना है कि रुपये में आई गिरावट ने घरेलू सर्राफा बाजार को कुछ सहारा दिया, जिसकी वजह से अंतरराष्ट्रीय बाजार की तुलना में भारत में गिरावट सीमित रही. कोटक नियो (Kotak Neo) के कमोडिटी रिसर्च की एवीपी कायनात चैनवाला के अनुसार, बाजार की धारणा बदलने से दोनों कीमती धातुएं तीन सप्ताह के निचले स्तर के आसपास कारोबार कर रही हैं. कच्चे तेल में रिकवरी के कारण महंगाई लंबे समय तक ऊंची बने रहने की आशंका है, जिससे अमेरिकी फेडरल रिजर्व की नीति और सख्त होने की उम्मीद बढ़ी है. अब निवेशकों की नजर बुधवार को जारी होने वाले अमेरिका के महंगाई के आंकड़ों पर है. अगर महंगाई के आंकड़े उम्मीद से ज्यादा मजबूत आते हैं, तो सोने-चांदी में गिरावट और गहरा सकती है.",
+        "fullText": "",
         "category": "Economy",
         "source": "मनी News in Hindi, मनी Latest News, मनी News",
         "link": "https://hindi.news18.com/news/business/latest-gold-falls-rs-1200-silver-price-hits-14-month-low-at-rs-1-49-lakh-today-check-latest-rates-11077408.html",
-        "imageUrl": "https://hindi.news18.com/news/business/2026/08/ruli-2026-08-3c4a4bedbe9e2c93da5019e744ca2c85.jpg",
-        "images": [
-          "https://hindi.news18.com/news/business/2026/08/ruli-2026-08-3c4a4bedbe9e2c93da5019e744ca2c85.jpg",
-          "https://hindi.news18.com/",
-          "https://hindi.news18.com/news/nation/",
-          "https://hindi.news18.com/cricket/",
-          "https://hindi.news18.com/world/"
-        ],
+        "imageUrl": "",
+        "images": [],
         "videoUrl": "",
         "pubTimeMs": 1797944955000,
         "date": "Tue, 22 Dec 2026 18:39:15 +0530"
@@ -2669,18 +2707,12 @@
         "id": "7492ddcbec092456",
         "title": "कपड़ा कारोबारियों के लिए पीएलआई स्‍कीम 2034 तक बढ़ी , सालाना कारोबार की शर्त भी आधी, 31 दिसंबर तक करें आवेदन",
         "description": "Textile Industry PLI Scheme Extension News: टेक्‍सटाइल इंडस्‍ट्री के छोटे-मझोले कारोबारियों को सरकार ने बड़ी राहत दी है. कपड़ा मंत्रालय ने पीएलआई योजना को 2034 तक बढ़ा द‍िया है. इतना ही नहीं, पार्ट-2 में न्यूनतम सालाना कारोबार की सीमा 200 करोड़ से घटाकर 100 करोड़ कर दी गई है. चौथे दौर के लिए आवेदन 31 दिसंबर 2026 तक खुले हैं. 17 दिसंबर तक छोटे-मझोले उद्यमों की ओर से 2 आवेदन मिल भी चुके हैं.",
-        "fullText": "अगर आप कपड़ा और गारमेंट से जुड़े कारोबार में हैं या छोटा-मझोला कारखाना चलाते हैं तो सरकार ने आपके लिए नियमों में बड़ी ढील दी है. केंद्र सरकार ने कपड़ा उद्योग के लिए उत्पादन से जुड़ी प्रोत्साहन योजना यानी पीएलआई स्‍कीम की समय सीमा 2034 तक के ल‍िए बढ़ा दी है. इतना ही नहीं, छोटे और मझोले कारोबारियों की भागीदारी बढ़ाने के लिए न्यूनतम सालाना कारोबार की शर्त को 200 करोड़ से घटाकर आधा यानी 100 करोड़ कर दी गई है. सरकार का कहना है कि वह कपड़ा पीएलआई योजना के कामकाज पर लगातार नजर रख रही है और समय-समय पर जरूरी बदलाव कर रही है. इस बार दो बड़े फैसले लिए गए हैं. पहला, लक्ष्य पूरा करने के लिए ज्यादा समय म‍िलेगा. दूसरा, न्यूनतम सालाना कारोबार की सीमा 200 करोड़ से घटाकर 100 करोड़ किए जाने से अब अपेक्षाकृत छोटे सूक्ष्म, लघु और मध्यम उद्यम (एमएसएमई) भी आसानी से इस सरकारी योजना का लाभ लेने के लिए आवेदन कर पाएंगे. 31 दिसंबर तक खुला चौथा दौर, पुराने चयनित लोगों को भी मौका योजना के चौथे दौर के लिए आवेदन करने की आखिरी तारीख 31 दिसंबर 2026 है. हालांकि शुरुआती रफ्तार अभी धीमी है. आधिकारिक बयान के मुताबिक 17 दिसंबर तक इस नए दौर में कुल 2 आवेदन मिले थे और ये दोनों ही छोटे-मझोले कारोबारियों की ओर से आए हैं. वहीं पिछले तीन दौरों के आंकड़ों पर नजर डालें तो कुल 170 कंपनियों का चयन किया गया था. इनमें आधे से ज्यादा यानी लगभग 52 प्रतिशत छोटे और मझोले उद्यम श्रेणी की रहीं. सरकार ने उन कारोबारियों के लिए भी एक साफ रास्ता खोला है जिनका चयन पहले, दूसरे या तीसरे दौर में हो चुका है, लेकिन उन्होंने अब तक इस योजना के तहत कोई प्रोत्साहन लाभ नहीं लिया है. ऐसे सभी पात्र कारोबारी अब चौथे दौर में शामिल (माइग्रेट) हो सकते हैं. कपड़ा केंद्रों में चल रहे जागरूकता अभियान बदले हुए नियमों की जानकारी ज्यादा से ज्यादा छोटे कारोबारियों तक पहुंचे, इसके लिए सरकार देश भर के अलग-अलग कपड़ा उत्पादन केंद्रों में जागरूकता कार्यक्रम आयोजित कर रही है. इसके साथ ही मंत्रालय के आधिकारिक सोशल मीडिया मंचों पर प्रचार अभियान भी चलाए जा रहे हैं, ताकि अधिक से अधिक छोटे उद्यम समय रहते आवेदन कर सकें. आने वाले सालों में कितना बड़ा हो सकता है कपड़ा बाजार? कपड़ा मंत्रालय ने हाल की एक रिपोर्ट का हवाला देते हुए कहा बताया क‍ि अगर देश के निर्माता उत्पादन का दायरा बढ़ाएं, काम की क्षमता सुधारें और दुनिया भर के बाजार में मुकाबले लायक बनें तो भारत का कपड़ा और गारमेंट इंडस्‍ट्री 2031 तक 350 अरब डॉलर तक पहुंच सकती है. इसमें 100 अरब डॉलर का निर्यात शामिल होने की संभावना जताई गई है.\n\nTextile Industry PLI Scheme Extension News: टेक्‍सटाइल इंडस्‍ट्री के छोटे-मझोले कारोबारियों को सरकार ने बड़ी राहत दी है. कपड़ा मंत्रालय ने पीएलआई योजना को 2034 तक बढ़ा द‍िया है. इतना ही नहीं, पार्ट-2 में न्यूनतम सालाना कारोबार की सीमा 200 करोड़ से घटाकर 100 करोड़ कर दी गई है. चौथे दौर के लिए आवेदन 31 दिसंबर 2026 तक खुले हैं. 17 दिसंबर तक छोटे-मझोले उद्यमों की ओर से 2 आवेदन मिल भी चुके हैं.\n\nटेक्‍सटाइल इंडस्‍ट्री के ल‍िए पीएलआई स्‍कीम सरकार ने बढ़ाई.",
+        "fullText": "",
         "category": "Economy",
         "source": "मनी News in Hindi, मनी Latest News, मनी News",
         "link": "https://hindi.news18.com/news/business/latest-relief-for-textile-industry-govt-extends-pli-scheme-to-2034-turnover-halved-apply-dec-31-11077327.html",
-        "imageUrl": "https://hindi.news18.com/news/business/2026/12/Gyan-2026-12-ffd7f62213fb1b1db6a8ba70dababb02.jpeg",
-        "images": [
-          "https://hindi.news18.com/news/business/2026/12/Gyan-2026-12-ffd7f62213fb1b1db6a8ba70dababb02.jpeg",
-          "https://hindi.news18.com/",
-          "https://hindi.news18.com/news/nation/",
-          "https://hindi.news18.com/cricket/",
-          "https://hindi.news18.com/world/"
-        ],
+        "imageUrl": "",
+        "images": [],
         "videoUrl": "",
         "pubTimeMs": 1797943426000,
         "date": "Tue, 22 Dec 2026 18:13:46 +0530"
@@ -2689,18 +2721,12 @@
         "id": "36de0169cd8cbf38",
         "title": "वेदांता एल्युमीनियम 3400 करोड़ के शेयर बायबैक करेगी, 425 के भाव पर मौका, इन्‍वेस्‍टर्स क्‍या करें?",
         "description": "वेदांता ग्रुप की वेदांता एल्युमीनियम मेटल लिमिटेड ने 425 रुपये प्रति शेयर के नकद भाव पर 3400 करोड़ तक के शेयर बायबैक को मंजूरी दे दी है. यह मंगलवार के बंद भाव 343.75 से करीब 23.6% ज्यादा है. इसके लिए 29 दिसंबर 2026 को रिकॉर्ड डेट तय किया गया है. टेंडर ऑफर में छोटे शेयरधारकों के लिए 15% शेयर या उनके हिस्से के बराबर आरक्षित रहेंगे और कंपनी यह पूरी रकम बिना कर्ज लिए अपने मुक्त कोष व अन्य अनुमत स्रोतों से चुकाएगी.",
-        "fullText": "Vedanta Group company Vedanta Aluminium Metal Limited has made a major announcement for its shareholders. The company's board has approved a share buyback of up to ₹3,400 crore. Under this, the company will buy back a maximum of 8 crore shares at a price of ₹425 per share, which is 2.05 percent of the total share capital. On Tuesday, the company's share closed on BSE at 343.75, down by 1.35 or 0.39 percent. Based on this, the buyback price is 81.25 or approximately 23.6 percent higher than the current market price. The company has set December 29, 2026, as the record date for general investors. This means that those shareholders or beneficiaries in whose accounts the company's shares will be held up to this date will be considered eligible to apply for the buyback. Members of the promoter group will also be included in this. This purchase will be made through a tender offer and on a proportionate basis through the stock exchange mechanism. Full payment for the accepted shares, i.e., ₹425 per share, will be received in cash. Please note that due to purchases being made on a proportionate basis, it is not necessary that the company will buy all the applied shares; the number is decided based on your holding and total applications. However, there is a separate reservation for small shareholders. Under SEBI's 2018 buyback regulations, 15 percent of the proposed shares, i.e., approximately 1.2 crore shares or whatever is higher according to their shareholding for small shareholders, will be reserved for small investors. Who holds how many shares, who is out? According to the data as of September 30, 2026 - the promoter and promoter group held a 56.38 percent stake in the company, while general or public shareholders hold a 43.46 percent stake. The remaining 0.16 percent stake was recorded in the non-promoter and non-public category. As of that date, the company had a total of 391.04 crore listed shares. Apart from these, 2.99 lakh shares have been withheld until the settlement of ongoing disputes among shareholders, so they will not be able to participate in the buyback. Is the company taking a loan for the buyback? Investors often have a question whether the company is borrowing to make such a large payment. Vedanta Aluminium has clarified that loans taken from banks or financial institutions will not be used for this. The entire amount will be paid by the company from its free reserves, securities premium account, and other permitted sources. According to the audited interim financial statements as of September 30, 2026, this buyback of ₹3,400 crore is 9.98 percent of the total paid-up capital and free reserves on a standalone basis and 7.56 percent on a consolidated basis, which is well within the prescribed limit of 10 percent. The company has stated that after the buyback, the ratio of total secured and unsecured debt to capital and free reserves will not exceed 2:1. Things to keep in mind The board has formed a special committee for the entire buyback process. Citigroup Global Markets India Private Limited has been appointed as the manager and broker, KFin Technologies Limited as the registrar, and BSE has been designated as the primary stock exchange. Investors should keep one more important condition in mind. Without changing the total size of ₹3,400 crore, the company's board can increase the buyback price up to one working day prior to the record date and reduce the number of shares accordingly. The board has also approved the solvency declaration of the company, which will be filed with the Registrar of Companies and SEBI. This buyback will not breach the minimum public shareholding norms. The company must complete this buyback within one year from the date of the board meeting. Public announcements and further documents regarding when the applications will open and what the full schedule will be will be released subsequently.\n\nवेदांता ग्रुप की वेदांता एल्युमीनियम मेटल लिमिटेड ने 425 रुपये प्रति शेयर के नकद भाव पर 3400 करोड़ तक के शेयर बायबैक को मंजूरी दे दी है. यह मंगलवार के बंद भाव 343.75 से करीब 23.6% ज्यादा है. इसके लिए 29 दिसंबर 2026 को रिकॉर्ड डेट तय किया गया है. टेंडर ऑफर में छोटे शेयरधारकों के लिए 15% शेयर या उनके हिस्से के बराबर आरक्षित रहेंगे और कंपनी यह पूरी रकम बिना कर्ज लिए अपने मुक्त कोष व अन्य अनुमत स्रोतों से चुकाएगी.\n\nवेदांता ग्रुप की कंपनी वेदांता एल्युमीनियम मेटल लिमिटेड ने अपने शेयरधारकों के लिए बड़ा ऐलान किया है. कंपनी के बोर्ड ने 3400 करोड़ तक के शेयर बायबैक को मंजूरी दे दी है. इसके तहत कंपनी 425 रुपये प्रति शेयर के भाव पर अधिकतम 8 करोड़ शेयर वापस खरीदेगी, जो कुल शेयर पूंजी का 2.05 प्रतिशत है. मंगलवार को बीएसई पर कंपनी का शेयर 1.35 यानी 0.39 प्रतिशत गिरकर 343.75 पर बंद हुआ था. इस हिसाब से बायबैक की कीमत मौजूदा बाजार भाव से 81.25 यानी लगभग 23.6 प्रतिशत ज्यादा है. कंपनी ने आम न‍िवेशकों के ल‍िए 29 दिसंबर 2026 का द‍िन रिकॉर्ड डेट तय किया है. यानी इस तारीख तक जिन शेयरधारकों या लाभार्थियों के खाते में कंपनी के शेयर होंगे, वही बायबैक में आवेदन के पात्र माने जाएंगे. इसमें प्रवर्तक समूह के सदस्य भी शामिल रहेंगे. यह खरीद टेंडर ऑफर के जरिये और शेयर बाजार की व्यवस्था से अनुपात के आधार पर होगी. स्वीकार किए गए शेयरों का पूरा भुगतान यानी 425 प्रति शेयर नकद मिलेगा. ध्यान रहे, अनुपात के आधार पर खरीद होने के कारण यह जरूरी नहीं कि आवेदन किए गए सारे शेयर कंपनी खरीद ही ले; आपकी हिस्सेदारी और कुल आवेदनों के आधार पर संख्या तय होती है. हालांकि छोटे शेयरधारकों के लिए अलग आरक्षण है. सेबी के 2018 के बायबैक नियमों के तहत प्रस्तावित शेयरों में से 15 प्रतिशत यानी लगभग 1.2 करोड़ शेयर या अपनी हिस्सेदारी के हिसाब से छोटे शेयरधारकों का हक इनमें जो भी ज्यादा हो उतने शेयर छोटे निवेशकों के लिए आरक्षित होंगे. किसके पास कितने शेयर, कौन बाहर? 30 सितंबर 2026 तक के आंकड़ों के मुताबिक- कंपनी में प्रमोटर और प्रमोटर समूह के पास 56.38 प्रतिशत हिस्सेदारी थी, जबकि आम यानी सार्वजनिक शेयरधारकों के पास 43.46 प्रतिशत हिस्सा है. बाकी 0.16 प्रतिशत हिस्सेदारी नॉन-प्रमोटर और गैर-सार्वजनिक श्रेणी में दर्ज थी. उस तारीख तक कंपनी के कुल 391.04 करोड़ सूचीबद्ध शेयर थे. इनके अलावा 2.99 लाख शेयर शेयरधारकों के बीच चल रहे आपसी विवाद के निपटारे तक रोक कर रखे गए हैं, इसलिए ये बायबैक में शामिल नहीं हो सकेंगे. क्या बायबैक के लिए कर्ज ले रही कंपनी? निवेशकों के मन में अक्सर सवाल रहता है कि कंपनी इतना बड़ा भुगतान कहीं उधार लेकर तो नहीं कर रही. वेदांता एल्युमीनियम ने साफ किया है कि इसमें बैंकों या वित्तीय संस्थानों से लिया गया कर्ज इस्तेमाल नहीं होगा. पूरी रकम कंपनी अपने मुक्त कोष, सिक्योरिटीज प्रीमियम खाते और अन्य अनुमत स्रोतों से देगी. 30 सितंबर 2026 के ऑडिट किए गए अंतरिम वित्तीय विवरणों के अनुसार, ₹3,400 करोड़ का यह बायबैक एकल आधार पर कुल चुकता पूंजी और मुक्त कोष का 9.98 प्रतिशत और समेकित आधार पर 7.56 प्रतिशत है, जो 10 प्रतिशत की तय सीमा के भीतर है. कंपनी ने कहा है कि बायबैक के बाद सुरक्षित और असुरक्षित कुल कर्ज का पूंजी व मुक्त कोष से अनुपात 2:1 से अधिक नहीं होगा. ध्यान देने वाली बातें बायबैक की पूरी प्रक्रिया के लिए बोर्ड ने एक विशेष समिति बनाई है. सिटीग्रुप ग्लोबल मार्केट्स इंडिया प्राइवेट लिमिटेड को मैनेजर व ब्रोकर और केफिन टेक्नोलॉजीज लिमिटेड को रजिस्ट्रार बनाया गया है, जबकि बीएसई को मुख्य शेयर बाजार नामित किया गया है. निवेशकों को एक जरूरी शर्त और ध्यान रखनी चाहिए. कंपनी का बोर्ड कुल ₹3,400 करोड़ के आकार में बदलाव किए बिना, रिकॉर्ड डेट से एक कार्यदिवस पहले तक बायबैक का भाव बढ़ा सकता है और उसी हिसाब से शेयरों की संख्या घटा सकता है. बोर्ड ने कंपनी की शोधन क्षमता से जुड़ी घोषणा को भी मंजूरी दे दी है, जिसे कंपनी रजिस्ट्रार और सेबी के पास जमा किया जाएगा. इस बायबैक से न्यूनतम सार्वजनिक हिस्सेदारी से जुड़े नियम भी नहीं टूटेंगे. कंपनी को बोर्ड बैठक की तारीख से एक साल के भीतर यह बायबैक पूरा करना होगा. आवेदन कब खुलेंगे और पूरी समय-सारिणी क्या होगी, इसकी सार्वजनिक घोषणा व बाकी दस्तावेज आगे जारी किए जाएंगे.\n\nवेदांता एल्‍यूमीन‍ियम के शेयर बायबैक करेगी कंपनी.",
+        "fullText": "",
         "category": "Economy",
         "source": "मनी News in Hindi, मनी Latest News, मनी News",
         "link": "https://hindi.news18.com/news/business/share-market-vedanta-aluminium-3400-crore-share-buyback-425-price-record-date-dec-29-11077193.html",
-        "imageUrl": "https://hindi.news18.com/news/business/2026/12/Gyan-2026-12-ffd7f62213fb1b1db6a8ba70dababb02.jpeg",
-        "images": [
-          "https://hindi.news18.com/news/business/2026/12/Gyan-2026-12-ffd7f62213fb1b1db6a8ba70dababb02.jpeg",
-          "https://hindi.news18.com/",
-          "https://hindi.news18.com/news/nation/",
-          "https://hindi.news18.com/cricket/",
-          "https://hindi.news18.com/world/"
-        ],
+        "imageUrl": "",
+        "images": [],
         "videoUrl": "",
         "pubTimeMs": 1797940484000,
         "date": "Tue, 22 Dec 2026 17:24:44 +0530"
@@ -2942,48 +2968,6 @@
         "videoUrl": "",
         "pubTimeMs": 1797914327000,
         "date": "Tue, 22 Dec 2026 10:08:47 +0530"
-      },
-      {
-        "id": "a11390c14932f132",
-        "title": "हर महीने ₹10,000 बचाकर 5 साल में बनाएं ₹7.65 लाख, SIP या पोस्ट ऑफिस RD किसमें मिलेगा ज्यादा फायदा, समझें हिसाब",
-        "description": "हर महीने सैलरी मिलती है पर महीने के आखिर के दिनों में आपके पास बचत के लिए पैसे नहीं बचते तो ये खबर आपके लिए है. आप हर महीने 5000 रुपये बचाकर म्यूचुअल फंड SIP और ₹5,000 की पोस्ट ऑफिस RD में बांट सकते हैं. 5 साल में दोनों विकल्पों में आपका कुल निवेश ₹6 लाख होगा. 12% सालाना अनुमानित रिटर्न के हिसाब से SIP में करीब ₹4.08 लाख और 6.7% ब्याज दर पर RD में लगभग ₹3.57 लाख मिल सकते हैं. इस तरह कुल फंड करीब ₹7.65 लाख हो सकता है. जानिए पूरा कैलकुलेशन और दोनों निवेश ऑप्शन के फायदे और रिस्क क्या है.",
-        "fullText": "",
-        "category": "Economy",
-        "source": "मनी News in Hindi, मनी Latest News, मनी News",
-        "link": "https://hindi.news18.com/news/business/personal-finance-monthly-investment-10000-rs-in-sip-vs-post-office-rd-check-5-year-returns-calculation-11075477.html",
-        "imageUrl": "",
-        "images": [],
-        "videoUrl": "",
-        "pubTimeMs": 1797913308000,
-        "date": "Tue, 22 Dec 2026 09:51:48 +0530"
-      },
-      {
-        "id": "1ffc1b126f0117da",
-        "title": "दिल्ली से पटना सिर्फ 13 घंटे में! राजधानी एक्सप्रेस को टक्कर देती है ये ट्रेन, किराया भी 500 रुपये कम",
-        "description": "Patna to Delhi Train News: बिहार से दिल्ली जाने के लिए ट्रेन चुननी हो तो यात्रियों के सामने कई विकल्प होते हैं. राजधानी एक्सप्रेस है, मगध एक्सप्रेस है और तेजस राजधानी भी है. लेकिन इन सबके बीच एक ऐसी ट्रेन है, जिसका नाम आते ही नियमित रेल यात्रियों के बीच अलग तरह की चर्चा शुरू हो जाती है. वजह सिर्फ इसकी रफ्तार नहीं, बल्कि रफ्तार और किराये का वह मेल है, जिसने इसे आम यात्रियों की पसंद बना दिया है. सबसे खास बात है कि इस ट्रेन के नाम में बिहार की बहुत बड़ी विरासत भी छिपी हुई है.",
-        "fullText": "",
-        "category": "Economy",
-        "source": "मनी News in Hindi, मनी Latest News, मनी News",
-        "link": "https://hindi.news18.com/news/bihar/patna-sampoorna-kranti-express-patna-delhi-train-speed-fare-and-passenger-popularity-aam-aadmi-ki-rajdhani-local18-11075406.html",
-        "imageUrl": "",
-        "images": [],
-        "videoUrl": "",
-        "pubTimeMs": 1797913002000,
-        "date": "Tue, 22 Dec 2026 09:46:42 +0530"
-      },
-      {
-        "id": "dcc28c999c68201c",
-        "title": "द बोनस मार्केट अपडेट: शेयर बाजार में बिकवाली; सेंसेक्स 387 अंक टूटा, निफ्टी 25470 के करीब पहुंचा",
-        "description": "मंगलवार को सेंसेक्स 68 अंक गिरकर 83,210 और निफ्टी 17 अंक फिसलकर 25,550 के पास खुला। जानें ₹9,430 करोड़ की FII बिकवाली, अमेरिकी बॉन्ड यील्ड और निफ्टी एक्सपायरी से जुड़ा पूरा मार्केट अपडेट। पढ़ें पूरी खबर!",
-        "fullText": "",
-        "category": "Economy",
-        "source": "Latest And Breaking Hindi News Headlines, News In Hindi",
-        "link": "https://www.amarujala.com/business/business-diary/sensex-opening-bell-share-market-opening-sensex-nifty-share-market-news-and-updates-2026-12-22",
-        "imageUrl": "",
-        "images": [],
-        "videoUrl": "",
-        "pubTimeMs": 1797912477000,
-        "date": "Tue, 22 Dec 2026 09:37:57 +0530"
       }
     ],
     "Sports": [
@@ -6345,6 +6329,22 @@
     ],
     "World": [
       {
+        "id": "b78c72211b8e8a41",
+        "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+        "description": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+        "fullText": "",
+        "category": "World",
+        "source": "BBC News",
+        "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+        "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg",
+        "images": [
+          "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1797977823000,
+        "date": "Tue, 22 Dec 2026 22:17:03 GMT"
+      },
+      {
         "id": "a9770dea2824afd5",
         "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
         "description": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
@@ -6725,22 +6725,6 @@
         "videoUrl": "",
         "pubTimeMs": 1797950308000,
         "date": "Tue, 22 Dec 2026 14:38:28 GMT"
-      },
-      {
-        "id": "b78c72211b8e8a41",
-        "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-        "description": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-        "fullText": "",
-        "category": "World",
-        "source": "BBC News",
-        "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-        "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg",
-        "images": [
-          "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1797948468000,
-        "date": "Tue, 22 Dec 2026 14:07:48 GMT"
       },
       {
         "id": "284d2ec70cc6b270",
