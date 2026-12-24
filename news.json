@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T20:05:29.295460+00:00",
+  "updatedAt": "2026-12-24T20:47:43.655410+00:00",
   "hi": {
     "Alwar": [
       {
@@ -664,10 +664,10 @@
         "imageUrl": "https://images10.gaadi.com/usedcar_image/5765297/original/c76b2e09-7ca7-4097-a24b-8093006c43d0.png",
         "images": [
           "https://images10.gaadi.com/usedcar_image/5765297/original/c76b2e09-7ca7-4097-a24b-8093006c43d0.png",
-          "https://images10.gaadi.com/usedcar_image/5767064/hero_image/e5c5ada8-d894-4e3e-955e-91cc1ec21dcf.jpeg",
-          "https://images10.gaadi.com/usedcar_image/5259463/original/e2f81c4631ca3254a99f5b83c6ba9f71.JPG",
-          "https://images10.gaadi.com/usedcar_image/5779950/original/98147a4b-9b7f-4340-96e7-e73b96fe249d.png",
-          "https://images10.gaadi.com/usedcar_image/5637004/original/processed_d716168b-2099-466e-887c-c08fe0ba5d47.jpg"
+          "https://images10.gaadi.com/usedcar_image/5740646/hero_image/processed_bb6bafdd-bfb4-4780-99e1-d815bb2f7e9b.jpg",
+          "https://images10.gaadi.com/usedcar_image/5688973/original/processed_ffa35ec5-4fa9-48f3-b2bd-393b0650fded.jpg",
+          "https://images10.gaadi.com/usedcar_image/5797539/original/processed_64f75168-ae30-450a-9855-34ad391a7e4a.jpg",
+          "https://images10.gaadi.com/usedcar_image/5703568/original/processed_ad3d3759-2a5a-4e74-b790-952bb680fb6b.jpeg"
         ],
         "videoUrl": "",
         "pubTimeMs": 1798003087000,
@@ -1090,6 +1090,22 @@
         "date": "Thu, 24 Dec 2026 22:48:51 +0530"
       },
       {
+        "id": "6435816c4485ed39",
+        "title": "राजस्थान- सरकारी विभागों की 100 से ज्यादा वेबसाइट पर साइबर-अटैक: डेटा बचाने के लिए पोर्टल किए डाउन; अप्रैल ...",
+        "description": "राजस्थान सरकार के 100 से ज्यादा विभागों, बोर्ड और निगम की वेबसाइट पर गुरुवार सुबह साइबर अटैक हुआ। सरकारी वेबसाइट्स में सुबह से एरर आने लगा था। दोपहर तक ज्यादातर विभागों की वेबसाइट ठप हो चुकी थी।",
+        "fullText": "राजस्थान सरकार के 100 से ज्यादा विभागों, बोर्ड और निगम की वेबसाइट पर गुरुवार सुबह साइबर अटैक हुआ। सरकारी वेबसाइट्स में सुबह से एरर आने लगा था। दोपहर तक ज्यादातर विभागों की वेबसाइट ठप हो चुकी थी।\n\nविभागों की वेबसाइट डाउन होने से ऑनलाइन काम अटक गए। रजिस्ट्री की वेबसाइट ई-पंजीयन भी नहीं चली, जिसके कारण सरकार को करोड़ों रुपए का नुकसान हुआ। वहीं, लोगों को भी परेशानी का सामना करना पड़ा।\n\nराजस्थान सरकार के 58 विभागों के पोर्टल हैं, जबकि 41 जिलों की जिला वेबसाइट और बोर्ड-निगम के 28 पोर्टल हैं। इन वेबसाइट को रात तक सुधारा नहीं जा सका। हालांकि ई-मित्र और राजस्थान पुलिस की वेबसाइट काम कर रही है।\n\nसूचना प्रौद्योगिकी और संचार विभाग ने बताया- इंटरनेशनल लेवल पर माइक्रोसॉफ्ट आधारित प्लेटफॉर्म्स पर हो रहे रेनसेमवेयर हमलों की कड़ी में गुरुवार को राजस्थान सरकार के विभिन्न विभागों की आधिकारिक वेबसाइट को भी निशाना बनाने की तैयारी थी। हालांकि प्रदेश की साइबर सुरक्षा टीम इसे तुरंत पहचान कर एक्शन लेते हुए इस हमले को रोक दिया।\n\nकार्मिक विभाग, वित्त विभाग, सामान्य प्रशासन विभााग, सूचना जनसंपर्क विभाग, आईटी विभाग, पंचायतीराज और ग्रामीण विकास विभाग, वाणिज्यक कर विभााग, सीएस ऑफिस सहित प्रमुख सरकारी विभागों की वेबसाइट ओपन ही नहीं हुई। इनके यूआरएल लिंक पर क्लिक करने पर एरर दिखा।\n\nराजस्थान सरकार के लिए ई-गवर्नेंस से लेकर आईटी का पूरा काम संभालने वाले आईटी विभाग की भी दिनभर ठप रही। इस वेबसाइट को भी देर रात तक सुधारा नहीं जा सका।\n\nअप्रैल में शिक्षा विभाग की वेबसाइट पर हुआ था साइबर अटैक\n\nपिछले साल अप्रैल में पाकिस्तानी हैकर्स ने शिक्षा विभाग की वेबसाइट पर साइबर अटैक किया था। हैकर्स ने शिक्षा विभाग की वेबसाइट हैक कर उस पर कई आपत्तिजनक नारे लिख दिए थे। इसके बाद सरकारी आईटी एक्सपर्ट की टीम ने वेसाइट को रिकवर किया था।\n\nसचिवालय से लेकर जिलों तक प्रमुख सरकारी विभागों में अब ई-फाइल सिस्टम लागू होने से सरकारी कामकाज ऑनलाइन ही होता है।सरकारी वेबसाइट‌ ठप होने से ई-फाइलिंग का काम प्रभावित हुआ। आम लोगों को भी भारी परेशानी का सामना करना पड़ा।\n\nसाइबर सुरक्षा टीम ने प्रारंभिक स्तर पर रोका बड़ा साइबर अटैक\n\nभामाशाह स्टेट डेटा सेंटर की साइबर सुरक्षा टीम ने हमले की आशंका को प्रारंभिक स्तर पर ही पहचान कर ऐहतियात के तौर पर सिस्टम को डाउन कर दिया। इसके कारण किसी भी प्रकार के डेटा का नुकसान नहीं हुआ।\n\nसूचना प्रौद्योगिकी और संचार विभाग ने बताया- हमले की आशंका को देखते हुए सावधानी बरतते हुए राज्य सरकार की कई विभागों की वेबसाइट को डाउन किया गया है। सुरक्षा के लिए पूरी तरह जांचा जा रहा है। इन वेबसाइट्स को स्टेप बाइ स्टेप जल्द शुरू किया जा रहा है।",
+        "category": "Rajasthan",
+        "source": "Dainik Bhaskar",
+        "link": "https://www.bhaskar.com/local/rajasthan/jaipur/news/rajasthan-government-websites-down-technical-glitch-update-140087259.html",
+        "imageUrl": "https://images.bhaskarassets.com/thumb/104x104/web2images/web-frontend/qr-img-hi.png",
+        "images": [
+          "https://images.bhaskarassets.com/thumb/104x104/web2images/web-frontend/qr-img-hi.png"
+        ],
+        "videoUrl": "https://videos.bhaskarassets.com/2026/12/24/rj_govt_site_jaipur_1_1798132234164/mp4/v360.mp4",
+        "pubTimeMs": 1798132618000,
+        "date": "Thu, 24 Dec 2026 17:16:58 GMT"
+      },
+      {
         "id": "fbc1b90391d1f68a",
         "title": "Rajasthan Panchayat Samiti Pradhan Chunav: कहीं BJP का दबदबा, कहीं कांग्रेस की आंधी, बारां में BSP का दिखा दम",
         "description": "करौली, श्रीगंगानगर और बारां जिले की पंचायत समितियों में प्रधान पद के चुनाव के अंतिम नतीजे आ गए हैं. तीनों जिलों की तस्वीर अब पूरी तरह साफ हो चुकी है. करौली जिले की सभी 11 पंचायत समितियों में भाजपा सबसे बड़ी पार्टी बनकर उभरी है. भाजपा ने 5 सीटों पर जीत दर्ज की, कांग्रेस को 3 और निर्दलीय प्रत्याशियों को भी 3 सीटें मिलीं. दोपहर 3 से शाम 5 बजे तक चले मतदान के बाद करौली और सपोटरा में भाजपा विजयी रही, मासलपुर और शेरपुर-सूरौठ में कांग्रेस ने बाजी मारी, जबकि नदोती और श्री महावीरजी की सीटें निर्दलीयों के खाते में गईं. इससे पहले मंडरायल, कुड़गांव और हिण्डौन सिटी में भाजपा, टोडाभीम में कांग्रेस तथा बालघाट में निर्दलीय प्रत्याशी निर्विरोध प्रधान चुने जा चुके थे.",
@@ -1353,18 +1369,12 @@
         "id": "dbcad5b0b2e23ff8",
         "title": "कोटा में नशे की लत ने बनाया चोर: 6 महीने में चुराए 42 गैस सिलेंडर, खरीददार समेत 3 आरोपी गिरफ्तार",
         "description": "Kota Police Bust Gas Cylinder Theft Gang: कोटा की रेलवे कॉलोनी थाना पुलिस ने स्मैक की लत के चलते 6 महीने में 42 गैस सिलेंडर चुराने वाले गिरोह का पर्दाफाश किया है. पुलिस ने आरोपी उमेश मीणा, चंचल मीणा और खरीददार कृष्णा पेशवानी उर्फ खेमा को गिरफ्तार कर 42 सिलेंडर व बाइक जब्त की है. आरोपियों ने 12 दिसंबर को राजपूताना ढाबे से सिलेंडर व 7 हजार रुपये भी चुराए थे.",
-        "fullText": "Kota Police Bust Gas Cylinder Theft Gang: कोटा की रेलवे कॉलोनी थाना पुलिस ने स्मैक की लत के चलते 6 महीने में 42 गैस सिलेंडर चुराने वाले गिरोह का पर्दाफाश किया है. पुलिस ने आरोपी उमेश मीणा, चंचल मीणा और खरीददार कृष्णा पेशवानी उर्फ खेमा को गिरफ्तार कर 42 सिलेंडर व बाइक जब्त की है. आरोपियों ने 12 दिसंबर को राजपूताना ढाबे से सिलेंडर व 7 हजार रुपये भी चुराए थे.\n\nकोटा. शहर में स्मैक के नशे की लत पूरी करने के लिए लगातार गैस सिलेंडर चोरी की वारदातों को अंजाम देने वाले गिरोह का रेलवे कॉलोनी थाना पुलिस ने पर्दाफाश किया है. यह गिरोह दिनदहाड़े और रात के अंधेरे में सूने घरों, आवासीय कॉलोनियों और सड़क किनारे स्थित ढाबों को निशाना बनाकर गैस सिलेंडर चुराता था. पुलिस ने इस मामले में चोरी करने वाले दो मुख्य आरोपियों के साथ चोरी के सिलेंडर खरीदने वाले एक आरोपी को भी गिरफ्तार किया है. पुलिस ने आरोपियों की निशानदेही पर कुल 42 गैस सिलेंडर बरामद किए हैं और वारदात में इस्तेमाल की गई मोटरसाइकिल को भी जब्त कर लिया है. पुलिस के अनुसार गिरफ्तार किए गए दोनों मुख्य आरोपी उमेश मीणा और चंचल मीणा छावनी, गुमानपुरा के रहने वाले हैं और दोनों की उम्र 25 साल है. पहले दोनों आरोपी मेडिकल स्टोर और नर्सिंग होम में काम कर अपनी आजीविका चलाते थे, लेकिन रोजगार छिनने के बाद उमेश डिलीवरी बॉय का काम करने लगा. इसी दौरान दोनों स्मैक के नशे के आदी हो गए. नशे की इस लत को पूरा करने के लिए पैसे जुटाने के वास्ते उन्होंने पिछले करीब छह महीने से घरों, कॉलोनियों और ढाबों से गैस सिलेंडर चोरी करने का सिलसिला शुरू कर दिया था. राजपूताना ढाबे से सिलेंडर व नकदी चोरी के बाद खुला राज चोरी की एक बड़ी वारदात नॉर्दर्न बाइपास स्थित राजपूताना ढाबे पर हुई थी. 12 दिसंबर को आरोपी इस ढाबे में घुसे और वहां से दो इंडेन गैस सिलेंडर के साथ गल्ले में रखे करीब 7 हजार रुपये नकद चोरी कर ले गए थे. ढाबा संचालक की रिपोर्ट पर रेलवे कॉलोनी थाने में मामला दर्ज कर जांच शुरू की गई. पुलिस टीम ने घटनास्थल के आसपास लगे सीसीटीवी फुटेज खंगाले और तकनीकी साक्ष्यों के आधार पर आरोपियों की पहचान कर उन्हें दबोच लिया. शहर की दो दर्जन से अधिक कॉलोनियों को बनाया था निशाना पुलिस पूछताछ में आरोपियों ने रेलवे कॉलोनी थाना क्षेत्र के कई इलाकों से सिलेंडर चोरी करना स्वीकार किया है. इनमें सोगरिया, नई बस्ती, गणपति नगर, वैशाली नगर विस्तार, आनंद सोगरिया, विनायक कॉलोनी, मधु नगर, ओम विहार, पूनम कॉलोनी, ज्ञान विहार, दुर्गा नगर, विकास नगर, रजा नगर, शिवधाम कॉलोनी, रेलवे क्वार्टर, तुल्लापुरा, वर्कशॉप कॉलोनी, श्रीराम नगर, काला तालाब, गणपति एन्क्लेव, डिफेंस कॉलोनी, श्रद्धा नगर और रोटेदा रोड की सरस्वती कॉलोनी सहित अन्य क्षेत्र शामिल हैं. चोरी के सिलेंडर खरीदने वाला भी गिरफ्तार, आमजन को मिली राहत पुलिस ने चोरी के सिलेंडर खरीदने के आरोप में सिंधी कॉलोनी, किशोरपुरा निवासी कृष्णा पेशवानी उर्फ खेमा को भी गिरफ्तार किया है. उसके कब्जे से पांच सिलेंडर बरामद किए गए हैं, जबकि उमेश और चंचल के पास से 37 सिलेंडर मिले हैं. इस तरह पुलिस ने कुल 42 सिलेंडर बरामद किए हैं. पिछले कुछ महीनों से सोगरिया, पूनम कॉलोनी, रेलवे क्वार्टर और आसपास की कॉलोनियों में लगातार गैस सिलेंडर चोरी होने से आम लोग और खासकर गृहिणियां काफी परेशान थीं. रसोई का काम प्रभावित होने के साथ ही लोगों को नया सिलेंडर लेने के लिए अतिरिक्त आर्थिक बोझ उठाना पड़ रहा था. पुलिस की इस कार्रवाई से क्षेत्रवासियों को बड़ी राहत मिली है. फिलहाल पुलिस आरोपियों से पूछताछ कर रही है और चोरी की अन्य वारदातों व इस नेटवर्क से जुड़े अहम खुलासे होने की उम्मीद है.",
+        "fullText": "",
         "category": "Rajasthan",
         "source": "राजस्थान News in Hindi, राजस्थान Latest News, राजस्थान News",
         "link": "https://hindi.news18.com/news/rajasthan/kota-kota-railway-colony-police-arrest-3-42-gas-cylinders-recovered-smack-addiction-11082181.html",
-        "imageUrl": "https://hindi.news18.com/",
-        "images": [
-          "https://hindi.news18.com/",
-          "https://hindi.news18.com/news/nation/",
-          "https://hindi.news18.com/cricket/",
-          "https://hindi.news18.com/world/",
-          "https://hindi.news18.com/news/entertainment/"
-        ],
+        "imageUrl": "",
+        "images": [],
         "videoUrl": "",
         "pubTimeMs": 1798107416000,
         "date": "Thu, 24 Dec 2026 15:46:56 +0530"
@@ -1550,20 +1560,6 @@
         "videoUrl": "",
         "pubTimeMs": 1798100666000,
         "date": "Thu, 24 Dec 2026 13:54:26 +0530"
-      },
-      {
-        "id": "9a2d0f27c8328a55",
-        "title": "जैसलमेर में बदमाशों का आतंक: स्कॉर्पियो चोरी करने पहुंचे, पीछा किया तो बरसाईं गोलियां; 12 KM पीछा कर दबोचे",
-        "description": "जैसलमेर की इंदिरा कॉलोनी में वाहन चोरी करने पहुंचे बदमाशों ने पीछा करने पर लोगों पर फायरिंग कर दी। पुलिस और ग्रामीणों ने करीब 12 किलोमीटर पीछा कर दोनों आरोपियों को असायच के पास पकड़ लिया।",
-        "fullText": "",
-        "category": "Rajasthan",
-        "source": "Latest And Breaking Hindi News Headlines, News In Hindi",
-        "link": "https://www.amarujala.com/rajasthan/jaisalmer/jaisalmer-vehicle-theft-accused-firing-arrested-after-12-km-chase-2026-12-24",
-        "imageUrl": "",
-        "images": [],
-        "videoUrl": "",
-        "pubTimeMs": 1798096216000,
-        "date": "Thu, 24 Dec 2026 12:40:16 +0530"
       }
     ],
     "National": [
@@ -1648,7 +1644,7 @@
           "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/12/24/42a0df94-8ae9-4ebf-b064-43c8383f32aa.jpg.webp"
         ],
         "videoUrl": "",
-        "pubTimeMs": 1798142729840,
+        "pubTimeMs": 1798145263902,
         "date": ""
       },
       {
@@ -1663,13 +1659,13 @@
         "images": [
           "https://staticimg.amarujala.com/assets/images/2025/11/18/breaking-news-live_691c0b2ddafce.jpeg?w=1200&dpr=1.0",
           "https://staticimg.amarujala.com/assets/images/2021/04/15/live-story-desk_1618488062.jpeg",
-          "https://staticimg.amarujala.com/assets/images/2026/11/30/utatarakhada-ma-masama_f77bad0d08b68d1d970bfe09872287c1.jpeg",
-          "https://staticimg.amarujala.com/assets/images/4cplus/2026/12/25/rana-bsara-ka-kata-lita-savatha_57d7e9569b0961a3a206a91275618b36.jpeg",
-          "https://staticimg.amarujala.com/assets/images/4cplus/2026/12/25/dada-ma-ral-nakalta-bhajapa-nata_9fbfcd7cd0c96889a1cfb9a177050ab0.jpeg"
+          "https://staticimg.amarujala.com/assets/images/4cplus/2026/12/25/caraca-rada-para-adara-garauda-payajal-lina-ka-lkaja-ka-saha-karata-karamacara-savatha_ff99f5e8ce42cc24a8a8852085b7b3ee.jpeg",
+          "https://staticimg.amarujala.com/assets/images/4cplus/2026/12/25/abl-kata-ralva-satashana-para-cale-gae-aaparashana-ka-tahata-sarakashhanae-ma-le-gae-bcaca-paravakata_3fb36888ba5d829b38856954240effb9.jpeg",
+          "https://staticimg.amarujala.com/assets/images/4cplus/2026/12/25/fata-23-saraja-ma-hara-ka-paugdha-ma-gagasanana-karata-sharathathhal-savatha_f2dc044e93bf046bf3677eaadcbc55f5.jpeg"
         ],
         "videoUrl": "",
-        "pubTimeMs": 1798142413000,
-        "date": "Fri, 25 Dec 2026 01:30:13 +0530"
+        "pubTimeMs": 1798144244000,
+        "date": "Fri, 25 Dec 2026 02:00:44 +0530"
       },
       {
         "id": "0d77a19873d383c0",
@@ -2079,15 +2075,15 @@
       },
       {
         "id": "65850ddc8c857382",
-        "title": "अमेरिका-चीन व्यापार समझौता: छह महीने और टला टैरिफ युद्ध, चिप निर्यात पर प्रतिबंध को लेकर क्या बोले ट्रंप?",
-        "description": "अमेरिका-चीन व्यापार समझौता: छह महीने और टला टैरिफ युद्ध, चिप निर्यात पर प्रतिबंध को लेकर क्या बोले ट्रंप? US and China Extend Trade Truce by Six Months as Trump Backs Chip Export Restrictions Bill",
-        "fullText": "अमेरिका और चीन ने अपने व्यापारिक तनाव को कम करने की दिशा में बड़ा कदम उठाते हुए व्यापार समझौते पर लगी रोक को छह महीने के लिए बढ़ाने का एलान किया है। अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप और चीन के राष्ट्रपति शी जिनपिंग के बीच पिछले सप्ताह हुई मुलाकात के बाद यह फैसला लिया गया। हालांकि, चीन ने उम्मीद जताई है कि अमेरिका ऐसे कदम उठाने से बचेगा, जिन्हें बीजिंग चीन के हितों को नुकसान पहुंचाने वाला और द्विपक्षीय सहयोग के लिए बाधक मानता है।\n\nइस बीच, ट्रंप ने गुरुवार को मीडिया से बातचीत में बताया कि वह अमेरिकी कांग्रेस से पारित उस द्विदलीय विधेयक पर हस्ताक्षर करेंगे, जिसका उद्देश्य चीन जैसे देशों को उन्नत कंप्यूटर चिप के निर्यात पर अंकुश लगाना है। चीन इन निर्यात नियंत्रणों का कड़ा विरोध करता रहा है। ट्रंप ने कहा, 'मैं वीटो नहीं करने जा रहा हूं।' हालांकि, उन्होंने यह भी माना कि यह ऐसा विधेयक है, जिससे काफी समस्याएं पैदा हो सकती हैं, लेकिन इसके बावजूद वह इस पर हस्ताक्षर करेंगे।\n\nदोनों देशों ने टैरिफ दरों को कम रखने और कई निर्यात प्रतिबंधों में ढील देने पर सहमति जताई है। इनमें चीन के दुर्लभ खनिजों (रेयर अर्थ एलिमेंट्स) पर लगे प्रतिबंधों में ढील भी शामिल है। ये खनिज इलेक्ट्रिक वाहनों से लेकर लड़ाकू विमानों और मिसाइलों तक के निर्माण में महत्वपूर्ण भूमिका निभाते हैं।\n\nकब तक लागू रहेगा व्यापार समझौते पर विराम? अमेरिका और चीन के बीच व्यापारिक तनाव पर यह विराम 10 जुलाई, 2027 तक जारी रहेगा। इसकी पृष्ठभूमि में 2025 की शुरुआत में ट्रंप की ओर से शुरू किया गया व्यापार युद्ध है।\n\nउस दौरान दोनों देशों ने एक-दूसरे के खिलाफ जवाबी कदम उठाए थे और अमेरिकी प्रशासन ने चीनी आयात पर टैरिफ बढ़ाकर 145 प्रतिशत तक कर दिया था। ट्रंप और शी जिनपिंग ने 2025 के अंत में दक्षिण कोरिया में एक साल के व्यापारिक विराम पर सहमति जताई थी। बाद में इसे आगे बढ़ाया गया था।\n\nयह समझौता 10 जनवरी को समाप्त होने वाला था, लेकिन अब इसे छह महीने और बढ़ा दिया गया है।",
+        "title": "अमेरिका-चीन व्यापार समझौता: चिप निर्यात प्रतिबंध वाले विधेयक के समर्थन में ट्रंप, वीटो से क्यों किया इनकार?",
+        "description": "अमेरिका-चीन व्यापार समझौता: चिप निर्यात प्रतिबंध वाले विधेयक के समर्थन में ट्रंप, वीटो से क्यों किया इनकार? US and China Extend Trade Truce by Six Months as Trump Backs Chip Export Restrictions Bill",
+        "fullText": "अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने चीन को उन्नत कंप्यूटर चिप के निर्यात पर प्रतिबंध लगाने वाले विधेयक को लेकर बड़ा बयान दिया है। उन्होंने साफ किया कि कांग्रेस से पारित द्विदलीय विधेयक पर वह हस्ताक्षर करेंगे और इसे वीटो नहीं करेंगे। इसका उद्देश्य चीन जैसे देशों को उन्नत कंप्यूटर चिप के निर्यात पर अंकुश लगाना है।\n\nहालांकि, उन्होंने यह भी माना कि यह ऐसा विधेयक है, जिससे काफी समस्याएं पैदा हो सकती हैं, लेकिन इसके बावजूद वह इस पर हस्ताक्षर करेंगे। इस बीच अमेरिका और चीन ने अपने व्यापारिक तनाव को कम करने की दिशा में बड़ा कदम उठाते हुए व्यापार समझौते पर लगी रोक को छह महीने के लिए बढ़ाने का एलान किया है।\n\nअमेरिकी राष्ट्रपति डोनाल्ड ट्रंप और चीन के राष्ट्रपति शी जिनपिंग के बीच पिछले सप्ताह हुई मुलाकात के बाद यह फैसला लिया गया। हालांकि, चीन ने उम्मीद जताई है कि अमेरिका ऐसे कदम उठाने से बचेगा, जिन्हें बीजिंग चीन के हितों को नुकसान पहुंचाने वाला और द्विपक्षीय सहयोग के लिए बाधक मानता है।\n\nबता दें, दोनों देशों ने टैरिफ दरों को कम रखने और कई निर्यात प्रतिबंधों में ढील देने पर सहमति जताई है। इनमें चीन के दुर्लभ खनिजों (रेयर अर्थ एलिमेंट्स) पर लगे प्रतिबंधों में ढील भी शामिल है। ये खनिज इलेक्ट्रिक वाहनों से लेकर लड़ाकू विमानों और मिसाइलों तक के निर्माण में महत्वपूर्ण भूमिका निभाते हैं।\n\nकब तक लागू रहेगा व्यापार समझौते पर विराम? अमेरिका और चीन के बीच व्यापारिक तनाव पर यह विराम 10 जुलाई, 2027 तक जारी रहेगा। इसकी पृष्ठभूमि में 2025 की शुरुआत में ट्रंप की ओर से शुरू किया गया व्यापार युद्ध है।\n\nउस दौरान दोनों देशों ने एक-दूसरे के खिलाफ जवाबी कदम उठाए थे और अमेरिकी प्रशासन ने चीनी आयात पर टैरिफ बढ़ाकर 145 प्रतिशत तक कर दिया था। ट्रंप और शी जिनपिंग ने 2025 के अंत में दक्षिण कोरिया में एक साल के व्यापारिक विराम पर सहमति जताई थी। बाद में इसे आगे बढ़ाया गया था।\n\nयह समझौता 10 जनवरी को समाप्त होने वाला था, लेकिन अब इसे छह महीने और बढ़ा दिया गया है।",
         "category": "World",
         "source": "Latest And Breaking Hindi News Headlines, News In Hindi",
         "link": "https://www.amarujala.com/world/us-and-china-extend-trade-truce-by-six-months-as-trump-backs-chip-export-restrictions-bill-2026-12-25",
-        "imageUrl": "https://staticimg.amarujala.com/assets/images/2026/12/25/amaraka-cana-vayapara-samajhata_421b0c820c27cf8e9569920c6d006cd6.jpeg?w=1200&dpr=1.0",
+        "imageUrl": "https://staticimg.amarujala.com/assets/images/2026/12/25/danalda-tarapa-amaraka-rashhatarapata_23386e625c25b47faffe8864ff5a244d.jpeg?w=1200&dpr=1.0",
         "images": [
-          "https://staticimg.amarujala.com/assets/images/2026/12/25/amaraka-cana-vayapara-samajhata_421b0c820c27cf8e9569920c6d006cd6.jpeg?w=1200&dpr=1.0"
+          "https://staticimg.amarujala.com/assets/images/2026/12/25/danalda-tarapa-amaraka-rashhatarapata_23386e625c25b47faffe8864ff5a244d.jpeg?w=1200&dpr=1.0"
         ],
         "videoUrl": "",
         "pubTimeMs": 1798142653000,
@@ -2572,6 +2568,22 @@
     ],
     "Economy": [
       {
+        "id": "9682ed35916c3293",
+        "title": "साइबर अटैक: बैंकों पर साइबर हमलों का बढ़ता खतरा, बैंक ऑफ इंडिया ने क्यों रोकीं डिजिटल सेवाएं?",
+        "description": "भारत के सार्वजनिक क्षेत्र के बैंक, बैंक ऑफ इंडिया ने गुरुवार को अपनी कई डिजिटल बैंकिंग सेवाएं अस्थायी तौर पर बंद कर दीं। बैंक पर साइबर हमले की कई कोशिशें हुई हैं, जिसके बाद बैंक ने एहतियाती तौर पर कुछ डिजिटल सेवाओं को निलंबित करने का फैसला लिया है। बैंक ने अपन",
+        "fullText": "भारत के सार्वजनिक क्षेत्र के बैंक, बैंक ऑफ इंडिया ने गुरुवार को अपनी कई डिजिटल बैंकिंग सेवाएं अस्थायी तौर पर बंद कर दीं। बैंक पर साइबर हमले की कई कोशिशें हुई हैं, जिसके बाद बैंक ने एहतियाती तौर पर कुछ डिजिटल सेवाओं को निलंबित करने का फैसला लिया है। बैंक ने अपनी क्यूआर पेमेंट सेवा को भी कुछ समय के लिए रोक दिया है।\n\nबैंकिंग सिस्टम पर साइबर अटैक ने बढ़ाई चिंता बैंक ऑफ इंडिया में हुई यह साइबर घटना, ऐसे समय हुई है, जब भारतीय बैंकों पर साइबर हमलों को लेकर चिंता बढ़ रही है। एआई के विकास के साथ ही देश के डिजिटल बैंकिंग इंफ्रास्ट्रक्चर को लेकर चिंता उभर रही है। बैंक ऑफ महाराष्ट्र में भी बीते दिनों 92 करोड़ रुपये की साइबर धोखाधड़ी की घटना हुई थी।\n\nबैंक ऑफ इंडिया ने क्यों निलंबित कीं कुछ डिजिटल सेवाएं? बैंक ऑफ इंडिया ने अपने ग्राहकों को भेजे संदेश में कहा है कि ओमनी रिटेल इंटरनेट बैंकिंग और ओमनी बिजनेस कॉर्पोरेट बैंकिंग सर्विसेज अगली सूचना तक अस्थायी तौर पर उपलब्ध नहीं रहेंगी। हालांकि ये सेवाएं कब तक रोकी गई हैं, इसके बारे में बैंक की तरफ से स्पष्ट जानकारी नहीं दी गई है।\n\nगौरतलब है कि बैंक ऑफ इंडिया द्वारा अपनी कुछ डिजिटल सेवाओं को अस्थायी तौर पर रोकने का फैसला ऐसे समय किया गया है, जब हाल ही में बैंक की युगांडा सब्सिडियरी के मोबाइल बैंकिंग ऑपरेशन को भी कुछ समय के लिए निलंबित कर दिया गया था। दरअसल बैंक की मोबाइल एप्लीकेशन पर बिना इजाजत एक्सेस करने की कोशिश की गई थी।\n\nजिसके बाद बैंक ने एहतियातन ये कदम उठाया। केरल स्थित सीएसबी बैंक ने भी एक संदिग्ध साइबर घटना के बाद अपनी कुछ डिजिटल बैंकिंग सेवाओं का एक्सेस कुछ समय के लिए रोक दिया था। हालांकि कुछ समय बाद उन सेवाओं को फिर से चालू कर दिया गया।\n\nबैंक ने स्टॉक एक्सचेंज को बताया कि एक कस्टमर अकाउंट में बिना इजाजत पैसों का लेन-देन हुआ हुआ, जिसके बाद इस अकाउंट की संदिग्ध गतिविधियों की शिकायत भी की गई। बैंक ने कहा है कि इस संदिग्ध साइबर घटना का बैंक की सेवाोओं पर खास असर नहीं पड़ा है। इसके अलावा एसबीआई लाइफ इंश्योरेंस ने भी एक संदिग्ध सिक्योरिटी इवेंट का पता लगाया, जो इंश्योरेंस कंपनी की एप को प्रभावित कर रहा था।\n\nकंपनी ने एक रेगुलेटरी फाइलिंग में बताया, सावधानी के तौर पर, पहचाने गए आईपी एड्रेस को ब्लॉक कर दिया गया है। एप पर फिलहाल ट्रैफिक सामान्य है और कोई संदिग्ध गतिविधिय नहीं देखी गई है।",
+        "category": "Economy",
+        "source": "Latest And Breaking Hindi News Headlines, News In Hindi",
+        "link": "https://www.amarujala.com/business/business-diary/cyber-attack-on-banking-system-raise-concern-as-boi-cbs-bank-report-security-breach-2026-12-25",
+        "imageUrl": "https://staticimg.amarujala.com/assets/images/2025/05/05/cyber-attack_d638af2a224dbe7b9605cf09694f0608.jpeg?w=1200&dpr=1.0",
+        "images": [
+          "https://staticimg.amarujala.com/assets/images/2025/05/05/cyber-attack_d638af2a224dbe7b9605cf09694f0608.jpeg?w=1200&dpr=1.0"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798144866000,
+        "date": "Fri, 25 Dec 2026 02:11:06 +0530"
+      },
+      {
         "id": "b39eb79000bdd620",
         "title": "G-Ram-G Scheme : 5 राज्यों में ग्रामीण परिवारों को मिलेगा 175 दिन का रोजगार, अन्य राज्यों में 125 दिन का काम",
         "description": "G-Ram-G Scheme : मनरेगा योजना के स्थान पर शुरू की गई विकसित भारत जी राम जी योजना के तहत सूखाग्रस्त ग्रामीण इलाकों में 50 दिन का अतिरिक्त काम उपलब्ध कराया जाएगा. ग्रामीण विकास मंत्रालय ने बताया है कि देश के 5 राज्यों में सूखा प्रभावित इलाकों में 125 के बजाय 175 दिन का काम उपलब्ध कराया जाएगा, ताकि इन परिवारों के सामने आजीविका को लेकर संकट न पैदा हो.",
@@ -2755,19 +2767,13 @@
         "id": "24046a800fbfcc9b",
         "title": "जिस भूसे को लोग समझते हैं बेकार, उसी से कृष्णा कमा रहे ₹50 हजार महीना; जानिए 'बाबा भूसा वाले' की कहानी",
         "description": "Siwan Husk Business Success Story: सीवान के महाराजगंज में कृष्णा कुमार ने एक लाख रुपये उधार लेकर भूसे का कारोबार शुरू किया था. आज वह हर महीने 300 क्विंटल से अधिक भूसे की सप्लाई कर रहे हैं और 50 हजार रुपये से ज्यादा मुनाफा कमा रहे हैं.",
-        "fullText": "Siwan Husk Business Success Story: With hard work, dedication, and the skill to understand market demand, even a small business can make a big name for itself. An example of this is Krishna Kumar from Maharajganj. He started the husk business by borrowing just one lakh rupees. Initially, he was not very confident about this work, but over time, the increasing demand for husk in the market changed his destiny. Today, his business has reached lakhs of rupees. He is supplying more than 300 quintals of husk every month. After all expenses, he is earning a profit of more than 50 thousand rupees. Made a name as 'Baba Bhusa Wale' Actually, Krishna Kumar's business has made a name for itself as 'Baba Bhusa Wale' at Ramlakhan Singh Chowk in the Maharajganj city headquarters. He tells that about a year ago, the idea of starting a husk business came to his mind on the suggestion of his elder brother. Initially, he did not find this work particularly appealing. There were many questions in his mind as to how much earnings could be made in the husk business. Despite this, he took a risk and started the business by borrowing just one lakh rupees. Business reached from UP to Bihar, increasing demand changed the picture Krishna Kumar tells that initially he had no idea about the market demand. Gradually he realized that there is a huge demand for husk among cattle rearers. Often, customers started reaching out to him due to the non-availability of husk in the market. After this, the business picked up pace. Today the situation is that he is buying and selling more than 300 quintals of husk every month. He purchases husk from Bahraich in Uttar Pradesh. After this, the husk is brought to Bihar via trucks. It is supplied to the local market. Currently, he is selling husk at the rate of 18 rupees per kg. Apart from this, around 200 rupees are charged separately from customers for transportation and loading/unloading. Employment provided to five people, profit of more than 50 thousand every month This business, which started by borrowing one lakh rupees, has now reached transactions worth lakhs of rupees. Krishna Kumar has also provided employment to five people through his business. He says that starting work by understanding market demand at the right time proved beneficial for him. Today, from this very business, he is earning a profit of more than 50 thousand rupees every month. This story of Krishna Kumar tells that a huge investment or a big degree is not always needed for employment. Sometimes, work started on a small scale by identifying the need of the market can also become a big success story.\n\nSiwan Husk Business Success Story: सीवान के महाराजगंज में कृष्णा कुमार ने एक लाख रुपये उधार लेकर भूसे का कारोबार शुरू किया था. आज वह हर महीने 300 क्विंटल से अधिक भूसे की सप्लाई कर रहे हैं और 50 हजार रुपये से ज्यादा मुनाफा कमा रहे हैं.\n\nSiwan Husk Business Success Story: मेहनत, लगन और बाजार की मांग को समझने का हुनर हो तो छोटा सा कारोबार भी बड़ी पहचान बना सकता है. इसकी मिसाल महाराजगंज के कृष्णा कुमार हैं. जिन्होंने महज एक लाख रुपये उधार लेकर भूसे का कारोबार शुरू किया था. शुरुआत में उन्हें इस काम को लेकर खास भरोसा नहीं था, लेकिन समय के साथ बाजार में भूसे की बढ़ती मांग ने उनकी किस्मत बदल दी. आज उनका कारोबार लाखों रुपये तक पहुंच चुका है. हर महीने 300 क्विंटल से अधिक भूसे की सप्लाई कर रहे हैं. तमाम खर्चों के बाद 50 हजार रुपये से अधिक का मुनाफा कमा रहे हैं. ‘बाबा भूसा वाले’ के नाम से बना पहचान दरअसल, महाराजगंज शहर मुख्यालय के रामलखन सिंह चौक पर कृष्णा कुमार का कारोबार ‘बाबा भूसा वाले’ के नाम से पहचान बना चुका है. वह बताते हैं कि करीब एक साल पहले बड़े भाई के सुझाव पर भूसे का कारोबार शुरू करने का विचार आया था. शुरुआत में उन्हें यह काम कुछ खास नहीं लगा. मन में कई तरह के सवाल थे कि आखिर भूसे के कारोबार में कितनी कमाई हो सकती है. इसके बावजूद उन्होंने जोखिम उठाया और महज एक लाख रुपये उधार लेकर कारोबार की शुरुआत कर दी. यूपी से बिहार तक पहुंचा कारोबार, बढ़ती मांग ने बदली तस्वीर कृष्णा कुमार बताते हैं कि शुरुआत में उन्हें बाजार की मांग का अंदाजा नहीं था. धीरे-धीरे उन्हें एहसास हुआ कि पशुपालकों के बीच भूसे की काफी मांग है. कई बार बाजार में भूसा उपलब्ध नहीं होने के कारण ग्राहक उनके पास पहुंचने लगे. इसके बाद कारोबार ने रफ्तार पकड़ ली. आज स्थिति यह है कि वह हर महीने 300 क्विंटल से अधिक भूसे की खरीद-बिक्री कर रहे हैं. वह उत्तर प्रदेश के बहराइच से भूसे की खरीदारी करते हैं. इसके बाद ट्रकों के माध्यम से भूसा बिहार लाया जाता है. यहां के बाजार में सप्लाई किया जाता है. फिलहाल वह 18 रुपये प्रति किलो की दर से भूसा बेच रहे हैं. इसके अलावा ग्राहकों से ढुलाई और पलदारी के लिए अलग से करीब 200 रुपये लिए जाते हैं. पांच लोगों को मिला रोजगार, हर महीने 50 हजार से अधिक मुनाफा एक लाख रुपये उधार लेकर शुरू हुआ यह कारोबार अब लाखों रुपये के लेन-देन तक पहुंच गया है. कृष्णा कुमार ने अपने कारोबार के जरिए पांच लोगों को रोजगार भी दिया है. उनका कहना है कि सही समय पर बाजार की मांग को समझकर काम शुरू करना उनके लिए फायदेमंद साबित हुआ. आज इसी कारोबार से वह हर महीने 50 हजार रुपये से अधिक का मुनाफा कमा रहे हैं. कृष्णा कुमार की यह कहानी बताती है कि रोजगार के लिए हमेशा बड़े निवेश या किसी बड़ी डिग्री की जरूरत नहीं होती. कभी-कभी बाजार की जरूरत को पहचानकर छोटे स्तर पर शुरू किया गया काम भी सफलता की बड़ी कहानी बन सकता है.",
+        "fullText": "",
         "category": "Economy",
         "source": "मनी News in Hindi, मनी Latest News, मनी News",
         "link": "https://hindi.news18.com/news/business/success-story-siwan-krishna-kumar-baba-bhusa-wale-earn-50-thousand-monthly-from-straw-business-local18-ws-l-11082455.html",
-        "imageUrl": "https://media.nw18.com/media-assets/fvo4qi/fa017b6a-415e-42e4-9eff-0dd82c64a545/6814610/videos/HYP_6814610_video_20261224_163440_1/720p-h264.mp4",
-        "images": [
-          "https://media.nw18.com/media-assets/fvo4qi/fa017b6a-415e-42e4-9eff-0dd82c64a545/6814610/videos/HYP_6814610_video_20261224_163440_1/720p-h264.mp4",
-          "https://media.nw18.com/media-assets/fvo4qi/fa017b6a-415e-42e4-9eff-0dd82c64a545/6814610/videos/HYP_6814610_video_20261224_163440_1/manifest.m3u8",
-          "https://hindi.news18.com/news/business/assets/images/Amit Ranjan .jpg",
-          "https://hindi.news18.com/",
-          "https://hindi.news18.com/news/nation/"
-        ],
-        "videoUrl": "https://media.nw18.com/media-assets/fvo4qi/fa017b6a-415e-42e4-9eff-0dd82c64a545/6814610/videos/HYP_6814610_video_20261224_163440_1/720p-h264.mp4",
+        "imageUrl": "",
+        "images": [],
+        "videoUrl": "",
         "pubTimeMs": 1798117361000,
         "date": "Thu, 24 Dec 2026 18:32:41 +0530"
       },
@@ -3036,20 +3042,6 @@
         "videoUrl": "",
         "pubTimeMs": 1798084283000,
         "date": "Thu, 24 Dec 2026 09:21:23 +0530"
-      },
-      {
-        "id": "079a6edbfd0c811c",
-        "title": "Train Late Today: घने कोहरे ने थामी ट्रेनों की रफ्तार, कई ट्रेनें 10 घंटे तक लेट, एक का बदला रूट, देखें पूरी लिस्‍ट",
-        "description": "Train Delayed Due to Dense Fog: घने कोहरे की वजह से ट्रेनों की रफ्तार भी धीमी पड़ गई है. गुरुवार को कई ट्रेनें घंटों की देरी से चल रही हैं. रेवाड़ी से मुतरा जाने वाली ट्रेन करीब 11 घंटे लेट है. बठिंडा-बलटाना ट्रेन 7 घंटे 34 मिनट और जम्मू-इंदौर ट्रेन करीब 6 घंटे की देरी से चल रही है. वहीं, तिरुनेलवेली से श्री माता वैष्णो देवी कटरा जाने वाली ट्रेन को बदले हुए रूट से चलाया जा रहा है. दिल्ली पहुंचने और यहां से रवाना होने वाली कई ट्रेनों पर कोहरे की मार पड़ी है.",
-        "fullText": "",
-        "category": "Economy",
-        "source": "मनी News in Hindi, मनी Latest News, मनी News",
-        "link": "https://hindi.news18.com/news/nation/dense-fog-slows-down-train-services-many-trains-running-up-to-10-hours-late-one-route-diverted-see-full-list-11081016.html",
-        "imageUrl": "",
-        "images": [],
-        "videoUrl": "",
-        "pubTimeMs": 1798082585000,
-        "date": "Thu, 24 Dec 2026 08:53:05 +0530"
       }
     ],
     "Sports": [
@@ -5427,6 +5419,22 @@
     ],
     "Rajasthan": [
       {
+        "id": "afd6a341b47183d3",
+        "title": "Man held for conspiring to kill murder accused in Chittor",
+        "description": "Viral Video Purportedly Showing Plotting Led To Arrest",
+        "fullText": "",
+        "category": "Rajasthan",
+        "source": "Jaipur News, Latest Jaipur News Headlines & Live Updates",
+        "link": "https://timesofindia.indiatimes.com/city/jaipur/man-held-for-conspiring-to-kill-murder-accused-in-chittor/articleshow/137024519.cms",
+        "imageUrl": "https://static.toiimg.com/photo/msid-47529300.cms",
+        "images": [
+          "https://static.toiimg.com/photo/msid-47529300.cms"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798142820000,
+        "date": "2026-12-25T01:37:00+05:30"
+      },
+      {
         "id": "87acefcb5a948b20",
         "title": "1,050 govt college students to get one-year industry training",
         "description": "",
@@ -5731,22 +5739,6 @@
         "date": "2026-12-24T21:40:02+05:30"
       },
       {
-        "id": "b3ff3ff03f353a75",
-        "title": "Jaipur police bust highway robbery gang; 3 held, minor detained",
-        "description": "",
-        "fullText": "",
-        "category": "Rajasthan",
-        "source": "Jaipur News, Latest Jaipur News Headlines & Live Updates",
-        "link": "https://timesofindia.indiatimes.com/city/jaipur/jaipur-police-bust-highway-robbery-gang-3-held-minor-detained/articleshow/137021521.cms",
-        "imageUrl": "https://static.toiimg.com/photo/msid-137021520,imgsize-234277.cms",
-        "images": [
-          "https://static.toiimg.com/photo/msid-137021520,imgsize-234277.cms"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798128403000,
-        "date": "2026-12-24T21:36:43+05:30"
-      },
-      {
         "id": "ce8c21869ecb2446",
         "title": "Rajasthan Police Busts Hawala Network Linked To Heroin Sales",
         "description": "",
@@ -5787,6 +5779,20 @@
         "videoUrl": "",
         "pubTimeMs": 1798110616000,
         "date": "Thu, 24 Dec 2026 11:10:16 GMT"
+      },
+      {
+        "id": "284402ea5c11ad69",
+        "title": "Rajasthan judges turn teachers to raise cybersecurity awareness in schools",
+        "description": "",
+        "fullText": "",
+        "category": "Rajasthan",
+        "source": "DD News",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVVVWNXU0UlRsLU80V2EtYnYyVWw0SGZKVVlHVkxmUHd0T2kxT1NRT1V3QklJaEdwZjM1bVhfcER1UnRsRlNoNmI2ZGFZY19Wc2dMWi02YnpoVWozLUJIajRDeUxLeUxaUVpDYmU4QXB6RlRpZnJidGZYVGkybDU5eFVFUC1mTlVxYjBGd0ppeG1NOGVnR1JESHR0SGFrUHBtNmc?oc=5",
+        "imageUrl": "",
+        "images": [],
+        "videoUrl": "",
+        "pubTimeMs": 1798109310000,
+        "date": "Thu, 24 Dec 2026 10:48:30 GMT"
       },
       {
         "id": "8ddea927ea2aaf5f",
@@ -5871,23 +5877,121 @@
         "videoUrl": "",
         "pubTimeMs": 1798087237000,
         "date": "Thu, 24 Dec 2026 04:40:37 GMT"
-      },
-      {
-        "id": "2309657722bc7ba1",
-        "title": "Rajasthan researcher Lal Bahadur claims to have turned mercury into gold after 30 years of experiments, w",
-        "description": "",
-        "fullText": "",
-        "category": "Rajasthan",
-        "source": "The Times of India",
-        "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPWk5hSmtZVEJJbHBWWTBsQWdwajhGTmlYajhtc0t6ajRTM3k3RkNEZERPcWtVRVZrWldkUnhwWXpGd05jMFVCRFI5MFhMT0pWQ1NmQW5jNGJUSWFtWTZkeW03Q3hINUFMdEhYTHZObmd4aFhQY29fVVBuS21RWWNrd1VvR0NTUkRKTnVNOGNERmsyWUxOTW1kS0tPUUlRZHNpUU1XSE1wbjFHQ2oyVW5GaV9ib3hZZlBaRi02SUd1WDZ3Y09TNjB1NzZ6UV9BQ0NwNEVRdUFaVGJzT2Z1WVBOYXNzS3d3LUJwUlQxc09EZ1ZSR0ZXZ0tXRGlJVnlfOUJpYU02Mk1Vc3hibTdxSXd1TjRoV1hyWkZRd0U3LTJkdERsR0M4M1oxR0xXNUpzMEp5bjlxUXpwbjR6QjRWSGZpUmNnT0FwVnNGd1hsVFdKU0phdF9sazNXWnJTZFlHV0Jud2tNeU1vMVlPdVJqZU94VENENjlJd9IB-wJBVV95cUxNZ3YtdC04cnNGSERNdmJaMzhDMTFxSHg5SzNpVmp6bEpZWFN2Z1ZNTUhBR1YyMmJXLVl6QVZkTG1BMkZCNURiYlk4VS1qZmtjQ1ZKcmhtcXl0WmtRamE2S3NYaVlNOXVCdEZtRzFsVEFmTjNoc2JYdGNyTUFMaXF4ZXE0eUhvejNFSi1SazVQWENqNGpnUktORU1VZ3MyTEN4ei0wMUNjOVFLZk5ZRm9JNlBEVElGdlZTZ2FzeENTQ3pGSHFxY0pMMDFxRzBVOU1oekZNUmdWYWRtemVudkNkbEZaamtSWDlMMFJEcVlXLThaQ0R1S3pwaF91Z25rT1kwd25ORGRGRU4zUHFGSHZ1STBiQTJsUTNfRWN4UjlhNWN1dkk5ZjljM2pCRmlfSl9uODZSMWt2dnMwUWlROVJkQkxTMS0wT2FOenRHU2xITUd2YVBaZkpqVktNM0o1bmotRVhGQTFkWlRHczJ2cnBVbW5KM0l5bF93OGtV?oc=5",
-        "imageUrl": "",
-        "images": [],
-        "videoUrl": "",
-        "pubTimeMs": 1798075860000,
-        "date": "Thu, 24 Dec 2026 01:31:00 GMT"
       }
     ],
     "National": [
+      {
+        "id": "232b59c4e1f7309b",
+        "title": "Pumps brought to drain water from West Bengal’s Asansol mine",
+        "description": "All 10 accused in the case have been arrested; they include Alok Agarwal, the director of Innovative Mining Projects Private Limited, the company which was carrying on the mining operations, and Soumen Chatterjee, its general manager.",
+        "fullText": "Kolkata Dewatering of the blast-hit Chinakuri coal mine in West Bengal is likely to begin on Thursday night (December 24, 2026), with rescue teams making final preparations to install heavy-duty pumps to drain the flooded underground passages. Coal mine tragedy: NHRC issues notices to Coal Ministry, West Bengal government, ECL CMD, DG Mines Safety storyline 1 On the 12th day of search operations, five mine rescue teams were deployed underground and three teams on standby outside.\n\n“The joint teams of ECL/Coal India, Indian Army and the NDRF are working in close coordination to complete the pump installation, which is in its final stage. Pumping of water is expected to commence tonight [Thursday night],” a press statement by the Eastern Coalfields Limited (ECL).\n\nProud to be considered impure by BJP-RSS, says Rahul on ‘purification’ ritual Proud to be considered impure by BJP-RSS, says Rahul on ‘purification’ ritual Priyanka says this is \"regressive behaviour\" which is against the nation and society Proud to be considered impure by BJP-RSS, says Rahul on ‘purification’ ritual storyline 1 Water in the mine cavity had hampered the rescue operations over the past few days.\n\nSo far, 42 bodies have been located inside the mine, of which 36 have been brought out. DNA tests have been conducted to ascertain the identity of the deceased. DNA matching has been completed for 32 of the 36 recovered bodies, Chief Minister Suvendu Adhikari said on Wednesday (December 23, 2026).\n\nThe miners went missing after an explosion in the mine on December 13 . A list of 58 workers who were inside the mine at the time of the accident were submitted by the mine operators. Empathy is a double-edged sword Empathy is a double-edged sword Repeated exposure to tragedies tests journalists’ empathy; compassion of ordinary people offers hope and reminds us of humanity amid grief NOTEBOOK Empathy is a double-edged sword storyline 1 The bodies of three miners whose names did not figure in the roster submitted by the private mine operator’s contractor were handed over to their families on Thursday.\n\nThe Centre and the West Bengal government has announced a compensation of ₹99 lakh to next of kin of the deceased. The government has also announced jobs to one person from each family. Prohibitory orders under Section 163 of the BNSS remain in force around the area where rescue operations are being carried out.\n\nCongress MP and Leader of Opposition in the Lok Sabha Rahul Gandhi tried to visit the site but was stopped by the police. Gandhi met families of the deceased mine workers and urged the Union government to provide all possible assistance to the family members of the deceased. Coal mine tragedy: NHRC issues notices to Coal Ministry, West Bengal government, ECL CMD, DG Mines Safety Coal mine tragedy: NHRC issues notices to Coal Ministry, West Bengal government, ECL CMD, DG Mines Safety Considering it a \"serious issue\" of human rights violation, the National Human Rights Commission (NHRC) sought detailed reports from the authorities within one week, the rights body said Coal mine tragedy: NHRC issues notices to Coal Ministry, West Bengal government, ECL CMD, DG Mines Safety storyline 1 All accused held In a related development, all 10 accused in the case have been arrested.\n\nThey include Alok Agarwal, the director of Innovative Mining Projects Private Limited (IMPPL), the company which was carrying out the mining operations, and Soumen Chatterjee, its general manager. The West Bengal police filed a first information report on December 14 against seven persons, all officials of IMPPL.\n\nThe other three accused are a labour contractor and two who allegedly tampered with the evidence.",
+        "category": "National",
+        "source": "India Latest News: Top National Headlines Today & Breaking News",
+        "link": "https://www.thehindu.com/news/national/west-bengal/pumps-brought-to-drain-water-from-west-bengals-asansol-mine/article71853882.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/x14r27/article71853991.ece/alternates/LANDSCAPE_1200/PTI12_24_2026_000522B.jpg",
+        "images": [
+          "https://th-i.thgim.com/public/incoming/x14r27/article71853991.ece/alternates/LANDSCAPE_1200/PTI12_24_2026_000522B.jpg"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798144150000,
+        "date": "Fri, 25 Dec 2026 01:59:10 +0530"
+      },
+      {
+        "id": "894276fbcffcde42",
+        "title": "Delhi Sangam Vihar bus crash: DTC driver sent to 14-day judicial custody, fresh frontal CCTV footage emerges",
+        "description": "Defence claims brake failure, while police question the driver’s actions moments before the crash, court orders preservation of complete bus cabin footage.",
+        "fullText": "NEW DELHI A Delhi court on Thursday (December 24, 2026) remanded Sanjay Kumar, the driver of the Delhi Transport Corporation (DTC) bus involved in the fatal Sangam Vihar accident, to 14 days’ judicial custody after the completion of his two-day police custody. Watch: Delhi DTC bus crash: Police probe speed as driver is remanded to custody storyline 1 The December 21 accident at the Hamdard intersection killed eight people and left 35 injured, several of whom continue to be in critical condition.\n\nDuring the hearing at the Saket court, the prosecution opposed the defence’s attempt to rely on CCTV footage to argue that Kumar had tried to avert the accident. The public prosecutor referred to footage from inside the bus cabin, arguing that it showed the driver with one leg on the seat seconds before the collision, rather than on the brake pedal.\n\nPolice also questioned why he did not apply the brakes or press the emergency stop button despite allegedly being aware that the bus had gone out of control. Delhi DTC bus crash probe focuses on speed as CCTV footage raises questions over preliminary report Delhi DTC bus crash probe focuses on speed as CCTV footage raises questions over preliminary report Driver Sanjay to be produced before court on Thursday after two days of police custody; pregnant woman and her newborn remain critical, while two other patients at HAHC Hospital are also battling for their lives Delhi DTC bus crash probe focuses on speed as CCTV footage raises questions over preliminary report storyline 1 The defence also moved applications seeking preservation of CCTV footage from the bus, the accident site and Sangam Vihar police station.\n\nIt argued that the accident was caused by a sudden brake failure and that the cabin footage showed Kumar attempting to control the vehicle. The court directed the immediate preservation and seizure of the complete, unedited in-cabin CCTV footage of the bus (registration number DL 1 PD 8643) for its entire journey on December 21, including the period leading up to the collision at Hamdard red light.\n\nIt also directed the Station House Officer (SHO) of Sangam Vihar police station and the investigating officer to preserve footage, along with available audio, from all cameras installed at the police station. Delhi bus accident: 8 killed, 35 injured; What caused the crash? Delhi bus accident: 8 killed, 35 injured; What caused the crash?\n\nEight people were killed and 35 others injured after a Delhi Transport Corporation (DTC) electric bus crashed into vehicles and pedestrians near the Hamdard traffic signal in Sangam Vihar, south Delhi, on December 21. CCTV footage captured the bus crashing into stationary vehicles before hitting the boundary wall of an under-construction Delhi Metro site.\n\nWhile the driver initially claimed brake failure, preliminary findings have raised questions about possible driver negligence. Police said the driver later admitted that he may have pressed the accelerator instead of the brake. The exact cause remains under investigation.\n\nDelhi bus accident: 8 killed, 35 injured; What caused the crash? video 1 The investigating officer has been asked to submit a compliance report detailing the steps taken by January 7. In another direction, the court asked the investigating officer to provide Kumar with a legible copy of the FIR after his defence counsel submitted that he had not received one.\n\nThe court has listed the matter, including the two applications seeking preservation of CCTV footage, for further hearing on January 7. Meanwhile, fresh front-view CCTV footage of the accident emerged on Thursday. The 22-second clip shows the DTC electric bus approaching the busy Hamdard intersection and ploughing into vehicles and pedestrians waiting at the traffic signal.\n\nThe impact sends vehicles and people tumbling as the bus continues forward before crashing into a wall at a Delhi Metro construction site. The footage also captures the bus dragging vehicles and pedestrians along its path. DTC initiates termination of Sangam Vihar accident driver, initial probe finds brakes working, speed at 39.7 kmph DTC initiates termination of Sangam Vihar accident driver, initial probe finds brakes working, speed at 39.7 kmph The probe report comes two days after the incident where a DTC bus rammed into several vehicles at a signal in South Delhi, killing eight and injuring 32 DTC initiates termination of Sangam Vihar accident driver, initial probe finds brakes working, speed at 39.7 kmph storyline 1 The fresh footage adds to the CCTV material being examined by investigators to reconstruct the sequence of events.",
+        "category": "National",
+        "source": "India Latest News: Top National Headlines Today & Breaking News",
+        "link": "https://www.thehindu.com/news/cities/Delhi/delhi-sangam-vihar-bus-crash-dtc-driver-sent-to-14-day-judicial-custody-fresh-frontal-cctv-footage-emerges/article71853441.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/ddiz4w/article71853423.ece/alternates/LANDSCAPE_1200/20261224208L.jpg",
+        "images": [
+          "https://th-i.thgim.com/public/incoming/ddiz4w/article71853423.ece/alternates/LANDSCAPE_1200/20261224208L.jpg"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798142950000,
+        "date": "Fri, 25 Dec 2026 01:39:10 +0530"
+      },
+      {
+        "id": "546ecb33c5898e18",
+        "title": "Hours Before She Was Beheaded, Coimbatore Techie Seen With Suspect Boyfriend",
+        "description": "The police found portions of a birthday cake, two knives, a helmet, and gift items near Swathi's body in the early hours of Thursday.",
+        "fullText": "Hours into the probe in the beheading of a 24-year-old IT employee allegedly by her boyfriend in Tamil Nadu's Coimbatore, CCTV footage has emerged of the suspect riding pillion on the victim's two-wheeler. The clip from Wednesday evening showed Swathi on her scooter and Sanjay approaching her, handing her a packet, and then taking the pillion seat. The two then rode off.\n\nHours later, Swathi's headless body was found near a burial ground, with injury marks on her hands. The police have also found portions of a birthday cake, two knives, a helmet, and gift items near the body.\n\nSwathi was due to turn 25 a day later, and the cops suspect that Sanjay had persuaded her to come to the crime scene and then killed her.\n\nREAD | Techie Beheaded In Coimbatore On Birthday Eve, Her Body Found At Burial Ground\n\nThe police identified her with the help of her mobile phone that was recovered from the crime scene. The police are probing a love or relationship-related angle in the murder, while ruling out the possibility of sexual assault.\n\nSwathi's severed head is yet to be recovered. The police and rescue services personnel are searching Valankulam lake in Ukkadam, suspecting that the head could have been dumped into the lake.\n\nSanjay, whose parents are both cops - special sub-inspectors to be precise, remains on the loose. The police have launched a manhunt and formed 10 teams to trace the accused.\n\n\"The search to trace the boyfriend, Sanjay, has been intensified with 10 special teams. An investigation is underway based on the crucial lead received about Sanjay,\" Coimbatore City Deputy Commissioner of Police (North) P Thangadurai told newspersons.\n\nThe police have also circulated a photograph of Sanjay in a bid to get him located. They are also probing who else attended the cake-cutting event and what could have been the murder motive.\n\nThe victim's body has been shifted to Coimbatore's ESI Hospital for post-mortem examination.\n\nEarlier in the day, Tamil Nadu Director General of Police Mahesh Kumar Aggarwal told reporters that the police had found some vital clues and that they will soon find out the motive behind the killing.\n\nThe murder has also triggered a political backlash, with the opposition targeting the Vijay government over law and order and women's safety.\n\nUdhayanidhi Stalin, Leader of the Opposition in the Tamil Nadu Assembly, has alleged that the women's safety situation has become \"more horrifying\", while DMK MP Kanimozhi said that rising crimes against women has sparked fear among the public.",
+        "category": "National",
+        "source": "NDTV News Search Records Found 1000",
+        "link": "https://www.ndtv.com/india-news/hours-before-she-was-beheaded-coimbatore-techie-seen-with-suspect-boyfriend-12510327#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/ezpgrjckk_coimbatore-beheading_625x300_24_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "images": [
+          "https://c.ndtvimg.com/2026-12/ezpgrjckk_coimbatore-beheading_625x300_24_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798142868000,
+        "date": "Fri, 25 Dec 2026 01:37:48 +0530"
+      },
+      {
+        "id": "17ffe7e773130640",
+        "title": "Foggy Christmas Day For Delhi, Weather Body Issues Yellow Alert",
+        "description": "The IMD has warned that the foggy conditions on Friday might affect road traffic and advised drivers to exercise caution.",
+        "fullText": "Delhi awaits a hazy Christmas morning, with the weatherman forecasting moderate to dense fog in the national capital. The India Meteorological Department (IMD) has issued a yellow alert for Friday.The city woke up to a thick blanket of fog on Thursday morning that lowered the visibility and affected traffic movement.\n\nAt least 35 flights were cancelled at Delhi airport, while 67 trains experienced delays in the Delhi division.The air quality also took a hit on Thursday, with the 24-hour average Air Quality Index (AQI) dipping to 373, in the 'very poor' category. A day earlier, the city's AQI stood at 340, showed the Central Pollution Control Board (CPCB) data.The IMD has warned that the foggy conditions on Friday might affect road traffic and advised drivers to exercise caution.\n\nAir travel and railway routes may also be impacted. However, the Delhi airport has not issued a passenger advisory yet.\"Generally cloudy skies are expected to persist on Friday. Shallow to moderate fog is expected at many places during the morning hours, along with dense fog at isolated places,\" news agency PTI cited an IMD official as saying.Manoj Kumar, an analyst at the Centre for Research on Energy and Clean Air (CREA), said that foggy conditions expose the severity of Delhi's underlying emissions problem.\"The meteorological conditions that favour fog formation, such as low temperatures, weak winds and a shallow atmospheric boundary layer, also restrict pollutant dispersion.\n\nExisting air pollution can further intensify fog and reduce visibility,\" he added.The IMD has also forecast dense to very dense fog over Uttar Pradesh and Bihar during the week and over Punjab and Haryana over the next 24 hours.Scattered to fairly widespread rainfall and snowfall is likely over the Western Himalayan Region during the week under the influence of active western disturbance.\n\nLight to moderate rainfall is expected over the adjoining plains from December 25 to 27.Over the next few days, heavy to very heavy rainfall and snowfall is likely over Jammu and Kashmir and Himachal Pradesh. Heavy rainfall and snowfall are also expected over Uttarakhand.(With inputs from PTI)",
+        "category": "National",
+        "source": "NDTV News Search Records Found 1000",
+        "link": "https://www.ndtv.com/india-news/foggy-christmas-day-for-delhi-weather-body-issues-yellow-alert-12510412#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/msk68laut_delhi-fog-pti_625x300_25_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "images": [
+          "https://c.ndtvimg.com/2026-12/msk68laut_delhi-fog-pti_625x300_25_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798142547000,
+        "date": "Fri, 25 Dec 2026 01:32:27 +0530"
+      },
+      {
+        "id": "2f93b50aa9c5f893",
+        "title": "Lok Sabha passes 3 GST amendment Bills; officers’ arrest powers curbed, prosecution limit raised to Rs 5 cr",
+        "description": "UNION FINANCE Minister Nirmala Sitharaman on Thursday told the Lok Sabha that GST officers had already been instructed not to arrest taxpayers, even before the proposed removal of their arrest powers comes into force on April 1, 2027, as she defended amendment",
+        "fullText": "UNION FINANCE Minister Nirmala Sitharaman on Thursday told the Lok Sabha that GST officers had already been instructed not to arrest taxpayers, even before the proposed removal of their arrest powers comes into force on April 1, 2027, as she defended amendments aimed at simplifying tax administration, reducing litigation and providing relief to businesses.\n\nReplying to a debate on the three GST amendment Bills, which were subsequently passed by voice vote, Sitharaman said the changes completed the government's next-generation GST reforms. The three Bills, classified as Money Bills, will now go to the Rajya Sabha, which can recommend amendments but cannot prevent their passage.\n\nThe Bills seek to remove GST officers’ arrest powers, raise the threshold for criminal prosecution from Rs 1 crore to Rs 5 crore, decriminalise certain offences and prohibit issuance of tax notices involving amounts below Rs 10,000. Existing and pending notices below this threshold would also be settled.\n\nHowever, taxpayers who had already paid such demands would not receive refunds. They also provide for easier cancellation of GST registrations, changes to refund procedures and clarity on tax liability of e-commerce operators. Addressing concerns over the gap between passage of the Bills and their implementation, Sitharaman said the Centre had instructed GST officers in October not to make arrests, and requested states to consider similar directions, she said.\n\nResponding to the Opposition’s criticism of Clause 22, which seeks to retrospectively validate consolidated show-cause notices covering multiple financial years, Sitharaman said conflicting High Court judgments had created uncertainty. While some courts had directed tax authorities to issue separate notices for each financial year, others had upheld consolidated notices.\n\n\"What we recognised is that this has created huge uncertainties. Therefore, the GST Council has said we need to bring in certainty by removing ambiguities,\" she said. The amendment, which retrospectively validates such notices issued since July 1, 2017, would ensure disputes were adjudicated on their merits rather than on procedural questions, she said.\n\nSitharaman also rejected suggestions that the Centre had extended special GST concessions to the corporate group redeveloping Dharavi in Mumbai. There are no arbitrary decisions,\" she said, explaining that the sale of land was treated as neither a supply of goods nor services under GST law and was therefore not taxable.\n\nGST was, however, applicable to under-construction flats, she said. State governments could independently decide to refund GST collected on certain transactions, she said, citing a concession granted by Andhra Pradesh to an automobile company. \"The Centre is not giving this GST rebate.\n\nIf the state refunds, it is not on us. So members who are worried about Dharavi, I have read the law for them. There may be a state government order in this, I am not aware,\" she said, adding that she was unaware of any Maharashtra government order concerning Dharavi.\n\nDefending automatic cancellation of GST registrations, Sitharaman said the existing process was cumbersome and caused delays for businesses seeking to exit the tax system. Under the proposed arrangement, eligible taxpayers could obtain cancellation automatically by filing an intimation, subject to prescribed conditions.\n\nResponding to objections from Congress and DMK members, she pointed out that finance ministers from states governed by these parties were represented in the GST Council, where the proposal had been discussed and approved. She said 61% of GST registrations were now processed automatically.\n\nDescribing GST as a milestone in India's economic reforms, Sitharaman said it had helped realise \"One Nation, One Tax, One Market\", making the economy more open and eliminating cascading taxation. The GST taxpayer base had expanded from 66.5 lakh in 2017 to 1.70 crore in 2026, while gross collections increased from Rs 13.76 lakh crore in 2021-22 to Rs 22.27 lakh crore in 2025-26, she said.",
+        "category": "National",
+        "source": "India",
+        "link": "https://indianexpress.com/article/india/lok-sabha-passes-3-gst-amendment-bills-officers-arrest-powers-curbed-11020234/",
+        "imageUrl": "https://images.indianexpress.com/2026/12/Nodal-Sitharaman-3col.jpg",
+        "images": [
+          "https://images.indianexpress.com/2026/12/Nodal-Sitharaman-3col.jpg"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798142099000,
+        "date": "Thu, 24 Dec 2026 19:54:59 +0000"
+      },
+      {
+        "id": "4bfb00e0b1cafdbc",
+        "title": "SIR: 857 re-inclusion forms received since December 16, says Delhi CEO",
+        "description": "The extension came after a special verification exercise, which ended on December 7, saw more than 46.6 lakh enumeration forms marked as \"uncollectable\"",
+        "fullText": "New Delhi A total of 857 enumeration forms have been submitted by electors marked absent, shifted, dead or duplicate (ASDD) in Delhi since December 16, when the Election Commission of India (ECI) extended the deadline for enrolling such voters in the ongoing special intensive revision (SIR) drive.\n\nThe forms were submitted between December 16 and December 23, after the schedule for distribution and collection of enumeration forms was extended until December 31 for those placed under the ASDD category, according to a note from Delhi Chief Electoral Officer (CEO) Ashok Kumar’s office on Thursday (December 24, 2026).\n\nCongress leader moves court seeking FIR against BJP BLAs over fabricated Form 7s in Delhi’s Mustafabad Congress leader moves court seeking FIR against BJP BLAs over fabricated Form 7s in Delhi’s Mustafabad The inquiry following The Hindu’s report found only 10 of the 869 applications to be correct, following which the ERO sought registration of an FIR under Section 31 of the Representation of the People Act, 1950, which provides for action against those making false statements or declarations Congress leader moves court seeking FIR against BJP BLAs over fabricated Form 7s in Delhi’s Mustafabad storyline 1 Against the 47.56 lakh electors marked as ASDD and excluded from the draft SIR roll, forms have so far been collected and digitised for 96,603 people.\n\nOf these, 95,358 were collected between November 19, when enumeration form distribution began, and December 7, the earlier deadline to submit forms, which has now been revised to December 31. Of the total forms collected, voters marked shifted make up the largest category, at 41,056.\n\nThe CEO’s office has also received 265 forms from those marked dead, the note added. Nod to 75% Form 6 pleas The CEO’s office also shared data on the disposal of claims and objections received during the revision exercise. Of the 5.50 lakh Form 6 applications received for inclusion in the electoral roll until November 25, the deadline to file applications during the claims and objections phase, around 4.13 lakh (or nearly 75%) have been accepted and updated in the roll.\n\nSimilarly, of the 88,509 Form 7 applications seeking deletion of names, 51,469 (or nearly 58%) applications have been updated during the same period. Jan Adalat in Delhi publicly impeaches CEC Gyanesh Kumar, adopts 10 resolutions against SIR Jan Adalat in Delhi publicly impeaches CEC Gyanesh Kumar, adopts 10 resolutions against SIR Several citizens alleged that their names had been removed even before the SIR exercise began, without notice or due process.\n\nOthers described being wrongly categorised under the ASDD (Absent, Shifted, Dead and Duplicate) list or being asked to submit Form 6, meant for first-time voters, despite being registered in the roll before. Jan Adalat in Delhi publicly impeaches CEC Gyanesh Kumar, adopts 10 resolutions against SIR storyline 1 The office, however, did not specify how many of the accepted applications were received after the publication of the draft electoral roll on August 31.\n\nOf the 5.50 lakh Form 6 applications, 3.15 lakh were submitted between August 31 and November 25, the last date for filing applications under the claims and objections phase. Of the 88,509 Form 7s, 35,592 were filed during this same period. The remaining were pending applications received till August 31.\n\nThe ECI had extended the schedule for submission of enumeration forms by ASDD electors in Delhi following the Supreme Court’s directions on December 16. Electors can obtain the forms from their Booth Level Officers concerned or submit them online through the ECI website or ECINET app using the same Electors Photo Identity Card number they held before the SIR.\n\nThe CEO’s office has also clarified that those who have already submitted Form 6 or an enumeration form during the ongoing revision exercise need not submit it again. Those whose names appear on the ASDD list can submit their enumeration forms by December 31 to seek inclusion in the final electoral roll, scheduled to be published on February 1, 2027.",
+        "category": "National",
+        "source": "India Latest News: Top National Headlines Today & Breaking News",
+        "link": "https://www.thehindu.com/news/cities/Delhi/delhi-sir-only-857-forms-submitted-by-asdd-electors-in-a-week-after-deadline-extension/article71854378.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/e2ozkb/article71854383.ece/alternates/LANDSCAPE_1200/jan%20sunwai2.jpg",
+        "images": [
+          "https://th-i.thgim.com/public/incoming/e2ozkb/article71854383.ece/alternates/LANDSCAPE_1200/jan%20sunwai2.jpg"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798141606000,
+        "date": "Fri, 25 Dec 2026 01:16:46 +0530"
+      },
+      {
+        "id": "67864d56009dd0dd",
+        "title": "Christmas Eve brings families together at Madurai churches",
+        "description": "You don’t have any Active Subscription.",
+        "fullText": "You don’t have any Active Subscription.\n\nSubscribed with another email? Logout and Login with that one.\n\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\n\nUpdated - December 25, 2026 01:02 am IST - Madurai\n\nArchbishop of Madurai Antonysamy Savarimuthu leading the Christmas special mass at St. Mary’s Cathedral in Madurai on Thursday midnight. | Photo Credit: G. Moorthy\n\nThe churches along East Gate were glowing with decorative lights on Thursday evening. But it was the people gathered below, with children dressed as Santa Claus, friends taking photographs and families spending time together, who brought the street alive on Christmas Eve.\n\nAt the 184-year-old St. Mary’s Cathedral, many sat together with their loved ones, waiting for the church gates to open for the midnight mass. “We came here with my wife and children at 8 p.m.,” said Arulnathan, whose six-year-old son, dressed as Santa Claus, kept running around.\n\nThe Archbishop of the Roman Catholic Archdiocese of Madurai, Rev. Antonysamy Savarimuthu, led the Christmas mass, after which the blessed sacrament of bread and wine were served to devotees.\n\nOther prominent churches, including Holy Evangelist Church near Periyar Bus Stand, Lourdes Shrine at K. Pudur and St. Joseph’s Church at Gnanaolivupuram also marked the birth of Christ with spiritual devotion and joy.\n\nPublished - December 24, 2026 11:35 pm IST\n\nTerms & conditions | Institutional Subscriber\n\nComments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments.\n\nWe have migrated to a new commenting platform. If you are already a registered user of The Hindu and logged in, you may continue to engage with our articles. If you do not have an account please register and login to post comments. Users can access their older comments by logging into their accounts on Vuukle.",
+        "category": "National",
+        "source": "India Latest News: Top National Headlines Today & Breaking News",
+        "link": "https://www.thehindu.com/news/national/tamil-nadu/christmas-eve-brings-families-together-at-madurai-churches/article71854342.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/ea3lf3/article71854377.ece/alternates/LANDSCAPE_1200/9864_25_12_2026_0_1_43_2_IMG_20261224_235932.JPG",
+        "images": [
+          "https://th-i.thgim.com/public/incoming/ea3lf3/article71854377.ece/alternates/LANDSCAPE_1200/9864_25_12_2026_0_1_43_2_IMG_20261224_235932.JPG"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798140754000,
+        "date": "Fri, 25 Dec 2026 01:02:34 +0530"
+      },
       {
         "id": "93206baa92b5a4b7",
         "title": "Kuki man killed in Manipur ambush",
@@ -5904,6 +6008,22 @@
         "videoUrl": "",
         "pubTimeMs": 1798140378000,
         "date": "Fri, 25 Dec 2026 00:56:18 +0530"
+      },
+      {
+        "id": "4103b7df1f3152f6",
+        "title": "21 Days Into Marriage, UP Woman Found Hanging At In-Laws' Home",
+        "description": "According to police, she had locked herself in a room at her matrimonial home in Bhothiyahi village under the Kothibhar police station limits. Her body was later found hanging from a ceiling hook.",
+        "fullText": "The body of a 20-year-old woman was found hanging at her matrimonial home in Uttar Pradesh's Maharajganj district on Thursday, just 21 days after her marriage, police said.\n\nKavita Chauhan married Rohit Chauhan (25), a resident of Bhothiyahi village, on December 3. She was the daughter of Vinod Chauhan and hailed from Panihawa Salikhpur village in neighbouring Kushinagar district, police said.\n\nAccording to police, she had locked herself in a room at her matrimonial home in Bhothiyahi village under the Kothibhar police station limits. Her body was later found hanging from a ceiling hook.\n\nHer husband, a 17-year-old brother-in-law and mother-in-law Binda were present at the house at the time, while her father-in-law lived elsewhere, police said.\n\nHer cousin, Rajshekhar Chauhan, alerted police through Dial 112 around 3 pm. A police team reached the spot, inspected the scene and took custody of the body for inquest proceedings.\n\nThe cause of the death is yet to be ascertained, officials said.\n\nKothibhar Station House Officer Akhilesh Verma said police are proceeding in accordance with law and investigating the matter\n\n(Except for the headline, this story has not been edited by NDTV staff and is published from a syndicated feed.)",
+        "category": "National",
+        "source": "NDTV News Search Records Found 1000",
+        "link": "https://www.ndtv.com/india-news/21-days-into-marriage-up-woman-found-hanging-at-in-laws-home-12510425#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2024-07/oia0qjtg_police-generic_625x300_30_July_24.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "images": [
+          "https://c.ndtvimg.com/2024-07/oia0qjtg_police-generic_625x300_30_July_24.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798140260000,
+        "date": "Fri, 25 Dec 2026 00:54:20 +0530"
       },
       {
         "id": "d18bc21090a1b389",
@@ -6019,7 +6139,7 @@
         "id": "593fa549c2e91ea1",
         "title": "Karnataka: Portion of 500-year-old heritage structure collapses at Hampi’s Virupaksha temple",
         "description": "Used as a kitchen in the Vijayanagara era, the structure has a stone foundation, and its walls were built using stones and a mixture of bricks and sand; how did the wall collapse despite the absence of rainfall, ask heritage enthusiasts",
-        "fullText": "You don’t have any Active Subscription.\n\nSubscribed with another email? Logout and Login with that one.\n\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\n\nUpdated - December 25, 2026 12:38 am IST - KALABURAGI\n\nThe collapsed section of the outer wall is clearly visible from the Hemakuta Hill side. | Photo Credit: SPECIAL ARRANGEMENT\n\nA portion of the outer wall of a 500-year-old heritage structure on the premises of the famous Virupaksha Temple at Hampi in Karnataka collapsed in the early hours of Wednesday (December 23, 2026), raising concerns over the conservation and safety of monuments at the UNESCO World Heritage site.\n\nThe damaged structure is situated to the southeast of the temple and is believed to have been used as a kitchen during the reign of the Vijayanagara Empire. The collapsed section of the outer wall is clearly visible from the Hemakuta Hill side.\n\nThe incident has raised questions among tourists and heritage enthusiasts about how the wall collapsed despite the absence of rainfall. The structure has a stone foundation, while its walls were built using stones and a mixture of bricks and sand.\n\nOfficials of the Archaeological Survey of India (ASI) visited the site and inspected the damaged portion. K. Ramakrishna Reddy, Superintending Archaeologist of the ASI’s Hampi Circle, was present at the spot.\n\nSpeaking to mediapersons, Mr. Reddy said an inspection would be conducted to ascertain the reason for the collapse. He added that steps were being taken to reconstruct the damaged section of the wall at the earliest.\n\nHe said a detailed assessment of the structure’s condition would be undertaken to establish the exact cause of the incident and determine the extent of the damage.\n\nAlthough the archaeologist said the structure’s considerable age may have contributed to its deterioration, the incident has renewed concerns about the need for regular monitoring and preventive conservation measures to protect Hampi’s centuries-old monuments.\n\nPublished - December 24, 2026 08:11 pm IST\n\nTerms & conditions | Institutional Subscriber\n\nComments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments.",
+        "fullText": "",
         "category": "National",
         "source": "India Latest News: Top National Headlines Today & Breaking News",
         "link": "https://www.thehindu.com/news/national/karnataka/karnataka-portion-of-500-year-old-heritage-structure-collapses-at-hampis-virupaksha-temple/article71853083.ece",
@@ -6035,7 +6155,7 @@
         "id": "a10b077e77e67113",
         "title": "A tiger’s escape offers lessons in preparedness",
         "description": "Authorities should consider setting up animal rehabilitation centres away from human settlements and close to natural forest habitats",
-        "fullText": "You don’t have any Active Subscription.\n\nSubscribed with another email? Logout and Login with that one.\n\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\n\nUpdated - December 25, 2026 12:38 am IST\n\nT37, the tiger, when it was captured in the Nilgiris and subsequently brought to Vandalur | Photo Credit: Sathyamoorthy M.\n\nNever before has a tiger-catching operation captured public attention in Chennai quite like the recent Vandalur episode. The 12-year-old tiger escaped from the Wildlife Rescue and Rehabilitation Centre at Arignar Anna Zoological Park, Vandalur, on December 5, 2026, and was safely captured alive in the early hours of December 13, bringing a nine-day operation to a successful close. The achievement was undoubtedly commendable. The dedication, perseverance and coordination displayed by Tamil Nadu Forest Department personnel, veterinarians, the police and other agencies deserve rich appreciation. Equally commendable were the patience and cooperation shown by residents of nearby areas during this difficult period.\n\nBut this has raised some questions that we must answer. Could the escape have been prevented, and are our wildlife rehabilitation facilities adequately equipped to deal with such risks? We need to look at it from a broader perspective of preparedness, location of such a facility and the response mechanism to deal with such an emergency\n\nIn India, the Central Zoo Authority (CZA), a statutory body under the Wildlife (Protection) Act, 1972, prescribes minimum standards for animal housing, upkeep and veterinary care in recognised zoos. The Recognition of Zoo Rules, 2009, also specify safeguards for the housing of rescued animals, including appropriate enclosure design, security and facilities for their care. There should be clear documentation and daily validation of safety measures such as the gates, locking mechanisms, and fencing. Also, adequate surveillance mechanisms such as CCTVs, sensors, and night-vision monitoring should form the additional layers. The need of the hour is to ensure that these standards are rigorously implemented, independently verified, and periodically upgraded.\n\nHaving set in place all these measures, the authorities should ensure a comprehensive emergency response protocol with periodic rehearsal to vouch its worthiness. In case of an escape by an animal — as it happened with T-37/GFD-22, the Vandalur tiger — a well-coordinated response involving various authorities such as the Forest Department, the police, administration, specialists, and emergency services should be activated. Schools, hospitals, and residential localities in the nearby vicinity should be alerted.\n\nNot many in Chennai would have known the existence of such a rehabilitation centre till the tiger’s dramatic escape. Indeed, its location in an increasingly urbanised area raised some serious questions.\n\nPublished - December 25, 2026 12:08 am IST\n\nChennai / Indian Forest Service / police / wildlife / environmental issues / conservation / school / habitat and housing / housing and urban planning / forests / animal / South Africa / Thailand / Assam / social media\n\nTerms & conditions | Institutional Subscriber\n\nComments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments.\n\nWe have migrated to a new commenting platform. If you are already a registered user of The Hindu and logged in, you may continue to engage with our articles. If you do not have an account please register and login to post comments. Users can access their older comments by logging into their accounts on Vuukle.",
+        "fullText": "",
         "category": "National",
         "source": "India Latest News: Top National Headlines Today & Breaking News",
         "link": "https://www.thehindu.com/opinion/op-ed/a-tigers-escape-offers-lessons-in-preparedness/article71853689.ece",
@@ -6048,26 +6168,10 @@
         "date": "Fri, 25 Dec 2026 00:38:11 +0530"
       },
       {
-        "id": "17ffe7e773130640",
-        "title": "Foggy Christmas Day For Delhi, Weather Body Issues Yellow Alert",
-        "description": "The IMD has warned that the foggy conditions on Friday might affect road traffic and advised drivers to exercise caution.",
-        "fullText": "Delhi awaits a hazy Christmas morning, with the weatherman forecasting moderate to dense fog in the national capital. The India Meteorological Department (IMD) has issued a yellow alert for Friday.The city woke up to a thick blanket of fog on Thursday morning that lowered the visibility and affected traffic movement.\n\nAt least 35 flights were cancelled at Delhi airport, while 67 trains experienced delays in the Delhi division.The air quality also took a hit on Thursday, with the 24-hour average Air Quality Index (AQI) dipping to 373, in the 'very poor' category. A day earlier, the city's AQI stood at 340, showed the Central Pollution Control Board (CPCB) data.The IMD has warned that the foggy conditions on Friday might affect road traffic and advised drivers to exercise caution.\n\nAir travel and railway routes may also be impacted. However, the Delhi airport has not issued a passenger advisory yet.\"Generally cloudy skies are expected to persist on Friday. Shallow to moderate fog is expected at many places during the morning hours, along with dense fog at isolated places,\" news agency PTI cited an IMD official as saying.Manoj Kumar, an analyst at the Centre for Research on Energy and Clean Air (CREA), said that foggy conditions expose the severity of Delhi's underlying emissions problem.\"The meteorological conditions that favour fog formation, such as low temperatures, weak winds and a shallow atmospheric boundary layer, also restrict pollutant dispersion.\n\nExisting air pollution can further intensify fog and reduce visibility,\" he added.The IMD has also forecast dense to very dense fog over Uttar Pradesh and Bihar during the week and over Punjab and Haryana over the next 24 hours.Scattered to fairly widespread rainfall and snowfall is likely over the Western Himalayan Region during the week under the influence of active western disturbance.\n\nLight to moderate rainfall is expected over the adjoining plains from December 25 to 27.Over the next few days, heavy to very heavy rainfall and snowfall is likely over Jammu and Kashmir and Himachal Pradesh. Heavy rainfall and snowfall are also expected over Uttarakhand.(With inputs from PTI)",
-        "category": "National",
-        "source": "NDTV News Search Records Found 1000",
-        "link": "https://www.ndtv.com/india-news/foggy-christmas-day-for-delhi-weather-body-issues-yellow-alert-12510412#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/msk68laut_delhi-fog-pti_625x300_25_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "images": [
-          "https://c.ndtvimg.com/2026-12/msk68laut_delhi-fog-pti_625x300_25_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798139241000,
-        "date": "Fri, 25 Dec 2026 00:37:21 +0530"
-      },
-      {
         "id": "9a8c510d1e992154",
         "title": "Karnataka sets up India’s first Directorate of Consumer Affairs",
         "description": "New body to monitor misleading advertisements, hidden charges, dark patterns and unfair trade practices; State adopts ‘Nambike’ resolution",
-        "fullText": "Bengaluru Karnataka has become the first State in the country to establish a dedicated Directorate of Consumer Affairs to monitor unfair trade practices and protect consumers in both physical and digital marketplaces. Food, Civil Supplies and Consumer Affairs Minister Rizwan Arshad launched the Directorate on Thursday (December 24, 2026), marking the 40th anniversary of the Consumer Protection Act.\n\nThe initiative is aimed at moving beyond addressing consumer complaints to identifying and preventing unfair practices before they cause financial losses to consumers. The need for stronger consumer protection has grown with the expansion of online shopping and digital services, where consumers increasingly face hidden charges, misleading discounts and opaque pricing practices.\n\nExamples include hotel and airline fares that rise at the checkout stage, festive-sale discounts based on prices inflated earlier, and differences in charges for digital services across devices, the Minister said. 76,867 consumer complaints Karnataka registered 76,867 complaints on the National Consumer Helpline in 2023-24, the highest among southern States and 28% more than the previous year.\n\nMore than 1.2 lakh cases have also been filed before consumer commissions in the State. “Every one of those cases is a family that lost money, time and peace of mind before it got justice. Karnataka will not wait for complaints.\n\nWe will find the problem first,” said Mr. Focus on six priority areas The Directorate will focus on three broad areas — mediation, consumer awareness and market monitoring. It will work with consumer commissions to facilitate quicker settlement of disputes through mediation and conduct awareness programmes to educate citizens about their rights., he said.\n\nDark patterns, which are deceptive design practices used to manipulate consumers, will receive particular attention. These include false countdown timers, additional products being added to shopping carts without consent, and subscriptions that are easy to sign up for but difficult to cancel, the Minister said.\n\nExclusive cell for digital consumers Dinesh Gundu Rao, former Minister and Gandhinagar MLA, who launched the Directorate’s logo, suggested that the Department establish an exclusive cell to address the concerns of digital consumers. With online shopping and e-commerce expanding rapidly, consumers are increasingly exposed to unfair practices in the digital marketplace and such a cell is the need of the hour, he said.\n\n‘Nambike’ resolution adopted The Directorate will function under the guidance of the Karnataka State Consumer Protection Council, constituted for the first time in the State under the Consumer Protection Act, 2019. Chaired by the Minister, the Council comprises M. Kanagavalli, Secretary, Food, Civil Supplies, Consumer Affairs and Legal Metrology; Ashwin Mahesh; Tanya Jairaj; Yateen Deepak; Mehdi Kalim; Y.G.\n\nMuralidharan; Vishal Rao; Gopal Ratnam V.; Zubair Patel; and Subhash Chandra. It brings together consumer activists, policy experts, lawyers and representatives from the retail, healthcare and other sectors. At its first meeting on December 24, the council adopted the ‘Nambike’ (trust) resolution, committing the State to building a fair, transparent, safe and accountable marketplace through consistent enforcement of consumer protection laws.\n\nThe resolution calls on the Directorate to develop a Consumer Rights Framework, prioritise sectors where consumers face the greatest challenges, and periodically report its progress to the council. “This is not against business. Honest businesses have nothing to fear and everything to gain.\n\nWhen consumers trust the market, the whole economy grows,” Mr. Building on consumer movement legacy The Minister said the new Directorate would build on Karnataka’s legacy in the consumer movement. Bengaluru witnessed citizen-led consumer initiatives from 1970, and the State established one of the country’s first Consumer Protection Boards in 1980.",
+        "fullText": "",
         "category": "National",
         "source": "India Latest News: Top National Headlines Today & Breaking News",
         "link": "https://www.thehindu.com/news/national/karnataka/karnataka-sets-up-indias-first-directorate-of-consumer-affairs/article71852318.ece",
@@ -6083,7 +6187,7 @@
         "id": "dd2eb17be22251e1",
         "title": "Home Minister directs police to frame SOP for operation of condiment shops",
         "description": "Priyank Kharge issues directions after representatives of Karnataka State Labour Council raise concerns over the problems faced by owners of nearly 68,000 condiment shops and other small businesses, including bakeries, in Bengaluru",
-        "fullText": "You don’t have any Active Subscription.\n\nSubscribed with another email? Logout and Login with that one.\n\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\n\nPublished - December 25, 2026 12:31 am IST - Bengaluru\n\nPolice officials have been asked to prepare an SOP clarifying the regulations governing condiment shops, the responsibilities of shop owners and the procedures to be followed by police personnel. | Photo Credit: File Photo\n\nHome Minister Priyank Kharge has directed police officials to frame a Standard Operating Procedure (SOP) specifying the rules to be followed by condiment shops in Bengaluru. The SOP will include owners’ responsibilities and the procedures to be adopted by the police.\n\nMr. Kharge issued directions after representatives of the Karnataka State Labour Council raised concerns over the problems faced by owners of nearly 68,000 condiment shops and other small businesses, including bakeries, in the city.\n\nDuring the meeting, Mr. Kharge assured them that the government would take necessary action to address their grievances within the framework of existing laws and regulations.\n\nThe representatives urged the government to formulate clear guidelines to ensure that small business owners operating legally were not subjected to unnecessary harassment.\n\nResponding to their concerns, Mr. Kharge directed police officials to prepare an SOP to bring clarity on the regulations governing condiment shops, the responsibilities of shop owners, and the procedures police personnel should follow.\n\nHe also stressed the need for coordination among various departments in enforcing rules governing these establishments. The departments include the police, GBA, and the Labour Department.\n\nPublished - December 25, 2026 12:31 am IST\n\nTerms & conditions | Institutional Subscriber\n\nComments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments.\n\nWe have migrated to a new commenting platform. If you are already a registered user of The Hindu and logged in, you may continue to engage with our articles. If you do not have an account please register and login to post comments. Users can access their older comments by logging into their accounts on Vuukle.",
+        "fullText": "",
         "category": "National",
         "source": "India Latest News: Top National Headlines Today & Breaking News",
         "link": "https://www.thehindu.com/news/cities/bangalore/home-minister-directs-police-to-frame-sop-for-operation-of-condiment-shops/article71853919.ece",
@@ -6099,7 +6203,7 @@
         "id": "e0b95643dd4cc8dc",
         "title": "YSRCP must accept poll defeat with grace in Rajam, says municipal chairperson",
         "description": "Unable to accept the defeat in local body polls, the YSRCP leaders are resorting to mudslinging on NDA leaders",
-        "fullText": "You don’t have any Active Subscription.\n\nSubscribed with another email? Logout and Login with that one.\n\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\n\nUpdated - December 25, 2026 12:27 am IST - VIZIANAGARAM\n\nMunicipal chairperson Bheri Soujanya Lata addressing the media conference in Rajam of Vizianagaram district on Thursday. Arrangement. | Photo Credit: Special Arrangement\n\nRajam Municipality chairperson and JSP leader Bheri Soujanya Lata has said that it was inappropriate for the YSRCP leaders to make baseless allegations and attempt to tarnish the reputation of the NDA leaders, including TDP Rajam MLA Kondru Murali Mohan.\n\nAddressing the media in Rajam, Ms. Soujanya Lata expressed her dismay over the remarks made by the YSRCP leaders regarding her voting rights.\n\nMs. Soujanya Lata clarified that she had held voting rights in Rajam town since 2003 and exercised them on several occasions.\n\nRajam Municipality vice-chairperson and TDP leader Duppala Srinivasa Rao pointed out that the alliance had secured 28 of the total 32 councillor seats, while the YSRCP was limited to just four in the Rajam municipal elections.\n\n“It is absurd that the YSRCP leaders are levelling allegations instead of accepting such a clear democratic mandate. Mr. Kondru Murali Mohan’s political image shone, with the TDP’s victory in four ZPTC seats, 62 MPTC seats out of 66. Unable to accept the defeat, the YSRCP leaders are resorting to mudslinging,” said Mr. Srinivasa Rao said.\n\nIn a release, TDP Parliamentary BC wing spokesperson Maripi Jaganmohan said that the opposition parties were unable to digest ₹1,000 crore worth of developmental activities undertaken by Mr. Muralimohan in Rajam in the last two and a half years.\n\nPublished - December 25, 2026 12:26 am IST\n\nTerms & conditions | Institutional Subscriber\n\nComments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments.\n\nWe have migrated to a new commenting platform. If you are already a registered user of The Hindu and logged in, you may continue to engage with our articles. If you do not have an account please register and login to post comments. Users can access their older comments by logging into their accounts on Vuukle.",
+        "fullText": "",
         "category": "National",
         "source": "India Latest News: Top National Headlines Today & Breaking News",
         "link": "https://www.thehindu.com/news/national/andhra-pradesh/ysrcp-must-accept-poll-defeat-with-grace-in-rajam-says-municipal-chairperson/article71852477.ece",
@@ -6115,7 +6219,7 @@
         "id": "ac4296f6ca70bf87",
         "title": "BJP MP Purandeswari seeks crop-specific restoration assistance from Centre for cyclone-hit ryots in Andhra Pradesh",
         "description": "Purandeswari appeals to the Centre to consider changes in the existing norms for the SRDF and NDRF aid for input subsidy for the damaged horticultural crops",
-        "fullText": "You don’t have any Active Subscription.\n\nSubscribed with another email? Logout and Login with that one.\n\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\n\nPublished - December 25, 2026 12:24 am IST - RAJAMAHENDRAVARAM\n\nCrop-specific restoration assistance should be finalised after taking into account the loss of mature productive trees, replantation costs, gestation period and income loss to farmers, says Rajamahendravaram MP D. Purandeswari. | Photo Credit: BY ARRANGEMENT\n\nRajamahendravaram MP D. Purandeswari on Thursday appealed to the Ministry of Home Affairs and the Ministry of Agriculture and Family Welfare to provide the farmers affected by cyclones and floods with crop-specific restoration assistance from the State Disaster Response Fund (SDRF) and National Disaster Response Fund (NDRF).\n\nShe urged the Centre that the crop-specific restoration assistance should be finalised after taking into account the loss of mature productive trees, replantation costs, gestation period and loss of income to farmers.\n\nReferring to the collapse of thousands of decade-old mature trees, mostly coconut, mango and oil palm during the recent cyclones in the Godavari region in Andhra Pradesh, in Lok Sabha on Thursday, Ms. Purandeswari appealed to the Centre to consider changes in the existing norms of the SRDF and NDRF for the input subsidy for damaged horticultural crops.\n\n“Crop-specific disaster relief norms for restoration of perennial horticultural crops will come to the rescue of the farmers. Cyclones, floods, and natural calamities cause extensive damage to plantations, including fully grown, productive trees that may be 10 to 15 years old. When mature trees are destroyed, farmers suffer the immediate loss of standing crops and productive trees, depending on the crop to attain productive maturity,” Ms. Purandeswari said.\n\nShe further added that while existing Central disaster relief norms provide an input subsidy for eligible crop losses, the restoration involves substantial expenditure towards the removal of damaged trees, procurement of planting material, and maintenance during the non-bearing period.\n\nPublished - December 25, 2026 12:24 am IST\n\nTerms & conditions | Institutional Subscriber\n\nComments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments.\n\nWe have migrated to a new commenting platform. If you are already a registered user of The Hindu and logged in, you may continue to engage with our articles. If you do not have an account please register and login to post comments. Users can access their older comments by logging into their accounts on Vuukle.",
+        "fullText": "",
         "category": "National",
         "source": "India Latest News: Top National Headlines Today & Breaking News",
         "link": "https://www.thehindu.com/news/national/andhra-pradesh/bjp-mp-purandeswari-seeks-crop-specific-restoration-assistance-from-centre-for-cyclone-hit-ryots-in-andhra-pradesh/article71852887.ece",
@@ -6126,22 +6230,6 @@
         "videoUrl": "",
         "pubTimeMs": 1798138463000,
         "date": "Fri, 25 Dec 2026 00:24:23 +0530"
-      },
-      {
-        "id": "4bfb00e0b1cafdbc",
-        "title": "Delhi SIR: Only 857 forms submitted by ASDD electors in a week after deadline extension",
-        "description": "The extension came after a special verification exercise, which ended on December 7, saw more than 46.6 lakh enumeration forms marked as \"uncollectable\"",
-        "fullText": "New Delhi A total of 857 enumeration forms have been submitted by electors marked absent, shifted, dead or duplicate (ASDD) in Delhi since December 16, when the Election Commission of India (ECI) extended the deadline for enrolling such voters in the ongoing special intensive revision (SIR) drive.\n\nThe forms were submitted between December 16 and December 23, after the schedule for distribution and collection of enumeration forms was extended until December 31 for those placed under the ASDD category, according to a note from Delhi Chief Electoral Officer (CEO) Ashok Kumar’s office on Thursday (December 24, 2026).\n\nCongress leader moves court seeking FIR against BJP BLAs over fabricated Form 7s in Delhi’s Mustafabad Congress leader moves court seeking FIR against BJP BLAs over fabricated Form 7s in Delhi’s Mustafabad The inquiry following The Hindu’s report found only 10 of the 869 applications to be correct, following which the ERO sought registration of an FIR under Section 31 of the Representation of the People Act, 1950, which provides for action against those making false statements or declarations Congress leader moves court seeking FIR against BJP BLAs over fabricated Form 7s in Delhi’s Mustafabad storyline 1 Against the 47.56 lakh electors marked as ASDD and excluded from the draft SIR roll, forms have so far been collected and digitised for 96,603 people.\n\nOf these, 95,358 were collected between November 19, when enumeration form distribution began, and December 7, the earlier deadline to submit forms, which has now been revised to December 31. Of the total forms collected, voters marked shifted make up the largest category, at 41,056.\n\nThe CEO’s office has also received 265 forms from those marked dead, the note added. Nod to 75% Form 6 pleas The CEO’s office also shared data on the disposal of claims and objections received during the revision exercise. Of the 5.50 lakh Form 6 applications received for inclusion in the electoral roll until November 25, the deadline to file applications during the claims and objections phase, around 4.13 lakh (or nearly 75%) have been accepted and updated in the roll.\n\nSimilarly, of the 88,509 Form 7 applications seeking deletion of names, 51,469 (or nearly 58%) applications have been updated during the same period. Jan Adalat in Delhi publicly impeaches CEC Gyanesh Kumar, adopts 10 resolutions against SIR Jan Adalat in Delhi publicly impeaches CEC Gyanesh Kumar, adopts 10 resolutions against SIR Several citizens alleged that their names had been removed even before the SIR exercise began, without notice or due process.\n\nOthers described being wrongly categorised under the ASDD (Absent, Shifted, Dead and Duplicate) list or being asked to submit Form 6, meant for first-time voters, despite being registered in the roll before. Jan Adalat in Delhi publicly impeaches CEC Gyanesh Kumar, adopts 10 resolutions against SIR storyline 1 The office, however, did not specify how many of the accepted applications were received after the publication of the draft electoral roll on August 31.\n\nOf the 5.50 lakh Form 6 applications, 3.15 lakh were submitted between August 31 and November 25, the last date for filing applications under the claims and objections phase. Of the 88,509 Form 7s, 35,592 were filed during this same period. The remaining were pending applications received till August 31.\n\nThe ECI had extended the schedule for submission of enumeration forms by ASDD electors in Delhi following the Supreme Court’s directions on December 16. Electors can obtain the forms from their Booth Level Officers concerned or submit them online through the ECI website or ECINET app using the same Electors Photo Identity Card number they held before the SIR.\n\nThe CEO’s office has also clarified that those who have already submitted Form 6 or an enumeration form during the ongoing revision exercise need not submit it again. Those whose names appear on the ASDD list can submit their enumeration forms by December 31 to seek inclusion in the final electoral roll, scheduled to be published on February 1, 2027.",
-        "category": "National",
-        "source": "India Latest News: Top National Headlines Today & Breaking News",
-        "link": "https://www.thehindu.com/news/cities/Delhi/delhi-sir-only-857-forms-submitted-by-asdd-electors-in-a-week-after-deadline-extension/article71854378.ece",
-        "imageUrl": "https://th-i.thgim.com/public/incoming/e2ozkb/article71854383.ece/alternates/LANDSCAPE_1200/jan%20sunwai2.jpg",
-        "images": [
-          "https://th-i.thgim.com/public/incoming/e2ozkb/article71854383.ece/alternates/LANDSCAPE_1200/jan%20sunwai2.jpg"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798138246000,
-        "date": "Fri, 25 Dec 2026 00:20:46 +0530"
       },
       {
         "id": "7571246848901a71",
@@ -6268,102 +6356,6 @@
         "videoUrl": "",
         "pubTimeMs": 1798137148000,
         "date": "Fri, 25 Dec 2026 00:02:28 +0530"
-      },
-      {
-        "id": "9dbeaaecd784e63a",
-        "title": "Paris Viswanadhan passes away",
-        "description": "",
-        "fullText": "",
-        "category": "National",
-        "source": "India Latest News: Top National Headlines Today & Breaking News",
-        "link": "https://www.thehindu.com/news/national/kerala/paris-viswanadhan-passes-away/article71854028.ece",
-        "imageUrl": "https://th-i.thgim.com/public/incoming/u4df00/article71854366.ece/alternates/LANDSCAPE_1200/PAINTER_VISWANATHAN_7.jpg",
-        "images": [
-          "https://th-i.thgim.com/public/incoming/u4df00/article71854366.ece/alternates/LANDSCAPE_1200/PAINTER_VISWANATHAN_7.jpg"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798136967000,
-        "date": "Thu, 24 Dec 2026 23:59:27 +0530"
-      },
-      {
-        "id": "546ecb33c5898e18",
-        "title": "Hours Before She Was Beheaded, Coimbatore Techie Seen With Suspect Boyfriend",
-        "description": "The police found portions of a birthday cake, two knives, a helmet, and gift items near Swathi's body in the early hours of Thursday.",
-        "fullText": "",
-        "category": "National",
-        "source": "NDTV News Search Records Found 1000",
-        "link": "https://www.ndtv.com/india-news/hours-before-she-was-beheaded-coimbatore-techie-seen-with-suspect-boyfriend-12510327#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/ezpgrjckk_coimbatore-beheading_625x300_24_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "images": [
-          "https://c.ndtvimg.com/2026-12/ezpgrjckk_coimbatore-beheading_625x300_24_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798136725000,
-        "date": "Thu, 24 Dec 2026 23:55:25 +0530"
-      },
-      {
-        "id": "9bf118b849496442",
-        "title": "Assam Court Sentences 76-Year-Old Man To 10-Year Jail For Raping A Minor",
-        "description": "The crime took place in 2019. Umeshwar Barua lured the child by offering bananas before committing the offence.",
-        "fullText": "",
-        "category": "National",
-        "source": "NDTV News Search Records Found 1000",
-        "link": "https://www.ndtv.com/india-news/assam-court-sentences-76-year-old-man-to-10-year-jail-for-raping-a-minor-12510335#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2019-08/lgkv91gc_rape-generic-rape-protest_625x300_22_August_19.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "images": [
-          "https://c.ndtvimg.com/2019-08/lgkv91gc_rape-generic-rape-protest_625x300_22_August_19.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798136546000,
-        "date": "Thu, 24 Dec 2026 23:52:26 +0530"
-      },
-      {
-        "id": "c9ebd8ab2a22fab2",
-        "title": "'Bizarre': Vishwa Hindu Parishad After Human Rights Panel Scraps Christmas Consent Order",
-        "description": "The NHRC's full commission bench on Tuesday set aside the December 11 order passed by a single-member bench",
-        "fullText": "",
-        "category": "National",
-        "source": "NDTV News Search Records Found 1000",
-        "link": "https://www.ndtv.com/india-news/national-human-rights-commission-scraps-parents-consent-order-to-celebrate-christmas-vishwa-hindu-parishad-calls-it-bizarre-12510303#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/kskuqqmms_nhrc_625x300_24_December_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "images": [
-          "https://c.ndtvimg.com/2026-12/kskuqqmms_nhrc_625x300_24_December_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798135751000,
-        "date": "Thu, 24 Dec 2026 23:39:11 +0530"
-      },
-      {
-        "id": "b11342a46f0b63fc",
-        "title": "Harsimrat Badal Pitches A Digital 'Army Of Women' Against Punjab's Drug Menace",
-        "description": "With outreach across 63 Assembly constituencies, Bathinda MP seeks to build a statewide network of women to report drug peddlers and mobilise grassroots action.",
-        "fullText": "",
-        "category": "National",
-        "source": "NDTV News Search Records Found 1000",
-        "link": "https://www.ndtv.com/india-news/harsimrat-badal-pitches-a-digital-army-of-women-against-punjabs-drug-menace-12510306#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2020-09/joes2u7o_harsimrat-badal_625x300_18_September_20.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "images": [
-          "https://c.ndtvimg.com/2020-09/joes2u7o_harsimrat-badal_625x300_18_September_20.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798135672000,
-        "date": "Thu, 24 Dec 2026 23:37:52 +0530"
-      },
-      {
-        "id": "e59d40dab102ab89",
-        "title": "SpiceJet Crisis Deepens, Airports Authority Asks It To Vacate Offices: Sources",
-        "description": "Beleaguered private airline SpiceJet faces AAI action following a direction from the state-owned operator's headquarters, sources told NDTV.",
-        "fullText": "",
-        "category": "National",
-        "source": "NDTV News Search Records Found 1000",
-        "link": "https://www.ndtv.com/india-news/spicejet-crisis-deepens-airports-authority-asks-it-to-vacate-offices-sources-12510220#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/iajiar78t_spicejet_625x300_11_December_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "images": [
-          "https://c.ndtvimg.com/2026-12/iajiar78t_spicejet_625x300_11_December_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798135134000,
-        "date": "Thu, 24 Dec 2026 23:28:54 +0530"
       }
     ],
     "World": [
