@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T21:41:15.427723+00:00",
+  "updatedAt": "2026-12-25T22:22:55.270569+00:00",
   "hi": {
     "Alwar": [
       {
@@ -47,9 +47,9 @@
         "images": [
           "https://images10.gaadi.com/usedcar_image/5583114/original/processed_ee50e2fe-c2ea-44e3-8877-e2d9aba9696b.jpg",
           "https://images10.gaadi.com/usedcar_image/5165501/original/2702ed34092da46739b334ced0242630.jpg",
+          "https://images10.gaadi.com/usedcar_image/5662602/original/41510f253c10267d707fbfe57634d1db.jpg",
           "https://images10.gaadi.com/usedcar_image/5812319/hero_image/55b6e02b-c087-45c4-8ce3-38acee55d08f.jpg",
-          "https://images10.gaadi.com/usedcar_image/5730234/original/processed_processed_409e007e-2c75-4397-be8e-e8ad8ce8eaae.jpg",
-          "https://images10.gaadi.com/usedcar_image/5662602/original/41510f253c10267d707fbfe57634d1db.jpg"
+          "https://images10.gaadi.com/usedcar_image/5730234/original/processed_processed_409e007e-2c75-4397-be8e-e8ad8ce8eaae.jpg"
         ],
         "videoUrl": "",
         "pubTimeMs": 1798204090000,
@@ -156,7 +156,7 @@
           "https://images10.gaadi.com/usedcar_image/5818963/original/48ac405af43519cba68157161bb77f73.jpg",
           "https://images10.gaadi.com/usedcar_image/5794382/original/5258b335de27860d60b1483b055cbd1e.JPG",
           "https://images10.gaadi.com/usedcar_image/5752529/original/b5cf78707bb4e7d822f567cf66b6f42f.JPG",
-          "https://images10.gaadi.com/usedcar_image/5800314/original/2cdbd788d200631520c5c249eef9f1a3.jpg",
+          "https://images10.gaadi.com/usedcar_image/5806924/original/12794ffcc002682d26cd284bf3e45d91.jpeg",
           "https://images10.gaadi.com/usedcar_image/5797298/original/processed_e7914ec3-0d46-473c-a0aa-75a709d6437d.jpg"
         ],
         "videoUrl": "",
@@ -232,10 +232,10 @@
         "imageUrl": "https://images10.gaadi.com/usedgaadi-sellcar/UsedCar/j662e1cda/2c07c8f0-7049-438e-b874-adca0c655f6b.jpg",
         "images": [
           "https://images10.gaadi.com/usedgaadi-sellcar/UsedCar/j662e1cda/2c07c8f0-7049-438e-b874-adca0c655f6b.jpg",
-          "https://images10.gaadi.com/usedcar_image/5756611/original/processed_632fd0d5-0909-4454-a55c-f48571dbaa81.jpg",
           "https://images10.gaadi.com/usedcar_image/5811242/original/processed_8131c867-6f02-4a66-ad5c-ad00bb05be22.jpeg",
-          "https://images10.gaadi.com/usedgaadi-sellcar/UsedCar/j6f482aaa/1414d282-9415-4820-940c-1fe4d86e27f2.jpg",
-          "https://images10.gaadi.com/usedcar_image/5719477/original/processed_8cadec2f-83ec-4aa1-a6ba-1aad7e33374e.jpg"
+          "https://images10.gaadi.com/usedcar_image/5721968/original/processed_113c3a06-2ef5-4a8e-95df-5cf27e708a52.jpg",
+          "https://images10.gaadi.com/usedcar_image/5719477/original/processed_8cadec2f-83ec-4aa1-a6ba-1aad7e33374e.jpg",
+          "https://images10.gaadi.com/usedcar_image/5719509/hero_image/3d3b4278-8ab3-43b1-892d-04dedd0baf0c.jpg"
         ],
         "videoUrl": "",
         "pubTimeMs": 1798160866000,
@@ -1593,7 +1593,7 @@
           "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/12/25/be4afe21-9687-4fc3-a1c9-16b7f22cd5c1.jpg.webp"
         ],
         "videoUrl": "",
-        "pubTimeMs": 1798234875996,
+        "pubTimeMs": 1798237375722,
         "date": ""
       },
       {
@@ -1608,13 +1608,13 @@
         "images": [
           "https://staticimg.amarujala.com/assets/images/2025/11/18/breaking-news-live_691c0b2ddafce.jpeg?w=1200&dpr=1.0",
           "https://staticimg.amarujala.com/assets/images/2021/04/15/live-story-desk_1618488062.jpeg",
+          "https://staticimg.amarujala.com/assets/images/2025/01/10/fog-delhi-airport_648134d80381b8e280f619d2610b372a.jpeg",
           "https://staticimg.amarujala.com/assets/images/2026/07/07/death_a8a73a7b53225258d2e7c6e939c50374.jpeg",
-          "https://staticimg.amarujala.com/assets/images/2026/12/26/1_c4bbab058b3e42f2caaa213b040b38d3.jpeg",
-          "https://staticimg.amarujala.com/assets/images/4cplus/2026/12/26/tharapanae-ka-fail-fata_a944192ad4c0fbfc3a790b807c3568d5.jpeg"
+          "https://staticimg.amarujala.com/assets/images/2026/12/26/1_c4bbab058b3e42f2caaa213b040b38d3.jpeg"
         ],
         "videoUrl": "",
-        "pubTimeMs": 1798234243000,
-        "date": "Sat, 26 Dec 2026 03:00:43 +0530"
+        "pubTimeMs": 1798236019000,
+        "date": "Sat, 26 Dec 2026 03:30:19 +0530"
       },
       {
         "id": "e6adb2054e918909",
@@ -2563,6 +2563,22 @@
     ],
     "Economy": [
       {
+        "id": "c4cf538eeb9f11da",
+        "title": "एक्सप्लेनर: साइबर हमलों ने बढ़ाई चिंता, क्या बैंकों में रखा आपका पैसा वाकई सुरक्षित है?",
+        "description": "भारत के बैंकिंग तंत्र पर साइबर हमलों का खतरा तेजी से बढ़ रहा है। बैंक ऑफ इंडिया की कुछ डिजिटल सेवाओं पर संदिग्ध साइबर हमले के बाद अस्थायी रोक की खबरों के साथ-साथ बैंक ऑफ महाराष्ट्र और इंडियन बैंक से जुड़ी चर्चाओं ने यह साफ कर दिया है कि अब केवल पासवर्ड या एप ल",
+        "fullText": "भारत के बैंकिंग तंत्र पर साइबर हमलों का खतरा तेजी से बढ़ रहा है। बैंक ऑफ इंडिया की कुछ डिजिटल सेवाओं पर संदिग्ध साइबर हमले के बाद अस्थायी रोक की खबरों के साथ-साथ बैंक ऑफ महाराष्ट्र और इंडियन बैंक से जुड़ी चर्चाओं ने यह साफ कर दिया है कि अब केवल पासवर्ड या एप लॉक पर भरोसा काफी नहीं है।\n\nबैंक ऑफ इंडिया के मामले में लॉगइन विवरण संभावित रूप से प्रभावित होने की आशंका के बीच फंड ट्रांसफर, बेनिफिशियरी जोड़ने और क्यूआर भुगतान जैसी सेवाएं बाधित रहीं, जबकि मोबाइल एप केवल खाता देखने तक सीमित क्यों बढ़ रहा है जोखिम? यूपीआई, क्यूआर और मोबाइल बैंकिंग के बढ़ते इस्तेमाल के साथ हमलावर अब सीधे बैंकिंग चैनल और लॉगिन क्रेडेंशियल्स को निशाना बना रहे हैं।\n\nजब एक ही खाते में सैलरी, बचत और यूपीआई तीनों जुड़े हों, तो किसी भी तकनीकी अड़चन या संदिग्ध गतिविधि का असर पूरे परिवार के नकदी प्रवाह पर पड़ता है। कई बार खतरा सिर्फ बैंक खाते तक नहीं रुकता, रैंसमवेयर या डिवाइस चोरी से आधार, प्रॉपर्टी कागज और टैक्स रिकॉर्ड तक पहुंच भी ठप हो सकती है।\n\nआम ग्राहक खुद को कैसे सुरक्षित रखें? रोजमर्रा के खर्च के लिए अलग यूपीआई-लिंक्ड खाता रखें और मुख्य बचत को बिना यूपीआई वाले खाते में रखें। नेट बैंकिंग, कार्ड और यूपीआई की दैनिक सीमा तय करें, जरूरत न हो तो इंटरनेशनल और कॉन्टैक्टलेस भुगतान बंद रखें।\n\nडिजिटल सिस्टम ठप होने पर काम आने वाला थोड़ा नकद रिजर्व और दूसरे बैंक में वैकल्पिक खाता रखें, बैंक स्टेटमेंट नियमित डाउनलोड करें। जरूरी कागजात का 3-कॉपी नियम पासवर्ड-प्रोटेक्टेड और एन्क्रिप्टेड फोन या कंप्यूटर पर एक प्रति संभाल कर रखें। टू-स्टेप वेरिफिकेशन वाले भरोसेमंद क्लाउड पर दूसरी प्रति रखें।\n\nnसरकारी दस्तावेजों के लिए डिजिलॉकर का उपयोग करें। अलग लोकेशन में रखी एन्क्रिप्टेड एक्सटर्नल ड्राइव पर तीसरी प्रति-बैकअप के बाद डिस्कनेक्ट रखें ताकि रैंसमवेयर न पहुंच सके। nऑफलाइन बैकअप हर महीने अपडेट करें।\n\nहर तीन महीने में फाइलें खुलने की जांच करें और मूल कागजात लॉक, वाटर-रेसिस्टेंट फोल्डर में रखें। साइबर हमले का शिकार होने पर क्या करें तुरंत बैंक को सूचित कर कार्ड, एप और नेट बैंकिंग ब्लॉक कराएं। n1930 हेल्पलाइन और cybercrime.gov.in पर स्क्रीनशॉट व ट्रांजैक्शन विवरण के साथ शिकायत दर्ज करें।\n\nnसुरक्षित डिवाइस से पहले ईमेल और फिर बैंकिंग पासवर्ड बदलें, रैंसमवेयर दिखे तो प्रभावित डिवाइस डिस्कनेक्ट करें और वाइप करने के बाद ही ऑफलाइन बैकअप से फाइलें बहाल करें। इन गलतियों से बचें? ओटीपी, पासवर्ड, सीवीवी या यूपीआई पिन किसी भी हालत में साझा न करें।\n\nध्यान रखें पैसे लेने के लिए यूपीआई पिन की जरूरत नहीं होती। ईमेल और बैंकिंग के लिए एक ही पासवर्ड न रखें, टू-स्टेप वेरिफिकेशन ऑन रखें और डिवाइस अपडेट टालें नहीं। परिचित आवाज में पैसे मांगने पर भी सेव किए गए नंबर पर कॉल करके पुष्टि करें।\n\nबिना डिस्कनेक्ट की गई हार्ड ड्राइव पर निर्भर न रहें।",
+        "category": "Economy",
+        "source": "Latest And Breaking Hindi News Headlines, News In Hindi",
+        "link": "https://www.amarujala.com/business/bonus/cyberattacks-raise-concerns-is-your-money-in-banks-really-safe-2026-12-26",
+        "imageUrl": "https://staticimg.amarujala.com/assets/images/2025/11/18/ai-based-cyber-attack_ddedef06c48fdf42a1f1a40358d41c06.jpeg?w=1200&dpr=1.0",
+        "images": [
+          "https://staticimg.amarujala.com/assets/images/2025/11/18/ai-based-cyber-attack_ddedef06c48fdf42a1f1a40358d41c06.jpeg?w=1200&dpr=1.0"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798237032000,
+        "date": "Sat, 26 Dec 2026 03:47:12 +0530"
+      },
+      {
         "id": "f36bf34c3f2ad671",
         "title": "TVS Row : टीवीएस से जुड़ी एक और कंपनी में विवाद, सेबी ने कहा- सचिव की नियुक्ति में हुआ नियमों का उल्लंघन, पद से हटाएं",
         "description": "TVS Row : वाहन बनाने वाली कंपनी टीवीएस से जुड़ी कंपनी सुंदरम-क्लेटन अपने सचिव की नियुक्ति के विवाद में घिरती नजर आ रही है. बाजार नियामक सेबी ने नोटिस जारी कर कहा है कि उनकी नियुक्ति में लिस्टिंग के नियमों की अनदेखी की गई, लिहाजा उन्हें पद से हटाया जाना चाहिए. इस विवाद में कंपनी के प्रबंधन निदेशक ने पहले ही हस्तक्षेप किया था लेकिन निदेशक मंडल ने उनकी बातों को अनसुना कर दिया था.",
@@ -2746,19 +2762,13 @@
         "id": "fbfddf6c56d225ab",
         "title": "Success Story: गजब का बिहारी दिमाग! जरूरत के हिसाब से बनाया बैग, 10 दिन में 5 लाख तक कमाई; ऐसे करें संपर्क",
         "description": "Madhubani Raja Kumar Success Story: बिहारी लड़के के गजब का दिमाग लगाया है. मधुबनी के युवा उद्यमी राजा कुमार पासवान जूट और कैनवास के बैग्स बनाते हैं. वह लोगों की जरूरत के हिसाब से इसको तैयार करते हैं. देश भर के बड़े मेलों और एग्जीविशन में भारी मांग है. जहां इनकी लाखों रुपये की बिक्री होती है.",
-        "fullText": "Madhubani Success Story: Starting from a small village Rahika in Madhubani, products made by local artisans have reached major fairs and government exhibitions across India, all the way from Pragati Maidan in Delhi. This is the story of jute, handmade art, and a young entrepreneur named Raja Kumar Paswan, whose jute bags are selling in every corner of India today. He and his team do such phenomenal work that their stock sells out completely within just 10 days at major exhibitions. So let's meet Raja Kumar and see what makes his bags so special.. Sales at All of the Country's Biggest Exhibitions District young entrepreneur Raja Kumar Paswan says that the response is fantastic. We take 1000-2000 pieces of jute-made bags and return with empty stocks. A single exhibition generates sales ranging from 4 lakhs to 5 lakhs, which happens in a span of a week to 10 days. He mentions that recently at the International Trade Fair in Pragati Maidan, Delhi, there was a 14-day fair from the 14th to the 28th. Millions of rupees worth of sales happened there in those 14 days. The goods ran out, and right from there, hundreds of orders poured in from other states, which we are currently fulfilling. Giving a Modern Twist to Traditional Creations and Selling Them For small businesses in Bihar, especially artists dealing in Mithila painting, jute, Sikki, bamboo cane, Manjusha, etc., who create and sell their traditional crafts in modern ways, information about haats and government fairs is provided by the government. Help is extended to move forward and become self-employed. Exhibitions serve as the best option to earn lakhs in sales and revenue while building one's own identity and brand. People from every corner visit, purchase items, and open up new pathways for business. He shares that after returning from Delhi, an exhibition was held in Guwahati, where the response was great too. We went to the Rajgir Mahotsav, conducted exhibitions at Gandhi Maidan in Patna, Sitamarhi, Banaras, Maharashtra, Pune, and set up our stalls for free everywhere across India. This means for more than half the year, we are traveling for exhibitions. These are not just bags, this is the art of Madhubani Meanwhile, Jute India Private Limited, crafted from Madhubani's identity and eco-friendly jute and handlooms, produces bottle carriers, lunch carriers, teacher bags, phone bags, school bags, etc., all handmade. Whether someone needs 1 piece or 10,000, all-India delivery is available. The company can be found on Google by searching its name, through the website, or by contacting the number for orders.\n\nMadhubani Raja Kumar Success Story: बिहारी लड़के के गजब का दिमाग लगाया है. मधुबनी के युवा उद्यमी राजा कुमार पासवान जूट और कैनवास के बैग्स बनाते हैं. वह लोगों की जरूरत के हिसाब से इसको तैयार करते हैं. देश भर के बड़े मेलों और एग्जीविशन में भारी मांग है. जहां इनकी लाखों रुपये की बिक्री होती है.\n\nMadhubani Success Story: मधुबनी के एक छोटे से गांव रहिका से शुरू होकर दिल्ली के प्रगति मैदान से लेकर पूरे भारत के बड़े मेले, सरकारी एग्जिबीशन में यहां के कारीगरों द्वारा बना प्रॉडक्ट पहुंच गई है. ये कहानी है जूट की, हाथ की कला की, और एक युवा उद्यमी राजा कुमार पासवान की. जिनके बनाए हुए जूट के बैग आज इंडिया के हर कोने में बिक रहे हैं. ये और इनकी टीम ऐसा काम कर रही है कि बड़े-बड़े Exhibition में इनका माल 10 दिन में ही पूरा खाली हो जाता है।तो चलिए, मिलते हैं राजा कुमार से और देखते हैं, आखिर इनके बैग में ऐसा क्या खास है.. देश के जितने सबसे बड़े-बड़े Exhibition सब में होता सेल जिला के युवा उधमी राजा कुमार पासवान कहते है कि बहुत अच्छा रिस्पॉन्स रहता है. हम 1000-2000 पीस जूट से बने बैग को लेकर जाते हैं. पूरा खाली करके आते हैं. 4 लाख से 5 लाख तक का एक एग्जिबीशन में सेल होता है, यानी कि सप्ताह से 10 दिन में हो जाता है. कहते है अभी ही दिल्ली में इंटरनेशनल ट्रेंड फेयर, प्रगति मैदान में हम 14 दिन का मेला था, 14 से 28 तक. वहां 14 दिन में लाखों रुपए की सेल हुई. सामान खत्म हो गया वहीं से दूसरे राज्यों का सैकड़ों में आर्डर आया है जिसे हम बना रहे हैं. परंपराओं को आधुनिक तरीके से बनाकर बेचते बिहार के छोटे व्यापार के लिए खासकर मिथिला पेंटिंग, जूट, सिक्की, बांसबेट, मंजूषा आदि जितने कलाकार अपनी परंपराओं को आधुनिक तरीके से बनाकर बेचते हैं. उन्हें हाट, सरकारी मेले सब की जानकारी सरकार के द्वारा दी जाती है. आगे बढ़ने, स्व रोजगार करने के लिए मदद मिलती है. जिसमें लाखों का सेल और कमाई के साथ अपनी पहचान बनाने, ब्रांड बनाने के लिए एग्जिबीशन बेस्ट ऑप्शन है. जहां हर कोने से लोग आते सामान खरीदते और आगे बिजनेस का नया रास्ता मिलता है. बताते है कि अभी दिल्ली करके आए, गुवाहाटी में Exhibition लगा था. वहां भी अच्छा रिस्पॉन्स चल रहा है. राजगीर महोत्सव में गए, पटना गांधी मैदान में एग्जिबीशन करके आए, सीतामढ़ी,बनारस, महाराष्ट्र, पुणे भारत में हर जगह अपनी दुकान फ्री में लगाने का काम करते हैं. मतलब साल में आधे से अधिक बार तो हम एग्जिबीशन में ही रहते हैं. ये सिर्फ बैग नहीं हैं, ये मधुबनी की कला बहरहाल मधुबनी की पहचान और इको फ्रेंडली जूट और हैंडलूम से बना जूट इंडिया प्राइवेट लिमिटेड में बॉटल कैरी, लंच कैरी, टीचर बैग, फोन के लिए बैग, स्कूल बैग आदि सब सब हाथ से बनता है. जिसे 1 पीस चाहिए या 10 हजार, ऑल इंडिया डिलीवरी है. जिसे गूगल पर भी कंपनी का नाम सर्च से या वेब साइट या नम्बर से मिल ऑर्डर पर मिल जाता है.\n\nमधुबनी के युवा उद्यमी राजा कुमार पासवान के जूट और कैनवास बैग देशभर की प्रदर्शनियों में पसंद किए जा रहे हैं.",
+        "fullText": "",
         "category": "Economy",
         "source": "मनी News in Hindi, मनी Latest News, मनी News",
         "link": "https://hindi.news18.com/news/business/success-story-madhubani-raja-kumar-unique-customized-bag-business-5-lakh-earning-in-10-days-local18-ws-l-11084839.html",
-        "imageUrl": "https://media.nw18.com/media-assets/fvo4qi/c2e0523a-e676-4826-b72c-12c550ae46be/6815904/videos/HYP_6815904_video_20261225_094253_1/720p-h264.mp4",
-        "images": [
-          "https://media.nw18.com/media-assets/fvo4qi/c2e0523a-e676-4826-b72c-12c550ae46be/6815904/videos/HYP_6815904_video_20261225_094253_1/720p-h264.mp4",
-          "https://media.nw18.com/media-assets/fvo4qi/c2e0523a-e676-4826-b72c-12c550ae46be/6815904/videos/HYP_6815904_video_20261225_094253_1/manifest.m3u8",
-          "https://hindi.news18.com/news/business/assets/images/Amit Ranjan .jpg",
-          "https://hindi.news18.com/",
-          "https://hindi.news18.com/news/nation/"
-        ],
-        "videoUrl": "https://media.nw18.com/media-assets/fvo4qi/c2e0523a-e676-4826-b72c-12c550ae46be/6815904/videos/HYP_6815904_video_20261225_094253_1/720p-h264.mp4",
+        "imageUrl": "",
+        "images": [],
+        "videoUrl": "",
         "pubTimeMs": 1798200134000,
         "date": "Fri, 25 Dec 2026 17:32:14 +0530"
       },
@@ -3027,20 +3037,6 @@
         "videoUrl": "",
         "pubTimeMs": 1798168250000,
         "date": "Fri, 25 Dec 2026 08:40:50 +0530"
-      },
-      {
-        "id": "0489fd23af893fd3",
-        "title": "पैसा डबल करने के लालच में न फंसें, पूर्णिया के अर्थशास्त्री ने बताया निवेश का सही तरीका, इन स्कीमों में लगाएं पैसा",
-        "description": "Personal Finance Tips: पूर्णिया कॉलेज के सेवानिवृत्त प्रोफेसर डॉ. सिकंदर प्रसाद यादव ने सुरक्षित निवेश और बेहतर रिटर्न के तरीके बताए. उन्होंने जमीन, बैंक योजनाओं, म्यूचुअल फंड और एसआईपी में निवेश करने की सलाह दी. इसके साथ ही उन्होंने पुराने जमाने से चले आ रहे तरीके भी साझा किए जिसे निवेश तो नहीं कह सकते पर पैसा बचाने का यह तरीका पूर्वजों के समय से आज तक कारगर माना जाता है.",
-        "fullText": "",
-        "category": "Economy",
-        "source": "मनी News in Hindi, मनी Latest News, मनी News",
-        "link": "https://hindi.news18.com/news/business/personal-finance-get-better-returns-from-safe-investments-learn-the-right-ways-to-save-money-local18-ws-l-11083713.html",
-        "imageUrl": "",
-        "images": [],
-        "videoUrl": "",
-        "pubTimeMs": 1798168156000,
-        "date": "Fri, 25 Dec 2026 08:39:16 +0530"
       }
     ],
     "Sports": [
@@ -5866,6 +5862,22 @@
     ],
     "National": [
       {
+        "id": "d5fa1a4432573e34",
+        "title": "UP Man Kills Wife Over Affair Suspicion, Then Son Who Witnessed Murder",
+        "description": "According to police, the bodies were discovered on Thursday morning, with the post-mortem reports indicating that both the woman and child died due to strangulation.",
+        "fullText": "A man has been arrested for allegedly strangling his wife and six-year-old son dead at their residence here, with police suspecting the murders were committed in a fit of rage over suspicion of infidelity.\n\nAdditional Superintendent of Police Amita Singh on Friday said Santosh Kumar -- a resident of Kurai village under Sandipan police station -- allegedly strangled his wife Kajal (32) and son Vansh to death over suspicion that the former was having an affair.\n\nAccording to police, the bodies were discovered on Thursday morning, with the post-mortem reports indicating that both the woman and child died due to strangulation.\n\nBased on a complaint filed by the deceased woman's brother Ghanshyam, police registered a murder case against the husband.\n\nThe accused was subsequently arrested, and based on the information provided by him during interrogation, the saree used to strangle the victims was recovered from the scene of the crime.\n\nDuring interrogation, the accused allegedly confessed, saying he suspected his wife of infidelity and, on the night of December 23, following a dispute over this, strangled his wife to death using her saree in a fit of rage.\n\nTheir six-year-old son Vansh, who was sleeping nearby, woke up due to the commotion and witnessed the incident. Fearing he would be caught, Santosh then strangled his son to death as well.\n\nFollowing the incident, Santosh remained in bed with the two bodies throughout the night. In the morning, he attempted to mislead his in-laws by saying they had died while he slept.\n\n(Except for the headline, this story has not been edited by NDTV staff and is published from a syndicated feed.)",
+        "category": "National",
+        "source": "NDTV News Search Records Found 1000",
+        "link": "https://www.ndtv.com/india-news/up-man-kills-wife-over-affair-suspicion-then-kills-son-who-witnessed-murder-12513471#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2024-07/oia0qjtg_police-generic_625x300_30_July_24.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "images": [
+          "https://c.ndtvimg.com/2024-07/oia0qjtg_police-generic_625x300_30_July_24.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798235354000,
+        "date": "Sat, 26 Dec 2026 03:19:14 +0530"
+      },
+      {
         "id": "76d508100a246d4c",
         "title": "India, Nepal committed to taking ties to new heights: Modi",
         "description": "The Prime Minister holds a phone conversation with his Nepalese counterpart Balendra Shah",
@@ -5882,20 +5894,20 @@
         "date": "Sat, 26 Dec 2026 02:16:47 +0530"
       },
       {
-        "id": "d5fa1a4432573e34",
-        "title": "UP Man Kills Wife Over Affair Suspicion, Then Kills Son Who Witnessed Murder",
-        "description": "According to police, the bodies were discovered on Thursday morning, with the post-mortem reports indicating that both the woman and child died due to strangulation.",
-        "fullText": "A man has been arrested for allegedly strangling his wife and six-year-old son dead at their residence here, with police suspecting the murders were committed in a fit of rage over suspicion of infidelity.\n\nAdditional Superintendent of Police Amita Singh on Friday said Santosh Kumar -- a resident of Kurai village under Sandipan police station -- allegedly strangled his wife Kajal (32) and son Vansh to death over suspicion that the former was having an affair.\n\nAccording to police, the bodies were discovered on Thursday morning, with the post-mortem reports indicating that both the woman and child died due to strangulation.\n\nBased on a complaint filed by the deceased woman's brother Ghanshyam, police registered a murder case against the husband.\n\nThe accused was subsequently arrested, and based on the information provided by him during interrogation, the saree used to strangle the victims was recovered from the scene of the crime.\n\nDuring interrogation, the accused allegedly confessed, saying he suspected his wife of infidelity and, on the night of December 23, following a dispute over this, strangled his wife to death using her saree in a fit of rage.\n\nTheir six-year-old son Vansh, who was sleeping nearby, woke up due to the commotion and witnessed the incident. Fearing he would be caught, Santosh then strangled his son to death as well.\n\nFollowing the incident, Santosh remained in bed with the two bodies throughout the night. In the morning, he attempted to mislead his in-laws by saying they had died while he slept.\n\n(Except for the headline, this story has not been edited by NDTV staff and is published from a syndicated feed.)",
+        "id": "d731dc2fbddecf21",
+        "title": "Financial distress could be behind 33.5% decline in Muslim enrolment in educational institutions in J&K: Mirwaiz",
+        "description": "The Mirwaiz referred to the recent Parliament figures that reflected a sharp decline of 33.5% in Muslim student enrolment in higher educational institutions across Jammu and Kashmir between 2019–20 and 2023–24",
+        "fullText": "You don’t have any Active Subscription.\n\nSubscribed with another email? Logout and Login with that one.\n\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\n\nPublished - December 26, 2026 03:20 am IST - Srinagar\n\nChief cleric of Kashmir, Mirwaiz Umar Farooq. File. | Photo Credit: IMRAN NISSAR\n\nKashmir chief cleric Mirwaiz Umar Farooq, while addressing the Friday (December 25, 2026) congregation at historic Jama Masjid in Srinagar, said a sharp decline of 33.5% in Muslim student enrolment in higher educational institutions in J&K could be due to the financial conditions of families.\n\n“Among the reasons for this alarming decrease could be that the financial conditions of families are such that they are not able to support the education of their children for a long time. Which would indicate that the economic conditions of Muslims in the Union Territory are in a decline, again a very disturbing proposition. Especially when claims to the contrary are made post abrogation of 370 and 35 A, that J&K is progressing fast,” said the Mirwaiz.\n\nThe Mirwaiz referred to the recent Parliament figures that reflected a sharp decline of 33.5% in Muslim student enrolment in higher educational institutions across Jammu and Kashmir between 2019–20 and 2023–24, with nearly 60,000 fewer students enrolled.\n\n“Such a steep decline is alarming and warrants serious introspection and a comprehensive examination of the underlying causes. Attainment of education has always been held in high esteem in Kashmiri society as a means of empowerment, progress , social advancement and for a dignified future,” said the Mirwaiz.\n\nHe said there were diminishing prospects of employment for locals linked to abrogation of 35A and “a lopsided reservation policy”. “This is fostering disillusionment among young people, as they see graduates, postgraduates and even PhD scholars struggling to get employed for years despite their qualifications. They naturally begin to question the prospects of pursuing higher education,” said the Mirwaiz.\n\nHe also cited the figures of the Periodic Labour Force Survey, Jammu and Kashmir, which recorded an overall unemployment rate of 9.4%, the highest among the states and Union Territories, and youth unemployment of 26.2%.\n\n“Adding to this anxiety are the concerns surrounding the existing reservation policy and the shrinking share of opportunities available under the open merit category. While the legitimate rights of disadvantaged sections must be safeguarded, the policy must also ensure fairness and equitable opportunities for all. The continued delay in addressing the grievances of open merit aspirants is further adding to their frustration and uncertainty about the future,” he added.\n\nThe Mirwaiz said the consequences of prolonged unemployment and economic insecurity extend far beyond individual livelihoods and were increasingly affecting the social fabric of Kashmiri society. “Delayed marriages, growing financial dependence on ageing parents, psychological distress and a sense of hopelessness among the younger generation are matters of grave societal concern.” he added.\n\nHe warned that the declining educational participation, coupled with widespread unemployment, “will have far-reaching consequences for Kashmiri society for generations to come”. He asked the government to constitute an expert committee “to examine the causes of this sharp decline in enrolment and recommend concrete remedial measures”.\n\n“Reservation-related grievances, equitable access to education and creating meaningful employment opportunities must receive urgent attention,” said the Mirwaiz.",
         "category": "National",
-        "source": "NDTV News Search Records Found 1000",
-        "link": "https://www.ndtv.com/india-news/up-man-kills-wife-over-affair-suspicion-then-kills-son-who-witnessed-murder-12513471#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2024-07/oia0qjtg_police-generic_625x300_30_July_24.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "source": "India Latest News: Top National Headlines Today & Breaking News",
+        "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/financial-distress-could-be-behind-335-decline-in-muslim-enrolment-in-educational-institutions-in-jk-mirwaiz/article71857060.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/r2i7bm/article71857439.ece/alternates/LANDSCAPE_1200/18-KASHMIR%20BELIEF%20RAMADAN-SGR-20-02-2026.JPG",
         "images": [
-          "https://c.ndtvimg.com/2024-07/oia0qjtg_police-generic_625x300_30_July_24.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+          "https://th-i.thgim.com/public/incoming/r2i7bm/article71857439.ece/alternates/LANDSCAPE_1200/18-KASHMIR%20BELIEF%20RAMADAN-SGR-20-02-2026.JPG"
         ],
         "videoUrl": "",
-        "pubTimeMs": 1798230974000,
-        "date": "Sat, 26 Dec 2026 02:06:14 +0530"
+        "pubTimeMs": 1798228282000,
+        "date": "Sat, 26 Dec 2026 01:21:22 +0530"
       },
       {
         "id": "01afcc550cd3e449",
@@ -6107,7 +6119,7 @@
         "id": "1fb23a84e21804b7",
         "title": "Police CI among seven arrested in dacoity case in Vijayawada",
         "description": "Circle Inspector Ch. Durga Rao allegedly made plans for the robbery of a bullion trader, while his accomplices committed the crime on the night of December 18",
-        "fullText": "You don’t have any Active Subscription.\n\nSubscribed with another email? Logout and Login with that one.\n\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\n\nUpdated - December 26, 2026 12:24 am IST - VIJAYAWADA\n\nEast Zone DCP Krishna Kanth Patel addressing the media after the arrest of the gang members in Vijayawada. | Photo Credit: K.V.S. Giri\n\nSeven people, including a Police Inspector, were arrested in connection with a dacoity case, leading to the recovery of ₹17 lakh in cash in Vijayawada.\n\nPolice Circle Inspector Ch. Durga Rao, along with his accomplices, allegedly planned the dacoity.\n\nThe Krishnalanka police of NTR Commissionerate, who are investigating the case, busted the seven-member gang, including the CI, and recovered Rs.17 lakh cash and an auto rickshaw allegedly used for the offence.\n\nThe gang members, who arrived in an auto-rickshaw, intercepted a bullion trader near Pandit Nehru Bus Station (PNBS) at the railway underpass on the night of December 18 and snatched away ₹17 lakh in cash from him and fled.\n\nActing on a complaint, the Krishnalanka police identified the three-wheeler used for the crime and rounded up a driver, M. Rajesh, and five other accused, all natives of Krishna and Guntur districts, said Deputy Commissioner of Police (DCP) Krishnakanth Patil.\n\nInvestigation revealed that Circle Inspector Durga Rao, who managed to get information on the movement of some bullion traders, reportedly engaged Rajesh to loot the cash.\n\nThe driver roped in K. Balachandra, J. Ramesh, K. Gopichand, N. Srikanth and S. Tirupathi Rao, and executed the plan, the DCP said.\n\nPolice Commissioner S.V. Rajashekar Babu formed special teams, which arrested the police CI on December 23, the investigation officers said.\n\n“The accused CI, who was recruited as a Sub-Inspector (SI) in 2012, is under the Vacancy Reserve (VR) in the Eluru Range,” a police officer said.\n\n“We are investigating whether the CI and his gang committed such robberies earlier,” an investigation officer told T he Hindu on Friday.",
+        "fullText": "",
         "category": "National",
         "source": "India Latest News: Top National Headlines Today & Breaking News",
         "link": "https://www.thehindu.com/news/cities/Vijayawada/police-ci-among-seven-arrested-in-dacoity-case-in-vijayawada/article71856673.ece",
@@ -6322,22 +6334,6 @@
         "videoUrl": "",
         "pubTimeMs": 1798221201000,
         "date": "Fri, 25 Dec 2026 23:23:21 +0530"
-      },
-      {
-        "id": "7f6f6d795c7117b3",
-        "title": "Rahul Gandhi's 'Gaddar' Tirade Gets 'Anaap Shanaap' Retort From Asaduddin Owaisi's Party",
-        "description": "AIMIM Waris Pathan said Congress could not \"hand out certificates of loyalty and treason\". He wrote on X, \"We also don't care,\" riffing on Rahul Gandhi's terse reply to Akhilesh Yadav's disagreement with the use of harsh words.",
-        "fullText": "",
-        "category": "National",
-        "source": "NDTV News Search Records Found 1000",
-        "link": "https://www.ndtv.com/india-news/rahul-gandhis-gaddar-tirade-gets-anaap-shanaap-retort-from-asaduddin-owaisis-party-12513298#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/l23gdfa3i_owaisi_625x300_04_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "images": [
-          "https://c.ndtvimg.com/2026-12/l23gdfa3i_owaisi_625x300_04_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798221069000,
-        "date": "Fri, 25 Dec 2026 23:21:09 +0530"
       }
     ],
     "World": [
@@ -7778,6 +7774,22 @@
         "date": "Sat, 26 Dec 2026 03:07:54 +0530"
       },
       {
+        "id": "2ca8ab59b5cc783a",
+        "title": "Dwyane Wade Shares Glimpses of Christmas Snow Adventure With Family",
+        "description": "Dwyane Wade shared pictures and videos from a family Christmas outing at a snow-themed attraction, where the former Miami Heat star joined in on the fun.",
+        "fullText": "",
+        "category": "Sports",
+        "source": "NDTV News Search Records Found 1000",
+        "link": "https://sports.ndtv.com/us/nba/dwyane-wade-shares-glimpses-of-familys-christmas-snow-adventure-12513334#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2026-11/r9hsn77vi_dwyane-wade_625x300_27_November_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+        "images": [
+          "https://c.ndtvimg.com/2026-11/r9hsn77vi_dwyane-wade_625x300_27_November_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798234480000,
+        "date": "Sat, 26 Dec 2026 03:04:40 +0530"
+      },
+      {
         "id": "07e8c7fa649e1835",
         "title": "Sahaja downs Shrivalli, makes the semifinals",
         "description": "Sahaja, seeded fifth, won 7-6(5), 6-1 in two hours and six minutes to set up a last-four clash with eighth-seeded German Franziska Sziedat.",
@@ -7790,6 +7802,70 @@
         "videoUrl": "",
         "pubTimeMs": 1798234463000,
         "date": "Sat, 26 Dec 2026 03:04:23 +0530"
+      },
+      {
+        "id": "2b1a7b1ad01931fa",
+        "title": "\"Nepotism at Its Finest\": Bronny James Faces Fresh Criticism Ahead of Christmas Day Clash Against His Father",
+        "description": "As LeBron James gears up to face his oldest son, Bronny James, it seems many are not happy with the way its shaping up.",
+        "fullText": "",
+        "category": "Sports",
+        "source": "NDTV News Search Records Found 1000",
+        "link": "https://sports.ndtv.com/us/nba/nepotism-at-its-finest-bronny-james-faces-fresh-criticism-ahead-of-christmas-day-clash-against-his-father-12513318#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/vs9gkw3vf_lebron-james_625x300_25_December_26.png?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+        "images": [
+          "https://c.ndtvimg.com/2026-12/vs9gkw3vf_lebron-james_625x300_25_December_26.png?im=FaceCrop,algorithm=dnn,width=1280,height=720"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798234450000,
+        "date": "Sat, 26 Dec 2026 03:04:10 +0530"
+      },
+      {
+        "id": "0f9e29ad17e6533d",
+        "title": "Andre Iguodala Recalls George Karl’s Controversial Strategy Against Stephen Curry",
+        "description": "Andre Iguodala has recalled Denver’s physical approach against Stephen Curry and Klay Thompson during the 2013 playoffs under George Karl.",
+        "fullText": "",
+        "category": "Sports",
+        "source": "NDTV News Search Records Found 1000",
+        "link": "https://sports.ndtv.com/us/nba/andre-iguodala-recalls-george-karl-s-controversial-strategy-against-stephen-curry-12513313#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/57suajnqm_stephen-curry_625x300_24_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+        "images": [
+          "https://c.ndtvimg.com/2026-12/57suajnqm_stephen-curry_625x300_24_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798234417000,
+        "date": "Sat, 26 Dec 2026 03:03:37 +0530"
+      },
+      {
+        "id": "3f74edc0dc84c12d",
+        "title": "LeBron James Lets His Christmas Day Numbers Do the Talking in Latest Instagram Post",
+        "description": "LeBron James celebrated his Christmas Day NBA legacy on Instagram, highlighting his 21 appearances, 525 points, 11 wins and all-time rankings across multiple statistical categories",
+        "fullText": "",
+        "category": "Sports",
+        "source": "NDTV News Search Records Found 1000",
+        "link": "https://sports.ndtv.com/us/nba/lebron-james-lets-his-christmas-day-numbers-do-the-talking-in-latest-instagram-post-12513441#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/zzqiaxa9s_lebron-james-nike-partnership-faced-uncertainty_625x300_23_December_26.png?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+        "images": [
+          "https://c.ndtvimg.com/2026-12/zzqiaxa9s_lebron-james-nike-partnership-faced-uncertainty_625x300_23_December_26.png?im=FaceCrop,algorithm=dnn,width=1280,height=720"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798234376000,
+        "date": "Sat, 26 Dec 2026 03:02:56 +0530"
+      },
+      {
+        "id": "85adee49ce623a6d",
+        "title": "Former New York Knicks Coach Greg Brittenham Dies At 67 After Cancer Battle",
+        "description": "Former Knicks assistant coach Greg Brittenham has died at 67 after a seven-year cancer battle, leaving behind a 20-year legacy with the New York team.",
+        "fullText": "",
+        "category": "Sports",
+        "source": "NDTV News Search Records Found 1000",
+        "link": "https://sports.ndtv.com/us/nba/former-new-york-knicks-coach-greg-brittenham-dies-at-67-after-cancer-battle-12513382#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/h07dg0ys2_greg-brittenham_625x300_26_December_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+        "images": [
+          "https://c.ndtvimg.com/2026-12/h07dg0ys2_greg-brittenham_625x300_26_December_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798234310000,
+        "date": "Sat, 26 Dec 2026 03:01:50 +0530"
       },
       {
         "id": "f4e888aac584ccad",
@@ -8152,86 +8228,6 @@
         "videoUrl": "",
         "pubTimeMs": 1798210820000,
         "date": "Fri, 25 Dec 2026 20:30:20 +0530"
-      },
-      {
-        "id": "e0252ff4a3bbc8c7",
-        "title": "Ajit Agarkar Wants India To Make Big Changes For 3rd T20I vs Sri Lanka, Names 3 Players",
-        "description": "India can afford to experiment in Pune after securing a 30-run win in Cuttack on Thursday, which came in the team's 2,000th international game.",
-        "fullText": "",
-        "category": "Sports",
-        "source": "NDTV News Search Records Found 1000",
-        "link": "https://sports.ndtv.com/india-vs-sri-lanka-2026-27/ajit-agarkar-wants-india-to-make-big-changes-for-3rd-t20i-vs-sri-lanka-names-3-players-12511662#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/hqzh90fdj_ajit-agarkar-xcricketcentrl_625x300_25_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "images": [
-          "https://c.ndtvimg.com/2026-12/hqzh90fdj_ajit-agarkar-xcricketcentrl_625x300_25_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798210807000,
-        "date": "Fri, 25 Dec 2026 20:30:07 +0530"
-      },
-      {
-        "id": "c7159e14520210b5",
-        "title": "Sydney Colson Congratulates Epiphanny Prince After New York Liberty Promotion",
-        "description": "Sydney Colson congratulated former Las Vegas Aces teammate Epiphanny Prince after the New York Liberty named her assistant general manager ahead of the 2027 season.",
-        "fullText": "",
-        "category": "Sports",
-        "source": "NDTV News Search Records Found 1000",
-        "link": "https://sports.ndtv.com/us/nba/sydney-colson-congratulates-epiphanny-prince-after-new-york-liberty-promotion-12512694#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/e39s3i1ar_sydney-colson_625x300_25_December_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-        "images": [
-          "https://c.ndtvimg.com/2026-12/e39s3i1ar_sydney-colson_625x300_25_December_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798209991000,
-        "date": "Fri, 25 Dec 2026 20:16:31 +0530"
-      },
-      {
-        "id": "63def828b41c10cd",
-        "title": "Steve Kerr Jokes About Jimmy Butler And Moses Moody Returns Amid Warriors Trade Rumors",
-        "description": "Steve Kerr has pointed to Jimmy Butler and Moses Moody's expected returns as major reinforcements while the Golden State Warriors face questions about potential trades.",
-        "fullText": "",
-        "category": "Sports",
-        "source": "NDTV News Search Records Found 1000",
-        "link": "https://sports.ndtv.com/us/nba/steve-kerr-jokes-about-jimmy-butler-and-moses-moody-returns-amid-warriors-trade-rumors-12512630#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-11/5d3ltki8_steve-kerr-_625x300_21_November_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-        "images": [
-          "https://c.ndtvimg.com/2026-11/5d3ltki8_steve-kerr-_625x300_21_November_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798208586000,
-        "date": "Fri, 25 Dec 2026 19:53:06 +0530"
-      },
-      {
-        "id": "5c9a2fedf1bdaf4a",
-        "title": "LeBron James And Bronny Set For Historic Christmas Day NBA Showdown",
-        "description": "LeBron James and Bronny James could make NBA history on Christmas Day as the Philadelphia 76ers face the Los Angeles Lakers in a special father-son matchup.",
-        "fullText": "",
-        "category": "Sports",
-        "source": "NDTV News Search Records Found 1000",
-        "link": "https://sports.ndtv.com/us/nba/lebron-james-and-bronny-set-for-historic-christmas-day-nba-showdown-12512531#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/qwt84gh2g_lebron-james_625x300_23_December_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-        "images": [
-          "https://c.ndtvimg.com/2026-12/qwt84gh2g_lebron-james_625x300_23_December_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798208199000,
-        "date": "Fri, 25 Dec 2026 19:46:39 +0530"
-      },
-      {
-        "id": "fd8dd1fe50574947",
-        "title": "DeMar DeRozan, Nuggets Reportedly Explore Split After Veteran Star Leaves Team",
-        "description": "DeMar DeRozan is stepping away from the Denver Nuggets as both sides explore a possible separation after the veteran guard grew frustrated with his reduced role.",
-        "fullText": "",
-        "category": "Sports",
-        "source": "NDTV News Search Records Found 1000",
-        "link": "https://sports.ndtv.com/us/nba/demar-derozan-nuggets-reportedly-explore-split-after-veteran-star-leaves-team-12512313#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/k6t7zws0x_demar-derozans-future-in-denver-remains-uncertain-amid-growing-trade-speculation_625x300_25_December_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-        "images": [
-          "https://c.ndtvimg.com/2026-12/k6t7zws0x_demar-derozans-future-in-denver-remains-uncertain-amid-growing-trade-speculation_625x300_25_December_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798207718000,
-        "date": "Fri, 25 Dec 2026 19:38:38 +0530"
       }
     ],
     "Science": [
@@ -8554,22 +8550,6 @@
         "videoUrl": "",
         "pubTimeMs": 1797815191000,
         "date": "Mon, 21 Dec 2026 06:36:31 +0530"
-      },
-      {
-        "id": "caf93647649b4861",
-        "title": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship",
-        "description": "SpaceX said it will try again on Monday (December 21, 2026) if the problem can be fixed quickly",
-        "fullText": "",
-        "category": "Science",
-        "source": "Science News",
-        "link": "https://www.thehindu.com/sci-tech/science/spacex-postpones-starship-test-flight-over-launchpad-issue/article71839206.ece",
-        "imageUrl": "https://th-i.thgim.com/public/incoming/bsygue/article71839207.ece/alternates/LANDSCAPE_1200/APTOPIX_SpaceX_Starship_Launch_88518.jpg",
-        "images": [
-          "https://th-i.thgim.com/public/incoming/bsygue/article71839207.ece/alternates/LANDSCAPE_1200/APTOPIX_SpaceX_Starship_Launch_88518.jpg"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1797803740000,
-        "date": "Mon, 21 Dec 2026 03:25:40 +0530"
       }
     ]
   }
