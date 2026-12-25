@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T22:22:55.270569+00:00",
+  "updatedAt": "2026-12-25T23:00:09.333547+00:00",
   "hi": {
     "Alwar": [
       {
@@ -47,9 +47,9 @@
         "images": [
           "https://images10.gaadi.com/usedcar_image/5583114/original/processed_ee50e2fe-c2ea-44e3-8877-e2d9aba9696b.jpg",
           "https://images10.gaadi.com/usedcar_image/5165501/original/2702ed34092da46739b334ced0242630.jpg",
-          "https://images10.gaadi.com/usedcar_image/5662602/original/41510f253c10267d707fbfe57634d1db.jpg",
           "https://images10.gaadi.com/usedcar_image/5812319/hero_image/55b6e02b-c087-45c4-8ce3-38acee55d08f.jpg",
-          "https://images10.gaadi.com/usedcar_image/5730234/original/processed_processed_409e007e-2c75-4397-be8e-e8ad8ce8eaae.jpg"
+          "https://images10.gaadi.com/usedcar_image/5730234/original/processed_processed_409e007e-2c75-4397-be8e-e8ad8ce8eaae.jpg",
+          "https://images10.gaadi.com/usedcar_image/5662602/original/41510f253c10267d707fbfe57634d1db.jpg"
         ],
         "videoUrl": "",
         "pubTimeMs": 1798204090000,
@@ -233,7 +233,7 @@
         "images": [
           "https://images10.gaadi.com/usedgaadi-sellcar/UsedCar/j662e1cda/2c07c8f0-7049-438e-b874-adca0c655f6b.jpg",
           "https://images10.gaadi.com/usedcar_image/5811242/original/processed_8131c867-6f02-4a66-ad5c-ad00bb05be22.jpeg",
-          "https://images10.gaadi.com/usedcar_image/5721968/original/processed_113c3a06-2ef5-4a8e-95df-5cf27e708a52.jpg",
+          "https://images10.gaadi.com/usedgaadi-sellcar/UsedCar/j6f482aaa/1414d282-9415-4820-940c-1fe4d86e27f2.jpg",
           "https://images10.gaadi.com/usedcar_image/5719477/original/processed_8cadec2f-83ec-4aa1-a6ba-1aad7e33374e.jpg",
           "https://images10.gaadi.com/usedcar_image/5719509/hero_image/3d3b4278-8ab3-43b1-892d-04dedd0baf0c.jpg"
         ],
@@ -1593,8 +1593,25 @@
           "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/12/25/be4afe21-9687-4fc3-a1c9-16b7f22cd5c1.jpg.webp"
         ],
         "videoUrl": "",
-        "pubTimeMs": 1798237375722,
+        "pubTimeMs": 1798239609587,
         "date": ""
+      },
+      {
+        "id": "bddf69ed0ad2ade9",
+        "title": "पूर्वी-दक्षिणी भारत में स्वास्थ्य जोखिम ज्यादा: मोटापा बड़ा कारण; आईआईटी दिल्ली के अध्ययन में क्या मिला?",
+        "description": "देश में स्वास्थ्य जोखिम बढ़ने के पीछे प्रदूषण, खराब खानपान, मोटापा, शारीरिक गतिविधियों की कमी, तंबाकू व शराब का सेवन जिम्मेदार हैं। आईआईटी दिल्ली के विशेषज्ञ देबजीत सरकार और साग्निक डे ने इन कारकों के संयुक्त प्रभाव को समझने के लिए सोशल-बिहेवियरल एंड एनवायरनमे",
+        "fullText": "देश में स्वास्थ्य जोखिम बढ़ने के पीछे प्रदूषण, खराब खानपान, मोटापा, शारीरिक गतिविधियों की कमी, तंबाकू व शराब का सेवन जिम्मेदार हैं। आईआईटी दिल्ली के विशेषज्ञ देबजीत सरकार और साग्निक डे ने इन कारकों के संयुक्त प्रभाव को समझने के लिए सोशल-बिहेवियरल एंड एनवायरनमेंटल रिस्क इंडेक्स तैयार किया है।\n\nइसमें पूर्वी और दक्षिणी भारत के राज्यों में स्वास्थ्य जोखिम सबसे अधिक मिला है। अध्ययन के मुताबिक, मोटापे और वजन से जुड़े जोखिम घटाने पर सूचकांक में औसतन 63.5 फीसदी और खराब खानपान के जोखिम कम करने पर 56 फीसदी तक गिरावट संभव है। ये बीमारियों के मामलों में नहीं, बल्कि जोखिम सूचकांक में संभावित कमी के आंकड़े हैं।\n\nबेहतर खानपान और सक्रिय जीवनशैली से गैर-संचारी बीमारियों का खतरा घट सकता है। सैटेलाइट आंकड़ों से तैयार हुआ सूचकांक शोध में नौ जोखिम कारकों को पांच श्रेणियों में बांटा गया है। इनमें मोटापा, खराब खानपान व जीवनशैली, घरों में ठोस ईंधन का इस्तेमाल और पर्यावरणीय खतरे शामिल हैं।\n\nपर्यावरणीय खतरों में पीएम 2.5 और उमस वाली गर्मी शामिल हैं। खानपान के आकलन में मीठे पेय पदार्थों व प्रोसेस्ड फूड की खपत को आधार बनाया। इसके लिए परिवार स्वास्थ्य सर्वेक्षण, नमूना सर्वेक्षण और सैटेलाइट आंकड़ों का इस्तेमाल हुआ।\n\nडायबिटीज, हाई ब्लड प्रेशर व दिल की बीमारियों से जोखिम कारकों का संबंध देखा गया। पंजाब, हरियाणा में ज्यादा जोखिम इंडेक्स में पूर्वी व दक्षिणी प्रायद्वीपीय भारत के कई राज्यों में जोखिम 0.6 से अधिक मिला। पूर्वोत्तर, मध्य भारत और कुछ इलाकों में यह 0.2 से 0.5 के बीच रहा।\n\nपंजाब, हरियाणा और मणिपुर के शहरी व ग्रामीण इलाकों में भी जोखिम ज्यादा पाया गया। इसके उलट, गंगा के मैदानी इलाकों में इंडेक्स कम रहा। अधिक जोखिम वाले इलाकों में मोटापे व खराब जीवनशैली की भूमिका ज्यादा मिली, जबकि गंगा के मैदानी इलाकों में प्रदूषण और ठोस ईंधन के बावजूद इंडेक्स कम रहा।\n\nइसकी वजह जोखिम कारकों को बीमारियों से उनके संबंध के आधार पर अलग महत्व देना है। कम इंडेक्स का मतलब बीमारियों का कम होना नहीं है।",
+        "category": "National",
+        "source": "Latest And Breaking Hindi News Headlines, News In Hindi",
+        "link": "https://www.amarujala.com/india-news/east-and-south-india-face-higher-health-risks-obesity-a-major-factor-in-new-iit-delhi-index-2026-12-26",
+        "imageUrl": "https://staticimg.amarujala.com/assets/images/2026/12/26/matapa-bugdhha-raha-bmaraya-ka-khatara_147a5d9de06f73896a1cb2c4749da350.jpeg?w=1200&dpr=1.0",
+        "images": [
+          "https://staticimg.amarujala.com/assets/images/2026/12/26/matapa-bugdhha-raha-bmaraya-ka-khatara_147a5d9de06f73896a1cb2c4749da350.jpeg?w=1200&dpr=1.0",
+          "https://staticimg.amarujala.com/assets/images/2021/10/13/himanshu-mishra_1634130968.jpeg"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798239527000,
+        "date": "Sat, 26 Dec 2026 04:28:47 +0530"
       },
       {
         "id": "6b00167b397fdd9e",
@@ -1608,13 +1625,29 @@
         "images": [
           "https://staticimg.amarujala.com/assets/images/2025/11/18/breaking-news-live_691c0b2ddafce.jpeg?w=1200&dpr=1.0",
           "https://staticimg.amarujala.com/assets/images/2021/04/15/live-story-desk_1618488062.jpeg",
+          "https://staticimg.amarujala.com/assets/images/2025/11/18/ai-based-cyber-attack_ddedef06c48fdf42a1f1a40358d41c06.jpeg",
           "https://staticimg.amarujala.com/assets/images/2025/01/10/fog-delhi-airport_648134d80381b8e280f619d2610b372a.jpeg",
-          "https://staticimg.amarujala.com/assets/images/2026/07/07/death_a8a73a7b53225258d2e7c6e939c50374.jpeg",
-          "https://staticimg.amarujala.com/assets/images/2026/12/26/1_c4bbab058b3e42f2caaa213b040b38d3.jpeg"
+          "https://staticimg.amarujala.com/assets/images/2026/07/07/death_a8a73a7b53225258d2e7c6e939c50374.jpeg"
         ],
         "videoUrl": "",
-        "pubTimeMs": 1798236019000,
-        "date": "Sat, 26 Dec 2026 03:30:19 +0530"
+        "pubTimeMs": 1798237841000,
+        "date": "Sat, 26 Dec 2026 04:00:41 +0530"
+      },
+      {
+        "id": "0768436523d26492",
+        "title": "Aaj Ka Panchang: 26 दिसंबर को पुष्य नक्षत्र का संयोग, जानें शुभ मुहूर्त, राहुकाल और दिशाशूल",
+        "description": "Aaj Ka Rashifal 26 December 2026: शनिवार को पुष्य नक्षत्र, तृतीया तिथि और शनिदेव की पूजा का खास महत्व है. जानें आज के शुभ मुहूर्त, राहुकाल, सूर्योदय-सूर्यास्त और दिशाशूल की पूरी जानकारी.",
+        "fullText": "Aaj Ka Rashifal 26 December: हिंदू धर्म में किसी भी शुभ काम की शुरुआत करने से पहले तिथि, नक्षत्र और शुभ मुहूर्त का विशेष ध्यान रखा जाता है. मान्यता है कि सही समय पर किए गए पूजा-पाठ और धार्मिक कार्यों से सकारात्मकता आती है. ऐसे में 26 दिसंबर 2026, शनिवार का दिन पंचांग के लिहाज से खास रहने वाला है. हिंदू पंचांग के अनुसार, 26 दिसंबर को कृष्ण पक्ष की तृतीया तिथि रात 8 बजकर 5 मिनट तक रहेगी. इसके बाद चतुर्थी तिथि शुरू हो जाएगी. शनिवार होने की वजह से इस दिन का धार्मिक महत्व और बढ़ जाता है. शनिवार का दिन भगवान शनिदेव को समर्पित माना जाता है. इस दिन शनिदेव की पूजा करने, जरूरतमंदों की मदद करने और दान-पुण्य करने की परंपरा है. मान्यता है कि सच्चे मन से की गई पूजा और सेवा से शनिदेव की कृपा प्राप्त होती है\n\nनक्षत्र की बात करें तो 26 दिसंबर को रात 8 बजकर 12 मिनट तक पुष्य नक्षत्र रहेगा. इसके बाद आश्लेषा नक्षत्र शुरू हो जाएगा, जिसे गण्डमूल नक्षत्रों में गिना जाता है. ज्योतिष शास्त्र में पुष्य नक्षत्र को बेहद शुभ माना गया है. इसे शुभ कार्यों और नई शुरुआत के लिए अच्छा नक्षत्र माना जाता है. वहीं, दिनभर चंद्रमा कर्क राशि में संचार करेंगे और सूर्य देव धनु राशि में विराजमान रहेंगे.इस दिन वैधृति योग रात 12 बजकर 22 मिनट तक रहेगा. इसके बाद विष्कुम्भ योग शुरू होगा. करण की बात करें तो सुबह 9 बजकर 42 मिनट तक वणिज करण रहेगा, जिसके बाद विष्टि करण शुरू होगी.\n\n26 दिसंबर को ब्रह्म मुहूर्त सुबह 5 बजकर 22 मिनट से 6 बजकर 17 मिनट तक रहेगा. इस समय उठकर स्नान, ध्यान और भगवान की आराधना करना अच्छा माना जाता है. वहीं, अभिजीत मुहूर्त दोपहर 12 बजकर 1 मिनट से 12 बजकर 42 मिनट तक रहेगा. इसके अलावा विजय मुहूर्त दोपहर 2 बजकर 5 मिनट से 2 बजकर 46 मिनट तक और अमृत काल दोपहर 2 बजकर 30 मिनट से 3 बजकर 55 मिनट तक रहेगा.\n\nहालांकि, दिन में कुछ ऐसे समय भी हैं, जिनमें शुभ काम करने से बचने की सलाह दी जाती है. शनिवार को राहुकाल सुबह 9 बजकर 47 मिनट से 11 बजकर 4 मिनट तक रहेगा. यमगण्ड दोपहर 1 बजकर 46 मिनट से 3 बजकर 5 मिनट तक और कुलिक काल सुबह 7 बजकर 10 मिनट से 8 बजकर 29 मिनट तक रहेगा.\n\nइस दिन सूर्योदय सुबह 7 बजकर 12 मिनट पर और सूर्यास्त शाम 5 बजकर 31 मिनट पर होगा. चंद्रोदय रात 8 बजकर 19 मिनट पर और चंद्रास्त सुबह 9 बजकर 12 मिनट पर रहेगा.दिशाशूल\n\nशनिवार को दिशाशूल पूर्व दिशा में माना जाता है, इसलिए मान्यता के अनुसार इस दिशा में यात्रा करने से बचना चाहिए.\n\nNDTV.in पर ताज़ातरीन ख़बरों को ट्रैक करें, व देश के कोने-कोने से और दुनियाभर से न्यूज़ अपडेट पाएं",
+        "category": "National",
+        "source": "NDTV India",
+        "link": "https://ndtv.in/faith/aaj-ka-panchang-26-december-2026-shubh-muhurat-rahukaal-pushya-nakshatra-12511896#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/gx0rrfgfk_s_625x300_25_December_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "images": [
+          "https://c.ndtvimg.com/2026-12/gx0rrfgfk_s_625x300_25_December_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798237801000,
+        "date": "Sat, 26 Dec 2026 04:00:01 +0530"
       },
       {
         "id": "e6adb2054e918909",
@@ -1799,7 +1832,7 @@
         "id": "4a35ae41dcbd3441",
         "title": "'उपदेश नहीं, लोगों से संवाद करें...', PM मोदी ने BJP कार्यकर्ताओं को दिया जीत का मंत्र",
         "description": "प्रधानमंत्री नरेंद्र मोदी ने भाजपा के सेवा दूतों को आगामी चुनावों के लिए खास मंत्र दिया है. साथ ही कांग्रेस पर निशाना साधते हुए विपक्ष की रणनीति से सावधान रहने की सलाह दी.",
-        "fullText": "प्रधानमंत्री नरेंद्र मोदी ने शुक्रवार को भारतीय जनता पार्टी (भाजपा) के कार्यकर्ताओं को आगामी विधानसभा चुनावों और 2029 के लोकसभा चुनाव की तैयारियों में जुटने का संदेश दिया. उन्होंने पार्टी के 'सेवा दूतों' से कहा कि लोगों के बीच जाकर उनसे संपर्क करें और उनकी बात समझें. प्रधानमंत्री ने साफ किया कि जनता से जुड़ने के लिए उपदेश देने के बजाय संवाद करना जरूरी है.\n\nउन्होंने कांग्रेस और अन्य विपक्षी दलों की रणनीति को लेकर भी कार्यकर्ताओं को आगाह किया और सकारात्मक राजनीति पर जोर दिया.'उपदेश न दें, लोगों की भावनाओं को समझें'प्रधानमंत्री मोदी ने कार्यकर्ताओं को जनता से जुड़ने का मंत्र देते हुए कहा, ‘‘लोगों से जुड़ें, संवाद करें और उन्हें समझाएं.\n\nउनकी भावनाओं को समझें और उन्हें अपने विचार बताएं. उनके साथ विवाद नहीं, बल्कि संवाद करें.'' न्होंने कार्यकर्ताओं से कहा कि एक जनवरी से देश के हर बूथ पर नए मतदाताओं को भाजपा से जोड़ने का अभियान शुरू किया जाए. इसमें उन राज्यों को भी शामिल किया जाए जहां विधानसभा चुनाव होने वाले हैं.मोदी ने कहा, ‘‘जहां चुनाव नहीं हो रहे हैं, वहां हर सप्ताह भाजपा में एक नया मतदाता जोड़ें.\n\nपिछले सभी रिकॉर्ड देखें कि संबंधित मतदान बूथ पर पहले कितने वोट मिले थे.''कांग्रेस पर निशाना, कार्यकर्ताओं को दी नसीहतप्रधानमंत्री ने कहा कि आगामी चुनावों में कांग्रेस और अन्य विपक्षी दल भाजपा को उसके मुद्दों से भटकाने की कोशिश करेंगे. उन्होंने कहा, ‘‘कांग्रेस पहले ही इसी एजेंडे को लेकर पूरी तरह चुनावी मैदान में उतर चुकी है...\n\nलेकिन राजनीतिक जवाब देते समय भी हमें सकारात्मक राजनीति की ताकत को नहीं भूलना चाहिए. भाजपा के प्रत्येक कार्यकर्ता को सकारात्मक राजनीति करनी होगी.'' मोदी ने विपक्ष पर परिवारवाद को लेकर भी निशाना साधा. उन्होंने कहा कि भाजपा देश के 140 करोड़ लोगों को अपना परिवार मानकर काम करती है जबकि अन्य पार्टियां एक परिवार के हितों की रक्षा में लगी रहती हैं.'हमारे लिए सेवा ही एकमात्र सही नीति है'प्रधानमंत्री ने भाजपा कार्यकर्ताओं को सेवा का महत्व समझाते हुए कहा, ‘‘हमारे लिए सेवा ही एकमात्र सही नीति है.\n\nराजनीति में हमारी सफलता की पहली कसौटी यह है कि हमने कितने लोगों के जीवन को बेहतर बनाया है. राजनीति में सेवा के प्रयास और उससे प्राप्त अनुभव ही हमारे लिए मार्गदर्शक का काम करते हैं.'' उन्होंने कहा कि भाजपा-राजग सरकार 'सबका साथ, सबका विकास' के मंत्र पर काम कर रही है. पंडित दीनदयाल उपाध्याय के 'अंत्योदय' के विचारों से प्रेरणा लेकर देश को विकास की नई ऊंचाइयों तक पहुंचाया जा रहा है.पीएम कार्यालय को बताया 'सेवा तीर्थ'प्रधानमंत्री मोदी ने कहा, ‘‘आजादी के बाद पहली बार प्रधानमंत्री कार्यालय (पीएमओ) भी ‘सेवा तीर्थ' के रूप में कार्य कर रहा है.\n\nयहां न तो सरकार का दबदबा है और न ही सत्ता का अहंकार. बल्कि ‘नागरिक देवो भव' की भावना के साथ, 140 करोड़ देशवासियों को ईश्वर का स्वरूप मानते हुए सरकार हर पल आगे बढ़ रही है.''4,700 से ज्यादा सेवा दूतों से किया संवादप्रधानमंत्री ने 25 दिवसीय 'सेवा दूत अभियान' के समापन पर आयोजित वेबिनार को संबोधित किया.\n\nयह अभियान उनके सार्वजनिक जीवन के 25 वर्ष पूरे होने के अवसर पर एक दिसंबर को शुरू हुआ था. इस दौरान भाजपा कार्यकर्ताओं ने स्वच्छता अभियान चलाए और सरकारी योजनाओं के लाभार्थियों से मुलाकात कर उनकी प्रतिक्रिया ली. केंद्र और राजग शासित राज्यों की योजनाओं की जानकारी भी लोगों तक पहुंचाई गई.\n\nभाजपा के मुताबिक, देश के 3,000 से अधिक विधानसभा क्षेत्रों से 4,700 से ज्यादा सेवा दूत ऑनलाइन कार्यक्रम में शामिल हुए.",
+        "fullText": "",
         "category": "National",
         "source": "NDTV India",
         "link": "https://ndtv.in/india/pm-modi-gave-mantra-for-victory-bjp-workers-and-also-issued-warning-regarding-congress-12513335#publisher=newsstand",
@@ -1815,16 +1848,13 @@
         "id": "e5154152b021c6fe",
         "title": "ठंडे बस्ते में गया एक देश, एक चुनाव बिल? संसदीय समिति का कार्यकाल बढ़ेगा",
         "description": "'एक देश, एक चुनाव' से जुड़े 129वें संविधान संशोधन विधेयक पर सरकार की मुश्किलें बढ़ती नजर आ रही हैं. विधेयक की जांच कर रही JPC का कार्यकाल बजट सत्र के अंतिम दिन तक बढ़ाने की तैयारी है.",
-        "fullText": "एक देश एक चुनाव के संविधान संशोधन बिल के लिए बनी संयुक्त संसदीय समिति का कार्यकाल बजट सत्र के अंतिम दिन तक बढ़ाया जाएगा. इसके लिए सोमवार को लोक सभा में प्रस्ताव रखा जाएगा. समिति के अध्यक्ष पी पी चौधरी और सुप्रिया सुले की ओर से समिति की रिपोर्ट देने के लिए बजट सत्र के अंतिम दिन तक का समय मांगा जाएगा.खबरों की दुनिया से जुड़ा कोई भी सवाल पूछिए यहां और पाएं सबसे भरोसेमंद जवाबराजनीतिक दलों में आम राय नहीं बन पा रहीसरकार के आला सूत्रों ने कहा है कि एक देश एक चुनाव के मुद्दे पर राजनीतिक दलों में आम राय नहीं बन पा रही है.\n\nइसके लिए संविधान संशोधन करना होगा जिसके लिए दो तिहाई बहुमत की आवश्यकता है. हाल ही में सरकार संविधान संशोधन विधेयक तभी पारित करा सकी जब डीएमके और एनसीपी एसपी ने उसका साथ दिया. लेकिन एक देश एक चुनाव के मुद्दे पर इन दोनों दलों का ही विरोध सार्वजनिक है.\n\nऐसे में सरकार को संविधान संशोधन विधेयक पारित कराने में परेशानी आ सकती है. प्रमुख विपक्षी दल कांग्रेस पहले ही तीखे ढंग से इस बिल का विरोध कर चुका है.बीजेपी के एक नेता के अनुसार बार-बार संविधान संशोधन विधेयक पारित कराना आसान काम नहीं है. महिला आरक्षण और परिसीमन से जुड़े संविधान संशोधन विधेयकों को पारित कराने के लिए ही सरकार को चार महीने तक होम वर्क करना पड़ा.\n\nइसके लिए डीएमके और एनसीपी एसपी के समर्थन के अलावा आरजेडी और अन्य छोटे दलों तथा निर्दलीयों का समर्थन लेने के लिए एड़ी-चोटी का जोर लगाना पड़ा.गौरतलब है कि डीएमके एक देश एक चुनाव के खिलाफ है. पार्टी 2024 के अपने घोषणापत्र में कह चुकी है कि वह एक देश एक चुनाव का विरोध करेगी. डीएमके इसे संघवाद के खिलाफ मानती है.\n\nवहीं एनसीपी शरद पवार भी एक देश एक चुनाव का विरोध करती आई है. खुद शरद पवार यह कह कर तंज कस चुके हैं कि जब चार राज्यों के चुनाव एक साथ नहीं हो सकते तो सारे चुनाव एक साथ कैसे होंगे.JPC कई राज्यों का कर चुकी है दौरावहीं एक देश एक चुनाव के 129वें संविधान संशोधन विधेयक की पड़ताल के लिए बनी संयुक्त संसदीय समिति के अध्यक्ष पी पी चौधरी कई मौकों पर यह भरोसा जता चुके हैं कि यह विधेयक संसद से पारित करा लिया जाएगा.\n\nसमिति विभिन्न हितधारकों का मत जानने के लिए दस से भी अधिक राज्यों का दौरा कर चुकी है. 39 सदस्यीय इस समिति के सामने कई विषय विशेषज्ञ और प्रमुख कानूनविद इत्यादि पेश हो चुके हैं.राजनीतिक विश्लेषकों का कहना है कि प्रमुख क्षेत्रीय दलों के समर्थन के बिना सरकार इस संविधान संशोधन विधेयक पर आगे नहीं बढ़ सकेगी.\n\nयहां यह भी महत्वपूर्ण है कि अगले साल के पहले हिस्से में उत्तर प्रदेश समेत पांच राज्यों के विधान सभा चुनाव भी होने हैं जिनके तुरंत बाद राष्ट्रपति का चुनाव होगा. वैसे तो एनडीए 20 से भी अधिक राज्यों में शासन में है. लोक सभा तथा राज्य सभा दोनों में उसे बहुमत प्राप्त है.\n\nफिर भी बीजेपी चाहेगी कि उसे अन्य दलों का भी समर्थन मिले. ऐसे में एक देश एक चुनाव जैसे विवादास्पद और टकराव वाले बिल को वे टालना चाहेंगे. डीएमके और एनसीपी एसपी के दबाव के बाद ही सरकार ने विवादास्पद एफसीआरए संशोधन बिल को भी वर्तमान शीतकालीन सत्र में नहीं लाने का फैसला किया है.\n\nइसके लिए बनी संसदीय समिति का कार्यकाल बजट सत्र के अंतिम सप्ताह के पहले दिन तक बढ़ा दिया गया है.सोमवार को ही विकसित भारत शिक्षा अधिष्ठान बिल पर बनी संयुक्त समिति का कार्यकाल बजट सत्र के अंतिम दिन तक बढ़ाने के लिए भी प्रस्ताव लाया जाएगा. इस कदम को भी यूपी चुनाव से जोड़ कर देखा जा रहा है जहां यूजीसी गाइडलाइन्स सत्तारूढ़ बीजेपी के लिए सिरदर्द बनी हुई हैं.Related storiesसंसद का शीतकालीन सत्र सबसे छोटा: सासंदों की संख्या हो रही ज्यादा लेकिन बोलने का वक्त ऐसे कैसे मिलेगा?परिसीमन पर जीत के बाद सरकार चाहती है एक देश एक चुनाव, सिर्फ एक महीने में संसदीय समिति की रिपोर्ट संभवNDA के एजेंडा में अब 'एक देश एक चुनाव' भी, 2029 से लागू करने की कोशिश",
+        "fullText": "",
         "category": "National",
         "source": "NDTV India",
         "link": "https://ndtv.in/india/one-nation-one-election-bill-jpc-tenure-likely-to-be-extended-till-budget-session-12513324#publisher=newsstand",
         "imageUrl": "https://c.ndtvimg.com/2026-12/2lcmmd32x_one-nation-one-election_625x300_25_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
         "images": [
-          "https://c.ndtvimg.com/2026-12/2lcmmd32x_one-nation-one-election_625x300_25_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-          "https://c.ndtvimg.com/2026-12/3q4vf8tj3_parliament_625x300_07_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=240,height=135",
-          "https://c.ndtvimg.com/2026-12/n7st5t9s5_one-nation_625x300_05_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=240,height=135",
-          "https://c.ndtvimg.com/2026-08/ahmp6uho_nda_625x300_24_August_26.jpg?im=FitAndFill,algorithm=dnn,width=240,height=180"
+          "https://c.ndtvimg.com/2026-12/2lcmmd32x_one-nation-one-election_625x300_25_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
         ],
         "videoUrl": "",
         "pubTimeMs": 1798221668000,
@@ -2015,39 +2045,25 @@
         "videoUrl": "",
         "pubTimeMs": 1798216664000,
         "date": "Fri, 25 Dec 2026 22:07:44 +0530"
-      },
-      {
-        "id": "d75420b4d1f44a8f",
-        "title": "राहुल के तेवर और अखिलेश के 'गीता ज्ञान' से गरमाई सियासत: विपक्ष में दरार के दावे पर भाजपा और इंडिया ब्लॉक आमने-सामने",
-        "description": "Rahul Gandhi vs Akhilesh Yadav: राहुल गांधी के 'गद्दार' वाले बयान और उस पर अखिलेश यादव की 'सच्चे दोस्त' वाली नसीहत ने सियासी गलियारों में बयानबाजी का पारा चढ़ा दिया है. एक तरफ भाजपा ने इस मामले को लपकते हुए विपक्षी एकजुटता पर सीधा हमला बोला है. भाजपा सांसद रविशंकर प्रसाद और अजीत गोपछड़े ने कहा है कि राहुल गांधी अपने ही बनाए राजनीतिक जाल में फंस रहे हैं और उन्हें अखिलेश की सलाह पर आत्ममंथन करना चाहिए. वहीं, कांग्रेस और समाजवादी पार्टी इस पूरे विवाद पर डैमेज कंट्रोल में जुट गए हैं.",
-        "fullText": "",
-        "category": "National",
-        "source": "देश News in Hindi, देश Latest News, देश News",
-        "link": "https://hindi.news18.com/news/nation/politics-on-rahul-gandhi-traitor-stance-and-akhilesh-yadav-bhagavad-gita-gyan-bjp-and-india-bloc-clash-11085388.html",
-        "imageUrl": "",
-        "images": [],
-        "videoUrl": "",
-        "pubTimeMs": 1798216626000,
-        "date": "Fri, 25 Dec 2026 22:07:06 +0530"
-      },
-      {
-        "id": "a0944c44d6007cc6",
-        "title": "रेको डिक हमले के चश्मदीद ने बताई पूरी कहानी, पाकिस्तानी सेना की कारगुजारी भी सामने आई",
-        "description": "मैककोन्ची ने बताया कि उन्हें उस जगह काम करते हुए अभी सिर्फ पांच हफ्ते ही हुए थे. उनके लिए, या इस हमले में बचे किसी भी अन्य व्यक्ति के लिए, इस सदमे से उबरना आसान नहीं होगा.",
-        "fullText": "",
-        "category": "National",
-        "source": "NDTV India",
-        "link": "https://ndtv.in/world-news/eyewitness-of-reko-diq-attack-recounts-full-story-actions-of-pakistani-army-terror-12513129#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/0fkx4zlgw_reko-diq_625x300_25_December_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "images": [
-          "https://c.ndtvimg.com/2026-12/0fkx4zlgw_reko-diq_625x300_25_December_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798216235000,
-        "date": "Fri, 25 Dec 2026 22:00:35 +0530"
       }
     ],
     "World": [
+      {
+        "id": "e6144b257f3fccee",
+        "title": "स्वाभिमान की लड़ाई लड़ रहीं 79 साल की दादी: बेघर की मदद को खोला पर्स तो गिरा टिश्यू पेपर; 18000 जुर्माना",
+        "description": "सड़क पर बैठे एक बेघर व्यक्ति की मदद करने की कोशिश एक 79 वर्षीय बुजुर्ग महिला को भारी पड़ गई। मैनचेस्टर शहर के केंद्र में जेब से पैसे निकालते समय गलती से एक टिश्यू पेपर नीचे गिर जाने पर काउंसिल वार्डन ने उन पर 150 पाउंड (करीब 18 हजार रुपये) का जुर्माना लगा दिया",
+        "fullText": "सड़क पर बैठे एक बेघर व्यक्ति की मदद करने की कोशिश एक 79 वर्षीय बुजुर्ग महिला को भारी पड़ गई। मैनचेस्टर शहर के केंद्र में जेब से पैसे निकालते समय गलती से एक टिश्यू पेपर नीचे गिर जाने पर काउंसिल वार्डन ने उन पर 150 पाउंड (करीब 18 हजार रुपये) का जुर्माना लगा दिया। यदि यह राशि दस दिनों के भीतर अदा नहीं की जाती, तो यह बढ़कर 180 पाउंड हो जाती।\n\nहालांकि, जुर्माना तुरंत भरने के बाद अब ये दादी अपने आत्मसम्मान और अन्याय के खिलाफ खुलकर आवाज उठा रही हैं। उन्होंने मैनचेस्टर सिटी काउंसिल को दो पन्नों की विस्तृत चिट्ठी लिखकर न्याय की मांग की है। उनकी यह जंग मीडिया में सुर्खियां बन रही है।\n\nयह घटना 1 दिसंबर की है। 79 वर्षीय मार्गरेट लिटिल को उस दिन तेज जुकाम था। वह कुछ सामान बदलने के लिए मैनचेस्टर सिटी सेंटर गई हुई थीं।\n\nजुकाम के कारण उनकी नाक लगातार बह रही थी, इसलिए उन्होंने बार-बार टिश्यू पेपर का इस्तेमाल किया और उन्हें वापस अपने कोट की जेब में रखती रहीं ताकि घर ले जाकर डस्टबिन में डाल सकें। जब वह अपना काम निपटाकर बस पकड़ने के लिए वापस घर लौट रही थीं, तो उन्होंने व्यस्त मार्केट स्ट्रीट पर स्थित 'प्राइमार्क' स्टोर के पास फुटपाथ के बीचो-बीच एक बेघर व्यक्ति को बैठे देखा।\n\nवह व्यक्ति किसी दीवार या सहारे के बिना फुटपाथ के बीच में बैठा था। मार्गरेट उस बेघर व्यक्ति की मदद करना चाहती थीं। टिश्यू उठाने का मौका भी नहीं मिला, वार्डन ने थमा दिया चालान बेघर को पैसे देने के लिए जब मार्गरेट आगे बढ़ीं तो मार्केट स्ट्रीट पर राहगीरों की भीड़ देखकर अपना पर्स नजरों से बचाए रखने और सुरक्षित रखने के लिए शरीर को थोड़ा घुमा लिया और पीठ मोड़कर पैसे देखने लगीं।\n\nउसी दौरान उनके बड़े पर्स से सिक्के निकालते वक्त कोट की जेब में रखे इस्तेमाल किए हुए टिश्यू पेपरों में से एक फिसलकर जमीन पर गिर गया। मार्गरेट का कहना है कि उन्होंने टिश्यू पेपर को जमीन पर गिरते हुए देख लिया था। वह जानती थीं कि वह नीचे गिरा है, और उनका इरादा यही था कि जैसे ही वह पैसे निकालकर पर्स अंदर रख लेंगी, तुरंत झुककर उस टिश्यू को उठा लेंगी।\n\nलेकिन इससे पहले कि वह पैसे समेटकर झुक पातीं, वर्दी पहने एक काउंसिल वार्डन तेजी से वहां पहुंचा और उनके कंधे पर हाथ रख दिया। वार्डन ने मार्गरेट की एक न सुनी : मार्गरेट के अनुसार, वार्डन व्यवहार में काफी विनम्र था, लेकिन उसने कहा, मुझे आप पर कचरा फेंककर आगे बढ़ने के लिए जुर्माना लगाना होगा।\n\nमार्गरेट ने सफाई दी और कहा कि वह कचरा फेंककर भाग नहीं रही थीं। और अपने जुकाम के बारे में बताते हुए जेब में रखे बाकी टिश्यू भी दिखाए। लेकिन वार्डन ने उनकी एक नहीं सुनी।\n\nतुरंत भरा जुर्माना, अब व्यवस्था के खिलाफ संघर्ष इस अचानक हुई कार्रवाई से मार्गरेट बेहद हैरान और सदमे में आ गईं। उन्होंने 'मैनचेस्टर ईवनिंग न्यूज' से बातचीत में कहा, मैं समझती हूं कि वे सड़कों को साफ रखना चाहते हैं, लेकिन मुझे लगता है कि किसी से भी कोई चीज अनजाने में गिर सकती है। जिस तरह यह सब हुआ, वह अनुचित था, और यह इतना बड़ा झटका है क्योंकि आप ऐसी उम्मीद नहीं करते।\n\nमुझे पता था कि वह गिरा है, मैंने उसे गिरते हुए देखा। मुझे शायद तुरंत उठा लेना चाहिए था, लेकिन मैं पहले अपने पैसे संभालती और फिर उसे उठा लेती। यह किसी के भी साथ हो सकता है।\n\nआप बहुत सारा सामान लिए हो सकते हैं, कोई चीज गिर जाए और आपको पता न चले या आप संभाल रहे हों। यह ऐसा नहीं है कि कोई सिगरेट पीकर जानबूझकर उसका ठूंठ नीचे फेंक रहा हो। मार्गरेट इस मामले को यहीं खत्म करने के मूड में नहीं हैं।\n\nउन्होंने इस अन्याय के खिलाफ आवाज उठाते हुए मैनचेस्टर सिटी काउंसिल को दो पन्नों की एक चिट्ठी लिखी है। हुए मार्गरेट कहती हैं, मुझे यकीन है कि अदालतों के पास लोगों द्वारा टिश्यू पेपर गिराने के मामलों के अलावा भी निपटने के लिए बहुत कुछ है।",
+        "category": "World",
+        "source": "Latest And Breaking Hindi News Headlines, News In Hindi",
+        "link": "https://www.amarujala.com/world/79-year-old-woman-fined-18000-for-tissue-paper-falling-from-her-purse-while-helping-a-homeless-person-2026-12-26",
+        "imageUrl": "https://staticimg.amarujala.com/assets/images/2024/07/23/purse_009dd0c2da00b2915d66572d8a24df36.jpeg?w=1200&dpr=1.0",
+        "images": [
+          "https://staticimg.amarujala.com/assets/images/2024/07/23/purse_009dd0c2da00b2915d66572d8a24df36.jpeg?w=1200&dpr=1.0"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798238315000,
+        "date": "Sat, 26 Dec 2026 04:08:35 +0530"
+      },
       {
         "id": "1ff585f544b94ea7",
         "title": "वर्ल्ड अपडेट: इस्राइल में सरकार विरोधी प्रदर्शनों से पहले हिंसा पर आइजेनकोट की चेतावनी; यमन के बंदरगाह पर हमले",
@@ -2348,18 +2364,12 @@
         "id": "eca565a2f9a8678c",
         "title": "शेख हसीना को एयरलिफ्ट करने की तैयारी, बांग्लादेश में काल कोठरी खोली गई, बस 48 घंटों में होने वाला है कुछ बड़ा",
         "description": "बांग्लादेश की राजनीति में अगले 24 से 48 घंटे बहुत अहम हैं. खबर है कि शेख हसीना 26 दिसंबर को कोलकाता पहुंच सकती हैं. इसके बाद वह 27 दिसंबर को फ्लाइट से ढाका लौटने की कोशिश कर सकती हैं. अगर फ्लाइट का प्लान फेल हुआ, तो वह 28 दिसंबर को पेट्रापोल-बेनापोल बॉर्डर से सड़क के रास्ते एंट्री ले सकती हैं. दिल्ली में मौजूद बांग्लादेश हाई कमीशन ने साफ कह दिया है कि अगर वो बॉर्डर पार करती हैं, तो उन्हें एयरलिफ्ट कर सीधे जेल भेजा जाएगा. बताया जा रहा है कि उन्हें एयरलिफ्ट करने का भी प्लान तैयार कर लिया गया है.",
-        "fullText": "There is currently a massive upheaval in Bangladeshi politics, and significant events are expected to unfold within the next 24 to 48 hours. Reports of former Bangladesh Prime Minister Sheikh Hasina, currently residing in India, returning to her home country have sent ripples of excitement from Kolkata to Dhaka. It is claimed that after landing in Kolkata on the 26th, she might attempt to reach Dhaka via flight on the 27th. Meanwhile, the Bangladesh government has made its stance crystal clear. The Bangladesh High Commission in New Delhi has bluntly stated that if Sheikh Hasina attempts to cross the border and enter Bangladesh by any means, she will be sent straight to jail. Not only has a special prison cell been prepared for this, but a blueprint of a complete security plan to airlift her from the border has also been drawn up. Straight from the Border to Jail: Complete Plan to Airlift Sheikh Hasina Ready An audio of Sheikh Hasina went viral in which she was telling supporters to gather crowds at the Petrapole-Benapole border. Rumors then spread that she might enter Bangladesh via the land route from the border. However, just hours later, reports emerged that she would now arrive in Kolkata on the 26th and then attempt to enter her homeland via Dhaka airport. Only if that method fails would she enter Bangladesh with a massive crowd through the Petrapole border. On one hand, various forms of suspense surround Sheikh Hasina, while on the other, Awami League supporters are gathering massive crowds numbering in the lakhs and crores near the India-Bangladesh border. Given the gravity of the situation, the Bangladesh government is in no mood to take any risks. The Bangladesh High Commission in New Delhi told 'Times Now' that all arrangements related to security and logistics have been put in place. The government apprehends that if Sheikh Hasina reaches the border by road, supporters of her party, the Awami League, could gather a huge crowd there and attempt to disrupt peace. To deal with this exact situation, an airlift plan has been formulated. This directly means that as soon as Hasina or her supporters attempt any movement or show of strength near the border, security agencies will take immediate action. Hasina will be airlifted from there and taken directly to the special prison cell that has been kept ready for her. The Complication of Documents: Entry into Bangladesh Impossible Without Valid Papers Not just jail and airlifting, Bangladesh has fully prepared legally to close all avenues for Sheikh Hasina. Saidur Rahman, Press Minister at the Bangladesh High Commission, warned in clear terms that if Hasina makes any attempt to enter the country from the border, it will be a direct violation of the existing laws of Bangladesh. According to Rahman, Hasina currently does not possess any valid travel documents for a legal return from India. She neither has an active passport nor any government-approved travel pass. He also clarified that she will not be able to clear immigration with the help of expired papers, incomplete documents, or any unverified ticket bookings. Obviously, the Bangladesh government will not allow her to enter under any circumstances without legal procedures. Just 24 Hours More: What is the Plan from Kolkata to Dhaka? The biggest stir in this entire matter could be witnessed within the next 24 hours. A senior Awami League leader claimed on Thursday that Sheikh Hasina could reach Kolkata on the evening of December 26. The very next day, i.e., December 27, she might attempt to return to Dhaka via air. A former Awami League MP has unraveled the layers of this entire plan by sharing a schedule with PTI. Sheikh Hasina will reach Kolkata on the evening of December 26. She is scheduled to leave for Dhaka by an IndiGo flight on December 27. Several senior leaders of the Awami League may also accompany her on this journey. The former MP also claims that flight tickets for this travel have already been booked. If the Flight is Blocked, Preparation to Move Convoy by Road According to reports emerging from the Awami League camp, they also have a Plan B ready. The former MP told PTI that if for some reason the flight plan does not succeed or she is prevented from traveling by air, the second option will be to travel by road. In this scenario, an attempt to enter Bangladesh via the Petrapole-Benapole land border could be made on December 28. During this time, a large convoy of Awami League leaders is also preparing to travel alongside Sheikh Hasina. However, amidst all these claims, a major question is that no official confirmation of this proposed travel plan has been given by Indian government officials or the Border Security Force (BSF). Indian agencies have currently maintained silence on this entire matter, and no official statement has been issued from their side. Why Has Bangladesh's Politics Heated Up So Much? Sheikh Hasina's political ground has completely slipped away over the last two years. Following a nationwide student-led movement in August 2024, she had to relinquish the prime ministerial chair and has been taking refuge in India ever since. Her troubles reached their peak when a tribunal in Bangladesh sentenced her to death in absentia in November 2025. This harsh sentence was handed down in cases of crimes against humanity linked to the government crackdown to crush the movement between June and August 2024. However, Sheikh Hasina has consistently rejected all these allegations. She clearly states that all these cases are false and entirely politically motivated. 24 to 48 Hours Crucial for Bangladesh Politics Currently, two completely different pictures are emerging regarding the entire sequence of events. On one side, some Awami League leaders are making grand claims about Hasina's return, talking about booked flight tickets and taking a convoy to the border. On the other side, the Bangladesh government and High Commission have fully geared up that if she arrives, she will be airlifted and put straight into a prison cell. In such a situation, everyone's eyes are now fixed on the next 24 hours and especially the dates of December 26, 27, and 28. It will be very interesting to see whether Sheikh Hasina actually reaches Kolkata and plays a major gamble to go to Dhaka, or if the security cordon prepared at the border and the warning of a prison cell limits this entire plan to mere speculation.\n\nबांग्लादेश की राजनीति में अगले 24 से 48 घंटे बहुत अहम हैं. खबर है कि शेख हसीना 26 दिसंबर को कोलकाता पहुंच सकती हैं. इसके बाद वह 27 दिसंबर को फ्लाइट से ढाका लौटने की कोशिश कर सकती हैं. अगर फ्लाइट का प्लान फेल हुआ, तो वह 28 दिसंबर को पेट्रापोल-बेनापोल बॉर्डर से सड़क के रास्ते एंट्री ले सकती हैं. दिल्ली में मौजूद बांग्लादेश हाई कमीशन ने साफ कह दिया है कि अगर वो बॉर्डर पार करती हैं, तो उन्हें एयरलिफ्ट कर सीधे जेल भेजा जाएगा. बताया जा रहा है कि उन्हें एयरलिफ्ट करने का भी प्लान तैयार कर लिया गया है.\n\nबांग्लादेश की राजनीति में इस वक्त जबरदस्त उबाल है और अगले 24 से 48 घंटों में कुछ बड़ा होने के आसार नजर आ रहे हैं. भारत में रह रहीं बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना की स्वदेश वापसी की खबरों ने कोलकाता से ढाका तक हलचल तेज कर दी है. दावा किया जा रहा है कि 26 को कोलकाता में लैंड करने के बाद वो 27 को फ्लाइट से ढाका पहुंचने की कोशिश कर सकती हैं. इसी बीच बांग्लादेश सरकार ने अपना रुख बिल्कुल साफ कर दिया है. नई दिल्ली में मौजूद बांग्लादेश हाई कमीशन ने दो टूक कह दिया है कि अगर शेख हसीना किसी भी तरह सीमा पार करके बांग्लादेश में घुसने की कोशिश करती हैं, तो उन्हें सीधा जेल भेजा जाएगा. इसके लिए न सिर्फ एक खास जेल सेल को तैयार कर लिया गया है, बल्कि बॉर्डर से उन्हें एयरलिफ्ट करने के पूरे सिक्योरिटी प्लान का ब्लूप्रिंट भी खींच लिया गया है. बॉर्डर से सीधे जेल: शेख हसीना को एयरलिफ्ट का पूरा प्लान तैयार शेख हसीना का एक ऑडियो वायरल हुआ था, जिसमें वो समर्थकों को पेट्रापोल-बेनापोल बॉर्डर पर भीड़ इकट्ठा करने के लिए कह रही थीं. तब अफवाहें फैलीं कि वो शायद बॉर्डर से लैंड रूट से ही बांग्लादेश में घुसेंगी. हालांकि, इसके कुछ घंटों बाद ही खबरें आईं कि वो अब 26 को कोलकाता पहुंचेंगी, फिर वहां से ढाका एयरपोर्ट के जरिए अपने वतन में एंट्री लेने की कोशिश करेंगी. वो तरीका फेल होने पर ही वो पेट्रापोल बॉर्डर से भारी भीड़ के साथ बांग्लादेश में एंट्री लेंगी. एक तरफ शेख हसीना को लेकर तरह-तरह के सस्पेंस बने हुए हैं, वहीं दूसरी तरफ आवामी लीग सपोर्टर्स भारत-बांग्लादेश बॉर्डर के पास लाखों-करोड़ों की भीड़ जमा कर रहे हैं. हालात की गंभीरता को देखते हुए बांग्लादेश सरकार कोई भी जोखिम लेने के मूड में नहीं है. नई दिल्ली स्थित बांग्लादेश हाई कमीशन ने ‘टाइम्स नाउ’ को बताया कि सुरक्षा और लॉजिस्टिक्स से जुड़े सभी इंतजाम कर लिए गए हैं. सरकार को इस बात का अंदेशा है कि अगर शेख हसीना सड़क के रास्ते बॉर्डर पर पहुंचती हैं, तो उनकी पार्टी अवामी लीग के समर्थक वहां भारी भीड़ जुटा सकते हैं और माहौल बिगाड़ने की कोशिश कर सकते हैं. इसी स्थिति से निपटने के लिए एयरलिफ्ट का प्लान बनाया गया है. इसका सीधा मतलब ये है कि जैसे ही हसीना या उनके समर्थक बॉर्डर के पास कोई हलचल या ताकत दिखाने की कोशिश करेंगे, सुरक्षा एजेंसियां तुरंत एक्शन में आएंगी. हसीना को हवाई रास्ते से वहां से उठाकर सीधे उस खास जेल की कोठरी में ले जाया जाएगा, जो पहले से उनके लिए तैयार रखी गई है. कागजात का पेंच: बिना वैध दस्तावेजों के बांग्लादेश एंट्री नामुमकिन सिर्फ जेल और एयरलिफ्ट ही नहीं, बांग्लादेश ने कानूनी तौर पर भी शेख हसीना के रास्ते बंद करने की पूरी तैयारी कर ली है. बांग्लादेश हाई कमीशन में प्रेस मिनिस्टर सैदुर रहमान ने साफ शब्दों में चेतावनी दी है कि अगर हसीना बॉर्डर से देश में दाखिल होने की कोई भी कोशिश करती हैं, तो ये बांग्लादेश के मौजूदा कानूनों का सीधा उल्लंघन होगा. रहमान के मुताबिक, भारत से कानूनी रूप से वापस लौटने के लिए हसीना के पास इस वक्त कोई भी वैध ट्रैवल डॉक्यूमेंट मौजूद नहीं है. न तो उनके पास कोई एक्टिव पासपोर्ट है और न ही सरकार की तरफ से मंजूर किया गया कोई ट्रैवल पास. उन्होंने ये भी स्पष्ट कर दिया कि एक्सपायर हो चुके कागजात, अधूरे दस्तावेज या किसी अनवेरिफाइड टिकट बुकिंग के सहारे वह इमिग्रेशन क्लियर नहीं कर पाएंगी. जाहिर है, बांग्लादेश सरकार उन्हें किसी भी कीमत पर बिना कानूनी प्रक्रिया के अंदर आने नहीं देगी. बस 24 घंटे और: क्या है कोलकाता से ढाका का प्लान? इस पूरे मामले में सबसे बड़ी हलचल अगले 24 घंटों में देखने को मिल सकती है. अवामी लीग के एक सीनियर नेता ने गुरुवार को दावा किया कि शेख हसीना 26 दिसंबर की शाम को कोलकाता पहुंच सकती हैं. इसके ठीक अगले दिन यानी 27 दिसंबर को वह हवाई रास्ते से ढाका लौटने की कोशिश कर सकती हैं. एक पूर्व अवामी लीग सांसद ने पीटीआई के साथ एक शेड्यूल साझा करते हुए इस पूरे प्लान की परतें खोली हैं. शेख हसीना 26 दिसंबर की शाम कोलकाता पहुंचेंगी. 27 दिसंबर को इंडिगो की फ्लाइट से ढाका के लिए रवाना होने का कार्यक्रम है. इस सफर में अवामी लीग के कई सीनियर नेता भी उनके साथ मौजूद रह सकते हैं. पूर्व सांसद का ये भी दावा है कि इस यात्रा के लिए फ्लाइट की टिकटें पहले ही बुक की जा चुकी हैं. अगर फ्लाइट रुकी, तो सड़क के रास्ते काफिला निकालने की तैयारी अवामी लीग के खेमे से आ रही खबरों के मुताबिक, उनके पास प्लान बी भी तैयार है. पूर्व सांसद ने पीटीआई को बताया कि अगर किसी वजह से फ्लाइट वाला प्लान कामयाब नहीं हो पाता है या उन्हें हवाई रास्ते से जाने से रोका जाता है, तो दूसरा ऑप्शन सड़क के रास्ते जाने का होगा. इस स्थिति में 28 दिसंबर को पेट्रापोल-बेनापोल लैंड बॉर्डर से बांग्लादेश में घुसने की कोशिश की जा सकती है. इस दौरान अवामी लीग के नेताओं का एक बड़ा काफिला भी शेख हसीना के साथ चलने की तैयारी में है. हालांकि, इन तमाम दावों के बीच एक बड़ा सवाल ये भी है कि भारत सरकार के अधिकारियों या बॉर्डर सिक्योरिटी फोर्स (BSF) की तरफ से इस प्रस्तावित ट्रैवल प्लान की कोई पुष्टि नहीं की गई है. भारतीय एजेंसियों ने फिलहाल इस पूरे मामले पर चुप्पी साध रखी है और उनकी तरफ से कोई आधिकारिक बयान नहीं आया है. क्यों इतनी गरमा गई है बांग्लादेश की राजनीति? शेख हसीना की राजनीतिक जमीन पिछले दो सालों में पूरी तरह खिसक चुकी है. अगस्त 2024 में छात्रों के नेतृत्व में हुए एक देशव्यापी आंदोलन के बाद उन्हें प्रधानमंत्री की कुर्सी छोड़नी पड़ी थी और वह तब से भारत में शरण लिए हुए हैं. उनकी मुश्किलें तब और चरम पर पहुंच गईं, जब नवंबर 2025 में बांग्लादेश के एक ट्रिब्यूनल ने उनकी गैर-मौजूदगी में ही उन्हें मौत की सजा सुना दी. ये सख्त सजा जून से अगस्त 2024 के बीच हुए आंदोलन को कुचलने के लिए की गई सरकारी कार्रवाई से जुड़े मानवता के खिला\n\nशेख हसीना की बांग्लादेश वापसी की तैयारी",
+        "fullText": "",
         "category": "World",
         "source": "दुनिया News in Hindi, दुनिया Latest News, दुनिया News",
         "link": "https://hindi.news18.com/world/south-asia-sheikh-hasina-bangladesh-return-special-jail-ready-airlift-plan-drawn-ahead-of-kolkata-dhaka-flight-petrapole-benapole-border-11084239.html",
-        "imageUrl": "https://hindi.news18.com/world/assets/images/utkarsha srivastava.jpg",
-        "images": [
-          "https://hindi.news18.com/world/assets/images/utkarsha srivastava.jpg",
-          "https://hindi.news18.com/",
-          "https://hindi.news18.com/news/nation/",
-          "https://hindi.news18.com/cricket/",
-          "https://hindi.news18.com/world/"
-        ],
+        "imageUrl": "",
+        "images": [],
         "videoUrl": "",
         "pubTimeMs": 1798185216000,
         "date": "Fri, 25 Dec 2026 13:23:36 +0530"
@@ -2545,20 +2555,6 @@
         "videoUrl": "",
         "pubTimeMs": 1798162495000,
         "date": "Fri, 25 Dec 2026 07:04:55 +0530"
-      },
-      {
-        "id": "94bf5b8de493946c",
-        "title": "फिनलैंड के आसमान में रूसी मिसाइल: लड़ाकू विमानों ने क्यों किया हमला, क्या नाटो पर मंडरा रहा है खतरा?",
-        "description": "फिनलैंड के आसमान में रूसी मिसाइल: लड़ाकू विमानों ने क्यों किया हमला, क्या नाटो पर मंडरा रहा है खतरा? Why did Finland shoot down a suspected Russian Kh-101 cruise missile in its airspace",
-        "fullText": "",
-        "category": "World",
-        "source": "Latest And Breaking Hindi News Headlines, News In Hindi",
-        "link": "https://www.amarujala.com/world/why-did-finland-shoot-down-a-suspected-russian-kh-101-cruise-missile-in-its-airspace-2026-12-25",
-        "imageUrl": "",
-        "images": [],
-        "videoUrl": "",
-        "pubTimeMs": 1798161914000,
-        "date": "Fri, 25 Dec 2026 06:55:14 +0530"
       }
     ],
     "Economy": [
@@ -2566,7 +2562,7 @@
         "id": "c4cf538eeb9f11da",
         "title": "एक्सप्लेनर: साइबर हमलों ने बढ़ाई चिंता, क्या बैंकों में रखा आपका पैसा वाकई सुरक्षित है?",
         "description": "भारत के बैंकिंग तंत्र पर साइबर हमलों का खतरा तेजी से बढ़ रहा है। बैंक ऑफ इंडिया की कुछ डिजिटल सेवाओं पर संदिग्ध साइबर हमले के बाद अस्थायी रोक की खबरों के साथ-साथ बैंक ऑफ महाराष्ट्र और इंडियन बैंक से जुड़ी चर्चाओं ने यह साफ कर दिया है कि अब केवल पासवर्ड या एप ल",
-        "fullText": "भारत के बैंकिंग तंत्र पर साइबर हमलों का खतरा तेजी से बढ़ रहा है। बैंक ऑफ इंडिया की कुछ डिजिटल सेवाओं पर संदिग्ध साइबर हमले के बाद अस्थायी रोक की खबरों के साथ-साथ बैंक ऑफ महाराष्ट्र और इंडियन बैंक से जुड़ी चर्चाओं ने यह साफ कर दिया है कि अब केवल पासवर्ड या एप लॉक पर भरोसा काफी नहीं है।\n\nबैंक ऑफ इंडिया के मामले में लॉगइन विवरण संभावित रूप से प्रभावित होने की आशंका के बीच फंड ट्रांसफर, बेनिफिशियरी जोड़ने और क्यूआर भुगतान जैसी सेवाएं बाधित रहीं, जबकि मोबाइल एप केवल खाता देखने तक सीमित क्यों बढ़ रहा है जोखिम? यूपीआई, क्यूआर और मोबाइल बैंकिंग के बढ़ते इस्तेमाल के साथ हमलावर अब सीधे बैंकिंग चैनल और लॉगिन क्रेडेंशियल्स को निशाना बना रहे हैं।\n\nजब एक ही खाते में सैलरी, बचत और यूपीआई तीनों जुड़े हों, तो किसी भी तकनीकी अड़चन या संदिग्ध गतिविधि का असर पूरे परिवार के नकदी प्रवाह पर पड़ता है। कई बार खतरा सिर्फ बैंक खाते तक नहीं रुकता, रैंसमवेयर या डिवाइस चोरी से आधार, प्रॉपर्टी कागज और टैक्स रिकॉर्ड तक पहुंच भी ठप हो सकती है।\n\nआम ग्राहक खुद को कैसे सुरक्षित रखें? रोजमर्रा के खर्च के लिए अलग यूपीआई-लिंक्ड खाता रखें और मुख्य बचत को बिना यूपीआई वाले खाते में रखें। नेट बैंकिंग, कार्ड और यूपीआई की दैनिक सीमा तय करें, जरूरत न हो तो इंटरनेशनल और कॉन्टैक्टलेस भुगतान बंद रखें।\n\nडिजिटल सिस्टम ठप होने पर काम आने वाला थोड़ा नकद रिजर्व और दूसरे बैंक में वैकल्पिक खाता रखें, बैंक स्टेटमेंट नियमित डाउनलोड करें। जरूरी कागजात का 3-कॉपी नियम पासवर्ड-प्रोटेक्टेड और एन्क्रिप्टेड फोन या कंप्यूटर पर एक प्रति संभाल कर रखें। टू-स्टेप वेरिफिकेशन वाले भरोसेमंद क्लाउड पर दूसरी प्रति रखें।\n\nnसरकारी दस्तावेजों के लिए डिजिलॉकर का उपयोग करें। अलग लोकेशन में रखी एन्क्रिप्टेड एक्सटर्नल ड्राइव पर तीसरी प्रति-बैकअप के बाद डिस्कनेक्ट रखें ताकि रैंसमवेयर न पहुंच सके। nऑफलाइन बैकअप हर महीने अपडेट करें।\n\nहर तीन महीने में फाइलें खुलने की जांच करें और मूल कागजात लॉक, वाटर-रेसिस्टेंट फोल्डर में रखें। साइबर हमले का शिकार होने पर क्या करें तुरंत बैंक को सूचित कर कार्ड, एप और नेट बैंकिंग ब्लॉक कराएं। n1930 हेल्पलाइन और cybercrime.gov.in पर स्क्रीनशॉट व ट्रांजैक्शन विवरण के साथ शिकायत दर्ज करें।\n\nnसुरक्षित डिवाइस से पहले ईमेल और फिर बैंकिंग पासवर्ड बदलें, रैंसमवेयर दिखे तो प्रभावित डिवाइस डिस्कनेक्ट करें और वाइप करने के बाद ही ऑफलाइन बैकअप से फाइलें बहाल करें। इन गलतियों से बचें? ओटीपी, पासवर्ड, सीवीवी या यूपीआई पिन किसी भी हालत में साझा न करें।\n\nध्यान रखें पैसे लेने के लिए यूपीआई पिन की जरूरत नहीं होती। ईमेल और बैंकिंग के लिए एक ही पासवर्ड न रखें, टू-स्टेप वेरिफिकेशन ऑन रखें और डिवाइस अपडेट टालें नहीं। परिचित आवाज में पैसे मांगने पर भी सेव किए गए नंबर पर कॉल करके पुष्टि करें।\n\nबिना डिस्कनेक्ट की गई हार्ड ड्राइव पर निर्भर न रहें।",
+        "fullText": "भारत के बैंकिंग तंत्र पर साइबर हमलों का खतरा तेजी से बढ़ रहा है। बैंक ऑफ इंडिया की कुछ डिजिटल सेवाओं पर संदिग्ध साइबर हमले के बाद अस्थायी रोक की खबरों के साथ-साथ बैंक ऑफ महाराष्ट्र और इंडियन बैंक से जुड़ी चर्चाओं ने यह साफ कर दिया है कि अब केवल पासवर्ड या एप लॉक पर भरोसा काफी नहीं है।\n\nबैंक ऑफ इंडिया के मामले में लॉगइन विवरण संभावित रूप से प्रभावित होने की आशंका के बीच फंड ट्रांसफर, बेनिफिशियरी जोड़ने और क्यूआर भुगतान जैसी सेवाएं बाधित रहीं, जबकि मोबाइल एप केवल खाता देखने तक सीमित क्यों बढ़ रहा है जोखिम? यूपीआई, क्यूआर और मोबाइल बैंकिंग के बढ़ते इस्तेमाल के साथ हमलावर अब सीधे बैंकिंग चैनल और लॉगिन क्रेडेंशियल्स को निशाना बना रहे हैं।\n\nजब एक ही खाते में सैलरी, बचत और यूपीआई तीनों जुड़े हों, तो किसी भी तकनीकी अड़चन या संदिग्ध गतिविधि का असर पूरे परिवार के नकदी प्रवाह पर पड़ता है। कई बार खतरा सिर्फ बैंक खाते तक नहीं रुकता, रैंसमवेयर या डिवाइस चोरी से आधार, प्रॉपर्टी कागज और टैक्स रिकॉर्ड तक पहुंच भी ठप हो सकती है।\n\nआम ग्राहक खुद को कैसे सुरक्षित रखें? रोजमर्रा के खर्च के लिए अलग यूपीआई-लिंक्ड खाता रखें और मुख्य बचत को बिना यूपीआई वाले खाते में रखें। नेट बैंकिंग, कार्ड और यूपीआई की दैनिक सीमा तय करें, जरूरत न हो तो इंटरनेशनल और कॉन्टैक्टलेस भुगतान बंद रखें।\n\nडिजिटल सिस्टम ठप होने पर काम आने वाला थोड़ा नकद रिजर्व और दूसरे बैंक में वैकल्पिक खाता रखें, बैंक स्टेटमेंट नियमित डाउनलोड करें। जरूरी कागजात का 3-कॉपी नियम पासवर्ड-प्रोटेक्टेड और एन्क्रिप्टेड फोन या कंप्यूटर पर एक प्रति संभाल कर रखें। टू-स्टेप वेरिफिकेशन वाले भरोसेमंद क्लाउड पर दूसरी प्रति रखें।\n\nसरकारी दस्तावेजों के लिए डिजिलॉकर का उपयोग करें। अलग लोकेशन में रखी एन्क्रिप्टेड एक्सटर्नल ड्राइव पर तीसरी प्रति-बैकअप के बाद डिस्कनेक्ट रखें ताकि रैंसमवेयर न पहुंच सके। nऑफलाइन बैकअप हर महीने अपडेट करें।\n\nहर तीन महीने में फाइलें खुलने की जांच करें और मूल कागजात लॉक, वाटर-रेसिस्टेंट फोल्डर में रखें। साइबर हमले का शिकार होने पर क्या करें तुरंत बैंक को सूचित कर कार्ड, एप और नेट बैंकिंग ब्लॉक कराएं। n1930 हेल्पलाइन और cybercrime.gov.in पर स्क्रीनशॉट व ट्रांजैक्शन विवरण के साथ शिकायत दर्ज करें।\n\nसुरक्षित डिवाइस से पहले ईमेल और फिर बैंकिंग पासवर्ड बदलें, रैंसमवेयर दिखे तो प्रभावित डिवाइस डिस्कनेक्ट करें और वाइप करने के बाद ही ऑफलाइन बैकअप से फाइलें बहाल करें। इन गलतियों से बचें? ओटीपी, पासवर्ड, सीवीवी या यूपीआई पिन किसी भी हालत में साझा न करें।\n\nध्यान रखें पैसे लेने के लिए यूपीआई पिन की जरूरत नहीं होती। ईमेल और बैंकिंग के लिए एक ही पासवर्ड न रखें, टू-स्टेप वेरिफिकेशन ऑन रखें और डिवाइस अपडेट टालें नहीं। परिचित आवाज में पैसे मांगने पर भी सेव किए गए नंबर पर कॉल करके पुष्टि करें।\n\nबिना डिस्कनेक्ट की गई हार्ड ड्राइव पर निर्भर न रहें।",
         "category": "Economy",
         "source": "Latest And Breaking Hindi News Headlines, News In Hindi",
         "link": "https://www.amarujala.com/business/bonus/cyberattacks-raise-concerns-is-your-money-in-banks-really-safe-2026-12-26",
@@ -5670,6 +5666,20 @@
         "date": "2026-12-26T01:37:00+05:30"
       },
       {
+        "id": "57df4aab7d6350fa",
+        "title": "Four Car Occupants Burnt To Death After Rajasthan Roadways Bus Rams It Into Transformer",
+        "description": "",
+        "fullText": "",
+        "category": "Rajasthan",
+        "source": "News18",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYUdVNnRsTG1GSExjT0VNclR4WXk1TU1XYXloTGRWV2p0Y3l1azFtMzBKS0cya0JLbEViOElFZFFoNTd5VV9TVWNXWjVqU29pNkN5RS1HamsyWTE0NGFvRmhKZXBpTnk2ZEF4THhhT3FCaUR4cGpyUjFpazNkQUsxTzZ6LU1zR0xDOWRtVXNvWnpBVEs5ZFFzMElkenpvZFZoRG5VZmRIeEczSV9sbXFKLUlJcU9xRjBMeFgwNUNuSERGMjI4bEpnWmt2dUgxd9IB0wFBVV95cUxPOXFUdTVQWWpnaVNMem1NMnd0YXE1TVdLM0JERWJsbGM5eC1SdmNGaVY2dS1yaHNTZl9sRU55WUw0ZDE4U3JSdTlxT0J5aUhJaG9tZktKMHdrZURQSnhMSzJjYnFNMFAxN3dpc0NkVVhuMktwRUlQbHlpM0tFako5Ym1qN2VvRnJqNlJCM0pQcURrMkdiaDY5c21QSXE3bUozb1Bfa2NpdHdfMXVyVmczbFg0VXFuRUFTTjBtTkZJS0VQWmZsYklaQXNxRVVqODRldTVV?oc=5",
+        "imageUrl": "",
+        "images": [],
+        "videoUrl": "",
+        "pubTimeMs": 1798226213000,
+        "date": "Fri, 25 Dec 2026 19:16:53 GMT"
+      },
+      {
         "id": "e099ee9749802414",
         "title": "4 Burnt To Death As Rajasthan Roadways Bus Drags Car, Hits Transformer",
         "description": "",
@@ -5844,20 +5854,6 @@
         "videoUrl": "",
         "pubTimeMs": 1798191796000,
         "date": "Fri, 25 Dec 2026 09:43:16 GMT"
-      },
-      {
-        "id": "522e231217232089",
-        "title": "Suspected cyberattack knocks out over 100 Rajasthan govt websites",
-        "description": "",
-        "fullText": "",
-        "category": "Rajasthan",
-        "source": "The New Indian Express",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaDhVbkw1OTVmX2hhWm8tc0F3VnVVaWtZWXJGNXpCa3JaTnN5YVpVcUJOVkxDR1NubF8wb1lTMzJ1MVNfVlR1UXZXbG1wTG1SQTBnWDBQUXo1TU9XQjdaZDlmekFnQTU1WmpHRG5PemRvbGk3Q3BwUVBqdnRKY0s2SWxKZmtIMWhVRUJBX0tsWmE3REt2bmJseUtBU3gzRlJxQUQ2ejJOZ2kwUUJGNHJrZHBxZWRScjVKdXJia1ptN0d5ZWhIWGfSAdMBQVVfeXFMTmZ0RDE4TmhzcE1seDhDM1pKMXQtUEdGTVFqczY5aTNGTUh0cktkRnRMbkMyLThWeHVZX21UQVlPcEVaX1REalFzSWhUcTdRclktNGI4T0VnaXRjT2REXzdYWlVjV0piVmZKZWZ4VWY4dExWdnZuVzhrZ2hFeGk0RWlFTlNuby10dXBWaGVhZHZYRUlnQ1FLa2F1NjQzcG5wcFRmVDhGWl9GNFlGeC0wUF9tajJ4YmpONlZpdE4zeWVxZl93REM1Y05MSXExU2o1ckFFRQ?oc=5",
-        "imageUrl": "",
-        "images": [],
-        "videoUrl": "",
-        "pubTimeMs": 1798183713000,
-        "date": "Fri, 25 Dec 2026 07:28:33 GMT"
       }
     ],
     "National": [
@@ -6338,6 +6334,22 @@
     ],
     "World": [
       {
+        "id": "ebaf11b597be5daa",
+        "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+        "description": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
+        "fullText": "",
+        "category": "World",
+        "source": "BBC News",
+        "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+        "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
+        "images": [
+          "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798237414000,
+        "date": "Fri, 25 Dec 2026 22:23:34 GMT"
+      },
+      {
         "id": "f29ff98e7b90d83b",
         "title": "Iraq's Kataeb Hezbollah claims it targeted U.S. base in Kuwait",
         "description": "The attack was the first to be claimed by the group since April, when a ceasefire was agreed between Iran and the U.S. in the wider West Asia war but later broke down.",
@@ -6368,22 +6380,6 @@
         "videoUrl": "",
         "pubTimeMs": 1798233305000,
         "date": "Fri, 25 Dec 2026 21:15:05 GMT"
-      },
-      {
-        "id": "ebaf11b597be5daa",
-        "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-        "description": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
-        "fullText": "",
-        "category": "World",
-        "source": "BBC News",
-        "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-        "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
-        "images": [
-          "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798233274000,
-        "date": "Fri, 25 Dec 2026 21:14:34 GMT"
       },
       {
         "id": "76d508100a246d4c",
