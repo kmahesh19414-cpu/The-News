@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T23:00:09.333547+00:00",
+  "updatedAt": "2026-12-25T23:38:52.045019+00:00",
   "hi": {
     "Alwar": [
       {
@@ -233,9 +233,9 @@
         "images": [
           "https://images10.gaadi.com/usedgaadi-sellcar/UsedCar/j662e1cda/2c07c8f0-7049-438e-b874-adca0c655f6b.jpg",
           "https://images10.gaadi.com/usedcar_image/5811242/original/processed_8131c867-6f02-4a66-ad5c-ad00bb05be22.jpeg",
+          "https://images10.gaadi.com/usedcar_image/5756611/original/processed_632fd0d5-0909-4454-a55c-f48571dbaa81.jpg",
           "https://images10.gaadi.com/usedgaadi-sellcar/UsedCar/j6f482aaa/1414d282-9415-4820-940c-1fe4d86e27f2.jpg",
-          "https://images10.gaadi.com/usedcar_image/5719477/original/processed_8cadec2f-83ec-4aa1-a6ba-1aad7e33374e.jpg",
-          "https://images10.gaadi.com/usedcar_image/5719509/hero_image/3d3b4278-8ab3-43b1-892d-04dedd0baf0c.jpg"
+          "https://images10.gaadi.com/usedcar_image/5721968/original/processed_113c3a06-2ef5-4a8e-95df-5cf27e708a52.jpg"
         ],
         "videoUrl": "",
         "pubTimeMs": 1798160866000,
@@ -1593,8 +1593,76 @@
           "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/12/25/be4afe21-9687-4fc3-a1c9-16b7f22cd5c1.jpg.webp"
         ],
         "videoUrl": "",
-        "pubTimeMs": 1798239609587,
+        "pubTimeMs": 1798241932245,
         "date": ""
+      },
+      {
+        "id": "da0a0bb33aad90c7",
+        "title": "साइबर हमलों का खतरा बढ़ा: बैंक और सरकारी वेबसाइटों तक पर असर, राजस्थान में 160 से अधिक वेबसाइटें ठप",
+        "description": "Rising threat of cyberattacks: Banks and govt websites affected; over 160 websites in Rajasthan taken offline - साइबर हमलों का खतरा बढ़ा: बैंक और सरकारी वेबसाइटों तक पर असर, राजस्थान में 160 से अधिक वेबसाइटें ठप",
+        "fullText": "बैंकिंग और डिजिटल बुनियादी ढांचों पर साइबर हमलों और संदिग्ध घटनाओं ने डिजिटल लेनदेन और ग्राहकों के डाटा की सुरक्षा पर सवाल खड़े कर दिए हैं। संदिग्ध लेनदेन से लेकर सेवाओं के अस्थायी निलंबन जैसी दिक्कतें आई हैं। बैंक ऑफ बड़ौदा के करीब 3 लाख ग्राहकों के रिकॉर्ड लीक होने का खतरा सामने आया है।\n\nबैंक ऑफ इंडिया को साइबर हमले की आशंका के बीच अपनी कई ऑनलाइन सेवाओं पर अस्थायी रोक लगानी पड़ी है। वहीं, राजस्थान में भी सरकारी डिजिटल ढांचे पर रैनसमवेयर हमले की कोशिश के बाद 160 से अधिक सरकारी वेबसाइटें प्रभावित हुई हैं। इससे सरकारी कामकाज, रजिस्ट्री और ऑनलाइन सेवाओं पर असर पड़ा है।\n\nहालिया रिपोर्टों के अनुसार, पिछले तीन महीनों में आठ बैंकों से जुड़ी साइबर सुरक्षा में सेंध की घटनाएं सामने आई हैं। इनमें ग्राहक डाटा तक अनधिकृत पहुंच, संदिग्ध लेनदेन, ऑनलाइन सेवाओं में बाधा और खातों से रकम निकाले जाने जैसी घटनाएं शामिल हैं। तीन माह में बैंक ऑफ बड़ौदा, एसबीआई, बैंक ऑफ इंडिया, बैंक ऑफ महाराष्ट्र, सीएसबी बैंक, कोटक महिंद्रा बैंक, इंडियन बैंक, पंजाब एंड सिंध बैंक से जुड़ी साइबर घटनाएं आईं।\n\nइनमें ग्राहकों का डाटा लीक होने की आशंका जताई गई तो डिजिटल सेवाओं में दिक्कतें भी सामने आईं। राजस्था: 58 विभागों में ठप हुआ कामकाज, रजिस्टि्रयां भी अटकीं राजस्थान के भामाशाह स्टेट डाटा सेंटर की साइबर सुरक्षा टीम को माइक्रोसॉफ्ट आधारित सरकारी प्लेटफॉर्म पर रैनसमवेयर हमले के खतरे का पता चला।\n\nएहतियातन 160 से अधिक वेबसाइटों और कई प्रमुख पोर्टलों की सेवाएं बंद करनी पड़ीं। इससे 58 विभागों, 41 जिलों और विभिन्न बोर्ड-निगमों के कामकाज पर असर पड़ा। ई-पंजीयन पोर्टल बंद होने से रजिस्ट्रियों का काम अटक गया।\n\n10 से 12 हजार दस्तावेज के पंजीयन का काम रुक गया। 110 करोड़ रुपये के राजस्व पर असर का अनुमान है। राजस्थान सरकार ने कहा कि कोई सरकारी डाटा चोरी नहीं हुआ।\n\nबैंक ऑफ बड़ौदा: ग्राहकों का डाटा लीक होने का खतरा साइबर अपराधियों ने बैंक ऑफ बड़ौदा के 5टीबी डाटा और एक से तीन लाख ग्राहकों के रिकॉर्ड व दस्तावेज लीक होने का दावा किया है। इनमें खाता खोलने से जुड़े दस्तावेज, पहचान संबंधी जानकारियां, फोटो और ऋण खातों से जुड़े रिकॉर्ड शामिल होने की आशंका है।\n\nहालांकि, इस दावे की स्वतंत्र पुष्टि नहीं हुई है। जुलाई में भी ऐसी एक घटना सामने आई थी। तब बैंक ने स्वीकारा था कि कर्मचारी के ईमेल खाते से अनधिकृत पहुंच बनाई गई थी।\n\nतब बैंक ने कहा था कि उसके कोर बैंकिंग सिस्टम तक पहुंच नहीं बनाई गई और वह सुरक्षित है। बैंक ऑफ इंडिया: रोकना पड़ा ऑनलाइन लेनदेन साइबर हमले के प्रयासों के मद्देनजर बैंक ऑफ इंडिया ने एहतियाती कदम उठाते हुए इंटरनेट बैंकिंग, मोबाइल एप की लेनदेन सुविधाओं और क्यूआर भुगतान सेवाओं को अस्थायी तौर पर रोक दिया।\n\nइससे पहले बैंक की केन्या और युगांडा इकाइयों से जुड़ीं डिजिटल बैंकिंग सेवाओं में भी अनधिकृत पहुंच की कोशिशों के बाद एहतियाती कदम उठाए गए थे। बैंक ऑफ महाराष्ट्र मामले में डाटा तलब बैंक ऑफ महाराष्ट्र में 92.54 करोड़ रुपये की साइबर धोखाधड़ी में पुणे पुलिस ने एक टीम बिहार भेजी है। अमेरिकी कंपनी क्लाउडफेयर से तकनीकी डाटा मांगा गया है।\n\nअब तक 30 लोगों से पूछताछ हो चुकी है। मनी ट्रेल खंगालने के लिए करीब 60 हजार खातों की पड़ताल जारी है। पुलिस के मुताबिक, बैंक की मेकर-चेकर प्रणाली और ओटीपी व्यवस्था से छेड़छाड़ कर 57 बैंकों के 1,113 लेनदेन से रकम निकाली गई।\n\nजांच में कुछ आईपी पते बिहार से जुड़े दिखे हैं। ब्यूरो कई देशों में नकदी रखने की सलाह ऑस्ट्रेलिया के नेशनल बैंक एनएबी की ऑनलाइन और मोबाइल एप सेवाएं भी साइबर हमले से बाधित हुईं। साइबर हमलों के चलते डिजिटल भुगतान ठप होने की आशंका में कनाडा के केंद्रीय बैंक, यूरोपीय सेंट्रल बैंक और न्यूजीलैंड के रिजर्व बैंक ने घर में नकदी रखने की सलाह दी है।",
+        "category": "National",
+        "source": "Latest And Breaking Hindi News Headlines, News In Hindi",
+        "link": "https://www.amarujala.com/india-news/rising-threat-of-cyberattacks-banks-and-govt-websites-affected-over-160-websites-in-rajasthan-taken-offline-2026-12-26",
+        "imageUrl": "https://staticimg.amarujala.com/assets/images/2026/12/26/rising-threat-of-cyberattacks-banks-and-govt-websites-affected-over-160-websites-in-rajasthan-take_c8c84e80d4a59041e6f23f94fa00f094.jpeg?w=1200&dpr=1.0",
+        "images": [
+          "https://staticimg.amarujala.com/assets/images/2026/12/26/rising-threat-of-cyberattacks-banks-and-govt-websites-affected-over-160-websites-in-rajasthan-take_c8c84e80d4a59041e6f23f94fa00f094.jpeg?w=1200&dpr=1.0"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798241780000,
+        "date": "Sat, 26 Dec 2026 05:06:20 +0530"
+      },
+      {
+        "id": "6b00167b397fdd9e",
+        "title": "पढ़ें 26 दिसंबर के मुख्य और ताजा समाचार",
+        "description": "Latest and Breaking News - Read today's latest and breaking news in hindi on Amarujala. यहां पढ़ें देश, दुनिया, खेल, मनोरंजन, धर्म, टेक्नोलॉजी, शिक्षा और आर्थिक जगत की खबरों का लाइव अपडेशन",
+        "fullText": "Latest and Breaking News - Read today's latest and breaking news in hindi on Amarujala. यहां पढ़ें देश, दुनिया, खेल, मनोरंजन, धर्म, टेक्नोलॉजी, शिक्षा और आर्थिक जगत की खबरों का लाइव अपडेशन",
+        "category": "National",
+        "source": "लाइव ब्रेकिंग न्यूज",
+        "link": "https://www.amarujala.com/live/india-news/latest-and-breaking-news-today-in-hindi-live-2026-12-26",
+        "imageUrl": "https://staticimg.amarujala.com/assets/images/2025/11/18/breaking-news-live_691c0b2ddafce.jpeg?w=1200&dpr=1.0",
+        "images": [
+          "https://staticimg.amarujala.com/assets/images/2025/11/18/breaking-news-live_691c0b2ddafce.jpeg?w=1200&dpr=1.0",
+          "https://staticimg.amarujala.com/assets/images/2021/04/15/live-story-desk_1618488062.jpeg",
+          "https://staticimg.amarujala.com/assets/images/2026/12/26/explainer-govt-to-tighten-rules-on-deepfakes-and-cyber-fraud-who-will-keep-you-safe-in-the-online_68b21caf607576a8d880d902f6199ed8.jpeg",
+          "https://staticimg.amarujala.com/assets/images/2024/10/10/stress_942f600395a7d8be67b82db762067b4f.jpeg",
+          "https://staticimg.amarujala.com/assets/images/2026/12/26/matapa-bugdhha-raha-bmaraya-ka-khatara_147a5d9de06f73896a1cb2c4749da350.jpeg"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798241433000,
+        "date": "Sat, 26 Dec 2026 05:00:33 +0530"
+      },
+      {
+        "id": "512e4717169d6954",
+        "title": "एक्सप्लेनर: डीपफेक और साइबर धोखाधड़ी पर सरकार सख्त करेगी नियम; ऑनलाइन दुनिया में कौन करेगा आपकी सुरक्षा?",
+        "description": "Explainer: Govt to tighten rules on deepfakes and cyber fraud; who will keep you safe in the online world? - एक्सप्लेनर: डीपफेक और साइबर धोखाधड़ी पर सरकार सख्त करेगी नियम; ऑनलाइन दुनिया में कौन करेगा आपकी सुरक्षा?",
+        "fullText": "डिजिटल दुनिया ने सुविधाओं के साथ-साथ डीपफेक और साइबर हमलों के खतरे को तेजी से बढ़ाया है। खासकर डीपफेक तस्वीरें या वीडियो बनाने का सबसे ज्यादा नुकसान महिलाओं और बच्चों को भुगतना पड़ रहा है। सवाल यह है कि जब ऑनलाइन दुनिया में किसी नागरिक के साथ धोखाधड़ी या उत्पीड़न होता है, तो उसकी सुरक्षा की जिम्मेदारी किसकी होगी?\n\nइसे ही स्पष्ट करने के लिए केंद्र सरकार नियमों को सख्त बनाने की तैयारी कर रही है। इलेक्ट्रॉनिकी एवं सूचना प्रौद्योगिकी मंत्रालय की तरफ से इसी क्रम में 24 दिसंबर को एक परामर्श पत्र जारी किया गया। आइए जानते हैं नया प्रस्ताव क्या है, सरकार क्या कदम उठाना चाहती है और आम नागरिक अपनी सुरक्षा कैसे कर सकते हैं...\n\nडिजिटल प्रगति के साथ ऑनलाइन दुनिया में क्या खतरे बढ़ रहे हैं? डिजिटल सुरक्षा का मतलब केवल बैंक खाते को सुरक्षित रखना नहीं है। इसमें सोशल मीडिया पर उत्पीड़न, किसी की निजी तस्वीर बिना अनुमति साझा करना, डीपफेक वीडियो बनाना, साइबर स्टॉकिंग, ऑनलाइन ब्लैकमेलिंग और फर्जी विज्ञापन भी शामिल हैं।\n\nऑनलाइन ग्रूमिंग यानी बहला-फुसलाकर शोषण की ओर ले जाना गंभीर खतरा है। महिलाओं को भी निजी तस्वीरों के दुरुपयोग, अश्लील सामग्री और डिजिटल उत्पीड़न का सामना करना पड़ सकता है। वरिष्ठ नागरिक डिजिटल अरेस्ट और वित्तीय साइबर धोखाधड़ी के निशाने पर रहते हैं।\n\nपिछले पांच वर्षों में डिजिटल अरेस्ट और साइबर धोखाधड़ी से संबंधित 66 लाख से अधिक शिकायतें दर्ज हुईं और लगभग 55 हजार करोड़ रुपये का नुकसान हुआ। यह आंकड़ा बताता है कि साइबर सुरक्षा अब केवल तकनीकी नहीं, बल्कि सामाजिक और आर्थिक चिंता भी है। क्या ऑनलाइन प्लेटफॉर्म की जिम्मेदारी भी तय होगी?\n\nपरामर्श पत्र में ऑनलाइन सेवा प्रदाताओं यानी प्लेटफॉर्म की जवाबदेही बढ़ाने का प्रस्ताव है। इसका अर्थ है कि केवल उपयोगकर्ता को सावधान रहने की सलाह देना पर्याप्त नहीं होगा। प्लेटफॉर्म को भी अपने यहां होने वाले नुकसान को रोकने के लिए कदम उठाने होंगे।\n\nगंभीर गैरकानूनी सामग्री तत्काल हटाने, संबंधित खातों पर कार्रवाई और आवश्यक जानकारी कानून प्रवर्तन एजेंसियों के साथ साझा करने का प्रस्ता है। शिकायतों के लिए नामित अधिकारी नियुक्त करना भी प्लेटफॉर्म का एक अहम दायित्व होगी। बच्चों की सुरक्षा के लिए क्या तैयारी है?\n\nउम्र के अनुरूप पहुंच, सुरक्षा सुविधाएं, माता-पिता के नियंत्रण की व्यवस्था होगी। बच्चों की गतिविधियों पर नजर रखकर विज्ञापन दिखाना बंद करना होगा। प्लेटफॉर्म सिस्टम का नियमित ऑडिट कराएंगे, विशेषज्ञों की सलाह लेंगे और रिपोर्ट प्रकाशित करेंगे।\n\nडीपफेक पर कैसे लगेगी लगाम? चेहरा, आवाज या वीडियो बदलकर बनाई गई भ्रामक सामग्री किसी की प्रतिष्ठा को नुकसान पहुंचा सकती है और लोगों को ठगा भी जा सकता है। प्रस्ताव में ऐसी सामग्री पर स्पष्ट लेबल लगाने की बात कही गई है।\n\nसरकार ने स्पष्ट किया कि विचारों के मामलों में हस्तक्षेप नहीं किया जाएगा। कार्रवाई का आधार ऐसी जानकारी होनी चाहिए, जो प्रमाणित रूप से गलत हो। हम अपनी तरफ से क्या कर सकते हैं?\n\nसरकारी तैयारी के साथ व्यक्तिगत सतर्कता भी जरूरी है। कुछ छोटी आदतें बड़े नुकसान से बचा सकती हैं। बैंक, यूपीआई और सोशल मीडिया खातों के लिए मजबूत पासवर्ड रखें, जहां संभव हो, टू-फैक्टर ऑथेंटिकेशन हो।\n\nकिसी अनजान लिंक पर क्लिक न करें और संदिग्ध एप डाउनलोड करने से बचें। सोशल मीडिया पर निजी तस्वीरें, पता और संवेदनशील जानकारी साझा करने से बचें। किसी संदिग्ध वीडियो या खबर को बिना सत्यापन आगे न भेजें।\n\nयदि साइबर वित्तीय धोखाधड़ी हो जाए, तो तुरंत 1930 हेल्पलाइन पर संपर्क करें और राष्ट्रीय साइबर अपराध रिपोर्टिंग पोर्टल पर शिकायत दर्ज करें। सरकार की तैयारी कितनी प्रभावी होगी? परामर्श पत्र पर लोगों से 31 जनवरी 2017 तक सुझाव मांगे गए हैं।",
+        "category": "National",
+        "source": "Latest And Breaking Hindi News Headlines, News In Hindi",
+        "link": "https://www.amarujala.com/india-news/explainer-govt-to-tighten-rules-on-deepfakes-and-cyber-fraud-who-will-keep-you-safe-in-the-online-world-2026-12-26",
+        "imageUrl": "https://staticimg.amarujala.com/assets/images/2026/12/26/explainer-govt-to-tighten-rules-on-deepfakes-and-cyber-fraud-who-will-keep-you-safe-in-the-online_68b21caf607576a8d880d902f6199ed8.jpeg?w=1200&dpr=1.0",
+        "images": [
+          "https://staticimg.amarujala.com/assets/images/2026/12/26/explainer-govt-to-tighten-rules-on-deepfakes-and-cyber-fraud-who-will-keep-you-safe-in-the-online_68b21caf607576a8d880d902f6199ed8.jpeg?w=1200&dpr=1.0"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798241148000,
+        "date": "Sat, 26 Dec 2026 04:55:48 +0530"
+      },
+      {
+        "id": "44eebbfb8da4fbca",
+        "title": "कैंसर का तनाव अश्वेत महिलाओं में अधिक: 991 महिलाओं पर अध्ययन; दीर्घकालिक तनाव के शारीरिक प्रभावों का भी आकलन",
+        "description": "तनाव महसूस न होने पर भी शरीर पर उसका असर पड़ सकता है। कैलिफोर्निया यूनिवर्सिटी (यूसीएलए) के अध्ययन में कैंसर का पारिवारिक इतिहास रखने वाली 991 महिलाओं पर शोध किया गया। रक्तचाप, शुगर व सूजन समेत 10 संकेतकों से लंबे तनाव का शारीरिक बोझ मापा गया।",
+        "fullText": "तनाव महसूस न होने पर भी शरीर पर उसका असर पड़ सकता है। कैलिफोर्निया यूनिवर्सिटी (यूसीएलए) के अध्ययन में कैंसर का पारिवारिक इतिहास रखने वाली 991 महिलाओं पर शोध किया गया। रक्तचाप, शुगर व सूजन समेत 10 संकेतकों से लंबे तनाव का शारीरिक बोझ मापा गया।\n\nएशियाई, अश्वेत और हिस्पैनिक महिलाओं में श्वेत महिलाओं के मुकाबले यह बोझ अधिक मिला। अध्ययन में महसूस किए गए तनाव और शरीर में मिले संकेतकों के बीच सीधा संबंध नहीं पाया गया। लंबे समय का तनाव शरीर की प्रतिक्रिया को बार-बार सक्रिय कर रक्तचाप, शुगर व चयापचय प्रभावित कर सकता है।\n\nशरीर पर जमा इस बोझ को एलोस्टैटिक लोड कहते हैं। 10 संकेतकों से मापा शारीरिक बोझ 22 दिसंबर 2026 को जामा नेटवर्क ओपन में प्रकाशित अध्ययन में रक्तचाप, शुगर, कोलेस्ट्रॉल, बीएमआई, किडनी-लिवर की कार्यक्षमता और सूजन से जुड़े तीन रक्त संकेतकों समेत 10 मानकों से एलोस्टैटिक लोड मापा गया। इससे लंबे तनाव का शरीर पर कुल असर समझने में मदद मिली।\n\nयह बोझ शारीरिक प्रक्रियाओं को प्रभावित करता है। उम्र और सामाजिक स्थिति का भी असर अधिक उम्र, अवसाद और आर्थिक रूप से कमजोर इलाकों में रहने वाली महिलाओं में एलोस्टैटिक लोड अधिक मिला। कैंसर की अवस्था बढ़ने के साथ भी इसका स्तर बढ़ा हुआ पाया गया।\n\nव्यायाम से कम हो सकता है बोझ सप्ताह में चार दिन मध्यम से तेज गतिविधि करने वाली महिलाओं में एलोस्टैटिक लोड अधिक होने की आशंका कम मिली। नियमित व्यायाम तनाव का शारीरिक असर घटा सकता है।",
+        "category": "National",
+        "source": "Latest And Breaking Hindi News Headlines, News In Hindi",
+        "link": "https://www.amarujala.com/india-news/cancer-related-stress-higher-among-black-women-study-of-991-women-examines-physical-effects-of-chronic-stress-2026-12-26",
+        "imageUrl": "https://staticimg.amarujala.com/assets/images/2024/10/10/stress_942f600395a7d8be67b82db762067b4f.jpeg?w=1200&dpr=1.0",
+        "images": [
+          "https://staticimg.amarujala.com/assets/images/2024/10/10/stress_942f600395a7d8be67b82db762067b4f.jpeg?w=1200&dpr=1.0"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798240354000,
+        "date": "Sat, 26 Dec 2026 04:42:34 +0530"
       },
       {
         "id": "bddf69ed0ad2ade9",
@@ -1612,26 +1680,6 @@
         "videoUrl": "",
         "pubTimeMs": 1798239527000,
         "date": "Sat, 26 Dec 2026 04:28:47 +0530"
-      },
-      {
-        "id": "6b00167b397fdd9e",
-        "title": "पढ़ें 26 दिसंबर के मुख्य और ताजा समाचार",
-        "description": "Latest and Breaking News - Read today's latest and breaking news in hindi on Amarujala. यहां पढ़ें देश, दुनिया, खेल, मनोरंजन, धर्म, टेक्नोलॉजी, शिक्षा और आर्थिक जगत की खबरों का लाइव अपडेशन",
-        "fullText": "Latest and Breaking News - Read today's latest and breaking news in hindi on Amarujala. यहां पढ़ें देश, दुनिया, खेल, मनोरंजन, धर्म, टेक्नोलॉजी, शिक्षा और आर्थिक जगत की खबरों का लाइव अपडेशन",
-        "category": "National",
-        "source": "लाइव ब्रेकिंग न्यूज",
-        "link": "https://www.amarujala.com/live/india-news/latest-and-breaking-news-today-in-hindi-live-2026-12-26",
-        "imageUrl": "https://staticimg.amarujala.com/assets/images/2025/11/18/breaking-news-live_691c0b2ddafce.jpeg?w=1200&dpr=1.0",
-        "images": [
-          "https://staticimg.amarujala.com/assets/images/2025/11/18/breaking-news-live_691c0b2ddafce.jpeg?w=1200&dpr=1.0",
-          "https://staticimg.amarujala.com/assets/images/2021/04/15/live-story-desk_1618488062.jpeg",
-          "https://staticimg.amarujala.com/assets/images/2025/11/18/ai-based-cyber-attack_ddedef06c48fdf42a1f1a40358d41c06.jpeg",
-          "https://staticimg.amarujala.com/assets/images/2025/01/10/fog-delhi-airport_648134d80381b8e280f619d2610b372a.jpeg",
-          "https://staticimg.amarujala.com/assets/images/2026/07/07/death_a8a73a7b53225258d2e7c6e939c50374.jpeg"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798237841000,
-        "date": "Sat, 26 Dec 2026 04:00:41 +0530"
       },
       {
         "id": "0768436523d26492",
@@ -1776,7 +1824,7 @@
         "id": "dc177e0884ab7b96",
         "title": "पंजाब चुनाव के लिए कांग्रेस की पहली लिस्ट जारी, सोनू सूद की बहन मालविका समेत 51 उम्मीदवार उतारे",
         "description": "पंजाब विधानसभा चुनाव 2027 को लेकर कांग्रेस के 51 उम्मीदवारों की पहली सूची जारी होने की जानकारी सामने आई है. पार्टी ने कई सीनियर नेताओं को मैदान में उतारा है.",
-        "fullText": "2027 के पंजाब विधानसभा चुनावों के लिए कांग्रेस ने शुक्रवार को 51 प्रत्याशियों की पहली सूची जारी की. इस सूची में कई जाने-माने नेता, पूर्व मंत्री और कुछ नए चेहरे शामिल हैं, जिनके साथ पार्टी ने राज्य में चुनावी जंग की शुरुआत कर दी है.इस सूची में भोलाथ से वरिष्ठ कांग्रेस नेता सुखपाल सिंह खैरा, कपूरथला से राणा गुरजीत सिंह, लुधियाना (पश्चिम) से भारत भूषण आशु और संगरूर से विजय इंदर सिंगला शामिल हैं.\n\nपार्टी ने अमृतसर (उत्तर) से पूर्व भाजपा नेता अनिल जोशी और मोगा से अभिनेता सोनू सूद की बहन मालविका सूद को भी मैदान में उतारा है.&nbsp;कांग्रेस उम्मीदवारों की पहली लिस्टविधानसभा क्षेत्रउम्मीदवारसुजानपुरनरेश पुरीभोआ (SC)जोगिंदर पालगुरदासपुरबरिंदरमीत सिंह पाहड़ादीनानगर (SC)अरुणा चौधरीराजासांसीसुखबिंदर सिंह सरकारियाजंडियाला (SC)सुखविंदर सिंह \"डैनी\" बंडालाअमृतसर उत्तरअनिल जोशीअमृतसर पश्चिम (SC)राज कुमार वेरकाअमृतसर मध्यओम प्रकाश सोनीअमृतसर पूर्वजसबीर सिंह गिल (डिंपा)अमृतसर दक्षिणइंदरबीर सिंह बोलारियातरनतारनहरमीत सिंह संधूखेमकरणसुखपाल सिंह भुल्लरखडूर साहिबरमनजीत सिंह सहोता सिक्कीबाबा बकाला (SC)संतोख सिंह भलाईपुरभुलत्थसुखपाल सिंह खैराकपूरथलाराणा गुरजीत सिंहफगवाड़ा (SC)बलविंदर सिंह धालीवालफिल्लौर (SC)विक्रमजीत सिंह चौधरीनकोदरडॉ.\n\nनवजोत सिंह दहियाशाहकोटहरदेव सिंह लाडीकरतारपुर (SC)राजिंदर सिंह मट्टाजालंधर मध्यराजिंदर बेरीजालंधर उत्तरअवतार सिंह जूनियरआदमपुर (SC)सुखविंदर सिंह कोटलीउड़मुड़संगत सिंह गिलजियांशाम चौरासी (SC)पवन कुमार आदियानवांशहरअंगद सिंहबलाचौरअजय मंगूपुरआनंदपुर साहिबकंवर पाल सिंहएस.ए.एस. नगरबलबीर सिंह सिद्धूफतेहगढ़ साहिबकुलजीत सिंह नागराअमलोहकाका रणदीप सिंह नाभाखन्नागुरकीरत सिंहलुधियाना पूर्वसंजीव तलवारलुधियाना पश्चिमभारत भूषण आशुगिल (SC)हरकरणदीप सिंह वैदपायल (SC)लखवीर सिंहदाखाकैप्टन संदीप सिंह संधूमोगामालविका सूदजीराकुलबीर सिंह जीराफिरोजपुर शहरपरमिंदर सिंह पिंकीबठिंडा ग्रामीण (SC)जीवनजोत कौर भट्टीतलवंडी साबोनवप्रीत कौर जटानासरदूलगढ़अजीत इंदर सिंहबुढलाडा (SC)डॉ.\n\nनिशान सिंहदिड़बा (SC)मोहम्मद सदीकबरनालाकुलदीप सिंह ढिल्लों (काला ढिल्लों)मलेरकोटलानिशात अख्तरसंगरूरविजय इंदर सिंगलाघनौरमदन लालपंजाब के 23 जिलों के लिए कांग्रेस ने नियुक्त किए एआईसीसी पर्यवेक्षककांग्रेस ने पंजाब में विधानसभा चुनाव के मद्देनजर संगठनात्मक गतिविधियों को मजबूत करने के लिए राज्य के सभी 23 जिलों के लिए एआईसीसी के पर्यवेक्षकों की सूची जारी की है.\n\nइस सूची में सांसदों, विधायकों, पूर्व मंत्रियों और पार्टी के वरिष्ठ पदाधिकारियों को जिम्मेदारी सौंपी गई है.जिलाएआईसीसी पर्यवेक्षकफरीदकोटकुलदीप इंदौरा (सांसद)पठानकोटराजेश धर्माणी (विधायक)फाजिल्काअभिमन्यु पूनिया (विधायक एवं पूर्व पंजाब युवा कांग्रेस अध्यक्ष)गुरदासपुररमन भल्ला (पूर्व मंत्री, जम्मू-कश्मीर), सत्यनारायण पटेल (पूर्व विधायक)मलेरकोटलाअमीन कागजी (विधायक)बठिंडाकेवल सिंह पठानिया (विधायक), अशोक तंवर (पूर्व सांसद)तरनतारनरफीक खान (विधायक)फिरोजपुरविजय जांगिड़ (एआईसीसी के पूर्व संयुक्त सचिव)कपूरथलाराव नरेंद्र सिंह (पूर्व मंत्री)मोगारतन देवासी (विधायक)बरनालाजितेंद्र बघेल (एआईसीसी सचिव)अमृतसरराहुल कस्वां (सांसद), मनीष यादव (विधायक), बृजेंद्र सिंह ओला (सांसद)होशियारपुरअनिल भारद्वाज (पूर्व विधायक), नीरज कुंदन (एआईसीसी के पूर्व सचिव)संगरूरअमित सिहाग (पूर्व विधायक)श्री मुक्तसर साहिबरूपिंदर सिंह कूनर 'रूबी' (विधायक)पटियालाप्रवीण पाठक (पूर्व विधायक), सुभाषिनी यादव (एआईसीसी सचिव)मानसाकरण सिंह उचियारड़ा (पूर्व लोकसभा उम्मीदवार)रूपनगरहरीश चंद्र मीणा (सांसद)एसएएस नगर (मोहाली)जयवर्धन सिंह (विधायक एवं पूर्व मंत्री)जालंधरभजन लाल जाटव (सांसद), बलेंदु सिंह शेखावत (पीपीसीसी के पूर्व महासचिव)लुधियानामुकेश अग्निहोत्री (उपमुख्यमंत्री, हिमाचल प्रदेश), मुकेश भाकर (विधायक)फतेहगढ़ साहिबपानाचंद मेघवाल (पूर्व विधायक)एसबीएस नगररामनिवास गावरिया (विधायक)",
+        "fullText": "",
         "category": "National",
         "source": "NDTV India",
         "link": "https://ndtv.in/india/congress-releases-its-first-list-for-the-punjab-elections-fielding-candidates-for-51-seats-12512941#publisher=newsstand",
@@ -1792,18 +1840,12 @@
         "id": "bec7646d983529fb",
         "title": "मेघालय की अवैध खदान बनी मौत का कुआं! धमाके में असम के 10 मजदूरों की मौत, रेस्क्यू ऑपरेशन जारी",
         "description": "मेघालय के ईस्ट जयंतिया हिल्स जिले में कथित अवैध रैट-होल कोयला खदान में विस्फोट की खबर है. हादसे में कम से कम 10 मजदूरों की मौत हो गई है. हादसा 24 दिसंबर की शाम थांगस्को गांव में हुआ. सभी मृतक असम के निवासी बताए जा रहे हैं. इनमें पांच दरांग जिले के दलगांव और तीन बिलासीपारा के रहने वाले थे. दो अन्य श्रमिकों की भी मौत हुई है. कई मजदूरों के अंदर फंसे होने की आशंका है. प्रशासन ने राहत और बचाव अभियान शुरू किया है.",
-        "fullText": "Shillong: At least 10 workers have been killed and several others are feared trapped following a massive explosion at an alleged illegal 'rat-hole' coal mine in East Jaintia Hills district of Meghalaya. According to initial information, all 10 deceased are said to be residents of Assam. According to reports, the blast took place on the evening of December 24 at a coal mine located in Thangsko village in the Thangsko-Minusangat area of the district. The explosion suddenly occurred during mining operations, triggering a fire deep inside the earth. Within moments, dense smoke filled the entire mine, causing several workers laboring inside to get trapped. Manish Kumar, Deputy Commissioner of East Jaintia Hills, has confirmed the blast. He stated that rescue and relief operations are underway rapidly at the spot, although the scale of this tragedy is not yet clear. Who are those who lost their lives in the tragic accident? Five workers who lost their lives in the accident were residents of Dalgon in Darrang district of Assam. They have been identified as Saidul Islam, Saiful Islam, Mukhtar Hussain, Bilal Hussain, and Shafikul Islam. Meanwhile, three other deceased hailed from Bilasipara and have been identified as Mahijul হক (28), Mafizuddin Sheikh alias Commando (29), and Askar Ali (34). Apart from these, two more workers from Assam are reported dead. #WATCH | Dhubri, Assam: Bodies of three workers brought to Dhubri after several were feared trapped following an explosion at an illegal rat-hole coal mine near Thangsko village in Meghalaya's East Jaintia Hills yesterday. — ANI (@ANI) December 25, 2026 On the other hand, the Assam Chief Minister's Office (CMO) has taken serious note of reports regarding several workers from Darrang being trapped in the mine. Issuing a statement on December 25, the CMO said that the matter is being investigated on a priority basis and constant contact is being maintained with the Meghalaya authorities. Rescue also underway at Chinakuri mine in West Bengal: 42 dead, 19 still missing Meanwhile, the rescue operation is continuously underway following a massive explosion on the evening of December 13 at Chinakuri Number 3 Colliery in West Bardhaman district of West Bengal, where 42 miners have died so far and 19 are still missing. According to an update issued by Coal India on the morning of December 25, a total of 227 mine rescue teams have been deployed since the accident, with currently two teams inside the mine and one team on standby at the surface. Joint teams of ECL, Coal India, Indian Army, and NDRF are in the final stages of installing a second centrifugal pump of 500 GPM capacity along with strengthening the ventilation system, while power supply inside the mine has been extended up to 2,950 meters and the water level remains slightly below three pillars. Meanwhile, taking legal action in the case, a district court in Asansol on Thursday sent Alok Agarwal, Director of Innovative Mining Projects Private Limited—the Jharkhand-based company operating this ECL-outsourced mine—General Manager Soumen Chatterjee, and labor contractor Wajid Ali to eight days of police custody.\n\nमेघालय के ईस्ट जयंतिया हिल्स जिले में कथित अवैध रैट-होल कोयला खदान में विस्फोट की खबर है. हादसे में कम से कम 10 मजदूरों की मौत हो गई है. हादसा 24 दिसंबर की शाम थांगस्को गांव में हुआ. सभी मृतक असम के निवासी बताए जा रहे हैं. इनमें पांच दरांग जिले के दलगांव और तीन बिलासीपारा के रहने वाले थे. दो अन्य श्रमिकों की भी मौत हुई है. कई मजदूरों के अंदर फंसे होने की आशंका है. प्रशासन ने राहत और बचाव अभियान शुरू किया है.\n\nशिलॉन्ग: मेघालय के ईस्ट जयंतिया हिल्स जिले में एक कथित अवैध ‘रैट-होल’ कोयला खदान में हुए भीषण विस्फोट में कम से कम 10 मजदूरों की मौत हो गई है, जबकि कई अन्य के अब भी अंदर फंसे होने की आशंका है. शुरुआती जानकारी के मुताबिक सभी 10 मृतक असम के रहने वाले बताए जा रहे हैं. रिपोर्टों के अनुसार यह धमाका 24 दिसंबर की शाम जिले के थांगस्को-माइनसंगाट इलाके के थांगस्को गांव स्थित कोयला खदान में हुआ. खनन कार्य के दौरान अचानक विस्फोट हो गया, जिससे जमीन के भीतर आग भड़क उठी. देखते ही देखते पूरी खदान में घना धुआं भर गया, जिसके चलते अंदर काम कर रहे कई श्रमिक फंस गए. ईस्ट जयंतिया हिल्स के उपायुक्त मनीष कुमार ने धमाके की पुष्टि की है. उन्होंने बताया कि मौके पर राहत और बचाव कार्य तेजी से जारी है, हालांकि इस त्रासदी का दायरा अभी स्पष्ट नहीं हो पाया है. दर्दनाक हादसे में जान गंवाने वाले कौन? हादसे में जान गंवाने वाले पांच मजदूर असम के दरांग जिले के दलगांव के निवासी थे. इनकी पहचान सैदुल इस्लाम, सैफुल इस्लाम, मुख्तार हुसैन, बिलाल हुसैन और शफीकुल इस्लाम के रूप में हुई है. वहीं तीन अन्य मृतक बिलासीपारा के रहने वाले थे, जिनकी पहचान महिजुल हक (28), मफीजुद्दीन शेख उर्फ कमांडू (29) और असकर अली (34) के तौर पर की गई है. इनके अलावा असम के दो और श्रमिकों की मौत की सूचना है. #WATCH | Dhubri, Assam: Bodies of three workers brought to Dhubri after several were feared trapped following an explosion at an illegal rat-hole coal mine near Thangsko village in Meghalaya’s East Jaintia Hills yesterday. — ANI (@ANI) December 25, 2026 उधर, असम मुख्यमंत्री कार्यालय (सीएमओ) ने दरांग के कई मजदूरों के खदान में फंसे होने की खबरों का गंभीरता से संज्ञान लिया है. सीएमओ ने 25 दिसंबर को बयान जारी कर कहा कि मामले की प्राथमिकता के आधार पर जांच की जा रही है और मेघालय के अधिकारियों से लगातार संपर्क किया जा रहा है. पश्चिम बंगाल की चिनाकुरी खदान में भी रेस्क्यू जारी: 42 की मौत, 19 अब भी लापता दूसरी ओर, पश्चिम बंगाल के पश्चिम बर्धमान जिले स्थित चिनाकुरी नंबर 3 कोलियरी में 13 दिसंबर की शाम हुए भीषण विस्फोट के बाद बचाव अभियान लगातार जारी है, जिसमें अब तक 42 खनिकों की मौत हो चुकी है और 19 अभी भी लापता हैं. कोल इंडिया की ओर से 25 दिसंबर की सुबह जारी अपडेट के मुताबिक हादसे के बाद से अब तक कुल 227 बार माइन रेस्क्यू टीमों को तैनात किया जा चुका है, जिनमें फिलहाल दो टीमें खदान के भीतर और एक टीम सतह पर स्टैंडबाय है. ईसीएल, कोल इंडिया, भारतीय सेना और एनडीआरएफ की संयुक्त टीमें वेंटिलेशन प्रणाली को मजबूत करने के साथ 500 जीपीएम क्षमता वाले दूसरे सेंट्रीफ्यूगल पंप को लगाने के अंतिम चरण में हैं, जबकि खदान के भीतर बिजली आपूर्ति 2,950 मीटर तक बढ़ा दी गई है और जलस्तर करीब तीन पिलर से थोड़ा नीचे बना हुआ है. वहीं मामले में कानूनी कार्रवाई करते हुए आसनसोल की एक जिला अदालत ने गुरुवार को ईसीएल से आउटसोर्स इस खदान का संचालन करने वाली झारखंड की कंपनी इनोवेटिव माइनिंग प्रोजेक्ट्स प्राइवेट लिमिटेड के डायरेक्टर आलोक अग्रवाल, जनरल मैनेजर सौमेन चटर्जी और लेबर ठेकेदार वाजिद अली को आठ दिन की पुलिस हिरासत में भेज दिया.\n\nमेघालय में अवैध रैट-होल कोयला खदान में धमाका, असम के 10 मजदूरों की मौत और कई फंसे. (Photo : ANI)",
+        "fullText": "",
         "category": "National",
         "source": "देश News in Hindi, देश Latest News, देश News",
         "link": "https://hindi.news18.com/news/nation/meghalaya-illegal-rat-hole-coal-mine-blast-assam-workers-killed-east-jaintia-hills-11085323.html",
-        "imageUrl": "https://hindi.news18.com/news/nation/2025/12/Deepak-2025-12-a301720112ec86648782efbe235e4cb6.jpg",
-        "images": [
-          "https://hindi.news18.com/news/nation/2025/12/Deepak-2025-12-a301720112ec86648782efbe235e4cb6.jpg",
-          "https://hindi.news18.com/",
-          "https://hindi.news18.com/news/nation/",
-          "https://hindi.news18.com/cricket/",
-          "https://hindi.news18.com/world/"
-        ],
+        "imageUrl": "",
+        "images": [],
         "videoUrl": "",
         "pubTimeMs": 1798222681000,
         "date": "Fri, 25 Dec 2026 23:48:01 +0530"
@@ -1812,17 +1854,13 @@
         "id": "0f3bb919ff87eba0",
         "title": "IAS सलोनी राय को द‍िल्‍ली में बड़ी ज‍िम्‍मेदारी, पूरा सोनीपत कर रहा अफसर बेटी पर गर्व",
         "description": "हरियाणा के सोनीपत की बेटी IAS सलोनी राय को दिल्ली सरकार के गृह विभाग में विशेष सचिव का अतिरिक्त प्रभार मिला है. डॉक्टर माता-पिता की बेटी सलोनी ने शुरुआती दो प्रयासों में चयन के बावजूद तीसरे प्रयास में AIR 22 के साथ IAS बनने का सपना पूरा किया.",
-        "fullText": "IAS Saloni Rai: हरियाणा के सोनीपत की बेटी और भारतीय प्रशासन‍िक सेवा में साल 2016 बैच की AGMUT कैडर की IAS अधिकारी सलोनी राय एक बार फिर सुर्खियों में हैं. दिल्ली सरकार ने उनकी प्रशासनिक क्षमता और अनुभव पर बड़ा भरोसा जताते हुए उन्हें गृह विभाग में विशेष सचिव का अतिरिक्त प्रभार सौंपा है.\n\nदिल्ली सरकार के सेवा विभाग द्वारा उपराज्यपाल की मंजूरी के बाद &nbsp;उन्हें यह नई जिम्मेदारी दी गई है. उन्होंने 2014 बैच के IAS अधिकारी संतोष कुमार राय की जगह ली है.राजधानी में एक साथ संभाल रहीं कई बड़ी जिम्मेदारियांIAS सलोनी राय का बढ़ता प्रशासनिक कद इस बात से समझा जा सकता है कि वे पहले से ही राजधानी में कई अहम पदों पर कार्यरत हैं.\n\nवे 16 फरवरी 2026 से उत्तरी दिल्ली की उपायुक्त और जिला मजिस्ट्रेट की जिम्मेदारी निभा रही हैं. इसके साथ ही उनके पास इंद्रप्रस्थ पावर जेनरेशन कंपनी लिमिटेड, प्रगति पावर कॉर्पोरेशन लिमिटेड और दिल्ली ट्रांस्को लिमिटेड में मुख्य सतर्कता अधिकारी का अतिरिक्त प्रभार भी है. अब गृह विभाग के विशेष सचिव की जिम्मेदारी जुड़ने से उनका पोर्टफोलियो और भी मजबूत हो गया है.&nbsp;डॉक्टर माता-पिता की बेटी ने SRCC से की पढ़ाई11 नवंबर 1990 को जन्मीं सलोनी राय मूल रूप से हरियाणा के सोनीपत से ताल्लुक रखती हैं.\n\nउनके माता-पिता दोनों पेशे से डॉक्टर हैं, लेकिन सलोनी ने मेडिकल के बजाय अलग राह चुनी. शुरुआती पढ़ाई के बाद उन्होंने कॉमर्स विषय चुना और दिल्ली विश्वविद्यालय के प्रतिष्ठित श्रीराम कॉलेज ऑफ कॉमर्स से बीकॉम की डिग्री हासिल की.&nbsp;Related storiesIPS मृदुल कच्छावा ने भारत-पाक‍िस्‍तान बॉर्डर पर गुजारी रात, बोले-अब तस्करों की खैर नहीं!बिहार की लेडी स‍िंघम IPS लिपि सिंह को अटल सम्मान, अनंत सिंह के घर रेड मारकर चर्चा में आईं, पति IAS अफसरIAS मेधा रूपम की इलाहाबाद हाईकोर्ट ने की सराहना, नोएडा DM घर खरीदारों के लिए लाईं खुशखबरीतीसरे प्रयास में बनीं IASसलोनी राय का UPSC सफर उन लाखों युवाओं के लिए प्रेरणा है जो अपने बड़े लक्ष्य से समझौता नहीं करते.\n\nउन्होंने अपने पहले ही प्रयास में UPSC परीक्षा पास की थी और उनका चयन रेलवे सुरक्षा बल में हुआ था, लेकिन उनका मुख्य लक्ष्य सिर्फ IAS बनना था. इसके बाद दूसरे प्रयास में भी उन्होंने परीक्षा पास की, पर मनचाही सेवा न मिलने के कारण उन्होंने दूसरी सेवा जॉइन नहीं की. अपने लक्ष्य के प्रति अटूट संकल्प का नतीजा तीसरे प्रयास में सामने आया, जब उन्होंने ऑल इंडिया रैंक 22 हासिल की और 2016 बैच की AGMUT कैडर की IAS अधिकारी बनीं.उधमपुर से दीव तक छोड़ चुकी हैं कार्यशैली की अमिट छापदिल्ली में अहम जिम्मेदारियां संभालने से पहले सलोनी राय देश के अलग-अलग हिस्सों में अपनी कार्यशैली की अमिट छाप छोड़ चुकी हैं.\n\nजम्मू-कश्मीर के उधमपुर में उपायुक्त और जिला निर्वाचन अधिकारी के रूप में उनके कार्यकाल की जनसेवा और बेहतर प्रशासनिक तालमेल के लिए खूब सराहना हुई. इससे पहले दीव में अपने करीब ढाई साल के कार्यकाल के दौरान उन्होंने स्वच्छता और टीकाकरण अभियानों को नई गति दी और घोघला बीच को प्रतिष्ठित 'ब्लू फ्लैग' प्रमाणीकरण दिलाने में भी अहम भूमिका निभाई.\n\nवे केंद्र सरकार के रक्षा उत्पादन विभाग में सहायक सचिव के पद पर भी अपनी सेवाएं दे चुकी हैं. सोनीपत से निकलकर दिल्ली के पावर कॉरिडोर में इतनी महत्वपूर्ण जिम्मेदारियाँ संभालने तक का उनका यह सफर हरियाणा और पूरे देश की बेटियों के लिए एक मिसाल है.&nbsp;Related Video0:24Sonipat Firing: मिठाई की दुकान पर दिनदहाड़े 12 राउंड फायरिंग, इलाके में मचा हड़कंप!Read More &gt; 1:24सेंटा क्लॉज का पुतला बाइक से बांधकर सड़कों पर घुमाया, पानीपत में हिंदू सेना का विरोधRead More &gt; 13:35Delhi DTC Bus Accident: 8 लोगों को कुचलने वाली बस के ब्रेक नहीं थे फेल?Read More &gt;",
+        "fullText": "",
         "category": "National",
         "source": "NDTV India",
         "link": "https://ndtv.in/career/ias-saloni-rai-haryana-daughter-success-story-special-secretary-home-delhi-12513345#publisher=newsstand",
         "imageUrl": "https://c.ndtvimg.com/2026-12/f7qqsivfe_ias-saloni-rai-haryana-daughter-success-story-special-secretary-home-delhi_625x300_25_December_26.jpeg",
         "images": [
-          "https://c.ndtvimg.com/2026-12/f7qqsivfe_ias-saloni-rai-haryana-daughter-success-story-special-secretary-home-delhi_625x300_25_December_26.jpeg",
-          "https://c.ndtvimg.com/2026-12/16l17q7x6_ias-saloni-rai-haryana-daughter-success-story-special-secretary-home-delhi_625x300_25_December_26.jpeg",
-          "https://c.ndtvimg.com/2026-12/vxevn5xwv_ias-saloni-rai_625x300_25_December_26.png",
-          "https://c.ndtvimg.com/2026-12/7ply0f8j5_ips-mridul-kachawa-sp-bikaner-dm-nishant-jain-overnight-stay-india-pak-border_625x300_25_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=240,height=135",
-          "https://c.ndtvimg.com/2026-12/7maazwtqg_ips-lipi-singh-atal-samman-lady-singham-ias-husband-suharsh-bhagat-success-story_625x300_25_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=240,height=135"
+          "https://c.ndtvimg.com/2026-12/f7qqsivfe_ias-saloni-rai-haryana-daughter-success-story-special-secretary-home-delhi_625x300_25_December_26.jpeg"
         ],
         "videoUrl": "",
         "pubTimeMs": 1798222309000,
@@ -1999,55 +2037,29 @@
         "videoUrl": "",
         "pubTimeMs": 1798218158000,
         "date": "Fri, 25 Dec 2026 22:32:38 +0530"
-      },
-      {
-        "id": "2f00c29933e44f1c",
-        "title": "जयपुर: बेकाबू रोडवेज बस ने कार में मारी भीषण टक्कर, लगी आग; खाटू श्याम से लौट रहे UP के 4 लोग जिंदा जले",
-        "description": "जयपुर में राजस्थान रोडवेज की एक बस में हादसे के बाद भीषण आग लग गई. इस हादसे में चार लोग जिंदा जल गए. बस चूरू से जयपुर जा रही थी. हादसा जयपुर ग्रामीण के चौमू में हुआ. राहत-बचाव कार्य जारी है.",
-        "fullText": "",
-        "category": "National",
-        "source": "NDTV India",
-        "link": "https://ndtv.in/rajasthan-news/jaipur-rajasthan-roadways-bus-accident-3-passengers-burned-alive-in-major-fire-12513086#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/xrcria67b_rajasthan-roadways-bus_625x300_25_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "images": [
-          "https://c.ndtvimg.com/2026-12/xrcria67b_rajasthan-roadways-bus_625x300_25_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798218039000,
-        "date": "Fri, 25 Dec 2026 22:30:39 +0530"
-      },
-      {
-        "id": "3424817172603e57",
-        "title": "Pension Update : पेंशनर्स के लिए शुरू होगा वन पेंशनर-वन पोर्टल प्लेटफॉर्म, एक ही जगह होगा हर विभाग का समाधान",
-        "description": "Pension Update : केंद्र सरकार ने सभी मंत्रालयों और विभागों के कर्मचारियों की पेंशन संबंधी समस्याओं के समाधान के लिए सिंगल पोर्टल लॉन्च करने का ऐलान किया है. इस योजना के तहत सभी कर्मचारियों को एक खास यूजर आईडी दी जाएगी. इस आईडी की मदद से पेंशन रिकॉर्ड, लाइफ सर्टिफिकेट, बैंक ट्रांजेक्शन और पेंशन में बदलाव जैसी सेवाओं तक पहुंच मिलेगी.",
-        "fullText": "",
-        "category": "National",
-        "source": "देश News in Hindi, देश Latest News, देश News",
-        "link": "https://hindi.news18.com/news/business/latest-government-announce-one-pensioners-one-portal-platform-for-all-central-department-11085283.html",
-        "imageUrl": "",
-        "images": [],
-        "videoUrl": "",
-        "pubTimeMs": 1798218007000,
-        "date": "Fri, 25 Dec 2026 22:30:07 +0530"
-      },
-      {
-        "id": "9b7f15135aa698e2",
-        "title": "बंगाल में परिवार ही चला रहा था चोरी का गिरोह! चोरी करता था पिता, सोना गलवाती थी बेटी, 1.60 करोड़ का सोना बरामद",
-        "description": "पश्चिम बंगाल के पश्चिम मेदिनीपुर जिले में एक ज्वेलरी शॉप से करोड़ों रुपये के गहने चोरी होने के मामले में पुलिस ने बड़ा खुलासा किया है. CCTV फुटेज की मदद से पुलिस एक ऐसे गिरोह तक पहुंची, जिसमें एक ही परिवार के लोग शामिल थे.",
-        "fullText": "",
-        "category": "National",
-        "source": "NDTV India",
-        "link": "https://ndtv.in/india/west-bengal-jewellery-shop-theft-father-daughter-gang-busted-through-cctv-police-recover-gold-12513147#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/myv8mpvpe_bengal-news_625x300_25_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "images": [
-          "https://c.ndtvimg.com/2026-12/myv8mpvpe_bengal-news_625x300_25_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798216664000,
-        "date": "Fri, 25 Dec 2026 22:07:44 +0530"
       }
     ],
     "World": [
+      {
+        "id": "f2e60f016c2e6ff1",
+        "title": "रूस की Kh-101 मिसाइल में है ‘मेघनाद’ वाली सुपरपावर, डर के मारे यूरोप के चप्पे-चप्पे में बढ़ी सिक्योरिटी",
+        "description": "23 दिसंबर को फिनलैंड के आसमान में घुसी रूसी Kh-101 मिसाइल को गिराए जाने के बाद पूरे यूरोप में अलर्ट बढ़ गया है. ये मिसाइल जमीन और पेड़ों के बेहद करीब उड़कर रडार को चकमा देती है. इसकी ताकत और पोलैंड-फिनलैंड के पुराने कांडों ने NB8 देशों और यूरोपीय संघ को एकजुट कर दिया है. अब नाटो के पूर्वी मोर्चे पर एयर डिफेंस और निगरानी को और सख्त किया जा रहा है. इस मिसाइल की ‘मेघनाद’ वाली पावर की वजग से यूरोप में खौफ फैल गया है.",
+        "fullText": "Sirens and alert sounds are echoing across Europe once again. The reason is the suspicious missile that entered Finland's airspace on December 23rd, which the Finnish Air Force shot down in time. It is reported to be Russia's Kh-101 cruise missile, which was just three and a half minutes away from Finland's largest ammunition depot, Haapajärvi. In mythological tales, Meghnad possessed the power to attack under the cover of clouds, and in modern warfare, the Kh-101 adopts an exact similar tactic. The only difference here is that instead of clouds, there is the ground, forests, and radar blind spots. Out of this very fear, security has been tightened across every corner of Europe. The Radar-Evading 'Meghnad' Tactic The Kh-101 is not an ordinary rocket, but rather Russia's most dangerous long-range air-to-surface cruise missile. Its length is around 7.45 meters and its weight is roughly between 2,200 to 2,400 kg. It flies at a subsonic speed, with a cruise speed roughly around Mach 0.6 and a maximum speed estimated up to Mach 0.78. Its real strength is its flight method. It travels extremely close to the ground or trees—clinging at 30 to 70 meters or even lower. Due to taking cover behind mountains, forests, and the ground, traditional radars spot it late, giving defense systems very little time to react. Often, it appears on the radar only when it has reached extremely close to its target. This is why it is counted among the most cunning stealth missiles of modern warfare. Range, Payload, and Guidance: How Much Devastation Can It Cause? According to various defense reports and assessments, the destructive range of the Kh-101 is estimated to be around 2,500 to 3,500 kilometers. Some claims even cite higher figures. This means that after being launched from a bomber aircraft, it can target locations thousands of kilometers away. Warhead: It typically carries a conventional explosive payload of about 400 to 450 kg. During wartime, mentions of heavier or dual/fragmentation configurations in some variants have also emerged. Guidance system: It operates with the help of inertial navigation, satellite/terrain updates, and electro-optical or infrared seekers in the terminal stage. Because of this, jamming or diverting it completely is not easy. Nuclear Cousin (Kh-102): The Kh-102 is a version of this same family, which is associated with the strategic/nuclear role. For this very reason, whenever the Kh-101 appears in the sky, the initial panic is about what the payload might be. Carrier Bombers and Wartime Record Prone to being launched from Russia's large strategic bombers, such as the Tu-95MS and Tu-160, the Kh-101 has been among Russia's most utilized stand-off weapons in the Ukraine war following the Syrian campaign. The advantage of large bombers is that they can launch missiles while staying quite far out of the enemy's air defense range. When an attacking aircraft can target from such a distance while remaining out of danger itself, the entire strategic map changes for defending nations. Past Incidents of the Kh-101 Missile The incident in Finland is not a lone warning. Over the past few years, several incidents related to this missile or similar Russian attacks have deprived Europe of its sleep. Poland's Repeated Shocks: After brief cross-border flights of cruise missiles in December 2023 and March 2024, the crash of a Kh-101 in July 2026 and the subsequent landing of three Kh-101 missiles in southeastern Poland on November 20, 2026, sparked a major debate on NATO's reaction time. A Matter of Minutes: In many cases, before fighter jets could be scrambled, the missile had either already crossed inside or could strike within just a few minutes. Haapajärvi Alert: Following the interception in Finland on December 23rd, it became clear that if there had been even the slightest laxity in defense, a major disaster could have occurred near the ammunition depot. After every past incident, the question raised is whether this is merely a navigation error, or if the vulnerabilities of changing defense systems are being tested. Europe's Fear: The Vow to Save 'Every Inch' This very fear forced the NB8 countries—Sweden, Finland, Norway, Denmark, Iceland, Estonia, Latvia, and Lithuania—to issue a strict joint statement. Leaders stated that they will defend 'every inch' of allied territory and that Russia bears full responsibility for the threat arising from the Ukraine war. Meanwhile, European Commission President Ursula von der Leyen also called it unacceptable on Christmas Day. She assured the strengthening of the eastern flank's security through initiatives like the Eastern Flank Watch and the European Air Shield. Preparations to present the European Security Strategy at the start of the new year are also the result of this panic. Europe is now realizing that old border rules and slow diplomacy are not sufficient against such weapons. Why the Kh-101 is the Ultimate Air Defense Test Stopping a cruise missile is a different kind of challenge compared to ballistic missiles. A ballistic missile travels along a high trajectory, so radars and interceptors get an early estimate of its direction. However, the Kh-101 travels close to the ground, which causes radar horizon issues. Additionally, when multiple missiles or drones are launched simultaneously, air defense batteries have to decide which target to shoot down first. In Finland's case, the promptness of the fighter jets saved time, but not every country has such a dense shield on every border. The coordination of ground sensors, low-altitude radars, and interceptor missiles determines whether this stealth-like threat will be caught in time.\n\n23 दिसंबर को फिनलैंड के आसमान में घुसी रूसी Kh-101 मिसाइल को गिराए जाने के बाद पूरे यूरोप में अलर्ट बढ़ गया है. ये मिसाइल जमीन और पेड़ों के बेहद करीब उड़कर रडार को चकमा देती है. इसकी ताकत और पोलैंड-फिनलैंड के पुराने कांडों ने NB8 देशों और यूरोपीय संघ को एकजुट कर दिया है. अब नाटो के पूर्वी मोर्चे पर एयर डिफेंस और निगरानी को और सख्त किया जा रहा है. इस मिसाइल की ‘मेघनाद’ वाली पावर की वजग से यूरोप में खौफ फैल गया है.\n\nयूरोप में एक बार फिर सायरन और अलर्ट की आवाजें गूंज रही हैं. वजह है 23 दिसंबर को फिनलैंड के आसमान में घुसी वो संदिग्ध मिसाइल, जिसे फिनिश एयर फोर्स ने वक्त रहते मार गिराया. बताया जा रहा है कि ये रूस की Kh-101 क्रूज मिसाइल थी, जो फिनलैंड के सबसे बड़े गोला-बारूद डिपो यानी हापाजार्वी से बस साढ़े तीन मिनट दूर थी. पौराणिक कथाओं में मेघनाद के पास बादलों की आड़ में छुपकर वार करने की ताकत थी, और आज की जंग में Kh-101 भी बिल्कुल वैसी ही चाल चलती है. फर्क इतना है कि यहां बादलों की जगह जमीन, जंगल और रडार की ब्लाइंड स्पॉट्स होते हैं. इसी खौफ से यूरोप के चप्पे-चप्पे पर सिक्योरिटी टाइट हो गई है. रडार को चकमा देने वाली ‘मेघनाद’ चाल Kh-101 कोई आम रॉकेट नहीं है, बल्कि रूस की सबसे खतरनाक हवा से जमीन पर मार करने वाली लंबी दूरी की क्रूज मिसाइल है. इसकी लंबाई करीब 7.45 मीटर और वजन लगभग 2,200 से 2,400 किलो के आसपास होता है. ये सबसोनिक रफ्तार से उड़ती है, क्रूज स्पीड मोटे तौर पर मैक 0.6 के आसपास और मैक्सिमम रफ्तार मैक 0.78 तक मानी जाती है. इसकी असली ताकत इसकी उड़ान का तरीका है. ये जमीन या पेड़ों के बेहद करीब- 30 से 70 मीटर या उससे भी नीचे चिपककर चलती है. पहाड़ों, जंगलों और जमीन की आड़ लेने की वजह से पारंपरिक रडार इसे देर से पकड़ पाते हैं, जिससे डिफेंस सिस्टम को संभलने का वक्त बहुत कम मिलता है. कई बार तो ये तब रडार पर आती है जब वो अपने टारगेट के बेहद करीब पहुंच चुकी होती है. यही वजह है कि इसे आधुनिक जंग की छुपकर वार करने वाली सबसे चालाक मिसाइलों में गिना जाता है. रेंज, पेलोड और गाइडेंस: कितनी तबाही मचा सकती है? अलग-अलग डिफेंस रिपोर्ट्स और आकलनों के मुताबिक Kh-101 की मारक क्षमता करीब 2,500 से 3,500 किलोमीटर तक मानी जाती है. कुछ दावों में इससे ज्यादा आंकड़े भी आते हैं. यानी ये बॉम्बर विमान से दागे जाने के बाद हजारों किलोमीटर दूर के ठिकानों को निशाना बना सकती है. वॉरहेड: आमतौर पर इसमें करीब 400 से 450 किलो का पारंपरिक विस्फोटक पेलोड होता है. युद्ध के दौरान कुछ वेरिएंट्स में ज्यादा भारी या डबल/फ्रेगमेंटेशन कॉन्फिगरेशन की बातें भी सामने आई हैं. गाइडेंस सिस्टम: ये इनर्शियल नेविगेशन, सैटेलाइट/टेरेन अपडेट और टर्मिनल स्टेज में इलेक्ट्रो-ऑप्टिकल या इन्फ्रारेड सीकर के सहारे चलती है. इसकी वजह से इसे पूरी तरह जाम करना या भटकाना आसान नहीं होता. न्यूक्लियर कजिन (Kh-102): इसी परिवार का एक वर्जन Kh-102 भी है, जिसे रणनीतिक/न्यूक्लियर रोल से जोड़ा जाता है. इसी वजह से जब भी आसमान में Kh-101 दिखती है, तो पहली घबराहट यही होती है कि कहीं पेलोड क्या है. कैरियर बॉम्बर्स और जंग का रिकॉर्ड Kh-101 को रूस के बड़े स्ट्रैटेजिक बॉम्बर्स, जैसे Tu-95MS और Tu-160 से दागा जाता है. सीरिया अभियान के बाद यूक्रेन युद्ध में ये रूस के सबसे ज्यादा इस्तेमाल होने वाले स्टैंड-ऑफ हथियारों में शामिल रही है. बड़े बॉम्बर्स का फायदा ये है कि वे दुश्मन के एयर डिफेंस रेंज से काफी दूर रहकर भी मिसाइल दाग सकते हैं. जब कोई हमलावर विमान खुद खतरे से बाहर रहकर इतनी दूर से निशाना साध सकता है, तो बचाव करने वाले देशों के लिए पूरा नक्शा ही बदल जाता है. Kh-101 मिसाइल के पुराने कांड फिनलैंड की घटना कोई अकेली चेतावनी नहीं है. पिछले कुछ सालों में इस मिसाइल या इसी तरह के रूसी हमलों से जुड़े कई कांड यूरोप की नींद उड़ा चुके हैं. पोलैंड के बार-बार के झटके: दिसंबर 2023 और मार्च 2024 में क्रूज मिसाइलों के संक्षिप्त क्रॉसिंग के बाद, जुलाई 2026 में एक Kh-101 के गिरने और फिर 20 नवंबर 2026 को तीन Kh-101 मिसाइलों के दक्षिण-पूर्वी पोलैंड में आ गिरने ने नाटो के रिएक्शन टाइम पर बड़ी बहस छेड़ दी थी. मिनटों का खेल: कई मामलों में फाइटर जेट्स के स्क्रैम्बल होने से पहले ही मिसाइल या तो अंदर आ चुकी थी या कुछ ही मिनटों में असर डाल सकती थी. हापाजार्वी का अलर्ट: फिनलैंड में 23 दिसंबर को इंटरसेप्शन के बाद ये साफ हो गया कि अगर डिफेंस में जरा भी सुस्ती होती, तो गोला-बारूद डिपो के पास बड़ा हादसा हो सकता था. हर पुराने कांड के बाद यही सवाल उठता है कि क्या ये सिर्फ नेविगेशन की चूक है, या फिर बदलते हुए डिफेंस सिस्टम की कमजोरी परखी जा रही है. यूरोप का डर: ‘हर इंच’ बचाने की कसम इसी डर ने NB8 देशों, स्वीडन, फिनलैंड, नॉर्वे, डेनमार्क, आइसलैंड, एस्टोनिया, लातविया और लिथुआनिया को सख्त साझा बयान देने पर मजबूर किया. नेताओं ने कहा कि वो सहयोगी इलाके के ‘हर इंच’ की रक्षा करेंगे और यूक्रेन युद्ध से पैदा हुए खतरे की पूरी जिम्मेदारी रूस पर है. उधर यूरोपीय आयोग की अध्यक्ष उर्सुला वॉन डेर लेयेन ने भी क्रिसमस के दिन इसे अस्वीकार्य बताया. उन्होंने ईस्टर्न फ्लैंक वॉच और यूरोपियन एयर शील्ड जैसी पहलों के जरिए पूर्वी मोर्चे की सुरक्षा मजबूत करने का भरोसा दिलाया. नए साल की शुरुआत में यूरोपीय सुरक्षा रणनीति पेश किए जाने की तैयारी भी इसी घबराहट का नतीजा है. यूरोप को अब ये समझ आ रहा है कि पुराने बॉर्डर नियम और धीमी कूटनीति ऐसे हथियारों के आगे काफी नहीं है. एयर डिफेंस की असली परीक्षा क्यों है Kh-101? बैलिस्टिक मिसाइलों के मुकाबले क्रूज मिसाइल को रोकना अलग तरह की चुनौती है. बैलिस्टिक मिसाइल ऊंचे रास्ते से आती है, इसलिए रडार और इंटरसेप्टर को उसकी दिशा का अंदाजा जल्दी लग जाता है. लेकिन Kh-101 जमीन के करीब-करीब चलती है, जिससे रडार होराइजन की दिक्कत आती है. इसके अलावा, जब एक साथ कई मिसाइलें या ड्रोन छोड़े जाते हैं, तो एयर डिफेंस बैटरी को ये तय करना पड़ता है कि पहले किस टारगेट को गिराया जाए. फिनलैंड के मामले में फाइटर जेट्स की फुर्ती ने वक्त बचा लिया, लेकिन हर देश के पास हर सीमा पर इतना घना कवच नहीं है. जमीनी सेंसर, लो-एल्टीट्यूड रडार और इंटरसेप्टर मिसाइलों का तालमेल ही तय करता है कि मेघनाद की तरह छुपकर आने वाला ये खतरा वक्त रहते पकड़ा जाएगा या नहीं.\n\nरूस की Kh-101 मिसाइल- फोटो क्रेडिट SigurdXamdax-X",
+        "category": "World",
+        "source": "दुनिया News in Hindi, दुनिया Latest News, दुनिया News",
+        "link": "https://hindi.news18.com/world/europe-russia-kh-101-cruise-missile-why-its-radar-evading-stealth-power-has-put-finland-nato-europe-on-high-alert-11085185.html",
+        "imageUrl": "https://hindi.news18.com/world/assets/images/utkarsha srivastava.jpg",
+        "images": [
+          "https://hindi.news18.com/world/assets/images/utkarsha srivastava.jpg",
+          "https://hindi.news18.com/",
+          "https://hindi.news18.com/news/nation/",
+          "https://hindi.news18.com/cricket/",
+          "https://hindi.news18.com/world/"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798241463000,
+        "date": "Sat, 26 Dec 2026 05:01:03 +0530"
+      },
       {
         "id": "e6144b257f3fccee",
         "title": "स्वाभिमान की लड़ाई लड़ रहीं 79 साल की दादी: बेघर की मदद को खोला पर्स तो गिरा टिश्यू पेपर; 18000 जुर्माना",
@@ -2344,18 +2356,12 @@
         "id": "4135a2dca9805b0b",
         "title": "शराब से परहेज नहीं, लेकिन सांता से परेशानी, मालदीव में क्रिसमस ट्री और जश्न पर पाबंदी",
         "description": "मालदीव सरकार ने क्रिसमस से जुड़े सार्वजनिक आयोजनों पर सख्ती करते हुए पुलिस और दूसरी एजेंसियों को कार्रवाई के निर्देश दिए हैं. क्रिसमस ट्री लगाने, सांता की पोशाक पहनने, दूसरे धर्मों के प्रतीक दिखाने और कुछ पार्टियों पर रोक की चेतावनी दी गई है. सर्कुलर में रिजॉर्ट और गेस्ट हाउस का भी जिक्र है. दिलचस्प बात यह है कि मालदीव की अर्थव्यवस्था का करीब 20 प्रतिशत हिस्सा पर्यटन से आता है.",
-        "fullText": "Male: Restrictions have been imposed on celebrating Christmas in the Maldives, a country famous for its white sand beaches, blue waters, and luxury resorts. The government has directed the police and other agencies to stop public events related to Christmas in the country. It has also warned of action against setting up Christmas trees, wearing Santa Claus costumes, displaying symbols of other religions, and organizing certain types of music shows or parties. The significant part is that this order mentions not just the islands with local populations, but also resorts, guest houses, and commercial places built for tourists. This means that in a country where a large part of earnings comes from foreign tourists, a decree has been issued banning activities related to their festival just before Christmas. Directions for Police, Immigration, and Customs for Action The Ministry of Islamic Affairs of the Maldives issued a circular this week. It cited Article 10 of the Constitution and laws related to religious unity. The ministry stated that the official religion of the Maldives is Islam, and maintaining the religious unity of the country is the responsibility of the government as well as the citizens. According to the ministry, every year in December, Christmas is celebrated in some islands, resorts, guest houses, and business places. To prevent this, city and island councils have been directed not to allow such programs in their areas. The police, immigration, customs, and the Ministry of Tourism have also been asked to take action. The order makes it clear that if any program related to Christmas takes place anywhere, it should be stopped immediately and legal steps should be taken against those who break the rules. Objection to Santa Costumes, Christmas Trees, and Parties The circular described many activities related to Christmas as against Islamic beliefs. These include setting up Christmas trees, wearing Santa Claus costumes, public display of non-Islamic religious symbols, and certain music shows or parties. Businesses hosting foreign tourists and expatriates have been asked to inform their guests and employees about the laws of the Maldives. They have also been asked to explain that public worship of any religion other than Islam is not permitted in the country. There are also rules regarding clothing on islands with local populations. Tourists have been asked to avoid wearing clothes there that are considered against the local culture. This means that foreign guests will have to pay attention not only to Christmas programs but also to local social rules. Alcohol Available, but Santa Costumes Banned There is also an interesting paradox amidst this order. Alcohol is not completely banned in the Maldives. Alcohol is served under license in private tourist resorts, while the sale and consumption of alcohol is prohibited on islands with local populations. This means foreign tourists can drink alcohol in resorts, but now they may face government strictness on Christmas-related decorations and programs. This question is also important because the economy of the Maldives heavily depends on tourism. According to official data from the Maldives, tourism contributed about 20.3 percent to the country's economy in 2025. The month of December is among the busiest periods for tourism there. A large number of people from Western countries reach the Maldives to celebrate Christmas and New Year holidays. Ban Imposed in 2015 Too, But Resorts Were Exempt The controversy over the ban on Christmas in the Maldives is not new. In the year 2015, the government had also banned celebrating Christmas in the guest houses of islands with local populations. At that time, the government had described it as against Islam and the culture of the Maldives.\n\nमालदीव सरकार ने क्रिसमस से जुड़े सार्वजनिक आयोजनों पर सख्ती करते हुए पुलिस और दूसरी एजेंसियों को कार्रवाई के निर्देश दिए हैं. क्रिसमस ट्री लगाने, सांता की पोशाक पहनने, दूसरे धर्मों के प्रतीक दिखाने और कुछ पार्टियों पर रोक की चेतावनी दी गई है. सर्कुलर में रिजॉर्ट और गेस्ट हाउस का भी जिक्र है. दिलचस्प बात यह है कि मालदीव की अर्थव्यवस्था का करीब 20 प्रतिशत हिस्सा पर्यटन से आता है.\n\nमाले: सफेद रेत वाले समुद्र तट, नीला पानी और आलीशान रिजॉर्ट के लिए मशहूर मालदीव में क्रिसमस मनाने पर सख्ती कर दी गई है. सरकार ने पुलिस और दूसरी एजेंसियों को निर्देश दिया है कि देश में क्रिसमस से जुड़े सार्वजनिक कार्यक्रमों को रोका जाए. इसमें क्रिसमस ट्री लगाने, सांता क्लॉज की पोशाक पहनने, दूसरे धर्मों के प्रतीक दिखाने और कुछ तरह के म्यूजिक शो या पार्टियां आयोजित करने पर भी कार्रवाई की चेतावनी दी गई है. खास बात यह है कि इस आदेश में सिर्फ स्थानीय आबादी वाले द्वीपों का नहीं, बल्कि पर्यटकों के लिए बने रिजॉर्ट, गेस्ट हाउस और व्यावसायिक जगहों का भी जिक्र है. यानी जिस देश की कमाई का बड़ा हिस्सा विदेशी पर्यटकों से आता है, वहां क्रिसमस के ठीक पहले उनके त्योहार से जुड़ी गतिविधियों पर रोक लगाने का फरमान जारी हुआ है. पुलिस, इमिग्रेशन और कस्टम को कार्रवाई के निर्देश मालदीव के इस्लामिक मामलों के मंत्रालय ने इसी हफ्ते एक सर्कुलर जारी किया. इसमें संविधान के अनुच्छेद 10 और धार्मिक एकता से जुड़े कानून का हवाला दिया गया है. मंत्रालय का कहना है कि मालदीव का आधिकारिक धर्म इस्लाम है और देश की धार्मिक एकता बनाए रखना सरकार के साथ-साथ नागरिकों की भी जिम्मेदारी है. मंत्रालय के मुताबिक, हर साल दिसंबर में कुछ द्वीपों, रिजॉर्ट, गेस्ट हाउस और कारोबारी जगहों पर क्रिसमस मनाया जाता है. इसे रोकने के लिए शहर और द्वीप परिषदों को निर्देश दिया गया है कि वे अपने इलाकों में ऐसे कार्यक्रम न होने दें. पुलिस, इमिग्रेशन, कस्टम और पर्यटन मंत्रालय को भी कार्रवाई के लिए कहा गया है. आदेश में साफ है कि अगर कहीं क्रिसमस से जुड़ा कार्यक्रम होता है, तो उसे तुरंत रुकवाया जाए और नियम तोड़ने वालों के खिलाफ कानूनी कदम उठाए जाएं. सांता की पोशाक, क्रिसमस ट्री और पार्टियों पर भी आपत्ति सर्कुलर में क्रिसमस से जुड़ी कई गतिविधियों को इस्लामी मान्यताओं के खिलाफ बताया गया है. इनमें क्रिसमस ट्री लगाना, सांता क्लॉज की पोशाक पहनना, गैर-इस्लामी धार्मिक प्रतीकों का सार्वजनिक प्रदर्शन और कुछ म्यूजिक शो या पार्टियां शामिल हैं. विदेशी पर्यटकों और प्रवासियों को रखने वाले कारोबारियों से कहा गया है कि वे अपने मेहमानों और कर्मचारियों को मालदीव के कानूनों के बारे में बताएं. उन्हें यह भी समझाने को कहा गया है कि देश में इस्लाम के अलावा किसी दूसरे धर्म की सार्वजनिक पूजा की इजाजत नहीं है. स्थानीय आबादी वाले द्वीपों पर कपड़ों को लेकर भी नियम हैं. पर्यटकों को वहां ऐसे कपड़े पहनने से बचने को कहा गया है जिन्हें स्थानीय संस्कृति के खिलाफ माना जाता है. यानी विदेशी मेहमानों को सिर्फ क्रिसमस कार्यक्रमों ही नहीं, बल्कि स्थानीय सामाजिक नियमों का भी ध्यान रखना होगा. शराब मिलेगी, लेकिन सांता की पोशाक पर रोक इस आदेश के बीच एक दिलचस्प विरोधाभास भी है. मालदीव में शराब पर पूरी तरह रोक नहीं है. निजी पर्यटक रिजॉर्ट में लाइसेंस के तहत शराब परोसी जाती है, जबकि स्थानीय आबादी वाले द्वीपों पर शराब की बिक्री और सेवन प्रतिबंधित है. यानी विदेशी पर्यटक रिजॉर्ट में शराब पी सकते हैं, लेकिन अब क्रिसमस से जुड़ी सजावट और कार्यक्रमों पर सरकारी सख्ती का सामना करना पड़ सकता है. यह सवाल इसलिए भी अहम है क्योंकि मालदीव की अर्थव्यवस्था पर्यटन पर काफी निर्भर है. मालदीव के आधिकारिक आंकड़ों के मुताबिक, 2025 में पर्यटन का देश की अर्थव्यवस्था में करीब 20.3 प्रतिशत योगदान रहा. दिसंबर का महीना वहां पर्यटन के सबसे व्यस्त समय में शामिल है. पश्चिमी देशों से बड़ी संख्या में लोग क्रिसमस और नए साल की छुट्टियां मनाने मालदीव पहुंचते हैं. 2015 में भी लगी थी पाबंदी, लेकिन रिजॉर्ट थे अलग मालदीव में क्रिसमस पर रोक का विवाद नया नहीं है. साल 2015 में भी सरकार ने स्थानीय आबादी वाले द्वीपों के गेस्ट हाउस में क्रिसमस मनाने पर रोक लगाई थी. उस समय सरकार ने इसे इस्लाम और मालदीव की संस्कृति के खिलाफ बताया था.",
+        "fullText": "",
         "category": "World",
         "source": "दुनिया News in Hindi, दुनिया Latest News, दुनिया News",
         "link": "https://hindi.news18.com/world/south-asia-maldives-christmas-celebration-ban-santa-claus-costume-christmas-tree-resorts-hotels-tourists-legal-action-11084332.html",
-        "imageUrl": "https://hindi.news18.com/world/assets/images/Yogendra Mishra.jpg",
-        "images": [
-          "https://hindi.news18.com/world/assets/images/Yogendra Mishra.jpg",
-          "https://hindi.news18.com/",
-          "https://hindi.news18.com/news/nation/",
-          "https://hindi.news18.com/cricket/",
-          "https://hindi.news18.com/world/"
-        ],
+        "imageUrl": "",
+        "images": [],
         "videoUrl": "",
         "pubTimeMs": 1798187314000,
         "date": "Fri, 25 Dec 2026 13:58:34 +0530"
@@ -2541,20 +2547,6 @@
         "videoUrl": "",
         "pubTimeMs": 1798165218000,
         "date": "Fri, 25 Dec 2026 07:50:18 +0530"
-      },
-      {
-        "id": "19e2140d767fbd7d",
-        "title": "ट्रंप प्रशासन की सख्ती: अंग्रेजी परीक्षा में फेल होने पर 36 हजार ट्रक चालकों की छुट्टी, भारतीय भी प्रभावित",
-        "description": "ट्रंप प्रशासन की सख्ती: अंग्रेजी परीक्षा में फेल होने पर 36 हजार ट्रक चालकों की छुट्टी, भारतीय भी प्रभावित US Removes 36,000 Immigrant Truck Drivers Over English Proficiency Test Failures",
-        "fullText": "",
-        "category": "World",
-        "source": "Latest And Breaking Hindi News Headlines, News In Hindi",
-        "link": "https://www.amarujala.com/world/us-removes-36-000-immigrant-truck-drivers-over-english-proficiency-test-failures-2026-12-25",
-        "imageUrl": "",
-        "images": [],
-        "videoUrl": "",
-        "pubTimeMs": 1798162495000,
-        "date": "Fri, 25 Dec 2026 07:04:55 +0530"
       }
     ],
     "Economy": [
@@ -3037,6 +3029,26 @@
     ],
     "Sports": [
       {
+        "id": "a4f9bd83cc971438",
+        "title": "4 मैच, 488 रन... टेस्‍ट में 2026 में सबसे ज्‍यादा रन बनाने वाले 5 भारतीय बल्‍लेबाज... एक मैच कम, फिर भी नंबर 1",
+        "description": "5 Indian Batsman Most runs in 2026 in Test. साल 2026 भारतीय टेस्ट बल्लेबाजी के लिए यादगार रहा, जहां युवा जोश और अनुभव ने मिलकर टीम को नई ऊंचाइयों पर पहुंचाया. देवदत्त पडिक्कल इस ल‍िस्‍ट में सबसे आगे रहे, जबकि केएल राहुल ने दूसरे नंबर पर अपनी मौजूदगी दर्ज कराई. व‍िकेट कीपर बल्‍लेबाज ऋषभ पंत की आक्रामकता, ध्रुव जुरेल की परिपक्वता और शुभमन गिल की स्थिरता ने मध्यक्रम व शीर्ष क्रम को मजबूत किया. इन पांचों बल्लेबाजों के संयुक्त योगदान ने भारत की टेस्ट सफलता की मजबूत नींव रखी.",
+        "fullText": "5 Indian Batsman Most runs in 2026 in Test. साल 2026 भारतीय टेस्ट बल्लेबाजी के लिए यादगार रहा, जहां युवा जोश और अनुभव ने मिलकर टीम को नई ऊंचाइयों पर पहुंचाया. देवदत्त पडिक्कल इस ल‍िस्‍ट में सबसे आगे रहे, जबकि केएल राहुल ने दूसरे नंबर पर अपनी मौजूदगी दर्ज कराई. व‍िकेट कीपर बल्‍लेबाज ऋषभ पंत की आक्रामकता, ध्रुव जुरेल की परिपक्वता और शुभमन गिल की स्थिरता ने मध्यक्रम व शीर्ष क्रम को मजबूत किया. इन पांचों बल्लेबाजों के संयुक्त योगदान ने भारत की टेस्ट सफलता की मजबूत नींव रखी.\n\nनई द‍िल्‍ली. भारतीय टेस्ट क्रिकेट के लिए साल 2026 किसी सुनहरे अध्याय से कम नहीं रहा है. लाल गेंद के इस सबसे कठिन और प्रतिष्ठित फॉर्मेट में इस वर्ष टीम इंडिया के बल्लेबाजों ने जिस तरह का धैर्य, तकनीक और आक्रामकता का संगम पेश किया, उसने क्रिकेट प्रेमियों को रोमांचित कर दिया. पूरे साल खेले गए मुकाबलों में भारतीय बल्लेबाजी क्रम ने न सिर्फ बड़े स्कोर खड़े किए, बल्कि मुश्किल परिस्थितियों में टीम को संभालने का जज्बा भी दिखाया. खास बात यह रही कि इस साल रन बनाने वालों की सूची में युवा सितारों और अनुभवी खिलाड़ियों के बीच जबरदस्त प्रतिस्पर्धा देखने को मिली. आइए जानते हैं, उन पांच भारतीय धुरंधरों के बारे में, जिन्होंने 2026 में टेस्ट क्रिकेट में अपने बल्ले से सबसे ज्यादा गूंज पैदा की. साल 2026 की इस रन-दौड़ में सबसे ऊपर नाम रहा बाएं हाथ के स्टाइलिश बल्लेबाज देवदत्त पडिक्कल (Devdutt Padikkal) का. पडिक्कल ने अपनी शानदार तकनीक और शांत स्वभाव से साबित कर दिया कि वे लंबे प्रारूप के लिए बिल्कुल उपयुक्त हैं. उन्होंने इस साल केवल 4 टेस्ट मैच खेले और 6 पारियों में ही 488 रन ठोक डाले. पडिक्कल का बल्लेबाजी औसत 97.60 का रहा, जो दर्शाता है कि जब भी वे क्रीज पर उतरे, उन्हें आउट करना गेंदबाजों के लिए टेढ़ी खीर साबित हुआ. इस दौरान उनके बल्ले से 2 बेहतरीन शतक और 2 अर्धशतक निकले. 167 रनों की उनकी सर्वोच्च पारी ने न केवल टीम को मजबूत स्थिति में पहुंचाया, बल्कि उन्हें 2026 में भारत का सबसे भरोसेमंद और सफल टेस्ट बल्लेबाज भी बना दिया. कम मौके मिलने के बावजूद उन्होंने हर पारी को यादगार बनाया और शीर्ष स्थान पर अपना कब्जा जमाया. अनुभव और क्लास का बेजोड़ संगम केएल राहुल देवदत्त पडिक्कल से ठीक पीछे और दूसरे स्थान पर रहे अनुभवी बल्लेबाज केएल राहुल (KL Rahul) . राहुल के लिए 2026 का साल खुद को एक बार फिर साबित करने वाला रहा. उन्होंने 5 टेस्ट मैचों की 7 पारियों में 458 रन बनाए. 76.33 के दमदार औसत के साथ बल्लेबाजी करते हुए राहुल ने दिखाया कि अनुभव का कोई विकल्प नहीं होता. चाहे नई गेंद का सामना करना हो या पारी को गति देनी हो, राहुल हर भूमिका में खरे उतरे. उन्होंने इस वर्ष 2 शतक और 2 अर्धशतक लगाए, जिसमें उनका उच्चतम स्कोर 136 रन रहा. टॉप ऑर्डर में उनकी स्थिरता ने मध्यक्रम के बल्लेबाजों को खुलकर खेलने की आजादी दी और भारत के लिए कई यादगार जीत की नींव रखी. आक्रामकता और मैच जिताऊ पारियों के सौदागर ऋषभ पंत तीसरे स्थान पर रहे विकेटकीपर-बल्लेबाज ऋषभ पंत (Rishabh Pant) , जिनका नाम ही टेस्ट क्रिकेट में रोमांच की गारंटी है. पंत ने 2026 में 5 टेस्ट मैचों की 6 पारियों में 400 रन का आंकड़ा छुआ. उनका औसत 66.66 का रहा, जो एक आक्रामक बल्लेबाज के लिहाज से काबिले-तारीफ है. पंत ने इस दौरान 1 शानदार शतक और 3 अर्धशतक जड़े. उनकी 128 रनों की सर्वोच्च पारी ने एक बार फिर विरोधी टीम के गेंदबाजों की लाइन और लेंथ बिगाड़कर रख दी. जब भी मैच फंसा हुआ नजर आया, पंत ने अपने बेखौफ अंदाज से पलड़ा भारत के पक्ष में झुका दिया. भविष्य के बड़े सितारे का उदय ध्रुव जुरेल इस सूची में चौथा नाम किसी सुखद आश्चर्य से कम नहीं है ध्रुव जुरेल (Dhruv Jurel) . इस युवा विकेटकीपर-बल्लेबाज ने निचले मध्यक्रम में बल्लेबाजी करते हुए गजब की परिपक्वता दिखाई. जुरेल ने 5 मैचों की 6 पारियों में 358 रन बनाए, लेकिन उनका 71.60 का औसत सबसे ज्यादा ध्यान खींचता है. इस मामले में वे ऋषभ पंत और शुभमन गिल से भी आगे रहे. जुरेल ने 1 शतक और 3 अर्धशतकों की मदद से यह साबित कर दिया कि उन पर दबाव का कोई असर नहीं होता. 115 रनों की उनकी सर्वोच्च पारी इस बात का प्रमाण है कि वे न सिर्फ विकेट के पीछे मुस्तैद हैं, बल्कि बल्ले से भी लंबी पारियां खेलने का माद्दा रखते हैं. भरोसेमंद प्रदर्शन से पूरा किया टॉप-5 शुभमन गिल ने पांचवें और आखिरी पायदान पर रहे भारतीय क्रिकेट के प्रिंस कहे जाने वाले शुभमन गिल. गिल ने 2026 में 5 टेस्ट मैचों की 6 पारियों में 315 रन बनाए. हालांकि उनका औसत 52.50 अन्य चार बल्लेबाजों की तुलना में थोड़ा कम रहा, फिर भी टेस्ट क्रिकेट में 50 से ऊपर का औसत किसी भी बल्लेबाज की क्लास को दर्शाता है. गिल के बल्ले से इस साल 1 शतक और 2 अर्धशतक निकले और उनका सर्वश्रेष्ठ स्कोर 126 रन रहा. उन्होंने कई मौकों पर महत्वपूर्ण साझेदारियां निभाईं और टीम के टॉप ऑर्डर को मजबूती प्रदान की.\n\nटेस्‍ट में इस साल सबसे अध‍िक रन बनाने वाले 5 भारतीय की ल‍िस्‍ट.",
+        "category": "Sports",
+        "source": "खेल News in Hindi, खेल Latest News, खेल News",
+        "link": "https://hindi.news18.com/cricket/5-indian-batsman-most-runs-in-2026-in-test-devdutt-padikkal-kl-rahul-rishabh-pant-dhruv-jurel-shubman-gill-ws-n-11085573.html",
+        "imageUrl": "https://hindi.news18.com/cricket/assets/images/Untitled project.jpg",
+        "images": [
+          "https://hindi.news18.com/cricket/assets/images/Untitled project.jpg",
+          "https://hindi.news18.com/",
+          "https://hindi.news18.com/news/nation/",
+          "https://hindi.news18.com/cricket/",
+          "https://hindi.news18.com/world/"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798241463000,
+        "date": "Sat, 26 Dec 2026 05:01:03 +0530"
+      },
+      {
         "id": "c1e56a17ba324b53",
         "title": "9 रन देकर 8 व‍िकेट... व‍िरोधी टीम 39 रन पर सिमटी, अनसोल्‍ड ख‍िलाड़ी ने अकेले पलट दी बाजी",
         "description": "Shraddha Pokharkar takes 8 wickets: सीनियर वूमेंस वनडे ट्रॉफी में महाराष्ट्र की श्रद्धा पोखरकर ने ओडिशा के खिलाफ 9 रन देकर 8 व‍िकेट लेकर इत‍िहास रच द‍िया. श्रद्धा ने अपनी जादुई स्पेल से लिस्ट-ए क्रिकेट का दूसरा सर्वश्रेष्ठ गेंदबाजी रिकॉर्ड बनाया और टीम को आसान जीत दिलाई. दूसरी ओर, कर्नाटक की श्रेयंका पाटिल ने त्रिपुरा के खिलाफ एक ही ओवर में पांच छक्के और एक रन समेत 31 रन ठोककर महिला लिस्ट-ए क्रिकेट में सर्वाधिक रनों का नया विश्व कीर्तिमान रच दिया. श्रद्धा को मह‍िला आईपीएल ऑक्‍शन में इस बार क‍िसी भी टीम ने नहीं खरीदा.",
@@ -3220,18 +3232,12 @@
         "id": "76253fe58dd6b1fe",
         "title": "टेस्‍ट में साल 2026 में सबसे ज्‍यादा व‍िकेट लेने वाले 5 भारतीय गेंदबाज... पहले नंबर वाले ने चटकाए 23 विकेट",
         "description": "5 Indian bowlers Most wickets in test in year 2026: न्यूजीलैंड दौरे के समापन के साथ साल 2026 में भारत के टेस्ट मुकाबलों का सफर पूरा हो चुका है. इस साल टेस्ट में डेब्यू करने वाले युवा स्पिनर मानव सुथार सबसे ज्‍यादा व‍िकेट लेने वाले भारतीय गेंदबाज रहे. जबकि तेज गेंदबाज प्रसिद्ध कृष्णा ने उनके पीछे थे. ऑलराउंडर वॉशिंगटन सुंदर और पेसर आकाश दीप का नाम इसके बाद आता है, वहीं सीमित मौकों के बावजूद अनुभवी ऑलराउंडर रवींद्र जडेजा ने भी अपना प्रभाव छोड़ा.",
-        "fullText": "5 Indian bowlers Most wickets in test in year 2026: न्यूजीलैंड दौरे के समापन के साथ साल 2026 में भारत के टेस्ट मुकाबलों का सफर पूरा हो चुका है. इस साल टेस्ट में डेब्यू करने वाले युवा स्पिनर मानव सुथार सबसे ज्‍यादा व‍िकेट लेने वाले भारतीय गेंदबाज रहे. जबकि तेज गेंदबाज प्रसिद्ध कृष्णा ने उनके पीछे थे. ऑलराउंडर वॉशिंगटन सुंदर और पेसर आकाश दीप का नाम इसके बाद आता है, वहीं सीमित मौकों के बावजूद अनुभवी ऑलराउंडर रवींद्र जडेजा ने भी अपना प्रभाव छोड़ा.\n\nनई द‍िल्‍ली. साल 2026 भारतीय क्रिकेट टीम के लिए कई उतार-चढ़ाव और नए प्रयोगों से भरा रहा. एक दिसंबर 2026 को भारत के बेहद सफल न्यूजीलैंड दौरे का समापन हुआ. अगले साल होने वाले 2027 वनडे विश्व कप की तैयारियों के लिहाज से भारत और श्रीलंका के बीच जारी सीमित ओवरों की सीरीज बेहद अहम मानी जा रही है. हालांकि, इस दौरे में कोई भी टेस्ट मैच शामिल नहीं है. इसका सीधा मतलब यह है कि 2026 के कैलेंडर वर्ष के लिए टीम इंडिया के टेस्ट मुकाबलों का सफर यहीं समाप्त हो चुका है. ऐसे में साल के खत्म होने के साथ यह देखना दिलचस्प है कि क्रिकेट के सबसे लंबे और चुनौतीपूर्ण फॉर्मेट यानी टेस्ट क्रिकेट में इस साल भारत के लिए गेंद के साथ किन खिलाड़ियों ने सबसे बड़ा योगदान दिया और कौन से 5 गेंदबाज विकेट चटकाने के मामले में सबसे आगे रहे. साल 2026 में भारतीय टेस्ट गेंदबाजी की सबसे बड़ी और सुखद कहानी बाएं हाथ के युवा स्पिनर मानव सुथार (Manav Suthar) की रही. इसी साल भारत के लिए अपना टेस्ट डेब्यू करने वाले मानव ने न केवल टीम में अपनी जगह पक्की की, बल्कि साल का अंत भारत के सबसे सफल टेस्ट गेंदबाज के रूप में किया. डेब्यू साल में ही शीर्ष पर रहना उनकी बेहतरीन लय को दर्शाता है. मानव सुथार ने इस साल सिर्फ तीन टेस्ट मैचों की छह पारियों में गेंदबाजी करते हुए कुल 23 विकेट अपने नाम किए. इस दौरान उनका सर्वश्रेष्ठ प्रदर्शन अफगानिस्तान के खिलाफ आया, जहां उन्होंने विपक्षी बल्लेबाजी को ध्वस्त करते हुए महज 33 रन देकर छह विकेट झटके. प्रसिद्ध कृष्णा का लगातार प्रभावशाली स्पेल मानव सुथार के बाद इस ल‍िस्‍ट में दूसरा नाम लंबे कद के तेज गेंदबाज प्रसिद्ध कृष्णा (Prasidh Krishna) का आता है. प्रसिद्ध कृष्णा ने पूरे साल लगातार गेंदबाजी की और कुल पांच टेस्ट मैचों की नौ पारियों में 13 विकेट हासिल किए. उनके लिए साल का सबसे यादगार स्पेल जून में अफगानिस्तान के खिलाफ आया, जहां उन्होंने 37 रन देकर तीन विकेट चटकाए. इसके अलावा, इस तेज गेंदबाज ने श्रीलंका और न्यूजीलैंड जैसी कठिन परिस्थितियों वाली सीरीज में भी अहम मौकों पर टीम को ब्रेकथ्रू दिलाकर अपनी उपयोगिता साबित की. हर चुनौती में उपयोगी वॉशिंगटन सुंदर टीम के युवा ऑलराउंडर वॉशिंगटन सुंदर (Washington Sundar) ने भी इस साल गेंद से अपना पूरा दमखम दिखाया. सुंदर ने तीन टेस्ट मैचों की छह पारियों में नौ विकेट अपने नाम किए. उनका सर्वश्रेष्ठ गेंदबाजी प्रदर्शन जून महीने में अफगानिस्तान के खिलाफ रहा, जब उन्होंने 36 रन देकर चार बल्लेबाजों को पवेलियन की राह दिखाई. इसके बाद न्यूजीलैंड की तेज पिचों पर खेली गई दो मैचों की टेस्ट सीरीज में भी सुंदर ने निराश नहीं किया और क्राइस्टचर्च में खेले गए मुकाबले में तीन अहम विकेट झटके. विदेश में चमकते हुए आकाश दीप वॉशिंगटन सुंदर की तरह ही दाएं हाथ के तेज गेंदबाज आकाश दीप (Akash Deep) ने भी 2026 में नौ विकेट हासिल किए, हालांकि उन्होंने इसके लिए तीन टेस्ट मैचों की सिर्फ पांच पारियों में ही गेंदबाजी की. आकाश दीप का सबसे शानदार प्रदर्शन न्यूजीलैंड की धरती पर देखने को मिला. क्राइस्टचर्च में खेले गए दूसरे टेस्ट मैच में उन्होंने जबरदस्त स्विंग और उछाल का इस्तेमाल करते हुए 99 रन देकर पांच विकेट लेने का कारनामा किया. इससे पहले वे साल की शुरुआत में अफगानिस्तान के खिलाफ खेले गए घरेलू टेस्ट मैच में भी भारतीय टीम का हिस्सा रहे थे. सीमित मौकों में भी असरदार रवींद्र जडेजा आखिर में बात करें भारत के सबसे अनुभवी स्पिन ऑलराउंडर रवींद्र जडेजा (Ravindra Jadeja), तो उनके लिए यह साल अवसरों के लिहाज से थोड़ा सीमित रहा. न्यूजीलैंड के खिलाफ दो मैचों की पूरी टेस्ट सीरीज के दौरान उन्हें बेंच पर बैठना पड़ा और खेलने का मौका नहीं मिला. इसके बावजूद, इस दिग्गज खिलाड़ी ने महज दो टेस्ट मैचों की चार पारियों में आठ विकेट लेकर अपनी क्लास साबित की. जडेजा का सर्वश्रेष्ठ प्रदर्शन अगस्त में श्रीलंका के खिलाफ गाले टेस्ट की पहली पारी में आया, जहां उन्होंने 57 रन देकर तीन विकेट हासिल किए. इसके अलावा, कोलंबो टेस्ट में भी उन्होंने अपनी सटीक गेंदबाजी से तीन विकेट चटकाकर टीम की स्थिति मजबूत की.\n\nसाल 2026 में टेस्‍ट में सबसे ज्‍यादा व‍िकेट लेने वाले भारत के 5 गेंदबाज.",
+        "fullText": "",
         "category": "Sports",
         "source": "खेल News in Hindi, खेल Latest News, खेल News",
         "link": "https://hindi.news18.com/cricket/5-indian-bowlers-most-wickets-in-test-in-year-2026-manav-suthar-prasidh-krishna-washington-sundar-akashdeep-ravindra-jadeja-ws-n-11084705.html",
-        "imageUrl": "https://hindi.news18.com/cricket/assets/images/Untitled project.jpg",
-        "images": [
-          "https://hindi.news18.com/cricket/assets/images/Untitled project.jpg",
-          "https://hindi.news18.com/",
-          "https://hindi.news18.com/news/nation/",
-          "https://hindi.news18.com/cricket/",
-          "https://hindi.news18.com/world/"
-        ],
+        "imageUrl": "",
+        "images": [],
         "videoUrl": "",
         "pubTimeMs": 1798196370000,
         "date": "Fri, 25 Dec 2026 16:29:30 +0530"
@@ -3473,20 +3479,6 @@
         "videoUrl": "",
         "pubTimeMs": 1798158627000,
         "date": "Fri, 25 Dec 2026 06:00:27 +0530"
-      },
-      {
-        "id": "4c549e91cac8a49f",
-        "title": "सबसे तेज 100 T20I छक्के... तिलक वर्मा ने तोड़ा रोहित शर्मा का रिकॉर्ड, कटक में कर दिया बड़ा कारनामा",
-        "description": "Tilak Varma 100 T20I Sixes Record: तिलक वर्मा ने श्रीलंका के खिलाफ दूसरे टी20 इंटरनेशनल में अपने टी20 इंटरनेशनल करियर के 100 छक्के पूरे किए. इसके साथ ही उन्होंने भारतीय दिग्गज रोहित शर्मा का रिकॉर्ड भी तोड़ दिया. तिलक अब भारत की तरफ से सबसे कम पारियों में 100 टी20 इंटरनेशनल छक्के लगाने वाले बल्लेबाजों की लिस्ट में रोहित से आगे निकल गए हैं. उन्होंने कटक के मैदान पर यह मुकाम हासिल किया.",
-        "fullText": "",
-        "category": "Sports",
-        "source": "खेल News in Hindi, खेल Latest News, खेल News",
-        "link": "https://hindi.news18.com/cricket/tilak-varma-broke-rohit-sharma-record-becomes-fourth-fastest-indian-to-complete-100-t20i-sixes-by-innings-ind-vs-sl-11083433.html",
-        "imageUrl": "",
-        "images": [],
-        "videoUrl": "",
-        "pubTimeMs": 1798157627000,
-        "date": "Fri, 25 Dec 2026 05:43:47 +0530"
       },
       {
         "id": "9da4242318d7a8ce",
@@ -4443,6 +4435,22 @@
         "date": "Fri, 25 Dec 2026 14:34:15 GMT"
       },
       {
+        "id": "de01c9cf3a7c1aae",
+        "title": "Gold Rate Today in Alwar 25th December, 2026 : 22 & 24 Carat, Todays Gold Price in Alwar",
+        "description": "Analysing the monthly gold price trend in Alwar for December 2026, 24k gold opened the month at ₹1,27,180 per 10 grams on December 01, 2026. Over the course of the month, market volatility pushed prices to ₹1,32,150 and a low of ₹1,26,030 . By December 25, 202",
+        "fullText": "Analysing the monthly gold price trend in Alwar for December 2026, 24k gold opened the month at ₹1,27,180 per 10 grams on December 01, 2026. Over the course of the month, market volatility pushed prices to ₹1,32,150 and a low of ₹1,26,030 . By December 25, 2026, the rate had settled at ₹1,27,140 per 10 grams\n\nAnalysing the monthly gold price trend in Alwar for November 2026, 24k gold opened the month at ₹1,39,030 per 10 grams on November 01, 2026. Over the course of the month, market volatility pushed prices to ₹1,46,030 and a low of ₹1,23,420 . By November 30, 2026, the rate had settled at ₹1,28,000 per 10 grams\n\nAnalysing the monthly gold price trend in Alwar for October 2026, 24k gold opened the month at ₹1,49,580 per 10 grams on October 01, 2026. Over the course of the month, market volatility pushed prices to ₹1,51,570 and a low of ₹1,39,030 . By October 31, 2026, the rate had settled at ₹1,39,030 per 10 grams\n\nAnalysing the monthly gold price trend in Alwar for September 2026, 24k gold opened the month at ₹1,56,760 per 10 grams on September 01, 2026. Over the course of the month, market volatility pushed prices to ₹1,56,820 and a low of ₹1,48,940 . By September 30, 2026, the rate had settled at ₹1,48,940 per 10 grams\n\nAnalysing the monthly gold price trend in Alwar for August 2026, 24k gold opened the month at ₹1,44,370 per 10 grams on August 01, 2026. Over the course of the month, market volatility pushed prices to ₹1,64,130 and a low of ₹1,44,140 . By August 31, 2026, the rate had settled at ₹1,58,380 per 10 grams\n\nAnalysing the monthly gold price trend in Alwar for July 2026, 24k gold opened the month at ₹1,43,270 per 10 grams on July 09, 2026. Over the course of the month, market volatility pushed prices to ₹1,46,520 and a low of ₹1,42,670 . By July 31, 2026, the rate had settled at ₹1,44,490 per 10 grams\n\nGold purity is measured in karats. Your choice depends on the gold's intended use:\n\n24K (99.9%): The purest form, but too soft for jewellery. Best suited for investment in coins and bars.\n\n22K (91.6%): Standard for traditional Indian jewellery, alloyed with other metals for durability.\n\n18K & 14K: Contains less gold but offers greater strength.\n\nNote on Colours: Yellow, white, and rose gold differ only in the metals used for alloying (such as silver or copper). The karat value determines the actual gold content.\n\nThe daily gold rate you see online is just a benchmark. The final showroom price will always be higher due to the following additions:\n\nThe Final Price Calculation: Base gold price + making charges (which vary by design and are often negotiable) + 3% GST.\n\nStone Deductions: In studded jewellery, the weight of embedded stones is excluded when calculating the net gold weight for pricing.\n\nBIS Hallmarking: Always verify authenticity. Look for the BIS logo, the purity grade (e.g., 916 for 22K), and the 6-digit alphanumeric HUID code, which can be verified on the BIS Care app.",
+        "category": "Alwar",
+        "source": "Business Today",
+        "link": "https://www.businesstoday.in/commodity/gold-rate-in-alwar-today",
+        "imageUrl": "https://akm-img-a-in.tosshub.com/businesstoday/resource/img/gold-price.jpg",
+        "images": [
+          "https://akm-img-a-in.tosshub.com/businesstoday/resource/img/gold-price.jpg"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798201982000,
+        "date": "Fri, 25 Dec 2026 12:33:02 GMT"
+      },
+      {
         "id": "e2ecf8d9473fcda6",
         "title": "Rajasthan: Dense fog continues across state, rain and hailstorm alert in 9 districts",
         "description": "Jaipur, Dec 25 (IANS) Cold conditions continued to grip Rajasthan on Friday, with dense fog reducing visibility across several districts and cold winds adding to the chill.",
@@ -4486,6 +4494,26 @@
         "videoUrl": "",
         "pubTimeMs": 1798174821000,
         "date": "Fri, 25 Dec 2026 05:00:21 GMT"
+      },
+      {
+        "id": "e47302dfc3d55ade",
+        "title": "Alwar firing linked to Rs 7 crore crypto fraud, main accused arrested in Haryana",
+        "description": ".itg-subs-condition-action-checkbox-def.itg-subs-condition-action-checkbox-def { position: relative; opacity: 1; } Get 37% off on an annual Print + Digital subscription of India Today Magazine",
+        "fullText": ".itg-subs-condition-action-checkbox-def.itg-subs-condition-action-checkbox-def { position: relative; opacity: 1; } Get 37% off on an annual Print + Digital subscription of India Today Magazine\n\nGet 37% off on an annual Print +Digital subscription of India Today Magazine SUBSCRIBE\n\nAccess exclusive magazine content and premium journalism.\n\nA shooting incident at a residence in Rajasthan's Alwar has been linked to an alleged financial fraud involving a cryptocurrency transaction worth more than Rs 7 crore. The Alwar police, in a joint operation with their counterparts in Hisar, have detained the main accused and his associates in connection with the firing. All the suspects have been identified, and preparations are underway for their formal arrest. According to Superintendent of Police (SP) Sudhir Chaudhary, preliminary investigations indicate that the shooting was triggered by a financial dispute between two parties over a USDT (cryptocurrency) transaction. The accused orchestrated the attack at the victim's residence following a disagreement over the transaction. The incident took place within the jurisdiction of the Aravali Vihar police station in Alwar. Following the shooting, the police launched an investigation and began efforts to trace those involved. During the course of the investigation, a connection to Hisar in Haryana emerged, prompting the Alwar police to coordinate with the Hisar police. Acting on the leads, teams from both districts carried out a joint operation in Hisar, during which the main accused and his accomplices were detained. The police have identified all the suspects and are completing the necessary formalities for their arrest. Meanwhile, investigators have initiated a separate probe into the alleged cryptocurrency fraud involving more than Rs 7 crore. The transaction, its participants and the circumstances surrounding the transfer are being examined to establish the exact nature of the financial dispute. SP Chaudhary has assigned the separate investigation to the Circle Officer (CO) for Cyber. The cyber team is examining banking records and digital evidence to trace the transaction and identify the network of individuals involved. Investigators are also working to establish the specific roles played by the parties in the alleged financial exchange. The police said further details about the transaction and the alleged fraud would emerge as the investigation progresses. The formal arrest of the detained suspects and the findings of the parallel cyber investigation are expected to shed more light on the circumstances that led to the shooting and the alleged Rs 7 crore USDT dispute. - Ends Inputs by Himanshu Sharma\n\nThe India Today News Desk comprises of a cracking team of sub-editors and assistant editors with experiences ranging up to 10 years in journalism. The India Today News Desk prides itself on speed and accuracy, and is enthused by breaking news, always wanting to be the first to report on any news development. The News Desk staff is drawn from all over the country and has a healthy balance of genders, languages, and cultures. The News Desk primarily focuses on covering national and international news, with team members often dabbling into writing about other genres based on their personal interests. When not busy furiously typing away at their laptops, members of the India Today News Desk can be found engaged in heated debates about the controversies of the day.",
+        "category": "Alwar",
+        "source": "India Today",
+        "link": "https://www.indiatoday.in/india/story/alwar-shooting-usdt-transaction-fraud-hisar-police-action-3068517-2026-12-24",
+        "imageUrl": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/firing-242000795-16x9_0.jpg?VersionId=lvi.m55slgTIpa1InuZU00tfwGOSs5vm",
+        "images": [
+          "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/firing-242000795-16x9_0.jpg?VersionId=lvi.m55slgTIpa1InuZU00tfwGOSs5vm",
+          "https://akm-img-a-in.tosshub.com/sites/indiatoday/resources/admanager/js/itgd-dynamic-ad-push.js?v=4.568",
+          "https://www.indiatoday.in/live-score/home/widget/live_score?sid=12672&recent_limit=100&si=12672&theme=1&stnd_sris_year=2026&stnd_sris_name=icc-womens-t20-world-cup",
+          "https://www.indiatoday.in/live-score/home/widget/live_score/home/widget/live_score/?sid=8307&recent_limit=100&si=8307&theme=1&stnd_sris_year=2025&stnd_sris_name=ipl&sid=8307",
+          "https://akm-img-a-in.tosshub.com/sites/player/media/sana-widget/sana-min.js"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798136789000,
+        "date": "Thu, 24 Dec 2026 18:26:29 GMT"
       },
       {
         "id": "b92ac923996bf57d",
@@ -5360,39 +5388,41 @@
         "videoUrl": "",
         "pubTimeMs": 1797785400000,
         "date": "Sun, 20 Dec 2026 16:50:00 GMT"
-      },
-      {
-        "id": "fad8a51009987b8f",
-        "title": "LS Speaker flags off 140 digital libraries in Alwar",
-        "description": "",
-        "fullText": "",
-        "category": "Alwar",
-        "source": "Jaipur News, Latest Jaipur News Headlines & Live Updates",
-        "link": "https://timesofindia.indiatimes.com/city/jaipur/ls-speaker-flags-off-140-digital-libraries-in-alwar/articleshow/136900602.cms",
-        "imageUrl": "https://static.toiimg.com/photo/msid-136900596,imgsize-665138.cms",
-        "images": [
-          "https://static.toiimg.com/photo/msid-136900596,imgsize-665138.cms"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1797784680000,
-        "date": "2026-12-20T22:08:00+05:30"
-      },
-      {
-        "id": "d5b5cce1e516bc7f",
-        "title": "Alwar coldest in Rajasthan at 6.4 degrees Celsius",
-        "description": "Jaipur, Dec 20 (PTI) Cold conditions prevailed across most places in Rajasthan on Sunday, with Alwar recording the lowest minimum temperature in the state at 6.4 degrees Celsius, according to the meteorological department.",
-        "fullText": "Jaipur, Dec 20 (PTI) Cold conditions prevailed across most places in Rajasthan on Sunday, with Alwar recording the lowest minimum temperature in the state at 6.4 degrees Celsius, according to the meteorological department.\n\nFatehpur in Sikar district and Vanasthali in Tonk recorded a minimum temperature of 6.8 degrees Celsius each, followed by Udaipur at 7 degrees, Nagaur at 7.4 degrees and Sikar city and Sangaria at 7.5 degrees each.\n\nJaipur recorded a minimum temperature of 11.8 degrees Celsius, 2.4 degrees above normal, while Jodhpur and Bikaner recorded 12.5 and 14 degrees Celsius, respectively.\n\nThe night temperature rose by 4.4 degrees Celsius in Jawai Bandh in Pali district and 3.4 degrees each in Fatehpur and Lunkaransar.\n\nBarmer recorded the highest maximum temperature in the state at 30.2 degrees Celsius, followed by Jawai Bandh at 30 degrees and Jodhpur at 29 degrees.\n\nThe weather remained dry across the state during the 24 hours ending Sunday morning, the Met department said. PTI SDA KSI\n\nThis report is auto-generated from PTI news service. ThePrint holds no responsibility for its content.\n\nNine Years, Made Possible by Readers\n\nIn 2017, Shekhar Gupta started ThePrint with a simple belief: Indian readers want journalism that asks why and what next, not just what. And that enough of them would be willing to pay for good journalism.\n\nNine years on, that belief has held.\n\nAnd, in these nine years, we’ve stayed true to our mission. We’ve been asking the follow-up questions, going beyond the headlines and explaining what’s actually happening. We’ve travelled across the country to bring you in-depth, visually-compelling stories from the ground.\n\nIt’s been nine years of readers choosing to make this possible. If you’d like to be one of them:",
-        "category": "Alwar",
-        "source": "ThePrint",
-        "link": "https://theprint.in/india/alwar-coldest-in-rajasthan-at-6-4-degrees-celsius/3132004/",
-        "imageUrl": "",
-        "images": [],
-        "videoUrl": "",
-        "pubTimeMs": 1797774609000,
-        "date": "Sun, 20 Dec 2026 13:50:09 GMT"
       }
     ],
     "Rajasthan": [
+      {
+        "id": "7e6397c74cb95525",
+        "title": "Hry gangster held for Ajmer court shooting, shot ‘trying to flee’",
+        "description": "",
+        "fullText": "",
+        "category": "Rajasthan",
+        "source": "Jaipur News, Latest Jaipur News Headlines & Live Updates",
+        "link": "https://timesofindia.indiatimes.com/city/jaipur/hry-gangster-held-for-ajmer-court-shooting-shot-trying-to-flee/articleshow/137048403.cms",
+        "imageUrl": "https://static.toiimg.com/photo/msid-137048401,imgsize-828831.cms",
+        "images": [
+          "https://static.toiimg.com/photo/msid-137048401,imgsize-828831.cms"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798239840000,
+        "date": "2026-12-26T04:34:00+05:30"
+      },
+      {
+        "id": "0969f76fbaeafc9c",
+        "title": "Times Impact: RU debars 50 teachers from exam duties over negligence",
+        "description": "",
+        "fullText": "",
+        "category": "Rajasthan",
+        "source": "Jaipur News, Latest Jaipur News Headlines & Live Updates",
+        "link": "https://timesofindia.indiatimes.com/city/jaipur/times-impact-ru-debars-50-teachers-from-exam-duties-over-negligence/articleshow/137048397.cms",
+        "imageUrl": "https://static.toiimg.com/photo/msid-47529300.cms",
+        "images": [
+          "https://static.toiimg.com/photo/msid-47529300.cms"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798239840000,
+        "date": "2026-12-26T04:34:00+05:30"
+      },
       {
         "id": "056740b30a876bc0",
         "title": "Protest erupts after man dies in assault over post-poll dispute on social media",
@@ -5720,38 +5750,6 @@
         "imageUrl": "https://static.toiimg.com/photo/msid-137046647,imgsize-532721.cms",
         "images": [
           "https://static.toiimg.com/photo/msid-137046647,imgsize-532721.cms"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798220460000,
-        "date": "2026-12-25T23:11:00+05:30"
-      },
-      {
-        "id": "ffbf70c67d2e14dc",
-        "title": "Sriganganagar police seize 4.3kg meth, arrest 3 Punjab men",
-        "description": "Drug Dropped by Pak Drone",
-        "fullText": "",
-        "category": "Rajasthan",
-        "source": "Jaipur News, Latest Jaipur News Headlines & Live Updates",
-        "link": "https://timesofindia.indiatimes.com/city/jaipur/sriganganagar-police-seize-4-3kg-meth-arrest-3-punjab-men/articleshow/137046651.cms",
-        "imageUrl": "https://static.toiimg.com/photo/msid-137046650,imgsize-80579.cms",
-        "images": [
-          "https://static.toiimg.com/photo/msid-137046650,imgsize-80579.cms"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798220460000,
-        "date": "2026-12-25T23:11:00+05:30"
-      },
-      {
-        "id": "73e2828be2a807a7",
-        "title": "Jaisalmer locals protest over student’s suspicious death in Sikar hostel; demand accused’s arrests",
-        "description": "",
-        "fullText": "",
-        "category": "Rajasthan",
-        "source": "Jaipur News, Latest Jaipur News Headlines & Live Updates",
-        "link": "https://timesofindia.indiatimes.com/city/jaipur/jaisalmer-locals-protest-over-students-suspicious-death-in-sikar-hostel-demand-accuseds-arrests/articleshow/137046665.cms",
-        "imageUrl": "https://static.toiimg.com/photo/msid-137046659,imgsize-1474811.cms",
-        "images": [
-          "https://static.toiimg.com/photo/msid-137046659,imgsize-1474811.cms"
         ],
         "videoUrl": "",
         "pubTimeMs": 1798220460000,
@@ -6335,8 +6333,8 @@
     "World": [
       {
         "id": "ebaf11b597be5daa",
-        "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-        "description": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
+        "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+        "description": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
         "fullText": "",
         "category": "World",
         "source": "BBC News",
@@ -6346,8 +6344,8 @@
           "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg"
         ],
         "videoUrl": "",
-        "pubTimeMs": 1798237414000,
-        "date": "Fri, 25 Dec 2026 22:23:34 GMT"
+        "pubTimeMs": 1798240896000,
+        "date": "Fri, 25 Dec 2026 23:21:36 GMT"
       },
       {
         "id": "f29ff98e7b90d83b",
