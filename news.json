@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T22:10:59.445879+00:00",
+  "updatedAt": "2026-12-28T23:07:57.015478+00:00",
   "hi": {
     "Alwar": [
       {
@@ -151,10 +151,10 @@
         "imageUrl": "https://images10.gaadi.com/usedcar_image/5583114/original/processed_ee50e2fe-c2ea-44e3-8877-e2d9aba9696b.jpg",
         "images": [
           "https://images10.gaadi.com/usedcar_image/5583114/original/processed_ee50e2fe-c2ea-44e3-8877-e2d9aba9696b.jpg",
-          "https://images10.gaadi.com/usedcar_image/5662602/original/41510f253c10267d707fbfe57634d1db.jpg",
           "https://images10.gaadi.com/usedcar_image/5165501/original/2702ed34092da46739b334ced0242630.jpg",
           "https://images10.gaadi.com/usedcar_image/5812319/hero_image/55b6e02b-c087-45c4-8ce3-38acee55d08f.jpg",
-          "https://images10.gaadi.com/usedcar_image/5730234/original/processed_processed_409e007e-2c75-4397-be8e-e8ad8ce8eaae.jpg"
+          "https://images10.gaadi.com/usedcar_image/5730234/original/processed_processed_409e007e-2c75-4397-be8e-e8ad8ce8eaae.jpg",
+          "https://images10.gaadi.com/usedcar_image/5662602/original/41510f253c10267d707fbfe57634d1db.jpg"
         ],
         "videoUrl": "",
         "pubTimeMs": 1798452437000,
@@ -1007,6 +1007,20 @@
     ],
     "Rajasthan": [
       {
+        "id": "7bc1ec4067a4dbd5",
+        "title": "साइबर ठगी के मामले में राजस्थान पुलिस की कार्रवाई, गढ़वा से दो आरोपी गिरफ्तार",
+        "description": "",
+        "fullText": "",
+        "category": "Rajasthan",
+        "source": "Dainik Bhaskar",
+        "link": "https://www.bhaskar.com/local/jharkhand/garhwa/news/rajasthan-police-arrests-two-cyber-fraud-accused-from-garhwa-dbp-140111813.html",
+        "imageUrl": "",
+        "images": [],
+        "videoUrl": "",
+        "pubTimeMs": 1798488074000,
+        "date": "Mon, 28 Dec 2026 20:01:14 GMT"
+      },
+      {
         "id": "02b6ec8b6fbbded2",
         "title": "उदयपुर में महाराणा प्रताप की प्रतिमा खंडित, मायरा की गुफा में किसने पहुंचाया नुकसान? ग्रामीणों में आक्रोश",
         "description": "Udaipur Maharana Pratap Statue Vandalized: उदयपुर के मायरा की गुफा में महाराणा प्रताप की प्रतिमा असामाजिक तत्वों द्वारा खंडित किए जाने से ग्रामीणों में आक्रोश फैल गया है. पुलिस ने मामला दर्ज कर आरोपियों की तलाश शुरू कर दी है. ऐतिहासिक विवरणों के मुताबिक, 16वीं शताब्दी में मुगल सेना के साथ संघर्ष के दौरान महाराणा प्रताप ने इस प्राकृतिक गुफा को अपना सुरक्षित ठिकाना बनाया था. यहां हथियार और युद्ध की दूसरी सामग्री भी रखी जाती थी.",
@@ -1310,19 +1324,13 @@
         "id": "2fc04db66ca682c3",
         "title": "उदयपुर की खूबसूरती देखने उमड़े देशभर के पर्यटक, गणगौर घाट से फतेहसागर तक हर जगह दिख रही रौनक",
         "description": "Udaipur Tourism: झीलों की नगरी उदयपुर इन दिनों पर्यटकों से गुलजार है. गणगौर घाट, सिटी पैलेस, फतेहसागर और दूध तलाई पर सैलानियों की भारी भीड़ उमड़ रही है. पर्यटक झीलों और महलों की खूबसूरती को कैमरे में कैद कर रहे हैं. वहीं, शहर की सफाई व्यवस्था और बेहतर मैनेजमेंट की भी जमकर तारीफ कर रहे हैं.",
-        "fullText": "झीलों की नगरी उदयपुर इन दिनों पर्यटकों से गुलजार है. गणगौर घाट, सिटी पैलेस, फतेहसागर और दूध तलाई पर सैलानियों की भारी भीड़ उमड़ रही है. पर्यटक झीलों और महलों की खूबसूरती को कैमरे में कैद कर रहे हैं. वहीं, शहर की सफाई व्यवस्था और बेहतर मैनेजमेंट की भी जमकर तारीफ कर रहे हैं.\n\nUdaipur Tourism: झीलों की नगरी उदयपुर इन दिनों पर्यटकों से गुलजार है. गणगौर घाट, सिटी पैलेस, फतेहसागर और दूध तलाई पर सैलानियों की भारी भीड़ उमड़ रही है. पर्यटक झीलों और महलों की खूबसूरती को कैमरे में कैद कर रहे हैं. वहीं, शहर की सफाई व्यवस्था और बेहतर मैनेजमेंट की भी जमकर तारीफ कर रहे हैं.\n\nउदयपुर. झीलों की नगरी में इन दिनों पर्यटकों की भारी भीड़ देखने को मिल रही है. शहर के प्रमुख पर्यटन स्थलों पर सुबह से लेकर शाम तक सैलानियों की रौनक बनी हुई है. कोई झीलों के खूबसूरत नजारों को कैमरे में कैद कर रहा है तो कोई ऐतिहासिक इमारतों के सामने सेल्फी लेकर इन यादगार पलों को संजो रहा है. गणगौर घाट, सिटी पैलेस, फतेहसागर और दूध तलाई जैसे प्रमुख पर्यटन स्थल पर्यटकों से भरे नजर आ रहे हैं. कई जगहों पर पर्यटकों की आवाजाही इतनी ज्यादा है कि पूरे दिन चहल-पहल बनी हुई है. शहर के गणगौर घाट पर पर्यटकों की सबसे ज्यादा रौनक देखने को मिल रही है. यहां देश के अलग-अलग हिस्सों से आए सैलानी झील के किनारे बैठकर खूबसूरत नजारों का आनंद ले रहे हैं. वहीं, कई पर्यटक यहां की ऐतिहासिक इमारतों और झील के बैकग्राउंड में फोटो और सेल्फी लेते नजर आ रहे हैं. सिटी पैलेस में भी पर्यटकों की अच्छी खासी भीड़ है. यहां मेवाड़ के इतिहास और राजसी वास्तुकला को देखने के लिए बड़ी संख्या में लोग पहुंच रहे हैं. फतेहसागर झील पर भी पर्यटकों की आवाजाही लगातार बनी हुई है. झील के किनारे लोग परिवार और दोस्तों के साथ समय बिता रहे हैं. कोई बोटिंग का आनंद ले रहा है तो कोई झील के खूबसूरत नजारे के साथ तस्वीरें खिंचवा रहा है. इसी तरह दूध तलाई और आसपास के पर्यटन स्थलों पर भी सैलानियों की भीड़ देखने को मिल रही है. यहां से पिछोला झील और शहर का खूबसूरत नजारा पर्यटकों को खूब पसंद आ रहा है. सफाई और शहर के मैनेजमेंट की तारीफ उदयपुर घूमने आए पर्यटक यहां की खूबसूरती के साथ शहर की व्यवस्थाओं को लेकर भी अपनी राय रख रहे हैं. कई पर्यटक शहर की सफाई व्यवस्था से प्रभावित नजर आए. उनका कहना है कि पर्यटन स्थलों पर साफ-सफाई और शहर का मैनेजमेंट अच्छा है. घूमने के दौरान उन्हें कई जगहों पर बेहतर व्यवस्थाएं देखने को मिलीं. पर्यटकों का कहना है कि उदयपुर सिर्फ अपनी झीलों और महलों के लिए ही नहीं, बल्कि यहां के माहौल और व्यवस्थाओं के लिए भी खास है. हर कोने में दिख रही लेकसिटी की रौनक पर्यटकों की बढ़ती संख्या से शहर के पर्यटन स्थलों पर रौनक बढ़ गई है. होटल, रेस्टोरेंट और बाजारों में भी सैलानियों की आवाजाही देखने को मिल रही है. स्थानीय पर्यटन कारोबार से जुड़े लोगों के लिए भी यह अच्छा समय है. देश के अलग-अलग राज्यों से आए पर्यटक उदयपुर की खूबसूरती को अपने कैमरों में कैद कर रहे हैं. लेकसिटी इन दिनों पर्यटकों के रंग में रंगी नजर आ रही है. झीलों, महलों और ऐतिहासिक धरोहरों के बीच उमड़ती भीड़ बता रही है कि सैलानियों के बीच उदयपुर आज भी पसंदीदा पर्यटन स्थलों में शामिल है.",
+        "fullText": "",
         "category": "Rajasthan",
         "source": "राजस्थान News in Hindi, राजस्थान Latest News, राजस्थान News",
         "link": "https://hindi.news18.com/news/rajasthan/udaipur-udaipur-tourist-crowd-lake-city-gangaur-ghat-city-palace-fateh-sagar-local18-11091218.html",
-        "imageUrl": "https://media.nw18.com/media-assets/fvo4qi/eb4ddc80-376f-438a-b288-9bf1c0d230ae/6823378/videos/HYP_6823378_video_20261228_162338_1/720p-h264.mp4",
-        "images": [
-          "https://media.nw18.com/media-assets/fvo4qi/eb4ddc80-376f-438a-b288-9bf1c0d230ae/6823378/videos/HYP_6823378_video_20261228_162338_1/720p-h264.mp4",
-          "https://media.nw18.com/media-assets/fvo4qi/eb4ddc80-376f-438a-b288-9bf1c0d230ae/6823378/videos/HYP_6823378_video_20261228_162338_1/manifest.m3u8",
-          "https://hindi.news18.com/news/rajasthan/assets/images/monali.jpg",
-          "https://hindi.news18.com/",
-          "https://hindi.news18.com/news/nation/"
-        ],
-        "videoUrl": "https://media.nw18.com/media-assets/fvo4qi/eb4ddc80-376f-438a-b288-9bf1c0d230ae/6823378/videos/HYP_6823378_video_20261228_162338_1/720p-h264.mp4",
+        "imageUrl": "",
+        "images": [],
+        "videoUrl": "",
         "pubTimeMs": 1798457719000,
         "date": "Mon, 28 Dec 2026 17:05:19 +0530"
       },
@@ -1507,20 +1515,6 @@
         "videoUrl": "",
         "pubTimeMs": 1798442576000,
         "date": "Mon, 28 Dec 2026 12:52:56 +0530"
-      },
-      {
-        "id": "539652c67aac49b1",
-        "title": "कोटा: सात हांडी रेस्टोरेंट के मालिक ने खुद को गोली मारकर की आत्महत्या, पुलिस मौत के कारणों की जांच में जुटी",
-        "description": "कोटा के नयापुरा इलाके में हुई इस घटना से परिवार और आसपास के लोगों में शोक का माहौल है। सूचना मिलते ही पुलिस और अधिकारी अस्पताल पहुंचे।",
-        "fullText": "",
-        "category": "Rajasthan",
-        "source": "Latest And Breaking Hindi News Headlines, News In Hindi",
-        "link": "https://www.amarujala.com/rajasthan/kota-saat-handi-restaurant-owner-mohit-shah-suicide-case-2026-12-28",
-        "imageUrl": "",
-        "images": [],
-        "videoUrl": "",
-        "pubTimeMs": 1798441093000,
-        "date": "Mon, 28 Dec 2026 12:28:13 +0530"
       }
     ],
     "National": [
@@ -1557,7 +1551,7 @@
           "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/12/28/51878e25-07da-41e6-9320-13b1aac53914.png.webp"
         ],
         "videoUrl": "",
-        "pubTimeMs": 1798495859809,
+        "pubTimeMs": 1798499277477,
         "date": ""
       },
       {
@@ -1572,12 +1566,12 @@
         "images": [
           "https://staticimg.amarujala.com/assets/images/2025/11/18/breaking-news-live_691c0b2ddafce.jpeg?w=1200&dpr=1.0",
           "https://staticimg.amarujala.com/assets/images/2021/04/15/live-story-desk_1618488062.jpeg",
-          "https://staticimg.amarujala.com/assets/images/2026/07/07/ram-temple-row-cong-accuses-bjp-rss-of-whitewashing-theft-says-pm-must-break-silence_8bbdf5b1ef6f41bd70f7627812f51105.jpeg",
-          "https://staticimg.amarujala.com/assets/images/4cplus/2026/12/29/atakaramanae-hatana-ka-abhayana-calya_b309a0b823cace5eb03ddc2f374984d6.jpeg"
+          "https://staticimg.amarujala.com/assets/images/2025/06/20/rashhatarapata-tharapatha-marama_4723b8654ca2752a2a484ae94dee0d3e.jpeg",
+          "https://staticimg.amarujala.com/assets/images/2026/02/23/nigeria_4398b837e6b1ac22b0bb4b05b6c74dac.jpeg"
         ],
         "videoUrl": "",
-        "pubTimeMs": 1798495213000,
-        "date": "Tue, 29 Dec 2026 03:30:13 +0530"
+        "pubTimeMs": 1798498814000,
+        "date": "Tue, 29 Dec 2026 04:30:14 +0530"
       },
       {
         "id": "5427121f5772048a",
@@ -5801,6 +5795,22 @@
     ],
     "National": [
       {
+        "id": "9c93e86f06d8b00d",
+        "title": "Kerala BJP faces intense backlash over FB post ‘celebrating' Jayakumar’s passing",
+        "description": "BJP leader posts a video of him bursting crackers after news broke of Jayakumar’s hospitalisation. Political condemnation of the post prompts Keralam Chief Minister to order a police investigation and the BJP to suspend him from the party’s primary membership. Leaders across the political aisle, including BJP’s Kummanam Rajasekharan, condemn the post",
+        "fullText": "You don’t have any Active Subscription.\n\nSubscribed with another email? Logout and Login with that one.\n\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\n\nPublished - December 29, 2026 04:29 am IST - Thiruvananthapuram\n\nThe Bharatiya Janata Party (BJP) came under immense public criticism in the wake of a controversial Facebook post that showed party leader Sooraj Elanthoor exulting over the Travancore Devaswom Board (TDB) president’s precarious condition after he suffered a fatal heart attack en route from the Sannidhanam to Pampa late Sunday.\n\nBipartisan political condemnation of the FB post prompted Keralam Chief Minister to order a police investigation, even as the BJP sought to mitigate the intense social and political backlash from civil society by suspending Mr. Elanthoor from the party’s primary membership. BJP leader Kummanam Rajasekharan condemned the FB post.\n\nLeaders across the political aisle censured the FB post, which showed Mr. Elanthoor bursting crackers after news broke that Jayakumar was fighting for his life at the Pathanamthitta Taluk Government Hospital’s intensive care unit. The post said the celebrant had stocked more crackers to make merry if Jayakumar passed away.\n\nCommunist Party of India (Marxist) [CPI(M)] State secretary M.V. Govindan displayed the widely condemned video at a hastily called press conference at the AKG Centre on Monday. Mr. Govindan termed the video a “communally vitiated and divisive” social media taunt celebrating the passing of the veteran bureaucrat who retired as the State’s Chief Secretary and left an indelible mark on Keralam’s social and cultural scene as a critically acclaimed writer, lyricist, poet and literary critic.\n\nMr. Govindan said the BJP drew its strength from Mr. Satheesan, who publicly “kowtowed” to apostles of extreme right-wing hate propaganda. Mr. Govindan said RSS handlers had vented their anger at Jayakumar for saying that the life of Jesus Christ had always inspired him. He said the RSS had attacked Jnanpith-winning writers U.R. Ananthamurthy and M.T. Vasudevan Nair in their waning years for their secular and progressive views. “The RSS had celebrated Mahatma Gandhi’s assassination,” he said.\n\nLeader of the Opposition Pinarayi Vijayan wrote to Home Minister Ramesh Chennithala, demanding exemplary action against those responsible for the offensive, communally divisive comments expressing “distasteful and revolting” exultation at Jayakumar’s passing. Mr. Vijayan demanded that the police investigate whether the effort to disparage Jayakumar at the time of his death was an entrenched affair. Mr. Vijayan also demanded that those who liked and promoted the offensive post be prosecuted. He also sought an investigation into past cyber attacks against Jayakumar. Mr. Vijayan said the communally vitiated attacks against Jayakumar were alien to secular and progressive Kerala, and the surge in character assassination attacks against progressive persons in the public domain was worrying.\n\nMr. Chennithala directed the Pathanamthitta police to register an FIR expeditiously and to arrest those involved at the earliest. Devaswom Minister K. Muraleedharan, Culture Minister P.C. Vishnunadh, and Electricity Minister Sunny Joseph censured the post. They said the BJP could not shirk responsibility for the communally bigoted character-assassination campaign against Jayakumar. Doyens of the State’s academic and literary circles, including Rajan Gurukkal, condemned the post.\n\nPublished - December 29, 2026 04:29 am IST\n\nTerms & conditions | Institutional Subscriber\n\nComments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments.\n\nWe have migrated to a new commenting platform. If you are already a registered user of The Hindu and logged in, you may continue to engage with our articles. If you do not have an account please register and login to post comments. Users can access their older comments by logging into their accounts on Vuukle.",
+        "category": "National",
+        "source": "India Latest News: Top National Headlines Today & Breaking News",
+        "link": "https://www.thehindu.com/news/national/kerala/kerala-bjp-faces-intense-backlash-over-fb-post-celebratingjayakumars-passing/article71864878.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/867bs5/article71865667.ece/alternates/LANDSCAPE_1200/80693_28_12_2026_18_17_44_1_KJAYAKUMAR3.JPG",
+        "images": [
+          "https://th-i.thgim.com/public/incoming/867bs5/article71865667.ece/alternates/LANDSCAPE_1200/80693_28_12_2026_18_17_44_1_KJAYAKUMAR3.JPG"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798498740000,
+        "date": "Tue, 29 Dec 2026 04:29:00 +0530"
+      },
+      {
         "id": "d62b017d6a43aefc",
         "title": "Maharashtra government approves hiring of head chef for Vidhan Sabha, CJP slams move",
         "description": "Cockroach Janta Party (CJP), which recently initiated outreach programme for the farmers affected due to drought, slammed State government for hiring a chef for MLAs, “while the farmers are dying”",
@@ -5882,6 +5892,22 @@
         "date": "Tue, 29 Dec 2026 02:48:22 +0530"
       },
       {
+        "id": "000ac5f5887bf668",
+        "title": "Illegal coal mining in Meghalaya will continue unless accountability fixed: High Court panel",
+        "description": "The Justice B.P. Katakey Commission rejects the State government’s claim that such activities have stopped",
+        "fullText": "You don’t have any Active Subscription.\n\nSubscribed with another email? Logout and Login with that one.\n\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\n\nPublished - December 29, 2026 03:50 am IST - GUWAHATI\n\nJoint search and rescue operation underway, by the National Disaster Response Force (NDRF) and State Disaster Response Force (SDRF), at a second coal mine near Thlangmoui following explosion, in East Jaintia Hills on December 28, 2026. | Photo Credit: ANI\n\nA panel constituted by the High Court of Meghalaya to probe illegal coal mining and transportation on Monday (December 28, 2026) said such activities will continue unless the State government fixes accountability through a clear protocol.\n\nRetired judge B.P. Katakey, who heads the commission of inquiry, also said search-and-rescue operations at the illegal rat-hole coal mine blast site in East Jaintia Hills district’s Thlangmoui must continue until emergency teams reach the bottom of two affected mine shafts.\n\nAt least 12 people — 10 from Assam and two locals — were reported killed in the December 24 mine explosion. The Meghalaya police confirmed the deaths of eight workers on Monday.\n\n“The rescue personnel reached the bottom of the first shaft and found two tunnels at depths of 50 feet and 70 feet. They have not found any victims or bodies so far, but the search and rescue operations must continue until the teams reach the bottom of the affected shafts,” Justice Katakey told journalists after a review meeting with top officials in Shillong.\n\nRejecting the State government’s claim that illegal mining activities have stopped, he said stringent measures alone will not work without fixing responsibilities.\n\n“I do not accept that there is no illegal mining. In report after report, I have said that illegal mining and transportation of coal are going on,” Justice Katakey said, referring to more than 40 interim reports he submitted to the High Court.\n\n“At my last meeting, I suggested that the government set up a comprehensive protocol covering everything. Unless accountability is fixed, any illegal activity, not to speak of coal mining, cannot be curbed,” he said.\n\nHe said the protocol must clearly spell out who will be responsible if illegal mining takes place.\n\nJustice Katakey also said he asked the East Jaintia Hills Superintendent of Police to stop the illegal activities by any means. “There are orders from the Supreme Court, the High Court and the National Green Tribunal against illegal coal mining. They have to comply with these orders,” he said.\n\nPublished - December 29, 2026 03:50 am IST",
+        "category": "National",
+        "source": "India Latest News: Top National Headlines Today & Breaking News",
+        "link": "https://www.thehindu.com/news/national/meghalaya/illegal-coal-mining-in-meghalaya-will-continue-unless-accountability-fixed-high-court-panel/article71865850.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/mrradm/article71866553.ece/alternates/LANDSCAPE_1200/20261228742L.jpg",
+        "images": [
+          "https://th-i.thgim.com/public/incoming/mrradm/article71866553.ece/alternates/LANDSCAPE_1200/20261228742L.jpg"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798490289000,
+        "date": "Tue, 29 Dec 2026 02:08:09 +0530"
+      },
+      {
         "id": "7cfb9a44c1814acf",
         "title": "Forest dept. steps up vigil after leopard sighting report at Panunda in Kannur",
         "description": "The first report came from Panunda, where a resident claimed to have seen a leopard near his house around midnight on Sunday",
@@ -5934,16 +5960,13 @@
       {
         "id": "03026e937edb4b4a",
         "title": "Side-wheel scooters to give persons with disabilities greater mobility",
-        "description": "You don’t have any Active Subscription.",
-        "fullText": "You don’t have any Active Subscription.\n\nSubscribed with another email? Logout and Login with that one.\n\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\n\nUpdated - December 29, 2026 01:37 am IST - MALAPPURAM\n\nThe Sajeevachakrangal 156 project, jointly implemented by the Social Justice Department and the Kerala State Handicapped Persons’ Welfare Corporation, provides side-wheel-fitted scooters to selected beneficiaries. As part of the project, scooters were distributed to 156 persons with disabilities in the district on Monday (December 28).\n\nIndustries and Information Technology Minister P.K. Kunhalikutty flagged off the scooters and inaugurated the district-level launch at Malappuram Civil Station. Revenue Minister A.P. Anilkumar presided over the function.\n\nThe project aims to reduce the dependence of persons with disabilities on others for daily travel, including journeys to workplaces, educational institutions and hospitals. It is also expected to help beneficiaries pursue employment and education and participate in social activities with greater independence.\n\nA special road safety awareness class was organised for the beneficiaries under the leadership of Malappuram Regional Transport Officer T.P. Yusuf.\n\nThe programme also featured a chenda performance by students of Aashraya Special School, Wandoor, and a wheelchair-based Sufi dance by the Ability Foundation, Pulikkal. Mr. Anilkumar felicitated both institutions for their performances.\n\nDistrict Collector Vinay Goyal, M. Rahmathullah, MLA, V.S. Joy, MLA, District Panchayat president Jabbar Haji, Malappuram Municipal Chairperson V. Rinisha, Social Justice Officer Sameer Machingal and Kerala State Handicapped Persons’ Welfare Corporation chairman V.M. Umar addressed the gathering.\n\nPublished - December 29, 2026 12:08 am IST\n\nTerms & conditions | Institutional Subscriber\n\nComments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments.\n\nWe have migrated to a new commenting platform. If you are already a registered user of The Hindu and logged in, you may continue to engage with our articles. If you do not have an account please register and login to post comments. Users can access their older comments by logging into their accounts on Vuukle.",
+        "description": "",
+        "fullText": "",
         "category": "National",
         "source": "India Latest News: Top National Headlines Today & Breaking News",
         "link": "https://www.thehindu.com/news/national/kerala/side-wheel-scooters-to-give-persons-with-disabilities-greater-mobility/article71864788.ece",
-        "imageUrl": "https://www.thehindu.com/theme/images/og-image.png",
-        "images": [
-          "https://www.thehindu.com/theme/images/og-image.png",
-          "https://www.thehindu.com/theme/images/amp-og-image.jpg"
-        ],
+        "imageUrl": "",
+        "images": [],
         "videoUrl": "",
         "pubTimeMs": 1798488476000,
         "date": "Tue, 29 Dec 2026 01:37:56 +0530"
@@ -5952,7 +5975,7 @@
         "id": "335945d8ec8599bb",
         "title": "Political blame game erupts over ‘fatal duress’ faced by K. Jayakumar",
         "description": "CPI(M) blames Congress MLA for starting a character assassination campaign against Jayakumar following the recent crisis at Sabarimala; former CM Antony says the veteran bureaucrat faced cruel criticism; BJP State president faults Congress government",
-        "fullText": "Thiruvananthapuram The untimely death of the Travancore Devaswom Board (TDB) K. Jayakumar has ignited an apparently vicious bout of tit-for-tat political mudslinging over whether the ruling Congress’s “animus” towards the previous government’s political appointee or the Left Democratic Front (LDF )’s “unjustified” criticism about the pilgrimage’s conduct caused the fatal heart attack that claimed the life of the veteran bureaucrat and critically acclaimed poet at Sabarimala late Sunday.\n\nJayakumar dies following collapse at Sabarimala storyline 1 Tributes pour in for K. Jayakumar Tributes pour in for K. Jayakumar Governor, CM, Leader of the Opposition and actors Mohanlal and Mammootty, among others, express condolence.\n\nCremation to be held at Santhi Kavadam electric crematorium in Thiruvananthapuram on Tuesday K. Jayakumar dies at 74, hours after reviewing Makaravilakku preparations K. Jayakumar dies at 74, hours after reviewing Makaravilakku preparations Travancore Devaswom Board president K.\n\nJayakumar passed away at the age of 74 after suffering a cardiac arrest while returning from Sabarimala on December 27. A former Chief Secretary of Keralam, Jayakumar was also a lyricist, painter and filmmaker who penned several popular Malayalam film songs. CPI(M) blames Keralam govt for TDB president’s death; Congress terms charges ‘political bankruptcy’ CPI(M) blames Keralam govt for TDB president’s death; Congress terms charges ‘political bankruptcy’ CPI(M) leaders Kadakampally Surendran and V.N.\n\nVasavan, both former Devaswom Ministers, allege that K. Jayakumar was under a lot of pressure from State govt which blamed him for the problems during Sabarimala pilgrimage. KPCC chief hits back at Left party News reports of an alleged rift between Jayakumar and Devasom Minister K.\n\nMuraleedharan over arrangements at Sabarimala for the Mandala puja season, LDF’s criticism of a lack of coordination among Ministers responsible for pilgrim welfare, and the Bharatiya Janata Party’s (BJP) alleged attempt to “single out” Jayakumar for the ills that befell Ayyappa devotees, including intractable traffic pile-ups and choking congestion at the Sannidhanam, set the political backdrop for the debate that dominated Monday’s news narratives.\n\n‘Online news channel’ Communist Party of India (Marxist) [CPI(M)] State secretary M.V. Govindan blamed Congress’s Ranni legislator Pazhakulam Madhu for sparking cyberattacks against Jayakumar by saying the TDB required an “efficient president untainted by corruption”. He also faulted a “communal hate-spewing online news channel courted by Congress leadership” for setting the anti-Jayakumar agenda later pursued by Sangh Parivar forces.\n\n45 deaths, 243 heart attacks this season: Why Sabarimala’s steep climbs and long queues are raising cardiac risks 45 deaths, 243 heart attacks this season: Why Sabarimala’s steep climbs and long queues are raising cardiac risks Data compiled by Keralam Health authorities indicate there have been 45 deaths at Sabarimala in 2025-2026 season, of which 44 were due to cardiac events, in addition to cardiac-related deaths along the forest route and at referral centres 45 deaths, 243 heart attacks this season: Why Sabarimala’s steep climbs and long queues are raising cardiac risks storyline 1 He said Mr.\n\nMadhu’s statement gave political ammunition to the BJP to march to Jayakumar’s house, occupied by his wife and 94-year-old mother, and celebrate the veteran administrator’s death by bursting crackers in Pathanamthitta district. Govindan also faulted the Health department for failing Jayakumar at Sabarimala.\n\nGovindan said the government did not bother to stop the character-assassination campaign against Jayakumar at the outset and deprived him of moral or administrative support out of spite because he was an LDF appointee. ‘Cruel criticism’ Congress leader and former Chief Minister A.K.\n\nAntony said Jayakumar faced unjustified, profoundly painful, and cruel criticism, often personal, as TDB president. “The vicious campaign against Jayakumar hastened his untimely death.",
+        "fullText": "",
         "category": "National",
         "source": "India Latest News: Top National Headlines Today & Breaking News",
         "link": "https://www.thehindu.com/news/national/kerala/political-blame-game-erupts-over-fatal-duress-faced-by-k-jayakumar/article71865698.ece",
@@ -6243,38 +6266,6 @@
         "videoUrl": "",
         "pubTimeMs": 1798483224000,
         "date": "Tue, 29 Dec 2026 00:10:24 +0530"
-      },
-      {
-        "id": "bc554ac734e4b3cc",
-        "title": "Look In Mirror: Mohammed Shami After Azam Khan's Attack Over Estranged Wife",
-        "description": "Azam Khan had sparked it off with his remarks about Mohammed Shami's ability to represent the community.",
-        "fullText": "",
-        "category": "National",
-        "source": "NDTV News Search Records Found 1000",
-        "link": "https://www.ndtv.com/india-news/look-in-mirror-mohammed-shami-after-azam-khans-attack-over-estranged-wife-12523678#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/34x85911g_azam-khan-shami_625x300_29_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "images": [
-          "https://c.ndtvimg.com/2026-12/34x85911g_azam-khan-shami_625x300_29_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798482988000,
-        "date": "Tue, 29 Dec 2026 00:06:28 +0530"
-      },
-      {
-        "id": "33a2ee5cfa513971",
-        "title": "Can't Withdraw Criminal Cases Merely On Government's Instructions: Supreme Court",
-        "description": "Section 321 of CrPC allows a public prosecutor in charge of a case to withdraw from the prosecution of any person, either generally or for specific offences, with the consent of the court.",
-        "fullText": "",
-        "category": "National",
-        "source": "NDTV News Search Records Found 1000",
-        "link": "https://www.ndtv.com/india-news/cant-withdraw-criminal-cases-merely-on-governments-instructions-supreme-court-12523176#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/3dpil788d_supreme-court_625x300_18_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "images": [
-          "https://c.ndtvimg.com/2026-12/3dpil788d_supreme-court_625x300_18_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798482951000,
-        "date": "Tue, 29 Dec 2026 00:05:51 +0530"
       }
     ],
     "World": [
