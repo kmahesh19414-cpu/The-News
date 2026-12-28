@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T21:25:15.029837+00:00",
+  "updatedAt": "2026-12-28T22:10:59.445879+00:00",
   "hi": {
     "Alwar": [
       {
@@ -481,10 +481,10 @@
         "imageUrl": "https://images10.gaadi.com/usedcar_image/5823608/original/7b8d736ef4a1e99ac72ab43c4b619cc6.jpeg",
         "images": [
           "https://images10.gaadi.com/usedcar_image/5823608/original/7b8d736ef4a1e99ac72ab43c4b619cc6.jpeg",
-          "https://images10.gaadi.com/usedcar_image/5811246/original/processed_476a03b7-538c-46c8-83dc-745443d423e9.jpg",
-          "https://images10.gaadi.com/usedcar_image/5800328/original/processed_65e835bd-1b39-4796-98f5-8c6d2d2733c5.jpg",
-          "https://images10.gaadi.com/usedcar_image/5583090/original/processed_01b18e74-9872-4de5-8cc4-1cb4447ac231.jpg",
-          "https://images10.gaadi.com/usedcar_image/5815600/original/9adf9a952649bbca0382c9ed60bd4700.JPG"
+          "https://images10.gaadi.com/usedcar_image/5783169/original/603df5720dbc71b8254759feacb71de4.jpeg",
+          "https://images10.gaadi.com/usedcar_image/5815600/original/9adf9a952649bbca0382c9ed60bd4700.JPG",
+          "https://images10.gaadi.com/usedcar_image/5822568/original/processed_c62d73f9-a398-4999-9500-b587d96bd5b2.jpg",
+          "https://images10.gaadi.com/usedcar_image/5583090/original/processed_01b18e74-9872-4de5-8cc4-1cb4447ac231.jpg"
         ],
         "videoUrl": "",
         "pubTimeMs": 1798412412000,
@@ -1007,20 +1007,6 @@
     ],
     "Rajasthan": [
       {
-        "id": "7bc1ec4067a4dbd5",
-        "title": "साइबर ठगी के मामले में राजस्थान पुलिस की कार्रवाई, गढ़वा से दो आरोपी गिरफ्तार",
-        "description": "",
-        "fullText": "",
-        "category": "Rajasthan",
-        "source": "Dainik Bhaskar",
-        "link": "https://www.bhaskar.com/local/jharkhand/garhwa/news/rajasthan-police-arrests-two-cyber-fraud-accused-from-garhwa-dbp-140111813.html",
-        "imageUrl": "",
-        "images": [],
-        "videoUrl": "",
-        "pubTimeMs": 1798488074000,
-        "date": "Mon, 28 Dec 2026 20:01:14 GMT"
-      },
-      {
         "id": "02b6ec8b6fbbded2",
         "title": "उदयपुर में महाराणा प्रताप की प्रतिमा खंडित, मायरा की गुफा में किसने पहुंचाया नुकसान? ग्रामीणों में आक्रोश",
         "description": "Udaipur Maharana Pratap Statue Vandalized: उदयपुर के मायरा की गुफा में महाराणा प्रताप की प्रतिमा असामाजिक तत्वों द्वारा खंडित किए जाने से ग्रामीणों में आक्रोश फैल गया है. पुलिस ने मामला दर्ज कर आरोपियों की तलाश शुरू कर दी है. ऐतिहासिक विवरणों के मुताबिक, 16वीं शताब्दी में मुगल सेना के साथ संघर्ष के दौरान महाराणा प्रताप ने इस प्राकृतिक गुफा को अपना सुरक्षित ठिकाना बनाया था. यहां हथियार और युद्ध की दूसरी सामग्री भी रखी जाती थी.",
@@ -1324,13 +1310,19 @@
         "id": "2fc04db66ca682c3",
         "title": "उदयपुर की खूबसूरती देखने उमड़े देशभर के पर्यटक, गणगौर घाट से फतेहसागर तक हर जगह दिख रही रौनक",
         "description": "Udaipur Tourism: झीलों की नगरी उदयपुर इन दिनों पर्यटकों से गुलजार है. गणगौर घाट, सिटी पैलेस, फतेहसागर और दूध तलाई पर सैलानियों की भारी भीड़ उमड़ रही है. पर्यटक झीलों और महलों की खूबसूरती को कैमरे में कैद कर रहे हैं. वहीं, शहर की सफाई व्यवस्था और बेहतर मैनेजमेंट की भी जमकर तारीफ कर रहे हैं.",
-        "fullText": "",
+        "fullText": "झीलों की नगरी उदयपुर इन दिनों पर्यटकों से गुलजार है. गणगौर घाट, सिटी पैलेस, फतेहसागर और दूध तलाई पर सैलानियों की भारी भीड़ उमड़ रही है. पर्यटक झीलों और महलों की खूबसूरती को कैमरे में कैद कर रहे हैं. वहीं, शहर की सफाई व्यवस्था और बेहतर मैनेजमेंट की भी जमकर तारीफ कर रहे हैं.\n\nUdaipur Tourism: झीलों की नगरी उदयपुर इन दिनों पर्यटकों से गुलजार है. गणगौर घाट, सिटी पैलेस, फतेहसागर और दूध तलाई पर सैलानियों की भारी भीड़ उमड़ रही है. पर्यटक झीलों और महलों की खूबसूरती को कैमरे में कैद कर रहे हैं. वहीं, शहर की सफाई व्यवस्था और बेहतर मैनेजमेंट की भी जमकर तारीफ कर रहे हैं.\n\nउदयपुर. झीलों की नगरी में इन दिनों पर्यटकों की भारी भीड़ देखने को मिल रही है. शहर के प्रमुख पर्यटन स्थलों पर सुबह से लेकर शाम तक सैलानियों की रौनक बनी हुई है. कोई झीलों के खूबसूरत नजारों को कैमरे में कैद कर रहा है तो कोई ऐतिहासिक इमारतों के सामने सेल्फी लेकर इन यादगार पलों को संजो रहा है. गणगौर घाट, सिटी पैलेस, फतेहसागर और दूध तलाई जैसे प्रमुख पर्यटन स्थल पर्यटकों से भरे नजर आ रहे हैं. कई जगहों पर पर्यटकों की आवाजाही इतनी ज्यादा है कि पूरे दिन चहल-पहल बनी हुई है. शहर के गणगौर घाट पर पर्यटकों की सबसे ज्यादा रौनक देखने को मिल रही है. यहां देश के अलग-अलग हिस्सों से आए सैलानी झील के किनारे बैठकर खूबसूरत नजारों का आनंद ले रहे हैं. वहीं, कई पर्यटक यहां की ऐतिहासिक इमारतों और झील के बैकग्राउंड में फोटो और सेल्फी लेते नजर आ रहे हैं. सिटी पैलेस में भी पर्यटकों की अच्छी खासी भीड़ है. यहां मेवाड़ के इतिहास और राजसी वास्तुकला को देखने के लिए बड़ी संख्या में लोग पहुंच रहे हैं. फतेहसागर झील पर भी पर्यटकों की आवाजाही लगातार बनी हुई है. झील के किनारे लोग परिवार और दोस्तों के साथ समय बिता रहे हैं. कोई बोटिंग का आनंद ले रहा है तो कोई झील के खूबसूरत नजारे के साथ तस्वीरें खिंचवा रहा है. इसी तरह दूध तलाई और आसपास के पर्यटन स्थलों पर भी सैलानियों की भीड़ देखने को मिल रही है. यहां से पिछोला झील और शहर का खूबसूरत नजारा पर्यटकों को खूब पसंद आ रहा है. सफाई और शहर के मैनेजमेंट की तारीफ उदयपुर घूमने आए पर्यटक यहां की खूबसूरती के साथ शहर की व्यवस्थाओं को लेकर भी अपनी राय रख रहे हैं. कई पर्यटक शहर की सफाई व्यवस्था से प्रभावित नजर आए. उनका कहना है कि पर्यटन स्थलों पर साफ-सफाई और शहर का मैनेजमेंट अच्छा है. घूमने के दौरान उन्हें कई जगहों पर बेहतर व्यवस्थाएं देखने को मिलीं. पर्यटकों का कहना है कि उदयपुर सिर्फ अपनी झीलों और महलों के लिए ही नहीं, बल्कि यहां के माहौल और व्यवस्थाओं के लिए भी खास है. हर कोने में दिख रही लेकसिटी की रौनक पर्यटकों की बढ़ती संख्या से शहर के पर्यटन स्थलों पर रौनक बढ़ गई है. होटल, रेस्टोरेंट और बाजारों में भी सैलानियों की आवाजाही देखने को मिल रही है. स्थानीय पर्यटन कारोबार से जुड़े लोगों के लिए भी यह अच्छा समय है. देश के अलग-अलग राज्यों से आए पर्यटक उदयपुर की खूबसूरती को अपने कैमरों में कैद कर रहे हैं. लेकसिटी इन दिनों पर्यटकों के रंग में रंगी नजर आ रही है. झीलों, महलों और ऐतिहासिक धरोहरों के बीच उमड़ती भीड़ बता रही है कि सैलानियों के बीच उदयपुर आज भी पसंदीदा पर्यटन स्थलों में शामिल है.",
         "category": "Rajasthan",
         "source": "राजस्थान News in Hindi, राजस्थान Latest News, राजस्थान News",
         "link": "https://hindi.news18.com/news/rajasthan/udaipur-udaipur-tourist-crowd-lake-city-gangaur-ghat-city-palace-fateh-sagar-local18-11091218.html",
-        "imageUrl": "",
-        "images": [],
-        "videoUrl": "",
+        "imageUrl": "https://media.nw18.com/media-assets/fvo4qi/eb4ddc80-376f-438a-b288-9bf1c0d230ae/6823378/videos/HYP_6823378_video_20261228_162338_1/720p-h264.mp4",
+        "images": [
+          "https://media.nw18.com/media-assets/fvo4qi/eb4ddc80-376f-438a-b288-9bf1c0d230ae/6823378/videos/HYP_6823378_video_20261228_162338_1/720p-h264.mp4",
+          "https://media.nw18.com/media-assets/fvo4qi/eb4ddc80-376f-438a-b288-9bf1c0d230ae/6823378/videos/HYP_6823378_video_20261228_162338_1/manifest.m3u8",
+          "https://hindi.news18.com/news/rajasthan/assets/images/monali.jpg",
+          "https://hindi.news18.com/",
+          "https://hindi.news18.com/news/nation/"
+        ],
+        "videoUrl": "https://media.nw18.com/media-assets/fvo4qi/eb4ddc80-376f-438a-b288-9bf1c0d230ae/6823378/videos/HYP_6823378_video_20261228_162338_1/720p-h264.mp4",
         "pubTimeMs": 1798457719000,
         "date": "Mon, 28 Dec 2026 17:05:19 +0530"
       },
@@ -1515,6 +1507,20 @@
         "videoUrl": "",
         "pubTimeMs": 1798442576000,
         "date": "Mon, 28 Dec 2026 12:52:56 +0530"
+      },
+      {
+        "id": "539652c67aac49b1",
+        "title": "कोटा: सात हांडी रेस्टोरेंट के मालिक ने खुद को गोली मारकर की आत्महत्या, पुलिस मौत के कारणों की जांच में जुटी",
+        "description": "कोटा के नयापुरा इलाके में हुई इस घटना से परिवार और आसपास के लोगों में शोक का माहौल है। सूचना मिलते ही पुलिस और अधिकारी अस्पताल पहुंचे।",
+        "fullText": "",
+        "category": "Rajasthan",
+        "source": "Latest And Breaking Hindi News Headlines, News In Hindi",
+        "link": "https://www.amarujala.com/rajasthan/kota-saat-handi-restaurant-owner-mohit-shah-suicide-case-2026-12-28",
+        "imageUrl": "",
+        "images": [],
+        "videoUrl": "",
+        "pubTimeMs": 1798441093000,
+        "date": "Mon, 28 Dec 2026 12:28:13 +0530"
       }
     ],
     "National": [
@@ -1551,8 +1557,63 @@
           "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/12/28/51878e25-07da-41e6-9320-13b1aac53914.png.webp"
         ],
         "videoUrl": "",
-        "pubTimeMs": 1798493115420,
+        "pubTimeMs": 1798495859809,
         "date": ""
+      },
+      {
+        "id": "bb1a9479c3bbff12",
+        "title": "पढ़ें 29 दिसंबर के मुख्य और ताजा समाचार",
+        "description": "Latest and Breaking News - Read today's latest and breaking news in hindi on Amarujala. यहां पढ़ें देश, दुनिया, खेल, मनोरंजन, धर्म, टेक्नोलॉजी, शिक्षा और आर्थिक जगत की खबरों का लाइव अपडेशन",
+        "fullText": "Latest and Breaking News - Read today's latest and breaking news in hindi on Amarujala. यहां पढ़ें देश, दुनिया, खेल, मनोरंजन, धर्म, टेक्नोलॉजी, शिक्षा और आर्थिक जगत की खबरों का लाइव अपडेशन",
+        "category": "National",
+        "source": "लाइव ब्रेकिंग न्यूज",
+        "link": "https://www.amarujala.com/live/india-news/latest-and-breaking-news-today-in-hindi-live-2026-12-29",
+        "imageUrl": "https://staticimg.amarujala.com/assets/images/2025/11/18/breaking-news-live_691c0b2ddafce.jpeg?w=1200&dpr=1.0",
+        "images": [
+          "https://staticimg.amarujala.com/assets/images/2025/11/18/breaking-news-live_691c0b2ddafce.jpeg?w=1200&dpr=1.0",
+          "https://staticimg.amarujala.com/assets/images/2021/04/15/live-story-desk_1618488062.jpeg",
+          "https://staticimg.amarujala.com/assets/images/2026/07/07/ram-temple-row-cong-accuses-bjp-rss-of-whitewashing-theft-says-pm-must-break-silence_8bbdf5b1ef6f41bd70f7627812f51105.jpeg",
+          "https://staticimg.amarujala.com/assets/images/4cplus/2026/12/29/atakaramanae-hatana-ka-abhayana-calya_b309a0b823cace5eb03ddc2f374984d6.jpeg"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798495213000,
+        "date": "Tue, 29 Dec 2026 03:30:13 +0530"
+      },
+      {
+        "id": "5427121f5772048a",
+        "title": "'धर्म के सच्चे योद्धा के सामने नतमस्तक हूं': संभाजी महाराज को 'गद्दार' कहने पर चौतरफा घिरे संजय राउत ने मांगी माफी",
+        "description": "Sanjay Raut Sambhaji News: महाराष्ट्र में छत्रपति संभाजी महाराज पर दिए कथित बयान को लेकर मचा सियासी तूफान थमने का नाम नहीं ले रहा है. भाजपा द्वारा 'गद्दार' टिप्पणी के आरोपों से घिरे शिवसेना (यूबीटी) नेता संजय राउत ने भले ही खेद जताया हो, लेकिन अपने आक्रामक तेवर बरकरार रखे हैं. राउत ने साफ कहा कि उन्होंने ऐसा कोई बयान दिया ही नहीं और वे झूठे विमर्श के बीच संभाजी महाराज के सामने नतमस्तक होते हैं.",
+        "fullText": "The Bharatiya Janata Party (BJP) accused Shiv Sena (UBT) leader Sanjay Raut on December 28 of calling Chhatrapati Sambhaji Maharaj a 'traitor'. Following this, Raut expressed regret, but also maintained that he had made no such statement. Raut accused the ruling party of Maharashtra of trying to divert attention from corruption allegations. In a social media post on Monday evening, Raut stated that he bows before Chhatrapati Sambhaji Maharaj, the son of Chhatrapati Shivaji महाराज and the second ruler of the Maratha Empire. He claimed that a 'false narrative' is being created on this matter. He said, \"Despite this, I bow before Chhatrapati Sambhaji Maharaj and express regret for a statement that I never even made.\" Rajya Sabha member Raut stated that Sambhaji Maharaj is revered by people like them who remain committed to their principles. He described the 17th-century ruler as a true warrior who fought for religion. Raut accused the BJP of attempting to divert attention from the public discontent regarding the government's functioning. He mentioned several cases of alleged corruption. He also referred to allegations related to tribal land, the proposed acquisition of 1,000 acres of land in Alibaug taluka, and an incident in the Konkan region involving BJP leader Ravindra Chavan's brother-in-law. Raut alleged that Chief Minister Devendra Fadnavis is protecting those involved in these cases. Earlier, BJP state spokesperson Navnath Ban accused Raut of insulting Sambhaji Maharaj. Ban had alleged that during a conversation with a journalist, Raut had mentioned historical figures including Maharana Pratap and Chhatrapati Sambhaji Maharaj, stating that traitors have existed in different eras of history. Retaliating to this, Raut posted on 'X' that he was speaking about those people who betrayed Sambhaji Maharaj. He wrote, \"There were traitors during the reign of Chhatrapati Shivaji Maharaj as well. Chhatrapati Shivaji Maharaj also had to fight traitors. There were such traitors who handed over Chhatrapati Sambhaji Maharaj to the Mughals. Today, the BJP is filled with such traitors. This is precisely what I said.\" Responding to journalists' questions on this controversy, Chief Minister Devendra Fadnavis, without naming Raut, said that anyone who calls Sambhaji Maharaj a traitor must apologize to Maharashtra. He stated, \"Calling Chhatrapati Sambhaji Maharaj a traitor is a betrayal of Maharashtra, the country, and the ideals of Chhatrapati Shivaji Maharaj. Maharashtra will not tolerate this. Maharashtra will never accept this. In my opinion, whoever has called Chhatrapati Sambhaji Maharaj a traitor must apologize to Maharashtra.\" Maratha reservation agitation leader Manoj Jarange also targeted Raut, asking whether he is a descendant of Siddi Jauhar, the commander of the Bijapur Sultanate and an opponent of Shivaji Maharaj. Jarange said, \"I have nothing to do with the BJP. But if anyone says such things about our king, we will teach them a lesson.\" Descendant of Chhatrapati Shivaji Maharaj and Maharashtra minister Shivendra Singh Bhosale termed Raut's alleged remark 'shameful' and demanded an apology from him.\n\nSanjay Raut Sambhaji News: महाराष्ट्र में छत्रपति संभाजी महाराज पर दिए कथित बयान को लेकर मचा सियासी तूफान थमने का नाम नहीं ले रहा है. भाजपा द्वारा 'गद्दार' टिप्पणी के आरोपों से घिरे शिवसेना (यूबीटी) नेता संजय राउत ने भले ही खेद जताया हो, लेकिन अपने आक्रामक तेवर बरकरार रखे हैं. राउत ने साफ कहा कि उन्होंने ऐसा कोई बयान दिया ही नहीं और वे झूठे विमर्श के बीच संभाजी महाराज के सामने नतमस्तक होते हैं.\n\nभारतीय जनता पार्टी (भाजपा) ने 28 दिसंबर को शिवसेना (उबाठा) नेता संजय राउत पर छत्रपति संभाजी महाराज को ‘गद्दार’ कहने का आरोप लगाया. इसके बाद राउत ने खेद जताया, लेकिन यह भी कहा कि उन्होंने ऐसा कोई बयान नहीं दिया था. राउत ने आरोप लगाया कि महाराष्ट्र की सत्तारूढ़ पार्टी भ्रष्टाचार के आरोपों से ध्यान भटकाना चाहती है. राउत ने सोमवार शाम को सोशल मीडिया पोस्ट में कहा कि वह छत्रपति शिवाजी महाराज के पुत्र और मराठा साम्राज्य के दूसरे शासक छत्रपति संभाजी महाराज के सामने नतमस्तक हैं. उन्होंने दावा किया कि इस मामले में एक ‘झूठा विमर्श’ खड़ा किया जा रहा है. उन्होंने कहा, “इसके बावजूद, मैं छत्रपति संभाजी महाराज के सामने नतमस्तक होकर उस बयान के लिए खेद जता रहा हूं, जो मैंने दिया ही नहीं.” राज्यसभा सदस्य राउत ने कहा कि संभाजी महाराज उन जैसे लोगों के लिए पूजनीय हैं, जो अपने सिद्धांतों के प्रति प्रतिबद्ध रहते हैं. उन्होंने 17वीं सदी के इस शासक को धर्म के लिए लड़ने वाला सच्चा योद्धा बताया. राउत ने भाजपा पर आरोप लगाया कि वह सरकार के कामकाज को लेकर जनता में व्याप्त असंतोष से ध्यान भटकाने की कोशिश कर रही है. उन्होंने कथित भ्रष्टाचार के कई मामलों का जिक्र किया. उन्होंने आदिवासियों की जमीन से जुड़े आरोपों, अलीबाग तालुका में 1,000 एकड़ जमीन के प्रस्तावित अधिग्रहण और कोंकण क्षेत्र में भाजपा नेता रवींद्र चव्हाण के साले से जुड़ी एक घटना का भी उल्लेख किया. राउत ने आरोप लगाया कि मुख्यमंत्री देवेंद्र फडणवीस इन मामलों में शामिल लोगों को बचा रहे हैं. इससे पहले, भाजपा के प्रदेश प्रवक्ता नवनाथ बन ने राउत पर संभाजी महाराज का अपमान करने का आरोप लगाया था. बन ने आरोप लगाया था कि एक पत्रकार से बातचीत के दौरान राउत ने महाराणा प्रताप और छत्रपति संभाजी महाराज सहित ऐतिहासिक हस्तियों का जिक्र करते हुए कहा था कि इतिहास के अलग-अलग दौर में गद्दार मौजूद रहे हैं. इस पर पलटवार करते हुए राउत ने ‘एक्स’ पर कहा कि वह उन लोगों की बात कर रहे थे, जिन्होंने संभाजी महाराज के साथ विश्वासघात किया था. उन्होंने लिखा, “छत्रपति शिवाजी महाराज के शासनकाल में भी गद्दार थे. छत्रपति शिवाजी महाराज को भी गद्दारों से लड़ना पड़ा था. ऐसे गद्दार थे जिन्होंने छत्रपति संभाजी महाराज को मुगलों के हवाले कर दिया था. आज भाजपा ऐसे ही गद्दारों से भरी हुई है. मैंने ठीक यही कहा है.” मुख्यमंत्री देवेंद्र फडणवीस ने इस विवाद पर पत्रकारों के सवालों का जवाब देते हुए राउत का नाम लिए बिना कहा कि संभाजी महाराज को गद्दार कहने वाले किसी भी व्यक्ति को महाराष्ट्र से माफी मांगनी चाहिए. उन्होंने कहा, “छत्रपति संभाजी महाराज को गद्दार कहना महाराष्ट्र, देश और छत्रपति शिवाजी महाराज के आदर्शों के साथ विश्वासघात है. महाराष्ट्र इसे बर्दाश्त नहीं करेगा. महाराष्ट्र इसे कभी स्वीकार नहीं करेगा. मेरी राय में, जिसने भी छत्रपति संभाजी महाराज को गद्दार कहा है, उसे महाराष्ट्र से माफी मांगनी चाहिए.” मराठा आरक्षण आंदोलन के नेता मनोज जरांगे ने भी राउत पर निशाना साधते हुए पूछा कि क्या वह बीजापुर सल्तनत के सेनापति और शिवाजी महाराज के विरोधी सिद्दी जौहर के वंशज हैं. जरांगे ने कहा, “मेरा भाजपा से कोई लेना-देना नहीं है. लेकिन अगर कोई हमारे राजा के बारे में ऐसी बातें करता है तो हम उसे सबक सिखाएंगे.” छत्रपति शिवाजी महाराज के वंशज एवं महाराष्ट्र के मंत्री शिवेंद्र सिंह भोसले ने राउत की कथित टिप्पणी को ‘शर्मनाक’ बताते हुए उनसे माफी की मांग की.\n\nछत्रपति संभाजी विवाद में संजय राउत ने माफी मांग ली है. (फाइल फोटो)",
+        "category": "National",
+        "source": "देश News in Hindi, देश Latest News, देश News",
+        "link": "https://hindi.news18.com/news/maharashtra/mumbai-i-bow-before-sambhaji-maharaj-sanjay-raut-apologize-using-traitor-11092004.html",
+        "imageUrl": "https://hindi.news18.com/",
+        "images": [
+          "https://hindi.news18.com/",
+          "https://hindi.news18.com/news/nation/",
+          "https://hindi.news18.com/cricket/",
+          "https://hindi.news18.com/world/",
+          "https://hindi.news18.com/news/entertainment/"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798494795000,
+        "date": "Tue, 29 Dec 2026 03:23:15 +0530"
+      },
+      {
+        "id": "20884385146acec2",
+        "title": "रेलवे विधेयक पर कांग्रेस ने सरकार को घेरा: बोली- लोकतंत्र का मजाक बना रही सरकार; इतनी जल्दबाजी क्यों?",
+        "description": "कांग्रेस ने रेलवे संशोधन विधेयक, 2026 को लेकर केंद्र सरकार पर निशाना साधा है। पार्टी ने आरोप लगाया कि सरकार इस विधेयक को जल्दबाजी में पारित कराने की कोशिश कर रही है। इससे संसद और भारतीय लोकतंत्र का मजाक बन रहा है।",
+        "fullText": "कांग्रेस ने रेलवे संशोधन विधेयक, 2026 को लेकर केंद्र सरकार पर निशाना साधा है। पार्टी ने आरोप लगाया कि सरकार इस विधेयक को जल्दबाजी में पारित कराने की कोशिश कर रही है। इससे संसद और भारतीय लोकतंत्र का मजाक बन रहा है।\n\nविधेयक पर चर्चा और इसे पारित कराने की प्रक्रिया के दौरान कांग्रेस ने राज्यसभा से वॉकआउट किया। सोमवार को राज्यसभा ने इस विधेयक को पारित कर दिया। इस विधेयक का मकसद यात्रियों और रेलवे की सुरक्षा बढ़ाना है।\n\nइसमें रेलवे की संपत्ति को नुकसान पहुंचाने और ट्रेनों से चादरें चुराने वालों के लिए सजा का प्रावधान भी है। विधेयक को लेकर कांग्रेस ने क्या सवाल उठाए? कांग्रेस महासचिव जयराम रमेश ने कहा कि रेल मंत्री का दावा है कि रेलवे संशोधन विधेयक, 2026 केवल बुलेट ट्रेन के लिए है।\n\nलेकिन विधेयक जिस तरह तैयार किया गया है, उससे कई सवाल उठते हैं। इसके असली मकसद को लेकर भी आशंकाएं हैं। उन्होंने संसद में इसे बुलेट ट्रेन की रफ्तार से पारित कराने की कोशिश पर सवाल उठाया।\n\nउन्होंने एक्स पर लिखा, 'इस विधेयक को आगे बढ़ाने के पीछे कौन है या क्या है? इसे इतनी तेजी से क्यों पारित कराया जा रहा है?' सरकार ने विधेयक का पहले जिक्र क्यों नहीं किया? जयराम रमेश ने एक अन्य पोस्ट में विधेयक को संसद में लाने के तरीके पर सवाल उठाए।\n\nउन्होंने कहा कि 20 दिसंबर, 2026 को मोदी सरकार ने सर्वदलीय बैठक में बताया था कि शीतकालीन सत्र में आठ विधेयक पेश किए जाएंगे। लेकिन इन आठ विधेयकों में रेलवे संशोधन विधेयक, 2026 शामिल नहीं था। उन्होंने कहा, '28 दिसंबर, 2026 को अचानक रेलवे संशोधन विधेयक, 2026 राज्यसभा में पेश कर दिया गया।\n\nइसे केंद्रीय मंत्रिमंडल ने सिर्फ चार दिन पहले मंजूरी दी थी'। रमेश ने कहा कि कांग्रेस ने इस विधेयक को रेलवे की स्थायी समिति के पास भेजने की मांग की थी। समिति में इसकी विस्तार से जांच जरूरी थी।\n\nराज्यसभा में विपक्ष के नेता ने भी सभापति को पत्र लिखकर यह मांग की थी। उन्होंने कहा, 'इसके बावजूद विधेयक को चर्चा के लिए लिया गया। असल में इसे जबरन पारित कराने की कोशिश हुई।\n\nइसके विरोध में कांग्रेस ने सदन से वॉकआउट किया'। रेलवे के निजीकरण की साजिश रची गई: पवन खेड़ा कांग्रेस नेता पवन खेड़ा ने आरोप लगाया कि यह रेलवे को निजी कंपनियों के हाथों में सौंपने की पिछली दरवाजे से रची गई साजिश है। उन्होंने कहा, हम इसका विरोध करते हैं।\n\nइसी वजह से हमने सदन से वॉकआउट किया। माझी ने जताया भरोसा, विपक्ष ने सरकार को घेरा खेड़ा ने कहा कि रेलवे देश और देश के लोगों की संपत्ति है। यह किसी मंत्री की निजी संपत्ति नहीं है।\n\nउन्होंने आरोप लगाया कि भाजपा सरकार लोगों की भावनाओं से खिलवाड़ कर रही है। उन्होंने सरकार से भरोसा देने की मांग की। कहा कि रेलवे की एक इंच जमीन या संपत्ति का भी निजीकरण नहीं होना चाहिए।\n\nकांग्रेस ने विधेयक को कहां भेजने की मांग की? बाद में कांग्रेस के राज्यसभा सांसद मंसूर अली खान ने भी इस मुद्दे पर बात की। उन्होंने बताया कि रेलवे संशोधन विधेयक पेश होने पर पार्टी के सांसद सदन से बाहर चले गए थे।\n\nउन्होंने कहा कि विपक्ष के नेता मल्लिकार्जुन खरगे ने सभापति को पत्र लिखा था। इसमें विधेयक को जल्दबाजी में पास कराने की सरकार की कोशिश पर सवाल उठाए गए थे। मंसूर अली खान ने कहा, 'इस विधेयक को स्थायी समिति, प्रवर समिति या संयुक्त संसदीय समिति के पास भेजा जाना चाहिए।",
+        "category": "National",
+        "source": "Latest And Breaking Hindi News Headlines, News In Hindi",
+        "link": "https://www.amarujala.com/india-news/govt-trying-to-bulldoze-railways-amendment-bill-alleges-congress-2026-12-29",
+        "imageUrl": "https://staticimg.amarujala.com/assets/images/2026/07/07/ram-temple-row-cong-accuses-bjp-rss-of-whitewashing-theft-says-pm-must-break-silence_8bbdf5b1ef6f41bd70f7627812f51105.jpeg?w=1200&dpr=1.0",
+        "images": [
+          "https://staticimg.amarujala.com/assets/images/2026/07/07/ram-temple-row-cong-accuses-bjp-rss-of-whitewashing-theft-says-pm-must-break-silence_8bbdf5b1ef6f41bd70f7627812f51105.jpeg?w=1200&dpr=1.0"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798494186000,
+        "date": "Tue, 29 Dec 2026 03:13:06 +0530"
       },
       {
         "id": "50112d0b3929d229",
@@ -1569,25 +1630,6 @@
         "videoUrl": "",
         "pubTimeMs": 1798492609000,
         "date": "Tue, 29 Dec 2026 02:46:49 +0530"
-      },
-      {
-        "id": "bb1a9479c3bbff12",
-        "title": "पढ़ें 29 दिसंबर के मुख्य और ताजा समाचार",
-        "description": "Latest and Breaking News - Read today's latest and breaking news in hindi on Amarujala. यहां पढ़ें देश, दुनिया, खेल, मनोरंजन, धर्म, टेक्नोलॉजी, शिक्षा और आर्थिक जगत की खबरों का लाइव अपडेशन",
-        "fullText": "Latest and Breaking News - Read today's latest and breaking news in hindi on Amarujala. यहां पढ़ें देश, दुनिया, खेल, मनोरंजन, धर्म, टेक्नोलॉजी, शिक्षा और आर्थिक जगत की खबरों का लाइव अपडेशन",
-        "category": "National",
-        "source": "लाइव ब्रेकिंग न्यूज",
-        "link": "https://www.amarujala.com/live/india-news/latest-and-breaking-news-today-in-hindi-live-2026-12-29",
-        "imageUrl": "https://staticimg.amarujala.com/assets/images/2025/11/18/breaking-news-live_691c0b2ddafce.jpeg?w=1200&dpr=1.0",
-        "images": [
-          "https://staticimg.amarujala.com/assets/images/2025/11/18/breaking-news-live_691c0b2ddafce.jpeg?w=1200&dpr=1.0",
-          "https://staticimg.amarujala.com/assets/images/2021/04/15/live-story-desk_1618488062.jpeg",
-          "https://staticimg.amarujala.com/assets/images/4cplus/2026/12/29/kavayatara-aja-mallka-ka-mal-samamana_4d0a563e4e8514943e743af0d94dc1b2.jpeg",
-          "https://staticimg.amarujala.com/assets/images/4cplus/2026/12/29/lvava_6b1c40ecaa251c259d8c75c724ab6c3b.jpeg"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798491614000,
-        "date": "Tue, 29 Dec 2026 02:30:14 +0530"
       },
       {
         "id": "e56ea792dbcd4317",
@@ -1779,17 +1821,13 @@
         "id": "0e563d765850ea16",
         "title": "मेजर करमजीत कौर ने मौत को मात देकर रचा इतिहास, मिलिट्री नर्सिंग ऑफिसर की रोंगटे खड़े कर देने वाली कहानी",
         "description": "भारतीय सेना की मिलिट्री नर्सिंग ऑफिसर मेजर करमजीत कौर ने 'समुद्र प्रदक्षिणा' अभियान के तहत IASV त्रिवेणी पर 314 दिनों तक 4 महासागरों का सफर तय किया. जानिए कैसे उन्होंने 110 किमी/घंटा की तूफानी हवाओं और मौत के मुंह से निकलकर दुनिया के सामने नारी शक्ति का इतिहास रचा.",
-        "fullText": "भारतीय सेना की मेजर करमजीत कौर रंधावा अपने परिवार की पहली सदस्य हैं जिन्होंने फौज की वर्दी पहनी. पेशे से भारतीय सेना की मिलिट्री नर्सिंग सर्विस की अधिकारी होने के बावजूद, उनके मन में हमेशा कुछ हटकर और रोमांचक करने की ललक थी. इसी जुनून ने उन्हें दुनिया के पहले 'ट्राई-सर्विस ऑल-वुमन सर्कम नेविगेशन' अभियान यानी 'समुद्र प्रदक्षिणा' का हिस्सा बनाया, ज‍िसमें उन्‍होंने मौत को मात देकर इत‍िहास रच दिया.\n\n27 दिसंबर 2026 को डीडी न्‍यूज ने अपने सोशल मीड‍िया प्‍लेटफार्म पर करमजीत कौर रंधावा के इंटरव्‍यू का वीड‍ियो शेयर क‍िया है.स्वदेशी बोट IASV त्रिवेणी और 314 दिनों का महासफरडीडी न्‍यूज के अनुसार मुंबई से शुरू हुए इस ऐतिहासिक सफर में भारतीय थलसेना, नौसेना और वायुसेना की 9 महिला अधिकारियों की टीम शामिल थी, जिसमें एक समय पर 6 महिलाएं IASV त्रिवेणी पर सवार रहती थीं.\n\nपुडुचेरी में बनी यह 15 मीटर लंबी और 5 मीटर चौड़ी स्वदेशी बोट पूरी तरह हवा के सहारे चलती थी. 314 दिनों के इस कठिन सफर में टीम ने 4 महासागरों और तीनों 'ग्रेट केप्स' (केप लीउविन, केप हॉर्न और केप ऑफ गुड होप) को पार किया. न्यूजीलैंड से अर्जेंटीना के ब्यूनस आयर्स तक का 75 दिनों का सफर सबसे लंबा था, जब चारों तरफ सिर्फ असीम समंदर था और दूर-दूर तक कोई दूसरा जहाज नहीं.&nbsp;#Tejasvini | How did a team of women officers from the Indian Armed Forces overcome challenges to complete a historic 314-day circumnavigation expedition?\n\nMajor Karamjeet Kaur Randhawa, Indian Army, Discusses. Watch Full Program: @DefProdnIndia @indiannavy @adgpi @MamtaDdnews #TejasviniOnDD @MamtaDdnews #MajorKaramjeetKaur #IndianNavy #NariShakti— DD News (@DDNewslive) December 27, 2026जब मौत से हुआ आमना-सामना: 45 डिग्री झुकी बोटअंटार्कटिका के करीब 57 डिग्री साउथ में उन्होंने 5 से 10 मीटर ऊंची लहरों और 110 किमी प्रति घंटे से ज्यादा की रफ्तार वाली तूफानी हवाओं का सामना किया.\n\nतस्मानिया के पास एक रात सबसे भयानक मोड़ आया, जब बोट का सबसे बड़ा 'जिनोवा सेल' फट गया और बोट 45 डिग्री तक झुक गई. मेजर करमजीत और एयरफोर्स की स्क्वाड्रन लीडर श्रद्धा पानी में फिसल गईं और बस एक रेलिंग के सहारे लटकी रहीं. किसी तरह जान बचाकर वे वापस बोट पर लौटीं.\n\nदोनों फूट-फूटकर रोने लगीं, लेकिन अगले ही पल हिम्मत जुटाकर वापस उसी खतरनाक जगह गईं और सेल को सुरक्षित किया.&nbsp;Related storiesबर्फ का कहर! कश्मीर में हिमस्खलन में 4 जवान शहीद, चार दिनों में 18 लोगों की मौत; सोनमर्ग में 13 एवलांचIAS इशिता किशोर को योगी सरकार का बड़ा तोहफा! तीसरे प्रयास में बनीं UPSC टॉपर, अब मिला प्रमोशनपंजाब में ASI की हत्या के पीछे पाकिस्तान का हाथ?\n\nजांच में ISI और आतंकी संगठन TTH से जुड़े तारहनुमान चालीसा और 5 मिनट की कॉल ने दिया मानसिक संबलएक नर्सिंग ऑफिसर होने के नाते पूरी टीम की सेहत की जिम्मेदारी भी उन्हीं पर थी. शुरुआती तीन दिनों तक सी-सिकनेस के कारण सभी लगातार उल्टियां करती रहीं. मानसिक तनाव से बचने के लिए टीम हर शाम 6 बजे एक साथ बैठकर हनुमान चालीसा सुनती, गाने बजाती और हर 3-4 दिन में घर पर सिर्फ 5 मिनट की सैटेलाइट कॉल से अपनों का हालचाल लेती.&nbsp;डर पर जीत और देश की बेटियों के लिए संदेशइस अभियान से पहले मेजर करमजीत को तैरना भी नहीं आता था और ऊंचाई से डर लगता था.\n\nलेकिन इसी सफर में उन्होंने तैराकी सीखी और दुनिया के सबसे खतरनाक 'ड्रेक पैसेज' में केप हॉर्न के पास 22 मीटर ऊंचे मास्ट पर चढ़कर रिपेयरिंग भी की. आज वे देश की हर बेटी को यही संदेश देती हैं कि अपने फैसले खुद लें और साहस के साथ मेहनत करें, क्योंकि हिम्मत के आगे कोई भी सीमा बाधा नहीं बन सकती.&nbsp;Related Video34:59क्या बोलकर बॉर्डर से रोते-रोते क्यों लौटीं हसीना?Read More &gt; 26:10बॉर्डर पर आमने-सामने आए हसीना के विरोधी और समर्थक..Read More &gt; 8:4327 में कैसे रेस जीतेंगे Rahul-AkhileshRead More &gt;",
+        "fullText": "",
         "category": "National",
         "source": "NDTV India",
         "link": "https://ndtv.in/career/major-karamjeet-kaur-samudra-pradakshina-iasv-triveni-314-days-sea-voyage-story-12523621#publisher=newsstand",
         "imageUrl": "https://c.ndtvimg.com/2026-12/pjjpy0qp6_major-karamjeet-kaur-samudra-pradakshina-iasv-triveni-314-days-sea-voyage-story_625x300_28_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
         "images": [
-          "https://c.ndtvimg.com/2026-12/pjjpy0qp6_major-karamjeet-kaur-samudra-pradakshina-iasv-triveni-314-days-sea-voyage-story_625x300_28_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-          "https://c.ndtvimg.com/2026-12/ximvmgwid_india_625x300_28_December_26.png?im=FeatureCrop,algorithm=dnn,width=240,height=135",
-          "https://c.ndtvimg.com/2026-12/bik5esv8p_ias-ishita-kishore-promotion_625x300_28_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=240,height=135",
-          "https://c.ndtvimg.com/2026-12/xv8fqpu5t_punjab-police_625x300_28_December_26.png?im=FeatureCrop,algorithm=dnn,width=240,height=135",
-          "https://c.ndtvimg.com/dmx-images/video/images/vod/medium/2026-12/1217453_maxresdefault.jpg"
+          "https://c.ndtvimg.com/2026-12/pjjpy0qp6_major-karamjeet-kaur-samudra-pradakshina-iasv-triveni-314-days-sea-voyage-story_625x300_28_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
         ],
         "videoUrl": "",
         "pubTimeMs": 1798481260000,
@@ -1799,16 +1837,13 @@
         "id": "d8b1f11f20bc8178",
         "title": "मणिपुर में नगा समुदाय के लोगों पर अंधाधुंध फायरिंग, 7 की मौत, उग्रवादियों पर हमले का शक",
         "description": "मणिपुर के कामजोंग जिले में सोमवार शाम संदिग्ध उग्रवादियों की गोलीबारी में नगा समुदाय के सात लोगों की मौत हो गई. अधिकारियों के मुताबिक, यह घटना जिला मुख्यालय से करीब 17 किलोमीटर दूर चाहोंग खुनू जंक्शन के पास हुई.",
-        "fullText": "मणिपुर के कामजोंग जिले में सोमवार शाम संदिग्ध उग्रवादियों द्वारा कथित तौर पर वाहनों पर गोलीबारी किए जाने से उनमें सवार नगा समुदाय के सात लोगों की मौत हो गई और एक अन्य घायल हो गया. अधिकारियों ने बताया कि हमला जिला मुख्यालय से करीब 17 किलोमीटर दूर चाहोंग खुनू जंक्शन के पास हुआ. अधिकारियों के अनुसार, घायल व्यक्ति किसी तरह बचकर निकलने में सफल रहा और उसका जिला मुख्यालय में इलाज किया जा रहा है.खबरों की दुनिया से जुड़ा कोई भी सवाल पूछिए यहां और पाएं सबसे भरोसेमंद जवाबक्या हुआ था?तंगखुल नगा लॉन्ग (कार्य समिति) ने एक बयान में कहा कि मृतकों में नागरिक संगठन (सीएसओ) के चार नेता, एक छात्र कार्यकर्ता और दो नगा ग्राम रक्षक शामिल हैं.\n\nबयान के अनुसार, संगठन के सदस्य कामजोंग-चैट्रिक मार्ग पर दो वाहनों में सवार होकर कथित तौर पर निगरानी अभियान पर जा रहे थे, तभी उनके वाहनों पर गोलीबारी की गई. मृतकों की पहचान ए एस रक्मिंगम, वुंगरेइंगम काशुंग, वोर्यार बुंगपादांग, शोकमुंग शिमरे, नगासोरिन शाइजा, वोर्रेइसो राइखान और युइमी जमांग के रूप में हुई है.बताया जा रहा है कि तंगखुल नागा इलाकों में कथित उग्रवादी गतिविधियों की खबरों के बाद यह टीम निगरानी मिशन पर थी, तभी यह घटना घटी.\n\nTNL के अनुसार टीम के दो अन्य सदस्य गोली लगने से घायल हो गए हैं.मृतकों की लिस्टए.एस. राकमिंगम, तंगखुल नागा लॉन्ग फुंगवा (हुंगपुंग).वुंगरेइंगम काशुंग, TKS (हुनफुन) के पूर्व सामाजिक और सांस्कृतिक सचिव.वोरयार बुंगपाडांग, कामजोंग कतमनाओ लॉन्ग (निंगथी) के अध्यक्ष.शोकमुंग शिमराय, निंगथी कतमनाओ लॉन्ग (निंगथी) के अध्यक्ष.न्गासोरिन शाइजा, छात्र कार्यकर्ता (माकू).होररेइसो रायखान — NVG (तालुई).युइमी जामांग,&nbsp; NVG (चैट्रिक).TNL की वर्किंग कमिटी ने इस घटना की कड़ी निंदा की है.\n\nकमिटी ने इस हमले को एक कायरतापूर्ण कृत्य बताया और सिविल सोसाइटी नेताओं, छात्र कार्यकर्ता तथा ग्राम स्वयंसेवकों की हत्या की कड़ी आलोचना की है. संगठन ने इलाके में सुरक्षा व्यवस्था पर भी सवाल उठाए हैं. उसका आरोप है कि जंक्शन के पास असम राइफल्स के कैंप और चेकपॉइंट की मौजूदगी से इस घटना में उनकी मिलीभगत होने की आशंका पैदा होती है.\n\nसंगठन ने यह भी दावा किया कि सुरक्षा बलों की जानकारी या मदद के बिना ऐसा हमला नहीं हो सकता था.सुरक्षा बलों पर लगाए गए इन आरोपों और घात लगाकर किए गए इस हमले के लिए जिम्मेदार लोगों की पहचान की पुष्टि जारी किए गए बयान के आधार पर स्वतंत्र रूप से नहीं हो सकी है.Related storiesमणिपुर हिंसा के तीन साल बाद भी राहत शिविरों में कट रही जिंदगी, क्रिसमस पर घर की यादों और अपनों के दर्द में डूबमणिपुर में महिला की हत्या और घरों में आगजनी का मामला, NIA ने UNLF के सदस्य को किया गिरफ्तारकुकी नेशनल फ्रंट के कैडरों ने मणिपुर CM के काफिले पर किया था हमला, NIA ने दाखिल की चार्जशीट",
+        "fullText": "",
         "category": "National",
         "source": "NDTV India",
         "link": "https://ndtv.in/india/manipur-violence-7-naga-community-members-killed-in-suspected-militant-attack-in-kamjong-12523616#publisher=newsstand",
         "imageUrl": "https://c.ndtvimg.com/2026-12/j37hvi6lq_manipur-news_625x300_28_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
         "images": [
-          "https://c.ndtvimg.com/2026-12/j37hvi6lq_manipur-news_625x300_28_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-          "https://c.ndtvimg.com/2026-12/d2j5duysr_delhi_625x300_24_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=240,height=135",
-          "https://c.ndtvimg.com/2026-12/64pzhd4o1_delhi_625x300_19_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=240,height=135",
-          "https://c.ndtvimg.com/2024-06/5msg6lho_jiribam_625x300_08_June_24.jpeg?im=FeatureCrop,algorithm=dnn,width=240,height=135"
+          "https://c.ndtvimg.com/2026-12/j37hvi6lq_manipur-news_625x300_28_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
         ],
         "videoUrl": "",
         "pubTimeMs": 1798481179000,
@@ -2001,34 +2036,6 @@
         "videoUrl": "",
         "pubTimeMs": 1798477751000,
         "date": "Mon, 28 Dec 2026 22:39:11 +0530"
-      },
-      {
-        "id": "f1451761218a2cf4",
-        "title": "कटरा से जैसे ही रवाना हुई 45000 भक्तों की भीड़, रोक दी गई माता वैष्णो देवी यात्रा; जानें कब खुलेगा रास्ता",
-        "description": "Katra Vaishno Devi Yatra: कटरा में माता वैष्णो देवी के दर्शन के लिए उमड़े आस्था के महासैलाब को देखते हुए श्राइन बोर्ड ने बड़ा फैसला लिया है. सोमवार को करीब 45 हजार श्रद्धालुओं को दरबार की ओर रवाना करने के बाद अब भीड़ को काबू करने के लिए यात्रा 29 दिसंबर की सुबह 5 बजे तक स्थगित कर दी गई है. यात्रा रुकने के ऐलान से कटरा में श्रद्धालुओं की भारी नाराजगी देखने को मिली.",
-        "fullText": "",
-        "category": "National",
-        "source": "देश News in Hindi, देश Latest News, देश News",
-        "link": "https://hindi.news18.com/news/nation/katra-45000-devotees-crowd-mata-vaishno-devi-yatra-halted-latest-update-for-vaishno-devi-registration-11091554.html",
-        "imageUrl": "",
-        "images": [],
-        "videoUrl": "",
-        "pubTimeMs": 1798477743000,
-        "date": "Mon, 28 Dec 2026 22:39:03 +0530"
-      },
-      {
-        "id": "75a294b4011706da",
-        "title": "कब्र से बाहर निकाला जाएगा रुबेल शेख का शव? सीलबंद लिफाफा खोलेगा सच... कलकत्ता हाईकोर्ट पर सबकी नजर",
-        "description": "Rubel Sheikh Encounter Case: नदिया में ट्रक ड्राइवर रुबेल शेख के कथित एनकाउंटर का मामला अब और भी गर्मा गया है. कलकत्ता हाईकोर्ट की खंडपीठ ने फैसला सुनाते हुए सिंगल बेंच के उस आदेश को रद्द कर दिया, जिसमें दूसरे पोस्टमार्टम की मांग ठुकरा दी गई थी. जस्टिस रीतोब्रतो कुमार मित्रा और जस्टिस सुदीब देब की पीठ ने राज्य सरकार को 30 दिसंबर तक शेख की पोस्टमार्टम रिपोर्ट सीलबंद लिफाफे में पेश करने का निर्देश दिया है.",
-        "fullText": "",
-        "category": "National",
-        "source": "देश News in Hindi, देश Latest News, देश News",
-        "link": "https://hindi.news18.com/news/nation/rubel-sheikh-body-exhumed-sealed-envelope-reveal-truth-all-eyes-on-calcutta-high-court-11091834.html",
-        "imageUrl": "",
-        "images": [],
-        "videoUrl": "",
-        "pubTimeMs": 1798477617000,
-        "date": "Mon, 28 Dec 2026 22:36:57 +0530"
       }
     ],
     "World": [
@@ -2068,10 +2075,26 @@
         "date": "Tue, 29 Dec 2026 12:32:35 +0530"
       },
       {
+        "id": "0380e9592ab7bcaf",
+        "title": "नाइजीरिया: दो गांवों पर बंदूकधारियों का हमला, 18 लोगों की मौत; पांच घंटे तक क्यों नहीं पहुंची सेना?",
+        "description": "नाइजीरिया के उत्तर-पश्चिमी इलाके में बंदूकधारियों ने हमला किया। इसमें कम से कम 18 लोगों की मौत हो गई। स्थानीय सांसद और लोगों ने सोमवार को यह जानकारी दी।",
+        "fullText": "नाइजीरिया के उत्तर-पश्चिमी इलाके में बंदूकधारियों ने हमला किया। इसमें कम से कम 18 लोगों की मौत हो गई। स्थानीय सांसद और लोगों ने सोमवार को यह जानकारी दी।\n\nइस इलाके में हथियारबंद गुटों के हमले, हिंसा और अपहरण की घटनाएं होती रहती हैं। यह हमला रविवार को जमफारा राज्य के बुक्कुयुम इलाके में हुआ। सांसद हमीसू फारू ने समाचार एजेंसी एसोसिएटेड प्रेस को बताया कि बंदूकधारी कई घंटों तक हमला करते रहे।\n\nउन्होंने कहा कि सोमवार तक इलाके में शांति लौट आई थी। हमलावरों ने किन गांवों को बनाया निशाना? स्थानीय निवासी हबीबू तकवास के मुताबिक, हमलावरों ने पहले वावर इचे समुदाय पर हमला करने की कोशिश की।\n\nलेकिन वहां के लोगों ने उनका मुकाबला किया। इसके बाद हमलावर पीछे हट गए। फिर उन्होंने पास के छोटे गांव तुंगर सक्के को निशाना बनाया।\n\nतकवास ने बताया कि हमले में मारे गए लोगों को सोमवार को दफनाया गया। उन्होंने कहा, 'कई लोग घायल भी हुए हैं। इनमें ज्यादातर महिलाएं हैं।\n\nउन्हें अस्पतालों में भर्ती कराया गया है'। एक अन्य स्थानीय निवासी बशीर मुहम्मद ने बताया कि रविवार दोपहर शुरू हुई हिंसा करीब पांच घंटे तक चली। नाइजीरिया की सेना के जवानों के पहुंचने के बाद ही हमलावर रुके।\n\nसेना ने मौके पर पहुंचकर कार्रवाई की। मुहम्मद ने कहा, 'कई घरों को जला दिया गया। कुछ लोगों को घरों के अंदर ही जला दिया गया'।\n\nराज्य सरकार के अधिकारियों, पुलिस और सेना ने इस हमले पर तुरंत कोई जवाब नहीं दिया। उसमें 24 लोगों की मौत हुई थी। नाइजीरिया का उत्तरी इलाका ज्यादातर ग्रामीण है।\n\nयहां लंबे समय से हिंसा की घटनाएं होती रही हैं। इस इलाके में बोको हराम जैसे इस्लामी चरमपंथी गुट भी हमले करते हैं। इस्लामिक स्टेट से जुड़ा एक गुट भी सक्रिय है।\n\nइसे इस्लामिक स्टेट वेस्ट अफ्रीका प्रोविंस (आईएसडब्ल्यूएपी) कहा जाता है। इसके अलावा कई हथियारबंद गुट भी यहां सक्रिय हैं। सुरक्षा बलों पर काम का दबाव बहुत ज्यादा है।\n\nऐसे में इन गुटों पर लगाम लगाना मुश्किल हो रहा है।",
+        "category": "World",
+        "source": "Latest And Breaking Hindi News Headlines, News In Hindi",
+        "link": "https://www.amarujala.com/world/gunmen-attack-in-northwestern-nigeria-several-killed-lawmaker-and-residents-say-2026-12-29",
+        "imageUrl": "https://staticimg.amarujala.com/assets/images/2026/02/23/nigeria_4398b837e6b1ac22b0bb4b05b6c74dac.jpeg?w=1200&dpr=1.0",
+        "images": [
+          "https://staticimg.amarujala.com/assets/images/2026/02/23/nigeria_4398b837e6b1ac22b0bb4b05b6c74dac.jpeg?w=1200&dpr=1.0"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798495344000,
+        "date": "Tue, 29 Dec 2026 03:32:24 +0530"
+      },
+      {
         "id": "5e03e40c2e9286ec",
-        "title": "ऐसा फिर नहीं होगा... फिनलैंड में रूसी मिसाइल को लेकर पुतिन ने मान ली गलती, लेकिन NATO देशों में छाई बेचैनी",
+        "title": "ऐसा फिर नहीं होगा... फिनलैंड में रूसी मिसाइल को लेकर पुतिन ने मान ली गलती, लेकिन NATO देशों की उड़ गई नींद",
         "description": "Russian Missile in Finland: फिनलैंड के लड़ाकू विमानों ने अपने हवाई क्षेत्र में घुसी एक रूसी क्रूज मिसाइल को मार गिराया था, जिसकी पुष्टि अब खुद राष्ट्रपति व्लादिमीर पुतिन ने की है. फिनलैंड के राष्ट्रपति अलेक्जेंडर स्टब से फोन पर हुई बातचीत के बाद पुतिन ने इसे 'अनजाने में' हुई घटना और 'तकनीकी खराबी' का नतीजा बताया. उन्होंने इस मामले की जांच कराने और भविष्य में ऐसी गलती दोबारा न होने का आश्वासन दिया है.",
-        "fullText": "Russian President Vladimir Putin confirmed on December 28 that a Russian cruise missile entered Finnish airspace last week, which was an 'unintentional' incident. Speaking to journalists after a phone conversation with Finnish President Alexander Stubb, Putin stated that the missile crossed into Finland due to a 'technical malfunction'. He promised that Russia will investigate the incident and 'make every possible effort to ensure that such incidents do not happen again in the future.' Finnish fighter jets shot down the missile over a forested area on December 23. This incident has deepened Europe's concerns regarding Russia's ambitions on the European continent. Finland joined NATO in 2023 after decades of military non-alignment.\n\nRussian Missile in Finland: फिनलैंड के लड़ाकू विमानों ने अपने हवाई क्षेत्र में घुसी एक रूसी क्रूज मिसाइल को मार गिराया था, जिसकी पुष्टि अब खुद राष्ट्रपति व्लादिमीर पुतिन ने की है. फिनलैंड के राष्ट्रपति अलेक्जेंडर स्टब से फोन पर हुई बातचीत के बाद पुतिन ने इसे 'अनजाने में' हुई घटना और 'तकनीकी खराबी' का नतीजा बताया. उन्होंने इस मामले की जांच कराने और भविष्य में ऐसी गलती दोबारा न होने का आश्वासन दिया है.\n\nरूस के राष्ट्रपति व्लादिमीर पुतिन ने 28 दिसंबर को इस बात की पुष्टि की कि पिछले सप्ताह एक रूसी क्रूज़ मिसाइल फिनलैंड के हवाई क्षेत्र में चली गई थी, जो एक ‘अनजाने में’ हुई घटना थी. पुतिन ने फिनलैंड के राष्ट्रपति अलेक्ज़ेंडर स्टब के साथ फ़ोन पर बातचीत के बाद पत्रकारों से बात की और कहा कि यह मिसाइल ‘तकनीकी खराबी’ के कारण फिनलैंड में चली गई थी. उन्होंने वादा किया कि रूस इस घटना की जांच करेगा और ‘भविष्य में ऐसी घटनाएं दोबारा न हों, इसके लिए हर संभव प्रयास करेगा.’ फिनलैंड के लड़ाकू जेट विमानों ने 23 दिसंबर को एक जंगली क्षेत्र के ऊपर इस मिसाइल को मार गिराया. इस घटना ने यूरोपीय महाद्वीप पर रूस की महत्वाकांक्षाओं को लेकर यूरोप की चिंताओं को और गहरा कर दिया. फिनलैंड दशकों की सैन्य गुटनिरपेक्षता के बाद 2023 में नाटो में शामिल हुआ था.\n\nव्लादिमीर पुतिन ने रूसी मिसाइल के फिनलैंड की तरफ जाने को अनजाने में हुई घटना बताया. (फाइल फोटो)",
+        "fullText": "Russian President Vladimir Putin confirmed on December 28 that a Russian cruise missile drifted into Finland's airspace last week, describing it as an 'unintentional' incident. Speaking to reporters following a phone conversation with Finnish President Alexander Stubb, Putin stated that the missile strayed into Finland due to a 'technical malfunction.' He promised that Russia would investigate the incident and 'make every possible effort to ensure such incidents do not recur in the future.' Finnish fighter jets shot down the missile over a forested area on December 23. This incident has deepened Europe's concerns regarding Russia's ambitions on the European continent. Finland joined NATO in 2023 after decades of military non-alignment. Last week, Putin confirmed Stubb's assessment that the missile in question was a 'Kh-101.' This is a jet-powered weapon launched from a strategic bomber that flies at low altitudes to evade detection. It can carry a 450-kilogram (1,000-pound) warhead and has been used extensively in Russian strikes on Ukrainian cities and energy infrastructure. The Russian leader said, \"We understand our responsibility and the gravity of this incident.\" On December 28, Stubb's office provided details about the conversation with Putin, noting that Putin himself had initiated the phone call. The Finnish leader wrote on 'X' (Twitter) that his message to Putin was \"crystal clear\"—the incident is 'dangerous,' Russia is responsible for it, and 'Finland will soon decide on further steps—these steps will be taken at the national level as well as in coordination with our allies and partners in the EU (European Union) and NATO.' Stubb wrote, \"As our investigation progresses, it will become clearer to us what actually happened.\" He added, \"Finland will continue to defend its borders and territory with utmost determination.\" According to the Finnish news agency STT, Stubb stated in a press conference on Monday that the Russian military had also attempted to shoot down the missile over Lake Ladoga, but failed. Putin said on Monday that the order to shoot down the missile was \"indeed given, but our military simply did not have time to act. The distances there are so short that the missile immediately reached Finnish territory.\" Commander of the Finnish Air Force, Major General Timo Herranen, said last week that this is believed to be the first time since World War II that Finland has fired on a hostile target within its own borders. Finland, which shares a 1,340-kilometer border with Russia, has remained vigilant against potential 'hybrid' or conventional attacks from Russia since the launch of its full-scale invasion of Ukraine in 2022. Ukrainian drones have also gone off course this year. In recent months, Kyiv's drones not only approached and crashed near the Finnish border, but also struck a power plant chimney in Estonia, hit empty fuel tanks in Latvia, and were shot down by Romanian fighter jets stationed in Lithuania. Ukrainian authorities apologized, explaining that the drones were targeting military sites inside Russia but went off course due to Russian electronic interference. These airspace violation incidents have raised questions about air defense readiness on NATO's eastern flank. On December 25, Finnish Defence Minister Antti Häkkänen stated that a Russian military aircraft likely entered Finnish airspace. The incident occurred near the coast of Porvoo, over the Gulf of Finland. He wrote on 'X' (Twitter), \"We are taking this suspected airspace violation seriously, and an investigation has been launched immediately.\" Putin acknowledged on Monday that a Russian An-124 aircraft last week \"did indeed enter Finnish airspace over the Gulf of Finland for three minutes.\" However, after being notified of the violation by Finnish air traffic controllers, the aircraft commander corrected the course, and the plane proceeded on its scheduled route towards Kaliningrad, Russia. Additionally, the Russian leader dismissed last week's allegations that a Russian drone had entered Polish airspace, stating that the drone could not have gone into Poland because it had targeted a location inside Ukraine.\n\nRussian Missile in Finland: फिनलैंड के लड़ाकू विमानों ने अपने हवाई क्षेत्र में घुसी एक रूसी क्रूज मिसाइल को मार गिराया था, जिसकी पुष्टि अब खुद राष्ट्रपति व्लादिमीर पुतिन ने की है. फिनलैंड के राष्ट्रपति अलेक्जेंडर स्टब से फोन पर हुई बातचीत के बाद पुतिन ने इसे 'अनजाने में' हुई घटना और 'तकनीकी खराबी' का नतीजा बताया. उन्होंने इस मामले की जांच कराने और भविष्य में ऐसी गलती दोबारा न होने का आश्वासन दिया है.\n\nरूस के राष्ट्रपति व्लादिमीर पुतिन ने 28 दिसंबर को इस बात की पुष्टि की कि पिछले सप्ताह एक रूसी क्रूज़ मिसाइल फिनलैंड के हवाई क्षेत्र में चली गई थी, जो एक ‘अनजाने में’ हुई घटना थी. पुतिन ने फिनलैंड के राष्ट्रपति अलेक्ज़ेंडर स्टब के साथ फ़ोन पर बातचीत के बाद पत्रकारों से बात की और कहा कि यह मिसाइल ‘तकनीकी खराबी’ के कारण फिनलैंड में चली गई थी. उन्होंने वादा किया कि रूस इस घटना की जांच करेगा और ‘भविष्य में ऐसी घटनाएं दोबारा न हों, इसके लिए हर संभव प्रयास करेगा.’ फिनलैंड के लड़ाकू जेट विमानों ने 23 दिसंबर को एक जंगली क्षेत्र के ऊपर इस मिसाइल को मार गिराया. इस घटना ने यूरोपीय महाद्वीप पर रूस की महत्वाकांक्षाओं को लेकर यूरोप की चिंताओं को और गहरा कर दिया. फिनलैंड दशकों की सैन्य गुटनिरपेक्षता के बाद 2023 में नाटो में शामिल हुआ था. पुतिन ने पिछले हफ्ते स्टब के इस आकलन की पुष्टि की कि जिस मिसाइल की बात हो रही है, वह ‘Kh-101’ थी. यह एक जेट-पावर्ड हथियार है जिसे रणनीतिक बॉम्बर विमान से लॉन्च किया जाता है और यह पकड़े जाने से बचने के लिए कम ऊंचाई पर उड़ान भरता है. यह 450 किलोग्राम (1,000 पाउंड) का वॉरहेड ले जा सकता है. यूक्रेन के शहरों और ऊर्जा बुनियादी ढांचे पर रूस के हमलों में इसका बड़े पैमाने पर इस्तेमाल किया गया है. रूसी नेता ने कहा, “हम अपनी जिम्मेदारी और इस घटना की गंभीरता को समझते हैं.” 28 दिसंबर को स्टब के कार्यालय ने पुतिन के साथ हुई बातचीत के बारे में जानकारी दी. कार्यालय ने बताया कि पुतिन ने ही खुद पहल करके यह फोन कॉल की थी. फिनलैंड के नेता ने ‘X’ (ट्विटर) पर लिखा कि पुतिन को दिया गया उनका संदेश “बिल्कुल साफ” था – यह घटना ‘खतरनाक’ है, इसके लिए रूस जिम्मेदार है और ‘फिनलैंड जल्द ही आगे के कदमों पर फैसला लेगा – ये कदम राष्ट्रीय स्तर पर भी होंगे और EU (यूरोपीय संघ) तथा NATO (नाटो) में अपने सहयोगियों और साझेदारों के साथ मिलकर भी उठाए जाएंगे.’ स्टब ने लिखा, “जैसे-जैसे हमारी जांच आगे बढ़ेगी, हमें यह स्पष्ट होता जाएगा कि असल में क्या हुआ था.” उन्होंने आगे कहा, “फिनलैंड अपनी सीमाओं और अपने क्षेत्र की पूरी दृढ़ता के साथ रक्षा करना जारी रखेगा.” फिनलैंड की समाचार एजेंसी STT के अनुसार, स्टब ने सोमवार को एक प्रेस कॉन्फ्रेंस में बताया कि रूसी सेना ने खुद भी लाडोगा झील के ऊपर इस मिसाइल को मार गिराने की कोशिश की थी, लेकिन वे नाकाम रहे. पुतिन ने सोमवार को कहा कि मिसाइल को मार गिराने का आदेश “वास्तव में दिया गया था, लेकिन हमारी सेना को कार्रवाई करने का समय ही नहीं मिला. वहां दूरियां इतनी कम हैं कि मिसाइल तुरंत फिनलैंड के इलाके में पहुंच गई.” फिनिश वायु सेना के कमांडर मेजर जनरल टिमो हेरानेन ने पिछले हफ्ते कहा था कि ऐसा माना जा रहा है कि द्वितीय विश्व युद्ध के बाद यह पहली बार है जब फिनलैंड ने अपनी सीमाओं के भीतर किसी शत्रुतापूर्ण लक्ष्य पर गोलीबारी की है. फिनलैंड, जिसकी रूस के साथ 1,340 किलोमीटर लंबी सीमा लगती है, 2022 में यूक्रेन पर रूस के पूर्ण पैमाने पर आक्रमण शुरू होने के बाद से ही रूस की ओर से संभावित ‘हाइब्रिड’ या पारंपरिक हमलों को लेकर सतर्क रहा है. इस साल यूक्रेन के ड्रोन भी रास्ता भटक गए हैं. हाल के महीनों में, कीव के ड्रोन न केवल फिनलैंड की सीमा के पास पहुंचे और वहां दुर्घटनाग्रस्त हुए, बल्कि वे एस्टोनिया में एक पावर प्लांट की चिमनी से टकराए, लातविया में खाली ईंधन टैंकों से टकराए, और लिथुआनिया में तैनात रोमानियाई लड़ाकू विमानों द्वारा मार गिराए गए. यूक्रेनी अधिकारियों ने माफ़ी मांगते हुए कहा कि ड्रोन रूस के भीतर सैन्य ठिकानों को निशाना बना रहे थे, लेकिन रूसी इलेक्ट्रॉनिक हस्तक्षेप के कारण वे अपने रास्ते से भटक गए. हवाई क्षेत्र के उल्लंघन की इन घटनाओं ने नाटो (NATO) के पूर्वी हिस्से में हवाई सुरक्षा की स्थिति पर सवाल खड़े कर दिए हैं. 25 दिसंबर को फिनलैंड के रक्षा मंत्री एंटी हक्कानेन ने कहा कि रूस का एक सैन्य विमान संभवतः फिनलैंड के हवाई क्षेत्र में घुस आया था. यह घटना पोरवो तट के पास, ‘गल्फ ऑफ फिनलैंड’ (फिनलैंड की खाड़ी) के ऊपर हुई. उन्होंने ‘X’ (ट्विटर) पर लिखा, “हम हवाई क्षेत्र के इस संदिग्ध उल्लंघन को गंभीरता से ले रहे हैं और तुरंत इसकी जांच शुरू कर दी गई है.” पुतिन ने सोमवार को स्वीकार किया कि पिछले हफ्ते रूस का एक An-124 विमान, “वास्तव में तीन मिनट के लिए फिनलैंड की खाड़ी के ऊपर फिनलैंड के हवाई क्षेत्र में आ गया था.” हालांकि, फिनलैंड के एयर ट्रैफिक कंट्रोलर द्वारा उल्लंघन के बारे में बताने के बाद विमान के कमांडर ने अपना रास्ता ठीक कर लिया और विमान रूस के कलिनिनग्राद (Kaliningrad) की ओर अपने तय रास्ते पर आगे बढ़ गया. साथ ही, रूसी नेता ने पिछले हफ्ते लगे उन आरोपों को भी खारिज कर दिया कि रूस का एक ड्रोन पोलैंड के हवाई क्षेत्र में घुस आया था. उन्होंने कहा कि ड्रोन पोलैंड में नहीं जा सकता था, क्योंकि उसने यूक्रेन में एक लक्ष्य को निशाना बनाया था.\n\nव्लादिमीर पुतिन ने रूसी मिसाइल के फिनलैंड की तरफ जाने को अनजाने में हुई घटना बताया. (फाइल फोटो)",
         "category": "World",
         "source": "दुनिया News in Hindi, दुनिया Latest News, दुनिया News",
         "link": "https://hindi.news18.com/world/rest-of-world-russian-cruise-missile-in-finland-vladimir-putin-admit-mistake-but-nato-nations-in-tension-11092009.html",
@@ -2084,8 +2107,8 @@
           "https://hindi.news18.com/news/entertainment/"
         ],
         "videoUrl": "",
-        "pubTimeMs": 1798493076000,
-        "date": "Tue, 29 Dec 2026 02:54:36 +0530"
+        "pubTimeMs": 1798493869000,
+        "date": "Tue, 29 Dec 2026 03:07:49 +0530"
       },
       {
         "id": "e3acb957167271ae",
@@ -2327,18 +2350,12 @@
         "id": "a03bcbce687a5b3d",
         "title": "दिल्ली से पटना सिर्फ 3 घंटे में… चीन की ट्रेन ने वक्त को मुट्ठी में किया, 320 की स्पीड से नापा 1318 KM का फासला",
         "description": "दिल्ली से पटना तक के सफर में आमतौर पर 12 से 14 घंटे लग जाते हैं. क्‍या आपको पता है कि करीब एक हजार किलोमीटर के इस सफर को करने में चीन में अब केवल तीन घंटे का समय लगेगा. चीन की नॉन-स्टॉप हाई-स्पीड ट्रेन शंघाई और बीजिंग के बीच करीब 320 किलोमीटर प्रति घंटे की रफ्तार से 1,318 किलोमीटर का फासला बिना रुके महज 4 घंटे 8 मिनट में नाप लेती है. G14 और G3 ट्रेनों के साथ शुरू हुई इस सेवा ने वक्त को मानो मुट्ठी में कर लिया है.",
-        "fullText": "दिल्ली से पटना के सफर का नाम जहन में आते ही सबसे पहले आंखों के सामने 12-14 घंटे की थकाऊ दौड़, बार-बार के स्टॉपेज और बर्बाद होते पूरे दिन की तस्वीर घूम जाती है. घर पहुंचते-पहुंचते कमर अकड़ जाती है और अगले दिन का काम भी चौपट हो जाता है. ऐसे में जब चीन से खबर आती है कि उसने शंघाई और बीजिंग के बीच करीब 320 किलोमीटर प्रति घंटे से 1,318 किलोमीटर का फासला बिना रुके सिर्फ 4 घंटे 8 मिनट में नापने वाली नॉन-स्टॉप हाई-स्पीड रेल सेवा शुरू कर दी है, तो दिल से बस यही निकलता है, काश यही रफ्तार मिल जाए तो दिल्ली से पटना का सफर भी महज करीब 3 घंटे में सिमट जाए.\n\nचीन की शिन्हुआ न्‍यूज एजेंसी के मुताबिक, सोमवार सुबह 9:20 बजे पहली G14 और G3 ट्रेनों के एक साथ रवाना होते ही रेल इतिहास में नया कीर्तिमान दर्ज हो गया. 4 घंटे में आरामदायक सफर घड़ी की सुइयां जैसे ही 9:20 पर पहुंचीं, दो शहरों के बीच की दूरी मानो कम होने लगी. न कहीं ब्रेक, न कोई स्टेशन का ठहराव और न ही थकान का लंबा सिलसिला.\n\nरफ्तार का ऐसा सन्नाटा कि पलक झपकते ही सैकड़ों किलोमीटर की दूरी खत्‍म. चीन ने सोमवार को शंघाई और बीजिंग के बीच नॉन-स्टॉप हाई-स्पीड ट्रेन सेवा शुरू कर दी है, जिसने 1,318 किलोमीटर के पूरे कॉरिडोर को सिर्फ 4 घंटे 8 मिनट में समेट दिया है. शिन्हुआ की रिपोर्ट के मुताबिक, पहली ट्रेनों ने एक साथ रवानगी ली.\n\nG14 शंघाई होंगकियाओ रेलवे स्टेशन से बीजिंग साउथ के लिए निकली और G3 उल्टी दिशा में दौड़ी. इतने लंबे फासले को चार घंटे से कुछ ही ज्यादा वक्त में तय करना बताता है कि पॉइंट-टू-पॉइंट कनेक्टिविटी में बुलेट नेटवर्क किस स्तर पर पहुंच चुका है. इससे कारोबारियों, अधिकारियों और यात्रियों का कीमती वक्त सीधे बचता है, क्योंकि हवाई अड्डे की औपचारिकताओं के बिना शहर के केंद्र से शहर के केंद्र तक पहुंचना आसान हो जाता है.\n\nदिल्ली-पटना रूट से तुलना क्यों चर्चा में शंघाई-बीजिंग की 1,318 किलोमीटर की दूरी मोटे तौर पर भारत के बड़े महानगरों के बीच की लंबाई का अहसास कराती है, जबकि दिल्ली-पटना रेल मार्ग लगभग 990 से 1,000 किलोमीटर के आसपास माना जाता है. चीन की इस नॉन-स्टॉप ट्रेन की औसत गति के हिसाब से देखें तो दिल्ली से पटना का फासला करीब 3 घंटे से 3 घंटे 15 मिनट में सिमट सकता है.\n\nइसी तर्ज पर दिल्‍ली से मुंबई तक का सफर इस ट्रेन से करीब चार घंटे में पूरा किया जा सकता है. रफ्तार की यह दौड़ क्या संकेत देती है यह सेवा दिखाती है कि आने वाले वर्षों में रेल नेटवर्क की असली प्रतिस्पर्धा सिर्फ टिकट के दाम से नहीं बल्कि टाइम सेविंग से तय होगी. जहां लंबी दूरी की यात्राएं कभी पूरे दिन या रात भर का बोझ बनती थीं, वहां हाई-स्पीड कॉरिडोर उन्हें एक छोटे से सेशन में बदल रहे हैं.\n\nभारत के लिए भी यह खबर एक बड़ा बेंचमार्क है कि भविष्य की इंफ्रास्ट्रक्चर बहस में औसत स्पीड और नॉन-स्टॉप ऑपरेशंस सबसे अहम कसौटी होंगे.",
+        "fullText": "",
         "category": "World",
         "source": "दुनिया News in Hindi, दुनिया Latest News, दुनिया News",
         "link": "https://hindi.news18.com/world/china-china-nonstop-high-speed-train-covers-1318-km-beijing-shanghai-320kmph-speed-without-stops-cuts-travel-time-delhi-to-patna-in-3-hours-11091510.html",
-        "imageUrl": "https://hindi.news18.com/world/assets/images/sandeep-gupta.jpg",
-        "images": [
-          "https://hindi.news18.com/world/assets/images/sandeep-gupta.jpg",
-          "https://hindi.news18.com/",
-          "https://hindi.news18.com/news/nation/",
-          "https://hindi.news18.com/cricket/",
-          "https://hindi.news18.com/world/"
-        ],
+        "imageUrl": "",
+        "images": [],
         "videoUrl": "",
         "pubTimeMs": 1798465489000,
         "date": "Mon, 28 Dec 2026 19:14:49 +0530"
@@ -2524,20 +2541,6 @@
         "videoUrl": "",
         "pubTimeMs": 1798443848000,
         "date": "Mon, 28 Dec 2026 13:14:08 +0530"
-      },
-      {
-        "id": "ffb0ddf3e6d8903b",
-        "title": "क्यूबा पर अमेरिका ने किया हमला, ट्रंप का दावा- हवाना बंदरगाह पर ड्रोन बनाने वाला सैन्य अड्डा तबाह",
-        "description": "US Attack Cuba News: अमेरिका और क्यूबा के बीच तनाव बढ़ता जा रहा है. राष्ट्रपति डोनाल्ड ट्रंप ने क्यूबा पर ड्रोन और मिसाइलों का जखीरा तैयार करने का आरोप लगाते हुए सैन्य कार्रवाई के संकेत दिए हैं. अमेरिका की सैन्य गतिविधियां भी कैरिबियन क्षेत्र में बढ़ी हैं. क्यूबा के राष्ट्रपति मिगेल डियाज-कानेल ने किसी भी हमले का विरोध करते हुए देश की संप्रभुता की रक्षा करने की चेतावनी दी थी. हालांकि, अमेरिकी हमले की अब तक पुष्टि नहीं हुई है.",
-        "fullText": "",
-        "category": "World",
-        "source": "दुनिया News in Hindi, दुनिया Latest News, दुनिया News",
-        "link": "https://hindi.news18.com/world/america-us-attack-on-cuba-donald-trump-military-action-threat-drone-missile-program-us-cuba-tensions-11090451.html",
-        "imageUrl": "",
-        "images": [],
-        "videoUrl": "",
-        "pubTimeMs": 1798443822000,
-        "date": "Mon, 28 Dec 2026 13:13:42 +0530"
       }
     ],
     "Economy": [
@@ -5410,22 +5413,6 @@
         "date": "2026-12-29T00:34:00+05:30"
       },
       {
-        "id": "b7b89ae78a0c393b",
-        "title": "Raj’s push to convert pasture land to residential may leave cattle on roads",
-        "description": "",
-        "fullText": "",
-        "category": "Rajasthan",
-        "source": "Jaipur News, Latest Jaipur News Headlines & Live Updates",
-        "link": "https://timesofindia.indiatimes.com/city/jaipur/rajs-push-to-convert-pasture-land-to-residential-may-leave-cattle-on-roads/articleshow/137118639.cms",
-        "imageUrl": "https://static.toiimg.com/photo/msid-137118635,imgsize-528028.cms",
-        "images": [
-          "https://static.toiimg.com/photo/msid-137118635,imgsize-528028.cms"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798484580000,
-        "date": "2026-12-29T00:33:00+05:30"
-      },
-      {
         "id": "6b2259958de4223f",
         "title": "Two workers die while cleaning sewer, FIR filed against owner",
         "description": "",
@@ -5436,6 +5423,22 @@
         "imageUrl": "https://static.toiimg.com/photo/msid-137118668,imgsize-864224.cms",
         "images": [
           "https://static.toiimg.com/photo/msid-137118668,imgsize-864224.cms"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798484580000,
+        "date": "2026-12-29T00:33:00+05:30"
+      },
+      {
+        "id": "b7b89ae78a0c393b",
+        "title": "Raj’s push to convert pasture land to residential may leave cattle on roads",
+        "description": "",
+        "fullText": "",
+        "category": "Rajasthan",
+        "source": "Jaipur News, Latest Jaipur News Headlines & Live Updates",
+        "link": "https://timesofindia.indiatimes.com/city/jaipur/rajs-push-to-convert-pasture-land-to-residential-may-leave-cattle-on-roads/articleshow/137118639.cms",
+        "imageUrl": "https://static.toiimg.com/photo/msid-137118635,imgsize-528028.cms",
+        "images": [
+          "https://static.toiimg.com/photo/msid-137118635,imgsize-528028.cms"
         ],
         "videoUrl": "",
         "pubTimeMs": 1798484580000,
@@ -5798,6 +5801,71 @@
     ],
     "National": [
       {
+        "id": "d62b017d6a43aefc",
+        "title": "Maharashtra government approves hiring of head chef for Vidhan Sabha, CJP slams move",
+        "description": "Cockroach Janta Party (CJP), which recently initiated outreach programme for the farmers affected due to drought, slammed State government for hiring a chef for MLAs, “while the farmers are dying”",
+        "fullText": "You don’t have any Active Subscription.\n\nSubscribed with another email? Logout and Login with that one.\n\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\n\nPublished - December 29, 2026 03:32 am IST - Mumbai\n\nMaharashtra government on Monday (December 28, 2026) approved the appointment a chef for the State Vidhan Bhavan canteen, making annual provision of ₹6,76,896.\n\nThe State’s General Administration Department (GAD) issued Government Resolution (GR) stating, “As there is no skilled chef with culinary degree and five years of experience available to provide refreshments to the distinguished dignitaries of cabinet meetings and MLAs and the meals are Group-D category chef and staff, so it was necessary to hire a chef.”\n\nThe proposal was submitted to the Finance Department to create a post of a Chef with a degree in Hotel Management or Culinary Arts and a certificate of experience of at least 5 years as a Sous Chef in a star-rated hotel or in an independent restaurant and fill it through external mechanisms. The sub-committee approved the post of Chef through external mechanisms until a permanent post.\n\nThe GR approves the creation of post as per the staffing structure of the Vidhan Bhavan canteen, approved in May 2022, which earlier had no provision for a chef with experience\n\nCockroach Janta Party (CJP), which recently initiated outreach programme for the farmers affected due to drought, slammed State government for hiring a chef for MLAs, “while the farmers are dying.”\n\nCJP founder Abhijeet Dipke sarcastically stated, “ Deva bhau manla Tummala [CM Devendra Fadnavis you are great]”. Taking to X he said, “The farmers are dying by suicide because they can’t feed their families. The chef has been hired to bring some variety in the menu for leaders.”\n\nPublished - December 29, 2026 03:32 am IST\n\nTerms & conditions | Institutional Subscriber\n\nComments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments.\n\nWe have migrated to a new commenting platform. If you are already a registered user of The Hindu and logged in, you may continue to engage with our articles. If you do not have an account please register and login to post comments. Users can access their older comments by logging into their accounts on Vuukle.",
+        "category": "National",
+        "source": "India Latest News: Top National Headlines Today & Breaking News",
+        "link": "https://www.thehindu.com/news/national/maharashtra/maharashtra-government-approves-hiring-of-head-chef-for-vidhan-sabha-cjp-slamsmove/article71865658.ece",
+        "imageUrl": "https://www.thehindu.com/theme/images/og-image.png",
+        "images": [
+          "https://www.thehindu.com/theme/images/og-image.png",
+          "https://www.thehindu.com/theme/images/amp-og-image.jpg"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798495375000,
+        "date": "Tue, 29 Dec 2026 03:32:55 +0530"
+      },
+      {
+        "id": "255666cc6789ebfd",
+        "title": "Lok Sabha debate on tribal issues turns into war of words between Treasury, Opposition benches",
+        "description": "Parliamentary Affairs Minister Kiren Rijiju accuses Congress of neglecting tribals during its 60 years in power; Opposition amplifies concerns of Chhattisgarh protesters, such as displacement, land rights",
+        "fullText": "New Delhi The Lok Sabha witnessed a sharp exchange between the Treasury and Opposition benches on Monday (December 28, 20260 as it took up a discussion on tribal issues, with the Congress accusing the government of ignoring Adivasi rights and Parliamentary Affairs Minister Kiren Rijiju countering that the Congress had neglected the community despite ruling the country for nearly 60 years.\n\nParticipating in the discussion, Leader of the Opposition Rahul Gandhi accused the Narendra Modi-led government of “attacking the rights of the tribals”. He noted that the RSS refers to tribals as Vanvasis (inhabitants of jungles) instead of Adivasis, which mean the original owners of “jal, jangal, and zameen (water, forest, and land)”.\n\nChhattisgarh ‘just the beginning’, says Rahul Gandhi; accuses Modi government of attacking Adivasi rights storyline 1 Tobacco Board (Amendment) Bill introduced in Lok Sabha to ease regulatory burden on farmers Tobacco Board (Amendment) Bill introduced in Lok Sabha to ease regulatory burden on farmers The Bill seeks to strengthen the Board’s governance, simplify compliance requirements and replace criminal prosecution for minor and technical offences with civil penalties Tobacco Board (Amendment) Bill introduced in Lok Sabha to ease regulatory burden on farmers storyline 1 Replying to the debate at half past midnight, Union Tribal Affairs Minister Jual Oram said the Congress had not appointed any tribal leaders until 1966.\n\nHe said that under the Congress regime, tribal affairs were handled by a division of the Ministry of Home Affairs. Gandhi’s remarks on use of ‘Vanvasi’ term, Mr. Oram said the word does not appear in the Constitution.\n\n“The word is Scheduled Tribe or anusuchit janjati,” he said. Gandhi to reveal his Gotra. He also claimed that the tribal unrest in Chhattisgarh happened because of inadequate compensation offered by the previous Congress government in the State.\n\nRahul Gandhi insulted tribals by calling them ‘vanvasi’, says Minister Jual Oram storyline 1 The debate got off to a contentious start, with Congress MPs K.C. Venugopal and Gaurav Gogoi accusing the government of changing vishay (title of the discussion) and demanding that Opposition be allowed to initiate the discussion.\n\nCongress chief whip K. Suresh later pointed out that Mr. Gogoi should have been asked to initiate the debate as it was the Opposition that had pressed for a debate on tribal rights.\n\nThe discussion was held under Rule 193, on the topic of ‘Ensuring Dignity, Opportunities and Inclusive Development of Tribals — Journey towards Viksit Bharat’. It was taken up following repeated Opposition protests in the House over the tribal agitation in Chhattisgarh against land acquisition and the perceived dilution of the powers of gram sabhas.\n\nSeveral Adivasi MPs belonging to the ruling NDA turned up in the Lok Sabha wearing their traditional attire for the discussion. The BJP fielded its tribal MPs to make the government’s case. The debate began with former Union Minister Faggan Singh Kulaste invoking the elimination of Naxalism in Bastar and the BJP’s recent sweep of civic polls in the region as evidence of the Centre’s contribution to tribal welfare.\n\nKulaste credited Prime Minister Narendra Modi’s “willpower” for the return of peace to the tribal-dominated region which, he said, had suffered decades of violence. Referring to the Maoist attack in Jheeram Ghati in 2013, in which several senior Congress leaders were killed, he said the Centre had resolved to eliminate Naxalism by March 31, 2026.\n\n“Bastar has been declared Naxal-free. This is a historic milestone,” he said. Rijiju to refer to the outcome of the recent civic polls, Mr.\n\nKulaste said the BJP’s victory in all four nagar panchayats in the Bastar division demonstrated the impact of the work undertaken by the Modi government and the State administration. Protesters from tribal group lay siege to Chhattisgarh Assembly over reservation, land rights Protesters from tribal group lay siege to Chhattisgarh Assembly over reservation, land rights Protesters demand reservation, land rights; State government forms panel to look into demands; Minister blames Congress for the incident; Opposition seeks Chief Minister Vishnu Deo Sai’s resignation Protesters from tribal group lay siege to Chhattisgarh Assembly over reservation, land rights storyline 1 Defending the Chhattisgarh government’s handling of the December 15 tribal agitation, he said a committee had been constituted and its preliminary report had received a favourable response from the protesters.",
+        "category": "National",
+        "source": "India Latest News: Top National Headlines Today & Breaking News",
+        "link": "https://www.thehindu.com/news/national/opposition-raises-tribal-rights-land-acquisition-and-reservation-issues-in-lok-sabha/article71864910.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/jhiwxj/article71864949.ece/alternates/LANDSCAPE_1200/PTI12_28_2026_000505B.jpg",
+        "images": [
+          "https://th-i.thgim.com/public/incoming/jhiwxj/article71864949.ece/alternates/LANDSCAPE_1200/PTI12_28_2026_000505B.jpg"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798494399000,
+        "date": "Tue, 29 Dec 2026 03:16:39 +0530"
+      },
+      {
+        "id": "dc7e347bb0d03ee2",
+        "title": "Four soldiers feared dead in Kashmir avalanches",
+        "description": "Lieutenant Governor reviews situation and orders all possible assistance in Kupwara",
+        "fullText": "Srinagar: At least four soldiers were feared dead at two separate avalanche sites in north Kashmir’s Kupwara and Bandipora districts, officials said on Monday (December 28, 2026). Lieutenant Governor (L-G) Manoj Sinha reviewed the situation and ordered all possible assistance in Kupwara.\n\nConfirming the deaths of four soldiers in an avalanche in Kupwara, an Army spokesman identified the deceased as Subedar Narmendar Singh, Naib Subedar Hanumat Lal, Havildar Deepak Kumar and Agniveer Nepal Solanki. “Their courage, unwavering devotion to duty and selfless service will forever inspire us,” the Army said.\n\nJammu and Kashmir government focusing on restoring electricity, clearing roads: Omar Abdullah Jammu and Kashmir government focusing on restoring electricity, clearing roads: Omar Abdullah ‘Since yesterday, our effort has been to ensure restoration as soon as possible. First, clearing snow from the main roads and after that, the inner roads,’ says CM Abdullah Jammu and Kashmir government focusing on restoring electricity, clearing roads: Omar Abdullah storyline 1 Officials said the bodies of three soldiers, who went missing after an avalanche hit an Army post in Kupwara’s Machil sector on Sunday (December 27, 2026), were retrieved by rescue teams.\n\nThe teams braved extreme inclement weather to reach the spot and trace the bodies. In another incident, one soldier was reported missing on Sunday (December 27, 2026) and his body was traced on Monday (December 28, 2026) in Bandipora’s Gurez, where three avalanches hit multiple locations in the past three days, including the Army’s forward positions close to the Line of Control (LoC).\n\nHowever, the Army neither confirmed the deaths nor disclosed the identities of the deceased or missing soldiers. There is no official count on the missing soldiers in these avalanches. Army clearing snowbound helipads in Jammu and Kashmir's Minamargh to facilitate relief operations after avalanches Army clearing snowbound helipads in Jammu and Kashmir's Minamargh to facilitate relief operations after avalanches At least two people died, and 14 others were rescued after a massive avalanche struck near the heavy vehicles stand at Minamarg, about 1 km from the Minamarg Police Post towards Drass, early December 26, says officials Army clearing snowbound helipads in Jammu and Kashmir's Minamargh to facilitate relief operations after avalanches storyline 1 Mr.\n\nSinha said he was extremely pained by the loss of brave Army personnel in an avalanche in the Machil sector of Kupwara. “My deepest condolences to the bereaved families. In this hour of grief, the entire nation stands united with them.\n\nWe will always remember the selfless service and supreme sacrifice of our soldiers in the line of duty,” said Mr. Record snowfall hits Kashmir’s power supply, roads Record snowfall hits Kashmir’s power supply, roads One dead, five ‘untraced’ in avalanche; tourists hole up in Sonamarg hotels; air traffic grounded for third consecutive day; CM appeals against ‘unnecessary travel’, says focus is on safety Record snowfall hits Kashmir’s power supply, roads storyline 1 The L-G said he spoke to the Deputy Commissioner, Kupwara, and senior officials “to review the situation and extend all possible assistance”.\n\nBJP leader and J&K Leader of Opposition said he was “deeply saddened by the tragic loss of four brave Indian Army personnel, including two Junior Commissioned Officers (JCOs), who lost their lives after an avalanche struck the Machil sector of Kupwara along the Line of Control (LoC).” “Their courage, dedication and unwavering commitment to the service of the nation will always be remembered with the highest honour and respect,” he added.",
+        "category": "National",
+        "source": "India Latest News: Top National Headlines Today & Breaking News",
+        "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/soldiers-feared-dead-in-kashmir-avalanches/article71866177.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/ylp3ub/article71866389.ece/alternates/LANDSCAPE_1200/TH27-Peerzada-KGBCH05R23.3.jpg.jpg",
+        "images": [
+          "https://th-i.thgim.com/public/incoming/ylp3ub/article71866389.ece/alternates/LANDSCAPE_1200/TH27-Peerzada-KGBCH05R23.3.jpg.jpg"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798494195000,
+        "date": "Tue, 29 Dec 2026 03:13:15 +0530"
+      },
+      {
+        "id": "ef8ccf028aedf4d4",
+        "title": "Rahul Gandhi insulted tribals by calling them ‘vanvasi’, says Minister Jual Oram",
+        "description": "Taking a swipe at the leader of the opposition, Mr. Oram challenged him to disclose his ‘gotra‘ and caste, arguing that tribal communities had distinct customs and traditions, including the prohibition on marriage within the same ‘gotra’",
+        "fullText": "New Delhi Union Tribal Affairs Minister Jual Oram has accused Rahul Gandhi of insulting tribals by referring to them as \"vanvasi\" (forest dweller), asserting that 'Adivasi' was not a constitutional term, and said that even former prime ministers Jawaharlal Nehru and Indira Gandhi lacked an understanding of Scheduled Tribes' issues.\n\nChhattisgarh ‘just the beginning’, says Rahul Gandhi; accuses Modi government of attacking Adivasi rights storyline 1 Replying to an over 12-hour debate on tribal issues in the Lok Sabha on Monday (December 28, 2026) that stretched past midnight, Mr. Oram defended the use of the term 'vanvasi', saying the Constitution recognised only the term 'Scheduled Tribes' and did not mention either 'Adivasi' or 'vanvasi'.\n\nAdivasis are angry throughout the country, say JMM and Bharat Adivasi Party in Lok Sabha Adivasis are angry throughout the country, say JMM and Bharat Adivasi Party in Lok Sabha No matter which government is in power, Scheduled Tribe communities across the country face one injustice after another, they say Adivasis are angry throughout the country, say JMM and Bharat Adivasi Party in Lok Sabha storyline 1 \"Rahul Gandhi has insulted us by calling us vanvasi.\n\nYes, I am a vanvasi. I have no hesitation in saying so,\" the minister said, adding that there was no reason to object to the term. Taking a swipe at the leader of the opposition, Mr.\n\nOram challenged him to disclose his 'gotra' and caste, arguing that tribal communities had distinct customs and traditions, including the prohibition on marriage within the same 'gotra'. \"Don't just call us tribals and say whatever comes to your mind,\" he said. The Minister also questioned the Congress' understanding of tribal identity, saying neither Nehru nor Indira Gandhi had adequate knowledge of Scheduled Tribes' issues.\n\nHe said tribal affairs were handled by a small division in the Home Ministry before being brought under the Welfare Ministry in 1985, which also dealt with Scheduled Castes, minorities and animal welfare. Lok Sabha debate on tribal issues turns into war of words between Treasury, Opposition benches Lok Sabha debate on tribal issues turns into war of words between Treasury, Opposition benches Parliamentary Affairs Minister Kiren Rijiju accuses Congress of neglecting tribals during its 60 years in power; Opposition amplifies concerns of Chhattisgarh protesters, such as displacement, land rights Lok Sabha debate on tribal issues turns into war of words between Treasury, Opposition benches storyline 1 \"Think about the mindset.\n\nThere was a welfare department dealing with SCs, STs, minorities and even animal welfare. What kind of thinking was this?\" he asked. Oram, who said he was the first Tribal Affairs Minister and was holding the portfolio for the third time, credited the Atal Bihari Vajpayee government with setting up a separate Ministry in 1999.\n\nHe also defended the Vanvasi Kalyan Ashram, an affiliate of the RSS, saying he was associated with the organisation and had no hesitation in acknowledging it. Oram also referred to former Lok Sabha Deputy Speaker P.M. Sayeed, who represented Lakshadweep, to explain the criteria for identifying Scheduled Tribes.\n\nHe said geographical isolation was among the criteria and cited Lakshadweep as an example of how people belonging to different religious communities could be classified as Scheduled Tribes. He further alleged that the Congress had ignored the concerns of tribal leader Kartik Oraon despite a memorandum signed by 235 MPs being submitted to then Prime Minister Indira Gandhi.\n\nMinister of State for Tribal Affairs Durga Das Uikey alleged in his remarks that tribal communities had been deprived of basic facilities such as electricity, roads, drinking water, education and healthcare during the Congress rule. He said nearly 12.5 crore tribal people had lived in difficult conditions for decades.\n\nHe also credited the Vajpayee government with setting up a separate Tribal Affairs Ministry in 1999, paving the way for the community's comprehensive development.",
+        "category": "National",
+        "source": "India Latest News: Top National Headlines Today & Breaking News",
+        "link": "https://www.thehindu.com/news/national/rahul-gandhi-insulted-tribals-by-calling-them-vanvasi-says-minister-jual-oram/article71866560.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/8dyxht/article71866536.ece/alternates/LANDSCAPE_1200/Screenshot%202491.png",
+        "images": [
+          "https://th-i.thgim.com/public/incoming/8dyxht/article71866536.ece/alternates/LANDSCAPE_1200/Screenshot%202491.png"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798493720000,
+        "date": "Tue, 29 Dec 2026 03:05:20 +0530"
+      },
+      {
         "id": "4bc70e5c9519a188",
         "title": "Calcutta High Court directs DIG CID to probe into Rubel Sheikh’s encounter",
         "description": "The court has highlighted that there is no document on record to substantiate the allegations over the manner of Rubel’s arrest and then being killed in a police firing. In such circumstances, a report is imperative, said the division bench of the court",
@@ -5848,6 +5916,22 @@
         "date": "Tue, 29 Dec 2026 01:43:37 +0530"
       },
       {
+        "id": "6f26c257974b16a8",
+        "title": "Bihar CM Samrat Choudhary to hold his first ever ‘Cabinet meeting’ out of Patna on December 30, 2026",
+        "description": "Mr. Choudhary will chair the meeting at the ‘Buddha Samyak Darshan Museum-cum-Memorial Stupa Complex’ in Vaishali at 12:30 pm, a Cabinet Secretariat Department’s notification said.",
+        "fullText": "You don’t have any Active Subscription.\n\nSubscribed with another email? Logout and Login with that one.\n\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\n\nPublished - December 29, 2026 03:30 am IST - PATNA\n\nBihar Chief Minister Samrat Choudhary. File photo: @samrat4bjp/X via PTI Photo\n\nBihar Chief Minister Samrat Choudhary is set to hold his first ever ‘cabinet meeting’ outside Patna on Wednesday (December 30, 2026).\n\nMr. Choudhary will chair the meeting at the ‘Buddha Samyak Darshan Museum-cum-Memorial Stupa Complex’ in Vaishali at 12.30 p.m., a Cabinet Secretariat Department’s notification said.\n\nThis will be the first time when the Bihar’s Cabinet meeting during Mr. Choudhary’s tenure will be held outside the State capital, Patna. The presence of the Chief Minister and his entire Cabinet at Vaishali, regarded as one of the world’s earliest centres of republican governance, lends special significance to the occasion.\n\nThough, this is not the first time that State’s Cabinet meeting is being held outside the capital city of Patna. There has been the tradition of holding Cabinet meetings outside the state capital on earlier occasions.\n\nIt was the former Chief Minister Nitish Kumar who set a new precedent of holding Cabinet meetings out of Patna. It was during Mr. Kumar’s tenure that a Cabinet meeting was held for the first time outside the State capital on February 10, 2009, at Barbighi village in Ballia block of Begusarai district. The meeting took place in a temporary pavilion set up amid mustard fields.\n\nSubsequently, on December 29, 2009, another Cabinet meeting was held near the Vishwa Shanti Stupa on Ratnagiri Hill in Rajgir. On January 14, 2010, coinciding with Makar Sankranti, a Cabinet meeting was organised aboard the Ganga Vihar steamer operating on the river Ganga in Patna.\n\nThe Cabinet meeting was held for the second time at Rajgir on January 17, 2017. Another Cabinet meeting was held at Gaya, now rechristened as Gaya Ji, on December 18, 2019.\n\nContinuing the tradition, a Cabinet meeting was also held at Valmikinagar in West Champaran on December 21, 2021. All these cabinet meetings were held during the Chief Ministership of Nitish Kumar.\n\nThe proposed meeting at Buddha Samyak Darshan Museum-cum-Memorial Stupa Complex in Vaishali will add another significant chapter in this tradition.\n\nThe Buddha Samyak Darshan Museum-cum-Memorial Stupa Complex holds special significance as it houses “the sacred relics of Lord Buddha” (linked to relics excavated at Vaishali’s Mud Stupa) on its first floor. It was inaugurated by the then CM Nitish Kumar on July 29, 2025.",
+        "category": "National",
+        "source": "India Latest News: Top National Headlines Today & Breaking News",
+        "link": "https://www.thehindu.com/news/national/bihar/bihar-cm-samrat-choudhary-to-hold-his-first-ever-cabinet-meeting-out-of-patna-on-december-30-2026/article71865749.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/7pmrmo/article71866550.ece/alternates/LANDSCAPE_1200/PTI12_27_2026_000175B.jpg",
+        "images": [
+          "https://th-i.thgim.com/public/incoming/7pmrmo/article71866550.ece/alternates/LANDSCAPE_1200/PTI12_27_2026_000175B.jpg"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798488667000,
+        "date": "Tue, 29 Dec 2026 01:41:07 +0530"
+      },
+      {
         "id": "03026e937edb4b4a",
         "title": "Side-wheel scooters to give persons with disabilities greater mobility",
         "description": "You don’t have any Active Subscription.",
@@ -5884,7 +5968,7 @@
         "id": "7c555dd71329cb19",
         "title": "Demand to ease traffic congestion, augment ferry services to West Kochi amid festive rush",
         "description": "An estimated 15 lakh people expected to converge on Fort Kochi for New Year’s Eve celebrations; construction of 19 new ferries for the SWTD has been held up indefinitely due to an inordinate delay in clearing dues",
-        "fullText": "You don’t have any Active Subscription.\n\nSubscribed with another email? Logout and Login with that one.\n\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\n\nUpdated - December 29, 2026 01:33 am IST - KOCHI\n\nTraffic congestion on roads leading to West Kochi has intensified during the festive season, with commuters facing delays amid a surge in visitors to the region. | Photo Credit: H. VIBHU\n\nThe acute traffic congestion on roads leading from the city to West Kochi in the wake of the Cochin Carnival and New Year revelry has given rise to demands that the Public Works department (PWD) and the Kochi Corporation clear bottlenecks on roads and that the State Water Transport department (SWTD) deploy more ferries from the city to different locales in the region.\n\nThis comes amid teeming crowds converging on tourist locales in the region, with an estimated 15 lakh people from different districts, States and countries expected to converge on Fort Kochi for the New Year’s Eve celebrations, which will culminate in the ‘Burning of Papanji’ ceremony.\n\nThe West Kochi Passengers’ Association, which has repeatedly flagged the acute shortage of SWTD ferries to Fort Kochi and the discontinuation of ferry services to adjacent Mattancherry, rued the department’s alleged inaction in augmenting its ferry fleet. The State government and the SWTD should have by now taken steps to deploy more ferries to Fort Kochi and Mattancherry and operate all three ro-ro ferries in the Vypeen-Fort Kochi corridor, considering the worsening traffic snarls on the narrow roads leading to Fort Kochi, Mattancherry and other locales, said S. Padmanabha Mallya, secretary of the association.\n\n“Even now, only three of the meagre six ferries that had been allotted are operational due to the SWTD’s delay in carrying out timely repairs. They now take much longer to cover the same distance due to constant rerouting. In this precarious situation, the SWTD must expedite repairs and fast-track the procurement of new ferries for which orders have been placed with multiple boatyards in Alappuzha.” The association recently submitted a memorandum in this regard to the Chief Minister, he added.\n\nSources in one of the boatyards said the construction of 19 new ferries for the SWTD had been held up indefinitely due to an inordinate delay on the part of the department in clearing dues. The State government and the Transport department must allocate adequate funds for the purpose to prevent any further delay in the rollout of the ferries, they said.\n\nResponding to the concerns, a high-ranking SWTD official admitted that the agency was operating services to West Kochi with fewer than five ferries, despite the overwhelming demand. Steps would be taken to expedite the delivery of the 19 new ferries for deployment in Kochi, Alappuzha and other parts of the State, he added.\n\nMeanwhile, sources in Kochi Water Metro Limited (KWML) said the agency was operating a total of 228 trips daily, of which 112 were from the High Court terminal to Fort Kochi and 50 to Mattancherry.\n\n“Heeding directions from the police, our ferries will end services to Fort Kochi and Mattancherry at 7 p.m. on December 31. Services will resume at midnight and continue till 5 a.m. on January 1, but only from Mattancherry. Special night services will be operated in the Vypeen-High Court corridor from 10.15 p.m. on December 31 to 5 a.m. on January 1.”\n\nThe ro-ro ferries between Fort Kochi and Vypeen will operate services from midnight on December 31 to help New Year revellers reach the city and ensure the orderly dispersal of crowds, they added.\n\nPublished - December 28, 2026 07:10 pm IST",
+        "fullText": "",
         "category": "National",
         "source": "India Latest News: Top National Headlines Today & Breaking News",
         "link": "https://www.thehindu.com/news/national/kerala/demand-to-clear-road-bottlenecks-deploy-more-ferries-to-west-kochi-amid-festive-rush/article71864970.ece",
@@ -5900,7 +5984,7 @@
         "id": "4192255fd30901f6",
         "title": "Karnataka CM seeks appointment with PM Modi for all-party delegation on drought",
         "description": "D.K. Shivakumar also invites Leader of the Opposition in the Legislative Assembly R. Ashok to join the delegation in the interest of the State",
-        "fullText": "BENGALURU Karnataka Chief Minister D.K. Shivakumar has sought an appointment with Prime Minister Narendra Modi to lead an all-party delegation on the drought in Karnataka, and has invited Leader of the Opposition R. In a letter to the Prime Minister dated December 26, the Chief Minister said 226 of the State’s 240 taluks were declared drought-affected during kharif 2026.\n\nCrops on 57.93 lakh hectares were affected, and the economic loss was estimated at ₹62,481.88 crore. Nine more taluks declared drought-hit in Karnataka; total rises to 226 storyline 1 He also drew the Prime Minister’s attention to his four earlier letters on the severe drought, written on July 14, September 10, September 23 and November 4.\n\nBJP urges Karnataka Chief Minister to declare drought in affected taluks and take relief measures on war footing BJP urges Karnataka Chief Minister to declare drought in affected taluks and take relief measures on war footing Leader of Opposition in the Assembly R. Ashok has stated that drought situation had gripped about 150 taluks of the State following inadequate rainfall under the southwest monsoon DKS writes to PM seeking immediate interim drought relief DKS writes to PM seeking immediate interim drought relief Opposition refuses to be part of the all-party delegation to Centre over drought relief Opposition refuses to be part of the all-party delegation to Centre over drought relief Chief Minister had earlier indicated that the government is seeking an audience with Prime Minister Narendra Modi for a meeting with a delegation of leaders from all parties in Karnataka Special ₹26,000 crore package for Bengaluru and drought relief among key demands from Karnataka ahead of Union Budget 2027-28 Special ₹26,000 crore package for Bengaluru and drought relief among key demands from Karnataka ahead of Union Budget 2027-28 The demands were presented by Chief Minister D.K.\n\nShivakumar, who met Finance Minister Nirmala Sitharaman on December 14 Union Budget 2027-28 NDRF release sought The State has sought Central assistance of ₹22,400.58 crore under the National Disaster Response Fund (NDRF). This includes ₹7,943.55 crore as input subsidy for crop loss, ₹583.04 crore for cattle protection, ₹1,727 crore for drinking water and ₹12,146.99 crore for gratuitous relief.\n\nThe first memorandum was submitted on September 11. Without waiting for the NDRF release, the State has disbursed ₹2,125.95 crore to 42.51 lakh farmers as the first tranche of input subsidy, at ₹5,000 per farmer, the letter said. ₹2,131 crore credited directly to bank accounts of 42,51,916 eligible farmers as drought relief: Karnataka Deputy Chief Minister Parameshwara storyline 1 ರಾಜ್ಯದ ರೈತರು ಭೀಕರ ಬರ ಪರಿಸ್ಥಿತಿ ಎದುರಿಸುತ್ತಿರುವ ಹಿನ್ನೆಲೆಯಲ್ಲಿ, ರಾಷ್ಟ್ರೀಯ ವಿಪತ್ತು ಪರಿಹಾರ ನಿಧಿ (ಎನ್‌ಡಿಆರ್‌ಎಫ್‌) ಅಡಿಯಲ್ಲಿ ₹22,400.58 ಕೋಟಿ ಬರ ಪರಿಹಾರವನ್ನು ತಕ್ಷಣವೇ ಬಿಡುಗಡೆ ಮಾಡಲು ವೈಯಕ್ತಿಕವಾಗಿ ಮಧ್ಯಪ್ರವೇಶಿಸುವಂತೆ ಕೋರಿ ಸನ್ಮಾನ್ಯ ಮುಖ್ಯಮಂತ್ರಿ ಶ್ರೀ ಡಿ.ಕೆ.\n\nಶಿವಕುಮಾರ್ ಅವರು ಸನ್ಮಾನ್ಯ ಪ್ರಧಾನಮಂತ್ರಿ ಶ್ರೀ ನರೇಂದ್ರ ಮೋದಿ ಅವರಿಗೆ ಪತ್ರ ಬರೆದಿದ್ದಾರೆ. ಪರಿಸ್ಥಿತಿಯ ಗಂಭೀರತೆಯನ್ನು ಮನವರಿಕೆ ಮಾಡಿಕೊಡಲು ಸರ್ವಪಕ್ಷ ನಿಯೋಗದೊಂದಿಗೆ ಭೇಟಿಗೆ ಅವಕಾಶ ನೀಡುವಂತೆಯೂ ಅವರು ಕೋರಿದ್ದಾರೆ. 2026ರ ಮುಂಗಾರು ಹಂಗಾಮಿನಲ್ಲಿ ಕರ್ನಾಟಕದ 226 ತಾಲ್ಲೂಕುಗಳನ್ನು ಬರಪೀಡಿತ ಎಂದು ಘೋಷಿಸಲಾಗಿದ್ದು, 57.93 ಲಕ್ಷ ಹೆಕ್ಟೇರ್ ಪ್ರದೇಶದಲ್ಲಿ ಬೆಳೆ ಹಾನಿಯಾಗಿ ಅಂದಾಜು ₹62,481.88 ಕೋಟಿ ಆರ್ಥಿಕ ನಷ್ಟ ಸಂಭವಿಸಿದೆ.\n\nಕೇಂದ್ರದ ನೆರವಿಗೆ ಕಾಯದೆ, ರಾಜ್ಯ ಸರ್ಕಾರ ತನ್ನ ಸ್ವಂತ ಸಂಪನ್ಮೂಲದಿಂದಲೇ 42.51 ಲಕ್ಷ ರೈತರಿಗೆ ₹2,125.95 ಕೋಟಿ ಮಧ್ಯಂತರ ಪರಿಹಾರವನ್ನು ಈಗಾಗಲೇ ವಿತರಿಸಿದೆ. ಕೇಂದ್ರದ ನೆರವು ಕೋರಿ ಮುಖ್ಯಮಂತ್ರಿಗಳು ಈ ಹಿಂದೆಯೂ ಜುಲೈ 14, ಸೆಪ್ಟೆಂಬರ್ 10, ಸೆಪ್ಟೆಂಬರ್ 23 ಹಾಗೂ ನವೆಂಬರ್ 4ರಂದು ಪ್ರಧಾನಮಂತ್ರಿಗಳಿಗೆ ಪತ್ರ ಬರೆದಿದ್ದರು. ಆದರೆ, ಮೊದಲ ಮನವಿ ಸಲ್ಲಿಸಿ 100 ದಿನಗಳಿಗೂ ಹೆಚ್ಚು ಕಾಲ ಕಳೆದಿದ್ದರೂ ಪರಿಹಾರ ಇನ್ನೂ ಬಿಡುಗಡೆಯಾಗಿಲ್ಲ.\n\nರಾಜ್ಯದ ರೈತರು ಅನುಭವಿಸುತ್ತಿರುವ ತೀವ್ರ ಸಂಕಷ್ಟವನ್ನು ಗಮನದಲ್ಲಿಟ್ಟುಕೊಂಡು, ಶೀಘ್ರವೇ ಪರಿಹಾರ ಬಿಡುಗಡೆ ಮಾಡುವಂತೆ ಮುಖ್ಯಮಂತ್ರಿಗಳು ಮತ್ತೊಮ್ಮೆ ಪ್ರಧಾನಮಂತ್ರಿಗಳನ್ನು ಒತ್ತಾಯಿಸಿದ್ದಾರೆ.— CM of Karnataka (@CMofKarnataka) December 28, 2026 “More than 100 days have elapsed since the submission of the memorandum; however, the drought relief assistance sought under the NDRF is still awaited,” Mr.\n\n“I once again earnestly request your personal intervention to facilitate the early release of the admissible drought relief assistance under the NDRF,” he said.",
+        "fullText": "",
         "category": "National",
         "source": "India Latest News: Top National Headlines Today & Breaking News",
         "link": "https://www.thehindu.com/news/national/karnataka/karnataka-cm-seeks-pm-modis-appointment-for-all-party-delegation-on-drought-invites-lop-ashok/article71864312.ece",
@@ -5913,33 +5997,15 @@
         "date": "Tue, 29 Dec 2026 01:30:14 +0530"
       },
       {
-        "id": "255666cc6789ebfd",
-        "title": "Lok Sabha debate on tribal issues turns into war of words between Treasury, Opposition benches",
-        "description": "Parliamentary Affairs Minister Kiren Rijiju accuses Congress of neglecting tribals during its 60 years in power; Opposition amplifies concerns of Chhattisgarh protesters, such as displacement, land rights",
-        "fullText": "New Delhi The Lok Sabha witnessed a sharp exchange between the Treasury and Opposition benches on Monday (December 28, 20260 as it took up a discussion on tribal issues, with the Congress accusing the government of ignoring Adivasi rights and Parliamentary Affairs Minister Kiren Rijiju countering that the Congress had neglected the community despite ruling the country for nearly 60 years.\n\nParticipating in the discussion, Leader of the Opposition Rahul Gandhi accused the Narendra Modi-led government of “attacking the rights of the tribals”. He noted that the RSS refers to tribals as Vanvasis (inhabitants of jungles) instead of Adivasis, which mean the original owners of “jal, jangal, and zameen (water, forest, and land)”.\n\nChhattisgarh ‘just the beginning’, says Rahul Gandhi; accuses Modi government of attacking Adivasi rights storyline 1 Tobacco Board (Amendment) Bill introduced in Lok Sabha to ease regulatory burden on farmers Tobacco Board (Amendment) Bill introduced in Lok Sabha to ease regulatory burden on farmers The Bill seeks to strengthen the Board’s governance, simplify compliance requirements and replace criminal prosecution for minor and technical offences with civil penalties Tobacco Board (Amendment) Bill introduced in Lok Sabha to ease regulatory burden on farmers storyline 1 Replying to the debate at half past midnight, Union Tribal Affairs Minister Jual Oram said the Congress had not appointed any tribal leaders until 1966.\n\nHe said that under the Congress regime, tribal affairs were handled by a division of the Ministry of Home Affairs. Gandhi’s remarks on use of ‘Vanvasi’ term, Mr. Oram said the word does not appear in the Constitution.\n\n“The word is Scheduled Tribe or anusuchit janjati,” he said. Gandhi to reveal his Gotra. He also claimed that the tribal unrest in Chhattisgarh happened because of inadequate compensation offered by the previous Congress government in the State.\n\nThe debate got off to a contentious start, with Congress MPs K.C. Venugopal and Gaurav Gogoi accusing the government of changing vishay (title of the discussion) and demanding that Opposition be allowed to initiate the discussion. Congress chief whip K.\n\nSuresh later pointed out that Mr. Gogoi should have been asked to initiate the debate as it was the Opposition that had pressed for a debate on tribal rights. The discussion was held under Rule 193, on the topic of ‘Ensuring Dignity, Opportunities and Inclusive Development of Tribals — Journey towards Viksit Bharat’.\n\nIt was taken up following repeated Opposition protests in the House over the tribal agitation in Chhattisgarh against land acquisition and the perceived dilution of the powers of gram sabhas. Several Adivasi MPs belonging to the ruling NDA turned up in the Lok Sabha wearing their traditional attire for the discussion.\n\nThe BJP fielded its tribal MPs to make the government’s case. The debate began with former Union Minister Faggan Singh Kulaste invoking the elimination of Naxalism in Bastar and the BJP’s recent sweep of civic polls in the region as evidence of the Centre’s contribution to tribal welfare.\n\nKulaste credited Prime Minister Narendra Modi’s “willpower” for the return of peace to the tribal-dominated region which, he said, had suffered decades of violence. Referring to the Maoist attack in Jheeram Ghati in 2013, in which several senior Congress leaders were killed, he said the Centre had resolved to eliminate Naxalism by March 31, 2026.\n\n“Bastar has been declared Naxal-free. This is a historic milestone,” he said. Rijiju to refer to the outcome of the recent civic polls, Mr.\n\nKulaste said the BJP’s victory in all four nagar panchayats in the Bastar division demonstrated the impact of the work undertaken by the Modi government and the State administration. Protesters from tribal group lay siege to Chhattisgarh Assembly over reservation, land rights Protesters from tribal group lay siege to Chhattisgarh Assembly over reservation, land rights Protesters demand reservation, land rights; State government forms panel to look into demands; Minister blames Congress for the incident; Opposition seeks Chief Minister Vishnu Deo Sai’s resignation Protesters from tribal group lay siege to Chhattisgarh Assembly over reservation, land rights storyline 1 Defending the Chhattisgarh government’s handling of the December 15 tribal agitation, he said a committee had been constituted and its preliminary report had received a favourable response from the protesters.",
-        "category": "National",
-        "source": "India Latest News: Top National Headlines Today & Breaking News",
-        "link": "https://www.thehindu.com/news/national/opposition-raises-tribal-rights-land-acquisition-and-reservation-issues-in-lok-sabha/article71864910.ece",
-        "imageUrl": "https://th-i.thgim.com/public/incoming/jhiwxj/article71864949.ece/alternates/LANDSCAPE_1200/PTI12_28_2026_000505B.jpg",
-        "images": [
-          "https://th-i.thgim.com/public/incoming/jhiwxj/article71864949.ece/alternates/LANDSCAPE_1200/PTI12_28_2026_000505B.jpg"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798487270000,
-        "date": "Tue, 29 Dec 2026 01:17:50 +0530"
-      },
-      {
         "id": "44c5141722408f40",
         "title": "Winter Session of Parliament Day 5 updates: Not ashamed to be called 'vanvasi', says Minister Oram; Rahul Gandhi accuses Modi government of attacking Adivasi rights",
         "description": "Speaking during the Lok Sabha discussion on tribal rights, Rahul Gandhi said the term 'Adivasi' recognised them as the original inhabitants of the country, while the use of 'Vanvasi' diminished that identity",
-        "fullText": "You don’t have any Active Subscription.\n\nSubscribed with another email? Logout and Login with that one.\n\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\n\nUpdated - December 29, 2026 01:07 am IST\n\nMinister of Tribal Affairs Jual Oram speaks in the Lok Sabha on December 29, 2026. Photo: YouTube/Sansad TV\n\nLeader of the Opposition in the Lok Sabha Rahul Gandhi on Monday (December 28, 2026) said that the resistance by tribals against the loss of their land and natural resources in Chhattisgarh was “just the beginning”, as he accused the Narendra Modi government of attacking the rights of the Adivasis and their relationship with “ jal , jungle and zameen ” (water, forest and land). Mr. Gandhi’s claim that 1.5 lakh acres of tribal land, or 15 times the size of Delhi, had been handed over to industrialist Gautam Adani triggered a heated exchange with Parliamentary Affairs Minister Kiren Rijiju, who challenged the Congress leader to authenticate the figures before the House.\n\nThe Rajya Sabha on Monday (December 28, 2026) passed the Railways (Amendment) Bill 2026 amid a walkout by the Opposition. While Railway Minister Ashwini Vaishnaw said the Bill is for financing new types of transportation systems, such as high-speed railway, and for ensuring the safety of passengers and Railways’ property, the Opposition alleged that the Bill would pave the way for privatising the Railways.\n\nParliament on Monday (December 28, 2026) approved three GST amendment bills that aim to scrap the arrest powers of tax officers, raise the prosecution threshold limit to ₹5 crore, and impose a minimum cap of ₹10,000 for issuance of show cause notices, with the Rajya Sabha returning the three proposed legislations to the Lok Sabha.\n\nWith 71 members speaking during the debate which lasted for about 12 hours and 30 minutes, Speaker Om Birla thanks the House for extending its support.\n\nLok Sabha proceedings adjourned till 11 a.m. on December 29, 2026\n\nWhile responding to the debate on the tribal issues, Union Minister Jual Oram lists Bhakra Nangal dam, Rourkela Steel Plant, and the Hasdeo Bango Dam, as examples of projects approved by previous Congress governments that displaced tribal populations.\n\n“I am a tribal, but not a tribal from my father’s era when you could trick tribals into voting for any party. Today’s tribals are more educated than Rahul Gandhi,” he adds.\n\nReferring to Rahul Gandhi’s speech from earlier in the day, Tribal Affairs Minister Jual Oram says that he is not ashamed to be known as a vanvasi (forest dweller).\n\nEarlier in the day, Mr. Gandhi said that while Adivasis were the original inhabitants of India, the BJP-RSS had coined the term ‘ Vanvasi’ (forest dweller) to undermine their rights.\n\n“Rahul Gandhi has insulted us today,” he adds.",
+        "fullText": "",
         "category": "National",
         "source": "India Latest News: Top National Headlines Today & Breaking News",
         "link": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece",
-        "imageUrl": "https://th-i.thgim.com/public/incoming/8dyxht/article71866536.ece/alternates/LANDSCAPE_1200/Screenshot%202491.png",
-        "images": [
-          "https://th-i.thgim.com/public/incoming/8dyxht/article71866536.ece/alternates/LANDSCAPE_1200/Screenshot%202491.png"
-        ],
+        "imageUrl": "",
+        "images": [],
         "videoUrl": "",
         "pubTimeMs": 1798486656000,
         "date": "Tue, 29 Dec 2026 01:07:36 +0530"
@@ -5947,8 +6013,8 @@
       {
         "id": "6f2d601f5da7a7e1",
         "title": "Telangana CM Revanth Reddy assures journalists on house sites, Press Club land lease",
-        "description": "You don’t have any Active Subscription.",
-        "fullText": "You don’t have any Active Subscription.\n\nSubscribed with another email? Logout and Login with that one.\n\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\n\nPublished - December 29, 2026 12:55 am IST - HYDERABAD\n\nChief Minister A. Revanth Reddy has assured a delegation of senior journalists that the State government will take a decision on the long-pending land lease for Press Club Hyderabad before Sankranti and resolve the issue of house sites for journalists soon.\n\nThe delegation, led by Roads and Buildings Minister Komatireddy Venkat Reddy, met the Chief Minister on the Assembly premises on Monday and raised the two long-pending demands. Mr. Revanth Reddy said the government is committed to addressing journalists’ concerns, including the allocation of house sites and land for the Press Club, which serve as important platforms for democratic voices.\n\nOn the Press Club land issue, he assured the delegation that a decision would be taken before Sankranti. On house sites, he said the government is awaiting certain clearances and would resolve the matter soon.\n\nThe delegation included Press Club Hyderabad president S. Vijay Kumar Reddy, general secretary Ramesh Varikuppala, senior journalists Devulapalli Amar, R. Ravikanth Reddy, Nemani Bhaskar, K. Srikanth Rao, M.L. Narasimha Reddy, Murali Krishna, Koride Mahesh, Rajesh, B. Kiran Kumar and Shankar Goud, among others.\n\nPublished - December 29, 2026 12:55 am IST\n\nTerms & conditions | Institutional Subscriber\n\nComments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments.\n\nWe have migrated to a new commenting platform. If you are already a registered user of The Hindu and logged in, you may continue to engage with our articles. If you do not have an account please register and login to post comments. Users can access their older comments by logging into their accounts on Vuukle.",
+        "description": "",
+        "fullText": "",
         "category": "National",
         "source": "India Latest News: Top National Headlines Today & Breaking News",
         "link": "https://www.thehindu.com/news/cities/Hyderabad/telangana-cm-revanth-reddy-assures-journalists-on-house-sites-press-club-land-lease/article71866304.ece",
@@ -5991,6 +6057,22 @@
         "videoUrl": "",
         "pubTimeMs": 1798485741000,
         "date": "Tue, 29 Dec 2026 00:52:21 +0530"
+      },
+      {
+        "id": "0409ae21f5271bf3",
+        "title": "Beware of roaming tiger, Arunachal town warned",
+        "description": "The Lohit Forest Division has issued a public safety advisory, urging the residents of Tezu town and adjoining villages to remain vigilant",
+        "fullText": "",
+        "category": "National",
+        "source": "India Latest News: Top National Headlines Today & Breaking News",
+        "link": "https://www.thehindu.com/news/national/arunachal-pradesh/beware-of-roaming-tiger-arunachal-town-warned/article71865064.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/4krjp/article71866523.ece/alternates/LANDSCAPE_1200/9774_26_8_2022_18_33_11_1_IMG_20220826_WA0372.JPG",
+        "images": [
+          "https://th-i.thgim.com/public/incoming/4krjp/article71866523.ece/alternates/LANDSCAPE_1200/9774_26_8_2022_18_33_11_1_IMG_20220826_WA0372.JPG"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798485633000,
+        "date": "Tue, 29 Dec 2026 00:50:33 +0530"
       },
       {
         "id": "f5559ca27b485430",
@@ -6193,84 +6275,6 @@
         "videoUrl": "",
         "pubTimeMs": 1798482951000,
         "date": "Tue, 29 Dec 2026 00:05:51 +0530"
-      },
-      {
-        "id": "6444ad80f7dea006",
-        "title": "IIT-Madras gets ₹50 crore as donation from 1986 batch alumni",
-        "description": "",
-        "fullText": "",
-        "category": "National",
-        "source": "India Latest News: Top National Headlines Today & Breaking News",
-        "link": "https://www.thehindu.com/news/national/tamil-nadu/iit-madras-gets-50-crore-as-donation-from-1986-batch-alumni/article71866103.ece",
-        "imageUrl": "",
-        "images": [],
-        "videoUrl": "",
-        "pubTimeMs": 1798482793000,
-        "date": "Tue, 29 Dec 2026 00:03:13 +0530"
-      },
-      {
-        "id": "37e4a0d46d2f4b27",
-        "title": "Airline Body Seeks Government Reforms Amid SpiceJet Financial Crisis",
-        "description": "In a letter addressed to Union Civil Aviation Minister K Rammohan Naidu, FIA Director Ujjwal Dey called for long-term structural reforms to ensure the financial sustainability and global competitiveness of Indian airlines.",
-        "fullText": "",
-        "category": "National",
-        "source": "NDTV News Search Records Found 1000",
-        "link": "https://www.ndtv.com/india-news/airline-body-seeks-government-reforms-amid-spicejet-financial-crisis-12523662#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2023-09/41t8imeo_spicejet-reuters_625x300_11_September_23.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-        "images": [
-          "https://c.ndtvimg.com/2023-09/41t8imeo_spicejet-reuters_625x300_11_September_23.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798482641000,
-        "date": "Tue, 29 Dec 2026 00:00:41 +0530"
-      },
-      {
-        "id": "fe0e6fc0df1fa904",
-        "title": "FM Sitharaman hosts women MPs across party lines at official residence; PM Modi attends gathering",
-        "description": "The gathering marked a significant milestone in India's parliamentary journey, as Parliament recently paved the way for the implementation of the Nari Shakti Vandan Adhiniyam, the Finance Minister's office said",
-        "fullText": "",
-        "category": "National",
-        "source": "India Latest News: Top National Headlines Today & Breaking News",
-        "link": "https://www.thehindu.com/news/national/fm-sitharaman-hosts-women-mps-across-party-lines-at-official-residence-pm-modi-attends-gathering/article71866472.ece",
-        "imageUrl": "https://th-i.thgim.com/public/incoming/7fzrbr/article71866490.ece/alternates/LANDSCAPE_1200/20261228840L.jpg",
-        "images": [
-          "https://th-i.thgim.com/public/incoming/7fzrbr/article71866490.ece/alternates/LANDSCAPE_1200/20261228840L.jpg"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798482569000,
-        "date": "Mon, 28 Dec 2026 23:59:29 +0530"
-      },
-      {
-        "id": "8749312773d4e0b3",
-        "title": "Parliament Winter Session 2026 Highlights: 'Adivasis Are Original Maliks Of India': Rahul Gandhi In Lok Sabha",
-        "description": "The Opposition's first speaker, Congress MP Sukhdeo Bhagat, raised the issue of tribals in Chhattisgarh, alleging that when they had approached the state government with a 15-point charter of demands, the chief minister dubbed them \"dimagi naxals\".",
-        "fullText": "",
-        "category": "National",
-        "source": "NDTV News Search Records Found 1000",
-        "link": "https://www.ndtv.com/india-news/parliament-winter-session-2026-live-updates-lok-sabha-rajya-sabha-resume-today-lok-sabha-to-debate-tribal-rights-today-amid-government-opposition-12519941#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/hn21zzmhm_rahul-gandhi_625x300_28_December_26.jpeg",
-        "images": [
-          "https://c.ndtvimg.com/2026-12/hn21zzmhm_rahul-gandhi_625x300_28_December_26.jpeg"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798482472000,
-        "date": "Mon, 28 Dec 2026 23:57:52 +0530"
-      },
-      {
-        "id": "a6effcd5499bb51c",
-        "title": "This Influencer Befriended Men On Instagram, Then Exorted Them With Obscene Videos",
-        "description": "According to police, the accused would befriend young men on apps like Facebook and Instagram, and then ask them to meet her. During these meetings, she would record compromising footage of them and then use this material to threaten the victims, extorting their debit cards and cash.",
-        "fullText": "",
-        "category": "National",
-        "source": "NDTV News Search Records Found 1000",
-        "link": "https://www.ndtv.com/india-news/this-influencer-befriended-men-on-instagram-then-exorted-them-with-obscene-videos-12523653#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/edebgedtc_jharkhand-influencer_625x300_28_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "images": [
-          "https://c.ndtvimg.com/2026-12/edebgedtc_jharkhand-influencer_625x300_28_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798482376000,
-        "date": "Mon, 28 Dec 2026 23:56:16 +0530"
       }
     ],
     "World": [
@@ -7693,6 +7697,22 @@
     ],
     "Sports": [
       {
+        "id": "e16708f9a8a43966",
+        "title": "Team India showcases its firepower in whitewash",
+        "description": "Explosive openers Sooryavanshi and Abhishek demonstrate their match-winning prowess in the 3-0 series triumph over the Lankans; Axar emerges as the pick of the bowlers",
+        "fullText": "",
+        "category": "Sports",
+        "source": "Live Scores, Latest Sports News, Results, Cricket Updates",
+        "link": "https://www.thehindu.com/sport/cricket/team-india-showcases-its-firepower-in-whitewash/article71866048.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/4jd0z4/article71866043.ece/alternates/LANDSCAPE_1200/11908_27_12_2026_23_21_58_5_DSC_4925.JPG",
+        "images": [
+          "https://th-i.thgim.com/public/incoming/4jd0z4/article71866043.ece/alternates/LANDSCAPE_1200/11908_27_12_2026_23_21_58_5_DSC_4925.JPG"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798495503000,
+        "date": "Tue, 29 Dec 2026 03:35:03 +0530"
+      },
+      {
         "id": "d90d7f2b66e555a3",
         "title": "Vaibhav Sooryavanshi \"Finds It Hard To Hit Me In The Nets\": India Star Reveals After Teen Sensation's 25-Ball 66 vs Sri Lanka",
         "description": "In the last match of the Indian men's cricket team in 2026 on Sunday, Vaibhav Sooryavanshi provided the fireworks that are always expected of him",
@@ -8151,22 +8171,6 @@
         "videoUrl": "",
         "pubTimeMs": 1798465364000,
         "date": "Mon, 28 Dec 2026 19:12:44 +0530"
-      },
-      {
-        "id": "ff2de3eaee9f50b1",
-        "title": "IND vs SL ODIs: The future is bright for Sri Lankan cricket, says Shanaka",
-        "description": "Dasun Shanaka identified several positives to take away from the series, although fielding remained an area of concern",
-        "fullText": "",
-        "category": "Sports",
-        "source": "Live Scores, Latest Sports News, Results, Cricket Updates",
-        "link": "https://www.thehindu.com/sport/cricket/ind-vs-sl-odis-the-future-is-bright-for-sri-lankan-cricket-says-shanaka/article71865176.ece",
-        "imageUrl": "https://th-i.thgim.com/public/incoming/4vut4y/article71865480.ece/alternates/LANDSCAPE_1200/11908_27_12_2026_22_7_40_3_DSC_3447.JPG",
-        "images": [
-          "https://th-i.thgim.com/public/incoming/4vut4y/article71865480.ece/alternates/LANDSCAPE_1200/11908_27_12_2026_22_7_40_3_DSC_3447.JPG"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798465356000,
-        "date": "Mon, 28 Dec 2026 19:12:36 +0530"
       }
     ],
     "Science": [
