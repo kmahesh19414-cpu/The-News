@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T19:17:47.620268+00:00",
+  "updatedAt": "2026-12-31T20:06:07.895920+00:00",
   "hi": {
     "Alwar": [
       {
@@ -42,9 +42,9 @@
         "images": [
           "https://images10.gaadi.com/usedcar_image/5829949/original/39f1dc94916cee30bb6bf04c3e300350.jpeg",
           "https://images10.gaadi.com/usedcar_image/5809273/original/f04dfbb551e1c4be883c206629e9351e.JPG",
-          "https://images10.gaadi.com/usedcar_image/5821375/original/e5471c593a120d283f47e4ff38d292cb.jpg",
+          "https://images10.gaadi.com/usedcar_image/5825546/original/processed_b860f29c-8fea-4baf-a315-61e742c2e96e.jpg",
           "https://images10.gaadi.com/usedcar_image/5817832/original/processed_3029cbaa-39ca-448d-8424-cc1836c26d0d.jpg",
-          "https://images10.gaadi.com/usedcar_image/5735461/original/65ad9a5a465f0a870f35f1d4b656df43.jpg"
+          "https://images10.gaadi.com/usedcar_image/5821375/original/e5471c593a120d283f47e4ff38d292cb.jpg"
         ],
         "videoUrl": "",
         "pubTimeMs": 1798716124000,
@@ -1473,25 +1473,6 @@
     ],
     "National": [
       {
-        "id": "d2d252b2c49af46d",
-        "title": "पढ़ें 1 जनवरी के मुख्य और ताजा समाचार",
-        "description": "Latest and Breaking News - Read today's latest and breaking news in hindi on Amarujala. यहां पढ़ें देश, दुनिया, खेल, मनोरंजन, धर्म, टेक्नोलॉजी, शिक्षा और आर्थिक जगत की खबरों का लाइव अपडेशन",
-        "fullText": "Latest and Breaking News - Read today's latest and breaking news in hindi on Amarujala. यहां पढ़ें देश, दुनिया, खेल, मनोरंजन, धर्म, टेक्नोलॉजी, शिक्षा और आर्थिक जगत की खबरों का लाइव अपडेशन",
-        "category": "National",
-        "source": "लाइव ब्रेकिंग न्यूज",
-        "link": "https://www.amarujala.com/live/india-news/latest-and-breaking-news-today-in-hindi-live-2027-01-01",
-        "imageUrl": "https://staticimg.amarujala.com/assets/images/2025/11/18/breaking-news-live_691c0b2ddafce.jpeg?w=1200&dpr=1.0",
-        "images": [
-          "https://staticimg.amarujala.com/assets/images/2025/11/18/breaking-news-live_691c0b2ddafce.jpeg?w=1200&dpr=1.0",
-          "https://staticimg.amarujala.com/assets/images/2021/04/15/live-story-desk_1618488062.jpeg",
-          "https://staticimg.amarujala.com/assets/images/4cplus/2027/01/01/shahara-ka-mahaaabga-sathata-eka-hatal-ma-nava-varashha-para-aayajata-karayakarama-ma-parasatata-thata-kalkara-savatha_1d226c3c498d515a7f21c3797bfaf4c6.jpeg",
-          "https://staticimg.amarujala.com/assets/images/4cplus/2027/01/01/kaugdhavara-kasab-ma-thada-sa-bcava-ka-le-alva-tapata-lga-savatha_f5d62dc0f2ed55c9a258bf81d207d359.jpeg"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798786813000,
-        "date": "Fri, 01 Jan 2027 12:30:13 +0530"
-      },
-      {
         "id": "6a9e12cc512a2af1",
         "title": "बैंकॉक से सिडनी तक ऐसे मनाया गया नया साल",
         "description": "थाईलैंड की राजधानी बैंकॉक, जापान के चिबा, दक्षिण कोरिया की राजधानी सियोल और ऑस्ट्रेलिया के सिडनी में नए साल का स्वागत किया गया. इन शहरों में आतिशबाज़ी और रोशनी के साथ लोगों ने नए साल का जश्न मनाया.",
@@ -1508,8 +1489,48 @@
           "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/12/31/da4f0ef4-8032-4a9e-8261-84f012dde547.jpg.webp"
         ],
         "videoUrl": "",
-        "pubTimeMs": 1798744668330,
+        "pubTimeMs": 1798747568388,
         "date": ""
+      },
+      {
+        "id": "d2d252b2c49af46d",
+        "title": "पढ़ें 1 जनवरी के मुख्य और ताजा समाचार",
+        "description": "Latest and Breaking News - Read today's latest and breaking news in hindi on Amarujala. यहां पढ़ें देश, दुनिया, खेल, मनोरंजन, धर्म, टेक्नोलॉजी, शिक्षा और आर्थिक जगत की खबरों का लाइव अपडेशन",
+        "fullText": "Latest and Breaking News - Read today's latest and breaking news in hindi on Amarujala. यहां पढ़ें देश, दुनिया, खेल, मनोरंजन, धर्म, टेक्नोलॉजी, शिक्षा और आर्थिक जगत की खबरों का लाइव अपडेशन",
+        "category": "National",
+        "source": "लाइव ब्रेकिंग न्यूज",
+        "link": "https://www.amarujala.com/live/india-news/latest-and-breaking-news-today-in-hindi-live-2027-01-01",
+        "imageUrl": "https://staticimg.amarujala.com/assets/images/2025/11/18/breaking-news-live_691c0b2ddafce.jpeg?w=1200&dpr=1.0",
+        "images": [
+          "https://staticimg.amarujala.com/assets/images/2025/11/18/breaking-news-live_691c0b2ddafce.jpeg?w=1200&dpr=1.0",
+          "https://staticimg.amarujala.com/assets/images/2021/04/15/live-story-desk_1618488062.jpeg",
+          "https://staticimg.amarujala.com/assets/images/4cplus/2027/01/01/isakana-ka-sakatara-25-karayakarama-ma-parasatata-thata-gayaka-sarata-isakana_ef3cad6b6c6bf9fa83417c9cc04cf8c6.jpeg",
+          "https://staticimg.amarujala.com/assets/images/4cplus/2027/01/01/vathhayaka-khal-saparathha-ma-vajatao-ka-parasakata-kaya-gaya-sarata-vabhaga_9c03c1ff19fb0032222db334832f4c63.jpeg",
+          "https://staticimg.amarujala.com/assets/images/4cplus/2027/01/01/nathavasaraya-parathamaka-savasathaya-kathara-parasara-ma-jama-gatha-pana_2fd908a2a092dace4d2052ae00010fed.jpeg"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798747213000,
+        "date": "Fri, 01 Jan 2027 01:30:13 +0530"
+      },
+      {
+        "id": "bbc52e51772c3de9",
+        "title": "Sebi CEO Retirement : एनएसई के एमडी-सीईओ पर भारी पड़ेगा सेबी का नया नियम, बिना उम्र पूरी किए होना पड़ेगा रिटायर",
+        "description": "Sebi CEO Retirement : बाजार नियामक सेबी ने कुछ ऐसा नियम बना दिया है कि एनएसई के एमडी-सीईओ को अपनी उम्र पूरी करने से पहले ही रिटायर होना पड़ेगा. सेबी ने अपने ताजा नियम में बताया है कि एमडी-सीईओ का कार्यकाल 15 साल का रखा गया है, जो उनकी रिटायरमेंट उम्र पूरी होने से पहले भी लागू किया जा सकता है.",
+        "fullText": "NEW DELHI: National Stock Exchange (NSE) Managing Director and Chief Executive Officer (MD&CEO) Ashishkumar Chauhan will not be able to complete his second term. This is due to a decision by the Securities and Exchange Board of India (SEBI), which has capped the total tenure for heads of Market Infrastructure Institutions (MIIs). This means that even if he hasn't reached retirement age, the NSE MD-CEO will have to retire prematurely due to SEBI's new rule. This restriction by SEBI is not due to the current retirement age of 65 years, but rather considering Ashishkumar Chauhan's total tenure as MD&CEO across both the Bombay Stock Exchange (BSE) and NSE. Before taking charge of the NSE in July 2022, Chauhan served as the MD and CEO of BSE for nearly 10 years. His current 5-year tenure at the NSE will be completed in July 2027. By that time, his total tenure across both exchanges will be approximately 14 years and 9 months. Thus, according to the proposed maximum limit of 15 years for existing MDs, he will be left with only 3 months of time. SEBI had issued an order on December 22 In a board meeting held on December 22, 2026, SEBI approved changes to the governance framework for MIIs (Market Infrastructure Institutions), which include stock exchanges, clearing corporations, and depositories. Under the new framework, no single term of an MD can exceed five years. An individual can work for a maximum of eight years in a single MII and a total of 12 years combined across all MIIs. What changes did SEBI make? SEBI has provided greater flexibility (transitional limit) for those MDs who are already holding office at the time these changes come into effect. Such officials can serve for up to 10 years in their current institution, up to eight years if they move to another MII, and a maximum of 15 years combined across all MIIs. They will also be permitted to complete their current term. Why Chauhan's tenure matters In Chauhan's case, his previous tenure at the BSE will be counted towards the total time limit, even though he later moved to another exchange. Consequently, his appointment at the NSE does not grant him a fresh 10-year term. Adding another five-year term at the NSE would push his total tenure well beyond the 15-year maximum limit. Unless the existing rules are modified, he is unlikely to complete another full term at this exchange. What was his tenure at BSE? After leading the BSE for nearly a decade, Chauhan was appointed MD and CEO of the NSE in July 2022. He was also a part of the founding team of the NSE in 1993 and has played a crucial role in the development of India's two leading stock exchanges. The rationale behind SEBI capping the tenure is to mitigate 'key man risk' and ensure that leadership in institutions playing vital roles in the securities market does not remain concentrated in the hands of a single individual. What is new in SEBI's order? In its consultation paper issued on November 20, 2026, SEBI stated that spending a long tenure in one MII and then doing the same in another institution can lead to the concentration of institutional knowledge, relationships, and decision-making power in the hands of a single person. This can make the institution overly dependent on one individual and weaken the checks maintained by its board and SEBI. The regulator also pointed out that MIIs are interconnected through clearing, settlement, depository, and market data systems. If an individual remains the head of multiple such institutions consecutively, they can exert excessive influence over the entire market infrastructure ecosystem.\n\nSebi CEO Retirement : बाजार नियामक सेबी ने कुछ ऐसा नियम बना दिया है कि एनएसई के एमडी-सीईओ को अपनी उम्र पूरी करने से पहले ही रिटायर होना पड़ेगा. सेबी ने अपने ताजा नियम में बताया है कि एमडी-सीईओ का कार्यकाल 15 साल का रखा गया है, जो उनकी रिटायरमेंट उम्र पूरी होने से पहले भी लागू किया जा सकता है.\n\nनई दिल्ली. नेशनल स्टॉक एक्सचेंज (NSE) के प्रबंध निदेशक और मुख्य कार्यकारी अधिकारी (MD&CEO) आशीष कुमार चौहान अपना दूसरा कार्यकाल पूरा नहीं कर पाएंगे. ऐसा भारतीय प्रतिभूति और विनिमय बोर्ड (SEBI) के उस फैसले के कारण हुआ है, जिसमें मार्केट इंफ्रास्ट्रक्चर इंस्टीट्यूशंस (MIIs) के प्रमुखों के लिए कुल कार्यकाल की सीमा तय कर दी गई है. इसका मतलब है भले ही रिटायरमेंट की उम्र न हो लेकिन सेबी के नए नियम की वजह से एनएसई के एमडी-सीईओ को बिना उम्र पूरी किए ही रिटायर होना पड़ेगा. सेबी की यह पाबंदी 65 साल की मौजूदा सेवानिवृत्ति आयु की वजह से नहीं, बल्कि बॉम्बे स्टॉक एक्सचेंज (BSE) और NSE में MD&CEO के तौर पर आशीष कुमार चौहान के कुल कार्यकाल को देखते हुए लगाई गई है. जुलाई 2022 में NSE का कार्यभार संभालने से पहले चौहान ने लगभग 10 वर्षों तक BSE के MD और CEO के रूप में काम किया. NSE में उनका मौजूदा 5 साल का कार्यकाल जुलाई 2027 में पूरा होगा. तब तक दोनों एक्सचेंजों में उनका कुल कार्यकाल लगभग 14 साल और 9 महीने का हो जाएगा. इस तरह मौजूदा MDs के लिए प्रस्तावित 15 साल की अधिकतम सीमा के हिसाब से उनके पास केवल 3 महीने का समय और बचेगा. सेबी ने 22 दिसंबर को दिया था आदेश 22 दिसंबर 2026 को हुई बोर्ड बैठक में सेबी ने MIIs (मार्केट इंफ्रास्ट्रक्चर इंस्टीट्यूशंस) जिनमें स्टॉक एक्सचेंज, क्लियरिंग कॉर्पोरेशन और डिपॉजिटरी शामिल हैं , उसके गवर्नेंस फ्रेमवर्क में बदलावों को मंजूरी दी. नए फ्रेमवर्क के तहत MD का कोई भी कार्यकाल पांच साल से अधिक का नहीं हो सकता. कोई व्यक्ति किसी एक MII में अधिकतम आठ साल तक और सभी MIIs को मिलाकर कुल 12 साल तक काम कर सकता है. सेबी ने क्या किया बदलाव सेबी ने उन MDs के लिए अधिक छूट (ट्रांजिशनल लिमिट) दी है जो इन बदलावों के लागू होने के समय पहले से ही अपने पद पर हैं. ऐसे अधिकारी अपनी मौजूदा संस्था में 10 साल तक किसी दूसरे MII में जाने पर आठ साल तक और सभी MIIs को मिलाकर अधिकतम 15 साल तक काम कर सकते हैं. उन्हें अपना वर्तमान कार्यकाल पूरा करने की भी अनुमति होगी. क्यों मायने रखता है चौहान का कार्यकाल चौहान के मामले में BSE में उनका पिछला कार्यकाल कुल समय-सीमा में गिना जाएगा, भले ही बाद में वे किसी दूसरे एक्सचेंज में चले गए हों. लिहाजा NSE में उनकी नियुक्ति उन्हें 10 साल का एक नया कार्यकाल नहीं देती है. NSE में पांच साल का और कार्यकाल जुड़ने से उनका कुल कार्यकाल 15 साल की अधिकतम सीमा से काफी आगे निकल जाएगा. जब तक कि मौजूदा नियमों में बदलाव नहीं होता, तब तक वे इस एक्सचेंज में एक और पूरा कार्यकाल शायद ही पूरा कर पाएं. बीएसई में कितना था कार्यकाल चौहान को लगभग एक दशक तक BSE का नेतृत्व करने के बाद, जुलाई 2022 में NSE का MD और CEO नियुक्त किया गया था. वे साल 1993 में NSE की शुरुआती टीम का भी हिस्सा थे और उन्होंने भारत के दोनों प्रमुख स्टॉक एक्सचेंजों के विकास में महत्वपूर्ण भूमिका निभाई है. सेबी द्वारा कार्यकाल की सीमा तय करने के पीछे तर्क यह है कि इससे ‘की मैन रिस्क’ (महत्वपूर्ण व्यक्ति से जुड़ा जोखिम) को कम किया जा सके और यह सुनिश्चित हो सके कि प्रतिभूति बाजार (सिक्योरिटीज मार्केट) में अहम भूमिका निभाने वाली संस्थाओं में नेतृत्व किसी एक व्यक्ति के पास ही न टिका रहे. सेबी के आदेश में क्या है नया 20 नवंबर 2026 को जारी अपने परामर्श पत्र में सेबी ने कहा कि किसी एक MII (मार्केट इंफ्रास्ट्रक्चर इंस्टीट्यूशन) में लंबा कार्यकाल बिताने और फिर किसी दूसरी संस्था में भी ऐसा ही करने से संस्थागत ज्ञान, संबंध और निर्णय लेने की शक्ति किसी एक व्यक्ति के हाथों में केंद्रित हो सकती है. इससे संस्था किसी एक व्यक्ति पर अत्यधिक निर्भर हो सकती है और उसके बोर्ड तथा सेबी द्वारा रखे जाने वाले नियंत्रण (चेक्स) कमजोर पड़ सकते हैं. रेगुलेटर ने यह भी बताया कि MIIs आपस में क्लियरिंग, सेटलमेंट, डिपॉजिटरी और मार्केट डेटा सिस्टम के जरिये जुड़े होते हैं. यदि कोई व्यक्ति लगातार कई ऐसी संस्थाओं का प्रमुख रहता है, तो वह पूरे बाजार के बुनियादी ढांचे (मार्केट इंफ्रास्ट्रक्चर इकोसिस्टम) पर जरूरत से ज्यादा प्रभाव जमा सकता है.\n\nsebi new rule, sebi new rule for retirement, sebi new rule for retirement in 2026, sebi new rule for md retirement, सेबी का नया नियम, रिटायरमेंट का नया नियम, सेबी ने क्यों बनाया नया नियम, एनएसई के एमडी-सीईओ होंगे रिटायर",
+        "category": "National",
+        "source": "देश News in Hindi, देश Latest News, देश News",
+        "link": "https://hindi.news18.com/news/business/share-market-nse-md-and-ceo-will-retire-before-their-retirement-age-due-to-sebi-new-rule-11099260.html",
+        "imageUrl": "https://hindi.news18.com/",
+        "images": [
+          "https://hindi.news18.com/",
+          "https://hindi.news18.com/news/nation/",
+          "https://hindi.news18.com/cricket/",
+          "https://hindi.news18.com/world/",
+          "https://hindi.news18.com/news/entertainment/"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798746467000,
+        "date": "Fri, 1 Jan 2027 01:17:47 +0530"
       },
       {
         "id": "3ec9ff86cc6fedc5",
@@ -1764,17 +1785,13 @@
         "id": "c7ed4da695c32c84",
         "title": "NDTV Exclusive: जम्मू-कश्मीर और लद्दाख में बर्फीले तूफानों में फंसे 332 लोगों को IAF ने एयरलिफ्ट किया",
         "description": "भारतीय वायु सेना (IAF) ने लद्दाख में बिजली आपूर्ति लाइनों को हुए नुकसान का पता लगाने के लिए, PGCIL और केंद्र शासित प्रदेश (UT) प्रशासन के अधिकारियों को 'गुमरी' तक हवाई सर्वेक्षण (एरियल रेकी) करने में भी मदद की.",
-        "fullText": "भारतीय वायु सेना ने जम्मू-कश्मीर और लद्दाख में अपने 'मानवीय सहायता और आपदा राहत' (HADR) अभियानों के तहत 332 लोगों को एयरलिफ्ट किया है. क्षेत्र में भारी बर्फबारी और दो दर्जन से अधिक बर्फीले तूफानों (एवलांच) के कारण सड़क संपर्क और जरूरी बुनियादी ढांचे बुरी तरह प्रभावित हुए हैं.NDTV के साथ एक विशेष बातचीत में, एयर फोर्स स्टेशन लेह के एयर ऑफिसर कमांडिंग और भारतीय वायु सेना की HADR टास्क फोर्स के कमांडर, एयर कमोडोर अजय राठी ने बचाव, लोगों को सुरक्षित निकालने और राहत कार्यों की जानकारी दी.\n\nउन्होंने बताया कि कई एजेंसियां ​​मिलकर काम कर रही हैं और खराब मौसम के बीच एयरक्रू (वायु सेना के कर्मी) किस तरह की असाधारण चुनौतियों का सामना कर रहे हैं.एयर कमोडोर राठी ने बताया कि करगिल में एक विशेष IAF टास्क फोर्स बनाई गई है, जो भारतीय सेना, NDRF, UTDRF, BRO और नागरिक प्रशासन के साथ मिलकर काम कर रही है.\n\nकरगिल एयरफील्ड से बर्फ हटाए जाने के बाद वहां हेलीकॉप्टर का संचालन शुरू हो गया है, जबकि रनवे को फिक्स्ड-विंग विमानों (बड़े विमानों) के लिए तैयार करने का काम चौबीसों घंटे चल रहा है.अब तक एयरफोर्स ने क्या-क्या कियाश्रीनगर-लेह नेशनल हाईवे पर मिनामार्ग में आए बर्फीले तूफान के बारे में जानकारी देते हुए उन्होंने बताया कि 26 दिसंबर को आए कई बड़े बर्फीले तूफानों के बाद, बचाव अभियान लगातार छठे दिन भी जारी है.\n\nभारतीय सेना, NDRF और UTDRF की विशेष बचाव टीमों को हेलीकॉप्टरों के जरिए बर्फ से ढके इलाकों में भेजा गया है. इन टीमों के पास बर्फ में दबे लोगों का पता लगाने के लिए आधुनिक उपकरण मौजूद हैं.एयर कमोडोर ने पुष्टि की कि ज़ोजिला ईस्ट पोर्टल, मतायन, मुगलपुरा और मिनामार्ग से सभी गंभीर रूप से घायल लोगों को सुरक्षित निकाल लिया गया है, और अब तक 750 किलोग्राम से अधिक राहत सामग्री पहुंचाई जा चुकी है.\n\nनिकाले गए लोगों के आंकड़े साझा करते हुए, IAF कमांडर ने बताया कि हाल के दिनों में HADR अभियानों के तहत हेलीकॉप्टरों से 332 लोगों को सुरक्षित निकाला गया है, जबकि 'ऑपरेशन सद्भावना' के तहत 488 और लोगों को एयरलिफ्ट किया गया है.बचाव अभियान के समन्वय के बारे में बताते हुए, एयर कमोडोर राठी ने कहा कि लद्दाख पुलिस, बीआरओ (BRO) और भारतीय सेना की जमीनी टीमों ने सबसे पहले इंसानी श्रम और भारी मशीनों की मदद से बर्फ हटाने का काम किया.\n\nअस्थायी हेलीपैड तैयार होने के बाद, गंभीर रूप से घायल लोगों को निकालने के लिए 'चीतल' और 'एडवांस्ड लाइट हेलीकॉप्टर' (ALH) तैनात किए गए, जबकि फंसे हुए आम नागरिकों के बड़े समूहों को एयरलिफ्ट करने के लिए Mi-17 और चिनूक हेलीकॉप्टरों का इस्तेमाल किया गया.बिजली व्यवस्था ठीक करने में भी मदद कीभारतीय वायु सेना (IAF) ने लद्दाख में बिजली आपूर्ति लाइनों को हुए नुकसान का पता लगाने के लिए, PGCIL और केंद्र शासित प्रदेश (UT) प्रशासन के अधिकारियों को 'गुमरी' तक हवाई सर्वेक्षण (एरियल रेकी) करने में भी मदद की.\n\nबिजली व्यवस्था बहाल करने के लिए जरूरी उपकरण और मरम्मत टीमों को वहा तक पहुँचाने के लिए आगे और भी हवाई सर्वेक्षण की योजना है.ऑपरेशन की सबसे बड़ी दिक्कतऑपरेशन के दौरान आने वाली चुनौतियों का ज़िक्र करते हुए, एयर कमोडोर राठी ने कारगिल रनवे के बंद होने, तेजी से बदलते मौसम, उड़ान भरने के लिए बहुत कम समय मिलने का खास तौर पर जिक्र किया.\n\nइसके अलावा अस्थायी हेलीपैड पर 'व्हाइटआउट' (बर्फ के कारण कुछ भी दिखाई न देना) की स्थिति, लैंडिंग की सीमित सुविधाओं और तापमान के गिरकर माइनस 25 डिग्री सेल्सियस तक पहुंच जाने जैसी मुश्किलों की ओर भी इशारा किया. उन्होंने बताया कि ऑपरेशन वाले इलाकों में लगातार बना हुआ 'हिमस्खलन' का खतरा, हेलीकॉप्टर अभियानों के सामने आने वाली सबसे गंभीर चुनौतियों में से एक है.\n\nइन कठिन परिस्थितियों के बावजूद, भारतीय वायु सेना जमीनी एजेंसियों के साथ मिलकर प्रभावित इलाकों में चौबीसों घंटे बचाव कार्य, लोगों को सुरक्षित निकालने का काम और मानवीय सहायता पहुंचाने का अभियान लगातार चला रही है.-मो. इशाक का इनपुट&nbsp;Related storiesकश्मीर के गुरेज में आफत अभी टली नहीं, दो दिन बाद फिर होगी बर्फबारी; पूरा गांव ही दब गया हैकश्मीर में हिमस्खलन से भारी तबाही, 65 लोगों की मौत, 35 फंसे...\n\nBJP का आरोप- सरकार सड़कों पर घूमने में व्यस्तमाइनस 9 डिग्री तापमान, दो फीट बर्फ और बिजली गुल... लोगों की परेशानी देख बर्फीले पानी में उतर गया कश्मीर का य",
+        "fullText": "",
         "category": "National",
         "source": "NDTV India",
         "link": "https://ndtv.in/india/iaf-airlifts-332-people-stranded-by-snowstorms-in-jammu-kashmir-and-ladakh-12536169#publisher=newsstand",
         "imageUrl": "https://c.ndtvimg.com/2026-12/xypyx6t53_kashmir_625x300_31_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
         "images": [
-          "https://c.ndtvimg.com/2026-12/xypyx6t53_kashmir_625x300_31_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-          "https://c.ndtvimg.com/2026-12/1k6mbwgtm_kashmir_625x300_31_December_26.jpg",
-          "https://c.ndtvimg.com/2026-12/nzna5qfa2_kashmir_625x300_31_December_26.jpg",
-          "https://c.ndtvimg.com/2026-12/qye6vywbd_delhi_625x300_31_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=240,height=135",
-          "https://c.ndtvimg.com/2026-12/31lnzq3th_avalanche_625x300_31_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=240,height=135"
+          "https://c.ndtvimg.com/2026-12/xypyx6t53_kashmir_625x300_31_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
         ],
         "videoUrl": "",
         "pubTimeMs": 1798738389000,
@@ -1979,22 +1996,6 @@
         "videoUrl": "",
         "pubTimeMs": 1798732651000,
         "date": "Thu, 31 Dec 2026 15:57:31 GMT"
-      },
-      {
-        "id": "fd911a1db7ccdb47",
-        "title": "दिल्ली के मंडी हाउस मेट्रो स्टेशन पर ट्रेन के आगे कूदा युवक, अस्पताल में मौत; हरियाणा का रहने वाला था",
-        "description": "दिल्ली के मंडी हाउस मेट्रो स्टेशन पर 26 वर्षीय युवक की ट्रेन के आगे कूदने से मौत हो गई. मृतक की पहचान हरियाणा के फतेहाबाद निवासी आकाश काजला के रूप में हुई है. पुलिस मामले की जांच कर रही है.",
-        "fullText": "",
-        "category": "National",
-        "source": "NDTV India",
-        "link": "https://ndtv.in/india/delhi-mandi-house-metro-station-young-man-jumped-front-train-and-later-died-hospital-he-resident-of-haryana-12535968#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/ll39ufmty_delhi_625x300_31_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
-        "images": [
-          "https://c.ndtvimg.com/2026-12/ll39ufmty_delhi_625x300_31_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798732488000,
-        "date": "Thu, 31 Dec 2026 21:24:48 +0530"
       }
     ],
     "World": [
@@ -2015,18 +2016,34 @@
         "date": "Fri, 01 Jan 2027 12:42:08 +0530"
       },
       {
+        "id": "a8215aa55a549a74",
+        "title": "बीएलए का पाकिस्तानी सेना पर बड़ा हमला: मुठभेड़ में 23 सैनिकों की मौत, सुरक्षा चौकी को बनाया निशाना",
+        "description": "बीएलए का पाकिस्तान पर बड़ा हमला: मुठभेड़ में 23 सैनिकों की मौत, 45 लड़ाकों को ढेर करने का दावा",
+        "fullText": "पाकिस्तान के खैबर पख्तूनख्वा और बलूचिस्तान में बीएलए के लड़ाकों के साथ अलग-अलग मुठभेड़ में पाकिस्तानी सेना को भारी नुकसान उठाना पड़ा है। पाकिस्तानी सेना ने खुद बयान जारी कर बताया है कि अलग-अलग ऑपरेशन के दौरान उसके 23 सैनिक मारे गए हैं। पाकिस्तान ने बीएलए के 45 लड़ाकों को ढेर करने का दावा किया है।\n\nपाकिस्तानी सेना की मीडिया विंग इंटर-सर्विसेज पब्लिक रिलेशंस (आईएसपीआर) ने एक बयान में बताया कि बलूचिस्तान के नोशकी जिले में आतंकवादियों ने एक सुरक्षा चौकी पर हमला किया, जिसमें सुरक्षा बलों के 18 जवानों की मौत हो गई। बयान के मुताबिक, इस हमले के जवाब में सुरक्षा बलों ने भी कार्रवाई की और भीषण मुठभेड़ के दौरान 23 आतंकवादियों को मार गिराया।\n\nआईएसपीआर ने बताया कि इलाके में बलूच आतंकवादियों की मौजूदगी की सूचना मिलने के बाद सुरक्षा बलों ने नोशकी और आसपास के क्षेत्रों में खुफिया जानकारी के आधार पर तलाशी अभियान शुरू किया। इस दौरान 10 आतंकवादियों को मार गिराया गया। सेना ने कहा, 'इन नुकसानों से घबराए आतंकवादियों ने सुरक्षा बलों पर दबाव कम करने की कोशिश में पाकिस्तान-अफगानिस्तान सीमा पर नोशकी के उत्तर में स्थित आनी इलाके में एक सुरक्षा चौकी पर हमला कर दिया।' बयान में कहा गया कि आतंकवादियों ने सशस्त्र क्वाडकॉप्टर (ड्रोन) और गोलीबारी के जरिए चौकी को निशाना बनाया।\n\nहालांकि, वहां तैनात जवानों ने साहस के साथ जवाबी कार्रवाई की। पाकिस्तानी सेना ने बताया कि अतिरिक्त सुरक्षा बलों के मौके पर पहुंचने के बाद कार्रवाई में 13 आतंकवादी मारे गए। इस तरह कुल 23 आतंकवादियों को ढेर कर दिया गया और बड़ी मात्रा में गोला-बारूद भी बरामद किया गया।\n\nखैबर पख्तूनख्वा में 22 आतंकवादी ढेर, पांच सैनिकों की मौत आईएसपीआर ने एक अन्य बयान में बताया कि खैबर पख्तूनख्वा प्रांत में सुरक्षा बलों ने अलग-अलग मुठभेड़ों में कम से कम 22 आतंकवादियों को मार गिराया। मारे गए आतंकवादियों में एक वांछित आतंकी सरगना भी शामिल था। इस दौरान सुरक्षा बलों के पांच जवानों की मौत हो गई।\n\nये अभियान पिछले 72 घंटों के दौरान उत्तर वजीरिस्तान, बन्नू, खैबर और दक्षिण वजीरिस्तान जिलों में चलाए गए। इनका मकसद आतंकवादी नेटवर्क को खत्म करना, उनके मददगार ढांचे को नष्ट करना और इलाके में आतंकवाद के खतरे को समाप्त करना था। बयान के मुताबिक, मारे गए आतंकवादियों के कब्जे से हथियार और गोला-बारूद भी बरामद किए गए हैं।\n\nसंबंधित इलाकों में बचे हुए आतंकवादियों की तलाश और उनका सफाया करने के लिए अभियान जारी है।",
+        "category": "World",
+        "source": "Latest And Breaking Hindi News Headlines, News In Hindi",
+        "link": "https://www.amarujala.com/world/pakistan-army-said-23-soldiers-killed-45-terrorists-neutralized-in-security-operations-2027-01-01",
+        "imageUrl": "https://staticimg.amarujala.com/assets/images/2025/10/08/pakistan-pakistan-army_08ab40ccdc622e161744f690e42300f9.jpeg?w=1200&dpr=1.0",
+        "images": [
+          "https://staticimg.amarujala.com/assets/images/2025/10/08/pakistan-pakistan-army_08ab40ccdc622e161744f690e42300f9.jpeg?w=1200&dpr=1.0"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798746364000,
+        "date": "Fri, 01 Jan 2027 01:16:04 +0530"
+      },
+      {
         "id": "f1929cc5b7997231",
         "title": "New Year 2027 LIVE: दुनिया में छाया नए साल का खुमार, जश्न के साथ 2027 का स्वागत, सीएम शुभेंदु ने दी बधाई",
         "description": "New Year 2027 LIVE: ऑकलैंड के स्काई टॉवर से लेकर सिडनी हार्बर ब्रिज तक आतिशबाजी, कुछ घंटे बाद भारत में भी जश्न",
-        "fullText": "साल 2026 की विदाई के साथ ही 2027 ने दुनिया के कई हिस्सों में दस्तक दे दी है। कहीं आसमान रंग-बिरंगी आतिशबाजी से जगमगा उठा है, तो कहीं सड़कों पर संगीत और काउंटडाउन का शोर है। किरिबाती और न्यूजीलैंड के बाद ऑस्ट्रेलिया के सिडनी हार्बर में भी जश्न की चमक दिख चुकी है, और लोग नाच-गाकर व बधाइयां देकर नए साल का इस्तकबाल कर रहे हैं। आखिर दुनिया के किस कोने में कैसा दिख रहा है 2027 का नजारा? हर अपडेट के लिए बने रहें अमर उजाला के साथ...\n\nनववर्ष 2027 के अवसर पर महाराष्ट्र के शिरडी स्थित श्री साईं बाबा समाधि मंदिर में श्रद्धालुओं की भारी भीड़ उमड़ी। देशभर से पहुंचे भक्तों ने साईं बाबा के दर्शन कर नए साल की शुरुआत की और सुख-समृद्धि एवं खुशहाली की कामना की। इस अवसर पर महाराष्ट्र के जल संसाधन मंत्री एवं शिरडी विधायक राधाकृष्ण विखे पाटिल ने भी श्री साईं बाबा समाधि मंदिर पहुंचकर पूजा-अर्चना की और बाबा का आशीर्वाद लिया। पूरे मंदिर परिसर में भक्तिमय माहौल देखने को मिला। #WATCH | Shirdi, Maharashtra: Maharashtra Water Resources Minister and Shirdi MLA Radhakrishna Vikhe Patil visits the Shri Saibaba Samadhi Mandir to offer prayers and seek blessings on the occasion of New Year 2027.\n\nनववर्ष 2027 के स्वागत के लिए चेन्नई में उत्साह और उल्लास का माहौल देखने को मिला। मरीना बीच के निकट कामराजार सलाई मार्ग पर आकर्षक रोशनी और रंग-बिरंगी सजावट के बीच बड़ी संख्या में लोग एकत्रित हुए और जश्न के साथ नए साल का स्वागत किया। #WATCH | Chennai, Tamil Nadu: People gather along the Kamarajar Salai stretch near Marina Beach to welcome New Year 2027 amid festive illuminations.\n\nनए साल की बधाई देते हुए पश्चिम बंगाल के मुख्यमंत्री शुभेंदु अधिकारी ने एक्स पर लिखा अंग्रेजी नववर्ष 2027 के शुभारंभ पर आप सभी को हार्दिक बधाई एवं मंगलकामनाएं। नववर्ष की यह नई सुबह हर घर-परिवार में सुख, शांति, उत्तम स्वास्थ्य और समृद्धि लेकर आए। ईश्वर से कामना है कि यह वर्ष सभी के जीवन में नई उम्मीदें, खुशियां, सफलता और सकारात्मक ऊर्जा का संचार करे। नववर्ष 2027 सभी के लिए मंगलमय एवं खुशहाल हो। आप सभी को नववर्ष की हार्दिक शुभकामनाएं !\n\nWishing everyone a very Happy New Year 2027 !!! May the dawn of this English New Year bring peace, good health and prosperity to every household.\n\nगुरुग्राम में नए साल 2027 का स्वागत धूमधाम और उत्साह के साथ किया गया। इस मौके पर बड़ी संख्या में लोग जश्न में शामिल हुए और संगीत की धुनों पर जमकर थिरकते नजर आए। रंगारंग कार्यक्रमों और उत्सवी माहौल के बीच लोगों ने साल 2026 को अलविदा कहा और नए साल का गर्मजोशी से स्वागत किया।\n\nझीलों की नगरी भोपाल में नए साल 2027 का स्वागत धूमधाम और उत्साह के साथ किया गया। शहरभर में हुई रंग-बिरंगी रोशनी, संगीत और भव्य जश्न के बीच बड़ी संख्या में लोग नए साल का जश्न मनाने के लिए एकत्रित हुए। इस दौरान लोगों ने नाच-गाने और आतिशी माहौल के बीच साल 2026 को विदाई दी और नए साल का गर्मजोशी से स्वागत किया।\n\n#WATCH | Bhopal, Madhya Pradesh: People gather in large numbers to welcome New Year 2027 amid festive illuminations, music, and celebrations across the City of Lakes.\n\nकेरलम के कोवलम स्थित वेल्लार केरल आर्ट्स एंड क्राफ्ट्स विलेज में नए साल 2027 का जश्न धूमधाम से मनाया गया। इस दौरान लोगों ने संगीत, नृत्य और रंग-बिरंगी रोशनी के बीच साल 2026 को विदाई दी और उत्साह व उमंग के साथ नए साल का स्वागत किया। उत्सव में बड़ी संख्या में पहुंचे पर्यटकों और स्थानीय लोगों ने सांस्कृतिक प्रस्तुतियों और शानदार रोशनी का आनंद लिया।\n\n#WATCH | Tirupati, Andhra Pradesh: Huge crowd of devotees throng Tirumala Venkateswara Temple ahead of the New Year celebrations.\n\n#WATCH | Panaji, Goa | Visuals of New Year 2027 celebrations aboard Majestic Pride on the Mandovi River; Bollywood and Punjabi singer Master Saleem performs.\n\n#WATCH | Shimla, Himachal Pradesh | Himachal Pradesh CM Sukhvinder Singh Sukhu interacts with tourists during a stroll along The Ridge and Mall Road and visits the Indian Coffee House on New Year's Eve.",
+        "fullText": "साल 2026 की विदाई के साथ ही 2027 ने दुनिया के कई हिस्सों में दस्तक दे दी है। कहीं आसमान रंग-बिरंगी आतिशबाजी से जगमगा उठा है, तो कहीं सड़कों पर संगीत और काउंटडाउन का शोर है। किरिबाती और न्यूजीलैंड के बाद ऑस्ट्रेलिया के सिडनी हार्बर में भी जश्न की चमक दिख चुकी है, और लोग नाच-गाकर व बधाइयां देकर नए साल का इस्तकबाल कर रहे हैं। आखिर दुनिया के किस कोने में कैसा दिख रहा है 2027 का नजारा? हर अपडेट के लिए बने रहें अमर उजाला के साथ...\n\n#WATCH | Katra, Jammu and Kashmir: Devotional bhajans echo as thousands of devotees gather at the base camp and along the pilgrimage track of Shri Mata Vaishno Devi Shrine to offer prayers and seek blessings ahead of New Year 2027.\n\nनववर्ष 2027 का शुभारंभ नई उम्मीदों, नए संकल्पों और नई उपलब्धियों के साथ हो। नववर्ष की समस्त बिहारवासियों को हार्दिक शुभकामनाएं! नया साल हर किसी के जीवन में खुशहाली लाए और बिहार विकास एवं समृद्धि की नई ऊंचाइयों को छुए। #HappyNewYear2027\n\n#WATCH | Delhi: Heavy rush of revellers witnessed at Connaught Place as people ring in New Year 2027. To manage the massive pedestrian footfall, Delhi Police have restricted vehicular entry.\n\nनववर्ष 2027 के अवसर पर महाराष्ट्र के शिरडी स्थित श्री साईं बाबा समाधि मंदिर में श्रद्धालुओं की भारी भीड़ उमड़ी। देशभर से पहुंचे भक्तों ने साईं बाबा के दर्शन कर नए साल की शुरुआत की और सुख-समृद्धि एवं खुशहाली की कामना की। इस अवसर पर महाराष्ट्र के जल संसाधन मंत्री एवं शिरडी विधायक राधाकृष्ण विखे पाटिल ने भी श्री साईं बाबा समाधि मंदिर पहुंचकर पूजा-अर्चना की और बाबा का आशीर्वाद लिया। पूरे मंदिर परिसर में भक्तिमय माहौल देखने को मिला।\n\n#WATCH | Shirdi, Maharashtra: Maharashtra Water Resources Minister and Shirdi MLA Radhakrishna Vikhe Patil visits the Shri Saibaba Samadhi Mandir to offer prayers and seek blessings on the occasion of New Year 2027.\n\nनववर्ष 2027 के स्वागत के लिए चेन्नई में उत्साह और उल्लास का माहौल देखने को मिला। मरीना बीच के निकट कामराजार सलाई मार्ग पर आकर्षक रोशनी और रंग-बिरंगी सजावट के बीच बड़ी संख्या में लोग एकत्रित हुए और जश्न के साथ नए साल का स्वागत किया।\n\n#WATCH | Chennai, Tamil Nadu: People gather along the Kamarajar Salai stretch near Marina Beach to welcome New Year 2027 amid festive illuminations.\n\nनए साल की बधाई देते हुए पश्चिम बंगाल के मुख्यमंत्री शुभेंदु अधिकारी ने एक्स पर लिखा अंग्रेजी नववर्ष 2027 के शुभारंभ पर आप सभी को हार्दिक बधाई एवं मंगलकामनाएं। नववर्ष की यह नई सुबह हर घर-परिवार में सुख, शांति, उत्तम स्वास्थ्य और समृद्धि लेकर आए। ईश्वर से कामना है कि यह वर्ष सभी के जीवन में नई उम्मीदें, खुशियां, सफलता और सकारात्मक ऊर्जा का संचार करे। नववर्ष 2027 सभी के लिए मंगलमय एवं खुशहाल हो। आप सभी को नववर्ष की हार्दिक शुभकामनाएं !\n\nWishing everyone a very Happy New Year 2027 !!! May the dawn of this English New Year bring peace, good health and prosperity to every household.\n\nगुरुग्राम में नए साल 2027 का स्वागत धूमधाम और उत्साह के साथ किया गया। इस मौके पर बड़ी संख्या में लोग जश्न में शामिल हुए और संगीत की धुनों पर जमकर थिरकते नजर आए। रंगारंग कार्यक्रमों और उत्सवी माहौल के बीच लोगों ने साल 2026 को अलविदा कहा और नए साल का गर्मजोशी से स्वागत किया।\n\nझीलों की नगरी भोपाल में नए साल 2027 का स्वागत धूमधाम और उत्साह के साथ किया गया। शहरभर में हुई रंग-बिरंगी रोशनी, संगीत और भव्य जश्न के बीच बड़ी संख्या में लोग नए साल का जश्न मनाने के लिए एकत्रित हुए। इस दौरान लोगों ने नाच-गाने और आतिशी माहौल के बीच साल 2026 को विदाई दी और नए साल का गर्मजोशी से स्वागत किया।\n\n#WATCH | Bhopal, Madhya Pradesh: People gather in large numbers to welcome New Year 2027 amid festive illuminations, music, and celebrations across the City of Lakes.\n\nकेरलम के कोवलम स्थित वेल्लार केरल आर्ट्स एंड क्राफ्ट्स विलेज में नए साल 2027 का जश्न धूमधाम से मनाया गया। इस दौरान लोगों ने संगीत, नृत्य और रंग-बिरंगी रोशनी के बीच साल 2026 को विदाई दी और उत्साह व उमंग के साथ नए साल का स्वागत किया। उत्सव में बड़ी संख्या में पहुंचे पर्यटकों और स्थानीय लोगों ने सांस्कृतिक प्रस्तुतियों और शानदार रोशनी का आनंद लिया।",
         "category": "World",
         "source": "Latest And Breaking Hindi News Headlines, News In Hindi",
         "link": "https://www.amarujala.com/live/world/new-year-2027-live-kiribati-new-zealand-india-australia-and-other-nation-greetings-nav-varsh-celebrations-news-2026-12-31",
         "imageUrl": "",
         "images": [],
         "videoUrl": "",
-        "pubTimeMs": 1798786457000,
-        "date": "Fri, 01 Jan 2027 12:24:17 +0530"
+        "pubTimeMs": 1798746314000,
+        "date": "Fri, 01 Jan 2027 01:15:14 +0530"
       },
       {
         "id": "56069db1b4557a77",
@@ -2292,18 +2309,12 @@
         "id": "ef19283f6cc871ec",
         "title": "श्रीलंका ने 16 भारतीय मछुआरों को पकड़ा, दो नावें भी जब्त, कच्चातिवु के पास पकड़ रहे थे मछली",
         "description": "Srilanka Fishermen Detained: श्रीलंका की नौसेना ने 16 भारतीय मछुआरों को पकड़ लिया है. इन्हें तब हिरासत में लिया गया था, जब कच्चातिवु के पास वे मछली पकड़ते हुए श्रीलंकाई समुद्री क्षेत्र में पहुंच गए थे. बताया जा रहा है कि ये सभी मछुआरे रामेश्वरम के पास के रहने वाले हैं.",
-        "fullText": "Another incident of Tamil Nadu fishermen being detained by the Sri Lankan Navy has come to light. All 16 fishermen are residents of Ramesaram. They were all arrested and accused of crossing the International Maritime Boundary Line and fishing in Sri Lankan waters near Katchatheevu. The Sri Lankan Navy has also seized two fishing boats of the arrested fishermen, which has spread considerable concern and anxiety among the fishing community of Ramanathapuram district. According to reports, these fishermen had gone to sea from Ramesaram as part of their routine fishing activities. When they were fishing in the sea near Katchatheevu, Sri Lankan naval personnel on patrol intercepted their boats. The naval personnel accused the fishermen of crossing the maritime boundary and fishing in Sri Lankan waters. Subsequently, all 16 fishermen were detained and their two boats were seized. Fishermen being interrogated According to reports, Sri Lankan authorities have detained these fishermen for questioning. Further information regarding legal action against them is yet to come. This latest incident has caused a lot of distress to the families of the detained fishermen. They have appealed to the authorities to intervene immediately and ensure the safe return of the fishermen. Fishermen associations in Ramesaram have also expressed deep concern over the frequent arrests of fishermen and seizure of their boats by the Sri Lankan Navy. Earlier, the Sri Lankan Navy had arrested 10 fishermen from Karaikal in the Union Territory of Puducherry, accusing them of crossing the International Maritime Boundary Line and fishing in Sri Lankan waters. Concern in the fishing community The maritime area around Katchatheevu and the Palk Strait has been a center of dispute between India and Sri Lanka over fishing. Such incidents frequently occur here, in which fishermen are detained on charges of crossing the maritime boundary. Fishing communities have continuously demanded that a permanent and mutually acceptable solution to this long-standing dispute be found through diplomatic talks between the two countries. Meanwhile, representatives of fishermen associations and families of the arrested persons have appealed to the Central Government and the Tamil Nadu Government to immediately initiate diplomatic level talks with the Sri Lankan authorities.\n\nSrilanka Fishermen Detained: श्रीलंका की नौसेना ने 16 भारतीय मछुआरों को पकड़ लिया है. इन्हें तब हिरासत में लिया गया था, जब कच्चातिवु के पास वे मछली पकड़ते हुए श्रीलंकाई समुद्री क्षेत्र में पहुंच गए थे. बताया जा रहा है कि ये सभी मछुआरे रामेश्वरम के पास के रहने वाले हैं.\n\nश्रीलंकाई नौसेना की ओर से तमिलनाडु के मछुआरों को हिरासत में लिए जाने की एक और घटना सामने आई है. सभी 16 मछुआरे रामेश्वरम के रहने वाले हैं. इन सभी को गिरफ्तार कर लिया गया और आरोप है कि उन्होंने अंतरराष्ट्रीय समुद्री सीमा रेखा पार की और कच्चातिवु के पास श्रीलंकाई समुद्री क्षेत्र में मछली पकड़ रहे थे. श्रीलंकाई नौसेना ने गिरफ्तार मछुआरों की दो मछली पकड़ने वाली नावें भी जब्त कर ली हैं, जिससे रामनाथपुरम जिले के मछुआरा समुदाय में काफी चिंता और बेचैनी फैल गई है. रिपोर्टों के मुताबिक ये मछुआरे अपनी रोजमर्रा की मछली पकड़ने की गतिविधियों के तहत रामेश्वरम से समुद्र में गए थे. जब वे कच्चातिवु के पास के समुद्र में मछली पकड़ रहे थे, तब वहां गश्त कर रहे श्रीलंकाई नौसेना के जवानों ने उनकी नावों को रोक लिया. नौसेना के जवानों ने मछुआरों पर समुद्री सीमा पार करने और श्रीलंकाई जल क्षेत्र में मछली पकड़ने का आरोप लगाया. इसके बाद सभी 16 मछुआरों को हिरासत में ले लिया गया और उनकी दो नावें जब्त कर ली गईं. मछुआरों से की जा रही है पूछताछ खबरों के मुताबिक श्रीलंकाई अधिकारियों ने पूछताछ के लिए इन मछुआरों को हिरासत में रखा है. उनके खिलाफ कानूनी कार्रवाई के बारे में अभी और जानकारी आनी बाकी है. इस ताजा घटना से हिरासत में लिए गए मछुआरों के परिवारों में काफी परेशानी है. उन्होंने अधिकारियों से तुरंत दखल देने और मछुआरों की सुरक्षित वापसी सुनिश्चित करने की अपील की है. रामेश्वरम में मछुआरा संघों ने भी श्रीलंकाई नौसेना की ओर से बार-बार मछुआरों को गिरफ्तार करने और उनकी नावें जब्त करने पर गहरी चिंता जताई है. इससे पहले श्रीलंकाई नौसेना ने केंद्र शासित प्रदेश पुडुचेरी के कराईकल के 10 मछुआरों को गिरफ्तार किया था. आरोप है कि उन्होंने अंतरराष्ट्रीय समुद्री सीमा रेखा को पार किया और श्रीलंका के समुद्री क्षेत्र में मछली पकड़ी. मछुआरा समुदाय में चिंता कच्चातिवु और पाक जलडमरूमध्य के आसपास का समुद्री इलाका भारत और श्रीलंका के बीच मछली पकड़ने को लेकर विवाद का केंद्र रहा है. यहां अक्सर ऐसी घटनाएं होती रहती हैं, जिनमें मछुआरों को समुद्री सीमा पार करने के आरोप में हिरासत में ले लिया जाता है. मछुआरा समुदायों ने लगातार यह मांग की है कि दोनों देशों के बीच राजनयिक बातचीत के जरिए इस पुराने विवाद का कोई स्थायी और दोनों पक्षों को स्वीकार्य समाधान निकाला जाए. इस बीच मछुआरा संघों के प्रतिनिधियों और गिरफ्तार किए गए लोगों के परिवारों ने केंद्र सरकार और तमिलनाडु सरकार से अपील की है कि वे श्रीलंकाई अधिकारियों के साथ तुरंत राजनयिक स्तर पर बातचीत शुरू करें.\n\nश्रीलंकाई नौसेना ने भारतीय मछुआरों को गिरफ्तार कर लिया. (सांकेतिक तस्वीर)",
+        "fullText": "",
         "category": "World",
         "source": "दुनिया News in Hindi, दुनिया Latest News, दुनिया News",
         "link": "https://hindi.news18.com/world/south-asia-srilanka-detained-16-indian-fishermen-seized-boats-near-kicchativu-ws-l-11098039.html",
-        "imageUrl": "https://hindi.news18.com/world/assets/images/Prateeti .jpeg",
-        "images": [
-          "https://hindi.news18.com/world/assets/images/Prateeti .jpeg",
-          "https://hindi.news18.com/",
-          "https://hindi.news18.com/news/nation/",
-          "https://hindi.news18.com/cricket/",
-          "https://hindi.news18.com/world/"
-        ],
+        "imageUrl": "",
+        "images": [],
         "videoUrl": "",
         "pubTimeMs": 1798704855000,
         "date": "Thu, 31 Dec 2026 13:44:15 +0530"
@@ -2489,23 +2500,29 @@
         "videoUrl": "",
         "pubTimeMs": 1798692584000,
         "date": "Thu, 31 Dec 2026 10:19:44 +0530"
-      },
-      {
-        "id": "66b4f7259b08d983",
-        "title": "इंडोनेशिया में भूकंप: रिक्टर स्केल पर 6.0 तीव्रता, यूएसजीएस ने सुनामी के खतरे पर क्या कहा, कहां-कितनी जनहानि?",
-        "description": "इंडोनेशिया में भूकंप: रिक्टर स्केल पर 6.0 तीव्रता, यूएसजीएस ने सुनामी के खतरे पर क्या कहा, कहां-कितनी जनहानि? Indonesia Earthquake Richter scale magnitude USGS tsunami risk know about casualties and rescue ops Updates",
-        "fullText": "",
-        "category": "World",
-        "source": "Latest And Breaking Hindi News Headlines, News In Hindi",
-        "link": "https://www.amarujala.com/world/indonesia-earthquake-richter-scale-magnitude-usgs-tsunami-risk-know-about-casualties-and-rescue-ops-updates-2026-12-31",
-        "imageUrl": "",
-        "images": [],
-        "videoUrl": "",
-        "pubTimeMs": 1798692041000,
-        "date": "Thu, 31 Dec 2026 10:10:41 +0530"
       }
     ],
     "Economy": [
+      {
+        "id": "bbc52e51772c3de9",
+        "title": "Sebi CEO Retirement : एनएसई के एमडी-सीईओ पर भारी पड़ेगा सेबी का नया नियम, बिना उम्र पूरी किए होना पड़ेगा रिटायर",
+        "description": "Sebi CEO Retirement : बाजार नियामक सेबी ने कुछ ऐसा नियम बना दिया है कि एनएसई के एमडी-सीईओ को अपनी उम्र पूरी करने से पहले ही रिटायर होना पड़ेगा. सेबी ने अपने ताजा नियम में बताया है कि एमडी-सीईओ का कार्यकाल 15 साल का रखा गया है, जो उनकी रिटायरमेंट उम्र पूरी होने से पहले भी लागू किया जा सकता है.",
+        "fullText": "NEW DELHI: National Stock Exchange (NSE) Managing Director and Chief Executive Officer (MD&CEO) Ashishkumar Chauhan will not be able to complete his second term. This is due to a decision by the Securities and Exchange Board of India (SEBI), which has capped the total tenure for heads of Market Infrastructure Institutions (MIIs). This means that even if he hasn't reached retirement age, the NSE MD-CEO will have to retire prematurely due to SEBI's new rule. This restriction by SEBI is not due to the current retirement age of 65 years, but rather considering Ashishkumar Chauhan's total tenure as MD&CEO across both the Bombay Stock Exchange (BSE) and NSE. Before taking charge of the NSE in July 2022, Chauhan served as the MD and CEO of BSE for nearly 10 years. His current 5-year tenure at the NSE will be completed in July 2027. By that time, his total tenure across both exchanges will be approximately 14 years and 9 months. Thus, according to the proposed maximum limit of 15 years for existing MDs, he will be left with only 3 months of time. SEBI had issued an order on December 22 In a board meeting held on December 22, 2026, SEBI approved changes to the governance framework for MIIs (Market Infrastructure Institutions), which include stock exchanges, clearing corporations, and depositories. Under the new framework, no single term of an MD can exceed five years. An individual can work for a maximum of eight years in a single MII and a total of 12 years combined across all MIIs. What changes did SEBI make? SEBI has provided greater flexibility (transitional limit) for those MDs who are already holding office at the time these changes come into effect. Such officials can serve for up to 10 years in their current institution, up to eight years if they move to another MII, and a maximum of 15 years combined across all MIIs. They will also be permitted to complete their current term. Why Chauhan's tenure matters In Chauhan's case, his previous tenure at the BSE will be counted towards the total time limit, even though he later moved to another exchange. Consequently, his appointment at the NSE does not grant him a fresh 10-year term. Adding another five-year term at the NSE would push his total tenure well beyond the 15-year maximum limit. Unless the existing rules are modified, he is unlikely to complete another full term at this exchange. What was his tenure at BSE? After leading the BSE for nearly a decade, Chauhan was appointed MD and CEO of the NSE in July 2022. He was also a part of the founding team of the NSE in 1993 and has played a crucial role in the development of India's two leading stock exchanges. The rationale behind SEBI capping the tenure is to mitigate 'key man risk' and ensure that leadership in institutions playing vital roles in the securities market does not remain concentrated in the hands of a single individual. What is new in SEBI's order? In its consultation paper issued on November 20, 2026, SEBI stated that spending a long tenure in one MII and then doing the same in another institution can lead to the concentration of institutional knowledge, relationships, and decision-making power in the hands of a single person. This can make the institution overly dependent on one individual and weaken the checks maintained by its board and SEBI. The regulator also pointed out that MIIs are interconnected through clearing, settlement, depository, and market data systems. If an individual remains the head of multiple such institutions consecutively, they can exert excessive influence over the entire market infrastructure ecosystem.\n\nSebi CEO Retirement : बाजार नियामक सेबी ने कुछ ऐसा नियम बना दिया है कि एनएसई के एमडी-सीईओ को अपनी उम्र पूरी करने से पहले ही रिटायर होना पड़ेगा. सेबी ने अपने ताजा नियम में बताया है कि एमडी-सीईओ का कार्यकाल 15 साल का रखा गया है, जो उनकी रिटायरमेंट उम्र पूरी होने से पहले भी लागू किया जा सकता है.\n\nनई दिल्ली. नेशनल स्टॉक एक्सचेंज (NSE) के प्रबंध निदेशक और मुख्य कार्यकारी अधिकारी (MD&CEO) आशीष कुमार चौहान अपना दूसरा कार्यकाल पूरा नहीं कर पाएंगे. ऐसा भारतीय प्रतिभूति और विनिमय बोर्ड (SEBI) के उस फैसले के कारण हुआ है, जिसमें मार्केट इंफ्रास्ट्रक्चर इंस्टीट्यूशंस (MIIs) के प्रमुखों के लिए कुल कार्यकाल की सीमा तय कर दी गई है. इसका मतलब है भले ही रिटायरमेंट की उम्र न हो लेकिन सेबी के नए नियम की वजह से एनएसई के एमडी-सीईओ को बिना उम्र पूरी किए ही रिटायर होना पड़ेगा. सेबी की यह पाबंदी 65 साल की मौजूदा सेवानिवृत्ति आयु की वजह से नहीं, बल्कि बॉम्बे स्टॉक एक्सचेंज (BSE) और NSE में MD&CEO के तौर पर आशीष कुमार चौहान के कुल कार्यकाल को देखते हुए लगाई गई है. जुलाई 2022 में NSE का कार्यभार संभालने से पहले चौहान ने लगभग 10 वर्षों तक BSE के MD और CEO के रूप में काम किया. NSE में उनका मौजूदा 5 साल का कार्यकाल जुलाई 2027 में पूरा होगा. तब तक दोनों एक्सचेंजों में उनका कुल कार्यकाल लगभग 14 साल और 9 महीने का हो जाएगा. इस तरह मौजूदा MDs के लिए प्रस्तावित 15 साल की अधिकतम सीमा के हिसाब से उनके पास केवल 3 महीने का समय और बचेगा. सेबी ने 22 दिसंबर को दिया था आदेश 22 दिसंबर 2026 को हुई बोर्ड बैठक में सेबी ने MIIs (मार्केट इंफ्रास्ट्रक्चर इंस्टीट्यूशंस) जिनमें स्टॉक एक्सचेंज, क्लियरिंग कॉर्पोरेशन और डिपॉजिटरी शामिल हैं , उसके गवर्नेंस फ्रेमवर्क में बदलावों को मंजूरी दी. नए फ्रेमवर्क के तहत MD का कोई भी कार्यकाल पांच साल से अधिक का नहीं हो सकता. कोई व्यक्ति किसी एक MII में अधिकतम आठ साल तक और सभी MIIs को मिलाकर कुल 12 साल तक काम कर सकता है. सेबी ने क्या किया बदलाव सेबी ने उन MDs के लिए अधिक छूट (ट्रांजिशनल लिमिट) दी है जो इन बदलावों के लागू होने के समय पहले से ही अपने पद पर हैं. ऐसे अधिकारी अपनी मौजूदा संस्था में 10 साल तक किसी दूसरे MII में जाने पर आठ साल तक और सभी MIIs को मिलाकर अधिकतम 15 साल तक काम कर सकते हैं. उन्हें अपना वर्तमान कार्यकाल पूरा करने की भी अनुमति होगी. क्यों मायने रखता है चौहान का कार्यकाल चौहान के मामले में BSE में उनका पिछला कार्यकाल कुल समय-सीमा में गिना जाएगा, भले ही बाद में वे किसी दूसरे एक्सचेंज में चले गए हों. लिहाजा NSE में उनकी नियुक्ति उन्हें 10 साल का एक नया कार्यकाल नहीं देती है. NSE में पांच साल का और कार्यकाल जुड़ने से उनका कुल कार्यकाल 15 साल की अधिकतम सीमा से काफी आगे निकल जाएगा. जब तक कि मौजूदा नियमों में बदलाव नहीं होता, तब तक वे इस एक्सचेंज में एक और पूरा कार्यकाल शायद ही पूरा कर पाएं. बीएसई में कितना था कार्यकाल चौहान को लगभग एक दशक तक BSE का नेतृत्व करने के बाद, जुलाई 2022 में NSE का MD और CEO नियुक्त किया गया था. वे साल 1993 में NSE की शुरुआती टीम का भी हिस्सा थे और उन्होंने भारत के दोनों प्रमुख स्टॉक एक्सचेंजों के विकास में महत्वपूर्ण भूमिका निभाई है. सेबी द्वारा कार्यकाल की सीमा तय करने के पीछे तर्क यह है कि इससे ‘की मैन रिस्क’ (महत्वपूर्ण व्यक्ति से जुड़ा जोखिम) को कम किया जा सके और यह सुनिश्चित हो सके कि प्रतिभूति बाजार (सिक्योरिटीज मार्केट) में अहम भूमिका निभाने वाली संस्थाओं में नेतृत्व किसी एक व्यक्ति के पास ही न टिका रहे. सेबी के आदेश में क्या है नया 20 नवंबर 2026 को जारी अपने परामर्श पत्र में सेबी ने कहा कि किसी एक MII (मार्केट इंफ्रास्ट्रक्चर इंस्टीट्यूशन) में लंबा कार्यकाल बिताने और फिर किसी दूसरी संस्था में भी ऐसा ही करने से संस्थागत ज्ञान, संबंध और निर्णय लेने की शक्ति किसी एक व्यक्ति के हाथों में केंद्रित हो सकती है. इससे संस्था किसी एक व्यक्ति पर अत्यधिक निर्भर हो सकती है और उसके बोर्ड तथा सेबी द्वारा रखे जाने वाले नियंत्रण (चेक्स) कमजोर पड़ सकते हैं. रेगुलेटर ने यह भी बताया कि MIIs आपस में क्लियरिंग, सेटलमेंट, डिपॉजिटरी और मार्केट डेटा सिस्टम के जरिये जुड़े होते हैं. यदि कोई व्यक्ति लगातार कई ऐसी संस्थाओं का प्रमुख रहता है, तो वह पूरे बाजार के बुनियादी ढांचे (मार्केट इंफ्रास्ट्रक्चर इकोसिस्टम) पर जरूरत से ज्यादा प्रभाव जमा सकता है.\n\nsebi new rule, sebi new rule for retirement, sebi new rule for retirement in 2026, sebi new rule for md retirement, सेबी का नया नियम, रिटायरमेंट का नया नियम, सेबी ने क्यों बनाया नया नियम, एनएसई के एमडी-सीईओ होंगे रिटायर",
+        "category": "Economy",
+        "source": "मनी News in Hindi, मनी Latest News, मनी News",
+        "link": "https://hindi.news18.com/news/business/share-market-nse-md-and-ceo-will-retire-before-their-retirement-age-due-to-sebi-new-rule-11099260.html",
+        "imageUrl": "https://hindi.news18.com/",
+        "images": [
+          "https://hindi.news18.com/",
+          "https://hindi.news18.com/news/nation/",
+          "https://hindi.news18.com/cricket/",
+          "https://hindi.news18.com/world/",
+          "https://hindi.news18.com/news/entertainment/"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798746467000,
+        "date": "Fri, 1 Jan 2027 01:17:47 +0530"
+      },
       {
         "id": "cdfaec0040c9d32f",
         "title": "RBI 2027 Predictions: 2027 में आपका पैसा कितना सुरक्षित, महंगाई- EMI से लेकर गोल्ड लोन तक RBI की भव‍िष्‍यवाणी",
@@ -2690,18 +2707,12 @@
         "id": "9181dc9d7d5efcac",
         "title": "LNG Update : नेचुरल गैस की लोड‍िंग में आ रही द‍िक्‍कत, पेट्रोनेट से तेल कंपन‍ियों को म‍िला मैसेज, PNG-CNG पर अलर्ट",
         "description": "स्‍ट्रेट ऑफ होर्मुज बंद होने और जहाजों पर हूत‍ियों के हमलों के बीच देश की सबसे बड़ी LNG कंपनी पेट्रोनेट LNG 31 द‍िसंबर को देश की तीन बडी ऑयल कंपन‍ियों को मैसेज भेजा है. इसमें बताया है क‍ि हालात अभी भी बहुत नहीं सुधरे हैं. लेकिन क्‍या एलपीजी गैस स‍िलेंडर की कमी होगी, क्‍या सीएनजी-पीएनजी का संकट होगा, इसे लेकर सवाल है?",
-        "fullText": "स्‍ट्रेट ऑफ होर्मुज बंद होने और जहाजों पर हूत‍ियों के हमलों के बीच देश की सबसे बड़ी LNG कंपनी पेट्रोनेट LNG 31 द‍िसंबर को देश की तीन बडी ऑयल कंपन‍ियों को मैसेज भेजा है. इसमें बताया है क‍ि हालात अभी भी बहुत नहीं सुधरे हैं. लेकिन क्‍या एलपीजी गैस स‍िलेंडर की कमी होगी, क्‍या सीएनजी-पीएनजी का संकट होगा, इसे लेकर सवाल है?\n\nदेश की सबसे बड़ी लिक्विफाइड नेचुरल गैस (LNG) कंपनी पेट्रोनेट LNG लिमिटेड (PLL) ने GAIL, इंडियन ऑयल कॉरपोरेशन और भारत पेट्रोलियम कॉरपोरेशन लिमिटेड (BPCL) को फोर्स मेज्योर का मैसेज भेजा है. कंपनी ने बताया है क‍ि स्‍ट्रेट ऑफ होर्मुज बंद होने की वजह से लिक्विफाइड नेचुरल गैस की लोडिंग में द‍िक्‍कत आ रही है. तो क्‍या रसोई गैस स‍िलेंडरों की सप्‍लाई पर भी असर होगा? PNG-CNG के ल‍िए यह अलर्ट कैसे है? फोर्स मेज्योर आख‍िर होता क्‍या है? पहली बात, हमारे घरों में आने वाले रसोई गैस सिलेंडर में LPG यानी लिक्विफाइड पेट्रोलियम गैस भरी जाती है, जबकि पेट्रोनेट का पूरा कारोबार LNG यानी लिक्विफाइड नेचुरल गैस से जुड़ा है. LNG को बेहद ठंडा करके तरल रूप में बड़े समुद्री टैंकरों से लाया जाता है और फिर वापस गैस बनाकर पाइपलाइन के जरिए सप्लाई किया जाता है. सामान्य तौर पर इसका इस्तेमाल पाइप वाली घरेलू गैस यानी PNG, गाड़ियों की CNG और उद्योगों जैसी जरूरतों में होता है. ये फोर्स मेज्योर वाला मैसेज आखिर है क्या? दरअसल,हूत‍ियों के हमलों की वजह से खाड़ी देशों से गैस लाना मुश्क‍िल हो रहा है. रास्‍ते बंद हैं. गैस लादकर चलने वाले टैंकर अटके हुए हैं. ऐसे में गैस ले आने वाली कंपनी ने भारत में गैस की सप्‍लाई करने वाली कंपन‍ियों को एक मैसेज भेजा है. इसमें कहा है क‍ि हालात ही मेरे बस के बाहर हैं. रास्‍ता बंद है तो हम समय पर गैस पहुंचाना आसान नहीं होगा. और अगर देरी हो तो इसके ल‍िए हमें दोषी न ठहराएं. कानूनी भाषा में इसी मैसेज को फोर्स मेज्योर कहते हैं. पेट्रोनेट LNG ने शेयर बाजार को यह जानकारी शेयर की है. नेचुरल गैस लोडिंग में दिक्कत की जड़ कहां है? हमारे यहां कतर से सबसे ज्‍यादा एलएनजी आती है. कतरएनर्जी हमें यह सप्‍लाई करती है. पेट्रोनेट कह रही क‍ि इलाके में संघर्ष जारी है. हमले बढ़ गए हैं. स्‍ट्रेट ऑफ होर्मुज बंद है. इसल‍िए मुश्क‍िल हो सकती है. 2 मार्च 2026 को पेट्रोनेट LNG ने पहली बार कतरएनर्जी को फोर्स मेज्योर का नोटिस भेजा था. अब 31 द‍िसंबर को फ‍िर पेट्रोनेट ने कतरएनर्जी को नोट‍िस भेजा है. नए साल में किल्लत होगी या नहीं? इसका जवाब अभी सस्पेंस में इसलिए है क्योंकि कतरएनर्जी का पिछला फोर्स मेज्योर केवल 31 दिसंबर 2026 तक की कार्गो लोडिंग के लिए था. जनवरी 2027 से शुरू होने वाली लोडिंग में कितनी गैस मिलेगी, इसे लेकर अभी तक कतरएनर्जी की तरफ से पेट्रोनेट को कोई नया संदेश नहीं आया है. कंपनी ने अपने बयान में स्पष्ट किया, अब तक कतरएनर्जी ने 31 दिसंबर 2026 तक कार्गो लोडिंग के मामले में फोर्स मेज्योर घोषित किया था. हालांकि कॉन्ट्रैक्ट ईयर 2027 के एनुअल डिलीवरी प्रोग्राम के तहत जनवरी 2027 से शुरू होने वाली लोडिंग की मात्रा को लेकर PLL को अभी तक कोई और सूचना नहीं मिली है. कंपनी की क्‍या तैयारी पेट्रोनेट LNG ने बताया क‍ि वह द‍िक्‍कत कम करने के ल‍िए कई कदम उठा रही है. अलग-अलग ऑफटेकर्स को अतिरिक्त स्लॉट और रीगैसिफिकेशन कैपेस‍िटी उपलब्ध कराई जा रही है. रीगैसिफिकेशन का मतलब जहाज से ठंडी होकर तरल रूप में आई गैस को दोबारा सामान्य गैस में बदलने की प्रक्रिया है ताकि वह पाइपलाइन में आगे भेजी जा सके.",
+        "fullText": "",
         "category": "Economy",
         "source": "मनी News in Hindi, मनी Latest News, मनी News",
         "link": "https://hindi.news18.com/news/business/latest-lng-update-natural-png-cng-crisis-petronet-lng-sends-force-majeure-notice-to-gail-iocl-bpcl-11098665.html",
-        "imageUrl": "https://hindi.news18.com/news/business/2026/12/Gyan-2026-12-ffd7f62213fb1b1db6a8ba70dababb02.jpeg",
-        "images": [
-          "https://hindi.news18.com/news/business/2026/12/Gyan-2026-12-ffd7f62213fb1b1db6a8ba70dababb02.jpeg",
-          "https://hindi.news18.com/",
-          "https://hindi.news18.com/news/nation/",
-          "https://hindi.news18.com/cricket/",
-          "https://hindi.news18.com/world/"
-        ],
+        "imageUrl": "",
+        "images": [],
         "videoUrl": "",
         "pubTimeMs": 1798719622000,
         "date": "Thu, 31 Dec 2026 17:50:22 +0530"
@@ -2971,20 +2982,6 @@
         "videoUrl": "",
         "pubTimeMs": 1798691610000,
         "date": "Thu, 31 Dec 2026 10:03:30 +0530"
-      },
-      {
-        "id": "9443c974c1796a60",
-        "title": "Gold Silver Price Today: साल 2026 के आखिरी दिन सोना-चांदी हुआ महंगा, सिल्वर 4000 के करीब चढ़ा, आज गोल्ड भी 1% उछला, जानें नए रेट",
-        "description": "Gold Silver Price Today: साल के आखिरी कारोबारी दिन घरेलू से लेकर इंटरनेशनल बाजार में भी सोने और चांदी की कीमतों में अच्छी तेजी देखने को मिल रही है. कॉमैक्स पर सोना 1.55% चढ़ा है, जबकि चांदी 4.21% उछली है. हालांकि, सालाना परफॉर्मेंस के लिहाज से चांदी 2013 के बाद सबसे खराब दौर की ओर बढ़ रही है. वहीं एक तरफ मजबूत अमेरिकी डॉलर और ऊंची ब्याज दरों ने दोनों कीमती मेटल्स की कीमतों पर दबाव बनाए रखा है.",
-        "fullText": "",
-        "category": "Economy",
-        "source": "मनी News in Hindi, मनी Latest News, मनी News",
-        "link": "https://hindi.news18.com/news/business/latest-gold-price-today-31-dec-sone-ka-dam-22k-24-28k-latest-rate-and-chandi-ka-bhav-11097297.html",
-        "imageUrl": "",
-        "images": [],
-        "videoUrl": "",
-        "pubTimeMs": 1798691160000,
-        "date": "Thu, 31 Dec 2026 09:56:00 +0530"
       }
     ],
     "Sports": [
@@ -5307,6 +5304,40 @@
     ],
     "Rajasthan": [
       {
+        "id": "89b74db230fd199b",
+        "title": "UCC bill triggers rush for Muslim weddings in Rajasthan; 25,000 nikahs solemnised since Dec 14",
+        "description": "JAIPUR: Thousands of Muslim families across Rajasthan are advancing their wedding plans amid concerns over proposed restrictions on cousin marriages under the Uniform Civil Code (UCC) Bill. Community representatives claimed that nearly 25,000 nikahs have been",
+        "fullText": "JAIPUR: Thousands of Muslim families across Rajasthan are advancing their wedding plans amid concerns over proposed restrictions on cousin marriages under the Uniform Civil Code (UCC) Bill. Community representatives claimed that nearly 25,000 nikahs have been solemnised across the state since the Assembly passed the bill on December 14, including 15,000 in Jaipur alone.Several families have brought forward weddings originally scheduled for 2027 or even later, opting for simple ceremonies instead of elaborate celebrations.The surge has also prompted community organisations to appoint additional qazis.\n\nAccording to local sources, a family in Jhunjhunu solemnised a nikah through a video call on December 28, as the groom was in Saudi Arabia. His marriage to his maternal aunt’s daughter had been scheduled for a later date, but the families decided to advance the ceremony following the passage of the bill.Abdul Latif Arco, state secretary of the All India Milli Council, said most of the marriages had been arranged before the bill was passed.\n\n“People became apprehensive that they would not be able to solemnise marriages after the law came into effect. Some weddings scheduled for two years later have already taken place. People are also getting their marriages registered,” Arco said..Rajasthan assembly clears UCC Bill amid Congress walkout.According to him, the number of qazis associated with Jaipur’s Mansoori Panchayat has increased from 137 to 187 within a month.\n\nJaipur has around 10 qazi panchayats.Abul Lais Mansoori, a Jaipur-based qazi, said the number of nikahs being performed had increased sharply. “A qazi who earlier solemnised two or three marriages a month is now performing 10 to 15 nikahs daily. Most of these marriages are between cousins; community people are fearing that once it becomes a law their children will be deprived of marriage, so there is a panic situation among the community \" he said.Mansoori added that nearly 5,000 to 6,000 marriages are generally solemnised during the traditional wedding season following Eid, but several families have advanced their ceremonies this time.\n\nThe Rajasthan UCC Bill proposes prohibiting marriages between specified relatives, including first cousins, which are currently permitted under Muslim personal law. An official date for its implementation has not been announced..Follow The New Indian Express channel on WhatsApp Download the TNIE app to stay with us and follow the latest",
+        "category": "Rajasthan",
+        "source": "The New Indian Express",
+        "link": "https://www.newindianexpress.com/states/rajasthan/2026/Dec/31/ucc-bill-triggers-rush-for-muslim-weddings-in-rajasthan-25000-nikahs-solemnised-since-dec-14",
+        "imageUrl": "https://cf-images.assettype.com/newindianexpress%2F2026-12-31%2Fvp9z22hu%2F1004795140.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+        "images": [
+          "https://cf-images.assettype.com/newindianexpress%2F2026-12-31%2Fvp9z22hu%2F1004795140.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+          "https://cf-images.assettype.com/newindianexpress/2026-12-31/vp9z22hu/1004795140.jpg?w=1200&h=675&auto=format%2Ccompress&fit=max&enlarge=true"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798744111000,
+        "date": "Thu, 31 Dec 2026 19:08:31 GMT"
+      },
+      {
+        "id": "6717e95f8ff2e750",
+        "title": "Rajasthan debt crosses ₹7.42 lakh crore as FRBM review flags higher spending",
+        "description": "Rajasthan’s FRBM review has put the state’s debt above ₹7.42 lakh crore as of September 30, with liabilities rising ₹66,000 crore in a year. The report also shows higher budget spending, stronger tax receipts and gains in several sectors.",
+        "fullText": "Rajasthan’s FRBM review has put the state’s debt above ₹7.42 lakh crore as of September 30, with liabilities rising ₹66,000 crore in a year. The report also shows higher budget spending, stronger tax receipts and gains in several sectors.\n\nRajasthan ’s debt has climbed past ₹7.42 lakh crore as of September 30, according to the finance department’s six-month FRBM review report. The document said liabilities rose by ₹66,000 crore in a year and also indicated that the burden is likely to increase further by March. First reported by bhaskar.com . Budget spending rose 13.71 per cent as the state used 39.48 per cent of its annual outlay The FRBM document showed budget expenditure rising 13.71 per cent year on year. Of the ₹4.05 lakh crore budget, ₹1.60 lakh crore was spent by September, equal to 39.48 per cent of the total outlay. In the previous year, ₹1.40 lakh crore had been spent by September from a ₹3.79 lakh crore budget. The state received ₹41,446.93 crore as its share of central taxes by September, which was 8.87 per cent higher than a year earlier. Of total tax income of ₹1 lakh crore, ₹58,682.10 crore came from the state’s own taxes. Capital expenditure on development rose 29.10 per cent year on year, and capital spending by September stood at ₹15,593.55 crore. Debt has risen sharply from last year's September level and is still projected higher by March In September 2025, Rajasthan had ₹6.76 lakh crore outstanding. The state’s debt is expected to rise further by March, and the budget had estimated debt at ₹7.92 lakh crore by then. The report also points to stronger tax inflows and sectoral activity The report estimated kharif foodgrain output at 107.98 lakh tonnes, up 7.02 per cent from last year. Guar output is projected to decline 5.10 per cent to 17.85 lakh tonnes, while cereal output is estimated at 85.51 lakh tonnes, up 5.23 per cent. Pulses output is estimated at 22.46 lakh tonnes, up 14.36 per cent, and kharif oilseed output is estimated at 45.11 lakh tonnes, up 7.48 per cent. Between April and September 2026, 3,23,446 MSME units were registered online in the state, 19.68 per cent more than a year earlier. MSME investment proposals totalled ₹8,246.82 crore, up 14.22 per cent, and these industries provided employment opportunities to 35.08 people. The state’s total installed power generation capacity stood at 35,015.56 MW by September 30, up from 30,094.47 MW a year earlier. Petroleum revenue was ₹1,310.67 crore, up 24.05 per cent, while mining tax revenue was ₹4,990.67 crore, up 18.59 per cent.",
+        "category": "Rajasthan",
+        "source": "rajasthan.economictimes.indiatimes.com",
+        "link": "https://rajasthan.economictimes.indiatimes.com/news/economy/rajasthan-debt-crosses-7-42-lakh-crore-as-frbm-review-flags-higher-spending/137191327",
+        "imageUrl": "https://etimg.etb2bimg.com/thumb/msid-137191327,imgsize-45338,width-1200,height=627,overlay-etrajasthan,resizemode-75/news/economy/rajasthan-debt-crosses-7-42-lakh-crore-as-frbm-review-flags-higher-spending.jpg",
+        "images": [
+          "https://etimg.etb2bimg.com/thumb/msid-137191327,imgsize-45338,width-1200,height=627,overlay-etrajasthan,resizemode-75/news/economy/rajasthan-debt-crosses-7-42-lakh-crore-as-frbm-review-flags-higher-spending.jpg",
+          "https://etimg.etb2bimg.com/photo/137191323.cms?mod=45338"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798743471000,
+        "date": "Thu, 31 Dec 2026 18:57:51 GMT"
+      },
+      {
         "id": "73b66a4bd2a0e007",
         "title": "Rajasthan’s 2027 test: Turning promises on water, jobs, schools and power into results",
         "description": "",
@@ -5367,6 +5398,20 @@
         "videoUrl": "",
         "pubTimeMs": 1798736170000,
         "date": "Thu, 31 Dec 2026 16:56:10 GMT"
+      },
+      {
+        "id": "f0118646bf5ed0af",
+        "title": "WATCH! Rajasthan CM Bhajanlal perform ‘Sashtang Govardhan Parikrama’, offers prayers in Mathura",
+        "description": "",
+        "fullText": "",
+        "category": "Rajasthan",
+        "source": "ANI News",
+        "link": "https://www.aninews.in/videos/national/watch-rajasthan-cm-bhajanlal-perform-sashtang-govardhan-parikrama-offers-prayers-in-mathura/",
+        "imageUrl": "",
+        "images": [],
+        "videoUrl": "",
+        "pubTimeMs": 1798735978000,
+        "date": "Thu, 31 Dec 2026 16:52:58 GMT"
       },
       {
         "id": "21c9e4591b1cbecf",
@@ -5495,18 +5540,35 @@
         "date": "2026-12-31T21:32:49+05:30"
       },
       {
+        "id": "6d3b1f48b12d26c4",
+        "title": "25-year-old developed a mobile app to help Rajasthan’s tribal farmers; here's how his digital clinic aimed",
+        "description": "For farmers in remote villages, a pest attack or an unfamiliar crop disease can quickly turn into a major financial problem. Getting advice from an agricultural expert is not always easy, especially when the nearest town is several kilometres away. In 2017, a",
+        "fullText": "For farmers in remote villages, a pest attack or an unfamiliar crop disease can quickly turn into a major financial problem. Getting advice from an agricultural expert is not always easy, especially when the nearest town is several kilometres away. In 2017, a young technology enthusiast working in Rajasthan’s tribal belt tried to address this gap with a simple idea: connect farmers to experts through their mobile phones.Shiva Chitta, then a 25-year-old SBI Youth for India fellow, was working in Kotda, a remote area of Rajasthan’s Udaipur district.\n\nHe was developing an agricultural digital clinic to help tribal farmers access expert advice, improve cultivation practices, and find better markets for their produce.How a mobile app was designed to connect farmers with expertsThe project took shape after Shiva Chitta joined hands with Ruchinilo Kemp, a former SBI Youth for India fellow associated with Seva Mandir.\n\nKemp had already been working to introduce technology-based assistance for farmers. The two developed an Android application called Meri Kisan Seva in 2016. It was designed to connect farmers with agricultural experts who could offer guidance on crop-related problems, water management and pest control.Farmers could upload pictures of insects, weeds or damaged crops and a brief description of the problem.\n\nThen a subject-matter expert on the team would text or email back and help farmers figure out what they could do. The app was also designed to work offline and use minimal internet data, an important feature in areas where network connectivity was unreliable.Why farmers in Kotda need access to digital adviceThe problems of small and marginal farmers of Kotda were the target of the project.\n\nAccording to YourStory's 2017 report, many owned up to 1.5 hectares of land, while water shortages made a significant portion of their farmland unsuitable for cultivation. Crop diseases and pest attacks also plagued farmers who did not always have access to timely guidance. Travelling to Udaipur for assistance was difficult, particularly when the cost of transport could eat into already limited earnings.The idea was to make agricultural knowledge available closer to the farms.\n\nShiva Chitta planned to set up digital clinics using tablets, allowing one device to serve a group of around 50 farmers. Agricultural experts would connect virtually, assess crop-related issues and suggest suitable practices.The project also aimed to improve farmers' earningsThe initiative was not limited to crop advice.\n\nShiva Chitta also wanted to help farmers find better buyers for their produce. The plan was to gather information on the quantity of crops expected from different areas and link farmers to bigger markets and organisations online. This could potentially reduce their dependence on costly travel to sell produce.YourStory reported that the project aimed to reduce farming input costs by 25%, increase farm output by 15% and raise farmers' incomes by 10%.\n\nThese were projected targets, not verified outcomes.Digital farming advice can help bridge a wider gapThe idea addressed a challenge that agricultural researchers have continued to examine. For example, a study published in the Journal of Agricultural Economics in 2023 found that mobile-based agricultural information services in parts of Andhra Pradesh increased farmers’ knowledge and adoption of new farming practices.\n\nHowever, the researchers did not find a corresponding increase in farm production or yields, highlighting that access to advice does not automatically guarantee higher output.A 2024 study by the Asian Development Bank examined the role of telecommunications in improving agricultural advisory services for tribal communities in Odisha.\n\nIt found that farmers who used these services more frequently were more likely to adopt climate-smart farming practices.",
+        "category": "Rajasthan",
+        "source": "The Economic Times",
+        "link": "https://m.economictimes.com/lifestyle/human-interest/25-year-old-developed-a-mobile-app-to-help-rajasthans-tribal-farmers-heres-how-his-digital-clinic-aimed-to-cut-farming-costs/articleshow/137202619.cms",
+        "imageUrl": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-115124,resizemode-75,msid-137202619/lifestyle/human-interest/25-year-old-developed-a-mobile-app-to-help-rajasthans-tribal-farmers-heres-how-his-digital-clinic-aimed-to-cut-farming-costs.jpg",
+        "images": [
+          "https://img.etimg.com/thumb/width-1200,height-900,imgsize-115124,resizemode-75,msid-137202619/lifestyle/human-interest/25-year-old-developed-a-mobile-app-to-help-rajasthans-tribal-farmers-heres-how-his-digital-clinic-aimed-to-cut-farming-costs.jpg",
+          "https://img.etimg.com/thumb/width-1600,height-900,imgsize-115124,resizemode-75,msid-137202619/lifestyle/human-interest/25-year-old-developed-a-mobile-app-to-help-rajasthans-tribal-farmers-heres-how-his-digital-clinic-aimed-to-cut-farming-costs.jpg",
+          "https://img.etimg.com/thumb/width-1200,height-1200,imgsize-115124,resizemode-75,msid-137202619/lifestyle/human-interest/25-year-old-developed-a-mobile-app-to-help-rajasthans-tribal-farmers-heres-how-his-digital-clinic-aimed-to-cut-farming-costs.jpg",
+          "https://img.etimg.com/thumb/width-420,height-315,imgsize-115124,resizemode-75,msid-137204341/lifestyle/human-interest/25-year-old-developed-a-mobile-app-to-help-rajasthans-tribal-farmers-heres-how-his-digital-clinic-aimed-to-cut-farming-costs/20261231_191926_untitled-design-20-1.jpg",
+          "https://img.etimg.com/thumb/width-100,height-75,imgsize-201781,resizemode-75,msid-137157576/lifestyle/human-interest/bengaluru-woman-quit-rs-24-lpa-job-and-moved-to-a-himachal-town-80-km-from-shimla-to-restore-her-100-year-old-ancestral-home-i-am-never-going-back-to-a-9-to-5.jpg"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798729918000,
+        "date": "Thu, 31 Dec 2026 15:11:58 GMT"
+      },
+      {
         "id": "a48db62d804182c2",
         "title": "Rajasthan steps up rural water management through community-led dialogue",
-        "description": "Rajasthan’s third Pani Samvad focused on community-led rural water management under Jal Jeevan Mission 2.0. Officials said 14,473 villages have reached full physical progress, with 7,575 certified as Har Ghar Jal.",
-        "fullText": "Rajasthan’s third Pani Samvad focused on community-led rural water management under Jal Jeevan Mission 2.0. Officials said 14,473 villages have reached full physical progress, with 7,575 certified as Har Ghar Jal.\n\nRajasthan has placed community participation at the centre of rural drinking water management, with the state holding the third edition of Rajasthan Pani Samvad at Jal Bhawan through video conference to support Jal Jeevan Mission 2.0 , strengthen rural water services and encourage shared operation and maintenance, DIPR Rajasthan said. Gram panchayats from several districts also exchanged successful practices on water management, service continuity and public participation. Progress reported under Jal Jeevan Mission Chief engineer Ajay Singh Rathore said the state has completed 100 per cent physical progress in 14,473 villages under Jal Jeevan Mission so far. He added that Har Ghar Jal certification has been completed in 7,575 villages, while water service assessment has been completed in 2,749 villages across the state. Which villages and stakeholders took part in the dialogue The participating gram panchayats were Sangasar in Ratangarh block of Churu , 4 NR Nihalpura in Pilibanga block of Hanumangarh , Daulpura (Dhana) in Sumerpur block of Pali , and Ghodach in Delwara block of Rajsamand , according to DIPR Rajasthan . The session included sarpanches, VWSC members, especially women members, ASHA workers, ANMs, anganwadi workers, PHED field officers, handpump mechanics, pump operators, FTK-trained women and other stakeholders. Other officials from the department also joined the programme along with chief engineer Ajay Singh Rathore, chief engineer Rajsingh Chaudhary and additional chief engineer Paritosh Gupta . Community participation is being positioned as the core operating model Additional chief engineer Paritosh Gupta said community participation is a priority for the mission and that service, dialogue, strengthening and sustainability are being used to make rural drinking water systems more effective and long-lasting. The department said active participation by villagers is helping improve the operation of drinking water systems and solve local problems. Chief engineer Rajsingh Chaudhary said community participation is essential to run water schemes smoothly and continuously, and that community contribution collected from villagers can play an important role in operation and maintenance. He also called on gram jal and swachhta committees to work actively and share collective responsibility for drinking water systems. What the dialogue reviewed on the ground The discussion covered continuity of water supply, intervals in water distribution, Har Ghar Jal certification, findings of water service assessment and the status of gram jal and swachhta committee meetings, according to DIPR Rajasthan. It also reviewed the initial phase of the scheme and current achievements, and discussed chlorination, water and health awareness, quick grievance redressal, collection of community contribution and ensuring drinking water for every household. Sarpanches and VWSC members from the four gram panchayats shared their experiences on drinking water management, operation of supply systems, community support and implementation of Jal Jeevan Mission.",
+        "description": "",
+        "fullText": "",
         "category": "Rajasthan",
         "source": "rajasthan.economictimes.indiatimes.com",
-        "link": "https://rajasthan.economictimes.indiatimes.com/news/policy/rajasthan-steps-up-rural-water-management-through-community-led-dialogue/137194056",
-        "imageUrl": "https://etimg.etb2bimg.com/thumb/msid-137194056,imgsize-61882,width-1200,height=627,overlay-etrajasthan,resizemode-75/news/policy/rajasthan-steps-up-rural-water-management-through-community-led-dialogue.jpg",
-        "images": [
-          "https://etimg.etb2bimg.com/thumb/msid-137194056,imgsize-61882,width-1200,height=627,overlay-etrajasthan,resizemode-75/news/policy/rajasthan-steps-up-rural-water-management-through-community-led-dialogue.jpg",
-          "https://etimg.etb2bimg.com/photo/137194052.cms?mod=61882"
-        ],
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb1lTbFdvV09zMVRYenVOR0M4TWR5OXVPaEh2cEg0MDJKZlM4NXp1ZGhicnZBRmdRZ3lhSnlKM3Z0RHhXSC01SGtCd3RfdnRudm0tSkRHNU9ySm9PbzR4UVNwWm1vdzhiSUczdWl1X2dLRklhZGxHRXdkZ3ZtRmlFRkFScXJobHNPQmNhOWZyeDVvckRCWlF1cjMwZHlHdVBRUUptUnBOZG1QbzRmeHVSQUhadWFVTnphV1ZyUTE4dloyTVZmdGd6UzI5cTFhRzlybUhibFRFQjPSAd4BQVVfeXFMTVZtTHBuLUI1dGNNdkU2ZkJYTWw5el9CaHlvQUZNNXBwaTJhWFJad0p5TVdzNDdsRkpPVGoxYVM5SXJZX2tacXNtRHlkZjRaX2w2a1A1V29Qa0RIWWtCT25SZWl6eHNjTzBlekN0Q09mMzNKTFVaT0VvTURJR3NGb3BwdEh0QXhXTHFxdE05LTlObG5kMHFiOUdZTE50SEx2U1lGVWw1bUdmcERPaE9HUllEY25Heng4TElleGlYMlFQUlppcEF0WFFyazVLdE1wT3RjRV9mMVpHVzBJWDBn?oc=5",
+        "imageUrl": "",
+        "images": [],
         "videoUrl": "",
         "pubTimeMs": 1798728482000,
         "date": "Thu, 31 Dec 2026 14:48:02 GMT"
@@ -5514,16 +5576,13 @@
       {
         "id": "c01b2d8b338e38f9",
         "title": "Rajasthan cabinet clears cooperative policy, social security rules and CET expansion",
-        "description": "Rajasthan’s Cabinet cleared a wide policy package under Chief Minister Bhajan Lal Sharma, spanning cooperatives, social security, CET expansion, grievance camps and land allotment for solar projects. Ministers also listed progress on the 60-day action plan and",
-        "fullText": "Rajasthan’s Cabinet cleared a wide policy package under Chief Minister Bhajan Lal Sharma, spanning cooperatives, social security, CET expansion, grievance camps and land allotment for solar projects. Ministers also listed progress on the 60-day action plan and new approvals for rural doctors, compassionate appointments and tribal institutions.\n\nA meeting of the State Cabinet and Council of Ministers was held on Wednesday under Chief Minister Bhajan Lal Sharma , with a package of public-welfare decisions spanning cooperatives, worker protection, recruitment and grievance redressal. The state also fixed 7 January to 25 January for rural and urban camps across Rajasthan, while ministers briefed the media at the Chief Minister’s Office. First reported by dipr.rajasthan.gov.in . The main decisions at a glance The Cabinet approved the Rajasthan State Cooperative Policy-2026 , the Rajasthan Social Security Code Rules-2026 and an amendment to the Rajasthan Subordinate and Ministerial Services ( Common Eligibility Test ) Rules, 2022. It also decided to organise ‘ Gramin evam Shahari Samasya Samadhan Shivir ’ across the state from 7 January to 25 January, name 69 educational and residential institutions in the Scheduled Area after tribal heroes and heroines, and allot 1,020 hectares of government land for solar energy projects in Bikaner , Barmer , Phalodi and Jaisalmer . A cabinet meeting framed around ‘Sahakar se Samriddhi’ Deputy Chief Minister Dr. Premchand Bairwa , Parliamentary Affairs Minister Jogaram Patel and Minister of State for Cooperatives (Independent Charge) Gautam Kumar Dak briefed the media after the meeting. Gautam Kumar Dak said the cooperative policy is meant to make the state’s cooperative institutions financially capable, self-reliant and competitive, and to place them at the centre of the rural economy. He said the policy provides for a multipurpose Gram Seva Sahakari Samiti in every Gram Panchayat and a Kraya-Vikraya Sahakari Samiti at every block level. Cooperatives will also expand into insurance, health, tourism, startups, e-commerce, food processing and renewable energy. Model cooperative villages and PACS will be developed as multi-service centres. Gautam Kumar Dak said the policy aims to raise cooperative membership in the state to 2 crore by 2047. Youth cooperative clubs will be formed in schools and colleges, while women’s cooperative societies linked to dairy and handicrafts will be encouraged. The policy also includes steps to secure better prices for farmers’ produce and to build warehouses, cold storage facilities and mobile refrigerated vans. The meeting also approved an amendment to the Rajasthan Rural Ayurvedic, Unani, Homoeopathic and Naturopathy Service Rules, 2008 . Dr. Premchand Bairwa said the change covers promotion, seniority, required experience and qualifications, and will open promotion avenues for Ayurveda and other equivalent doctors serving in rural areas. He said the move will strengthen rural medical services, adding that rural Ayurveda doctors appointed in 2013 and 2015 had lacked promotion-related provisions under the existing rules. Dr. Premchand Bairwa also said the Cabinet gave post-facto approval to bring Bharatpur’s Shri Hindi Sahitya Samiti Library under state control. The library has 32,787 printed volumes and books across 44 subjects, along with 1,589 rare books and manuscripts. It was taken under state control on 4 March 2023 in line with the 2022-23 budget announcement. Social security rules now cover gig and platform workers Dr. Premchand Bairwa said the Rajasthan Social Security Code Rules-2026 are intended to protect workers in both the organised and unorganised sectors and extend social security to them. The coverage now includes unorganised sector workers, gig workers and platform workers, including those engaged through online platforms in delivery, courier and event management. He said fixed-term employees will be eligible for gratuity after completing one year of service. The rules also provide for online registration based on self-declaration for unorganised sector workers, which he said will make the process simple and accessible. Jogaram Patel said the Cabinet approved an amendment to the Rajasthan Compassionate Appointment of Dependents of Permanent Total Disabled Government Servants Rules, 2013 . Under the change, if a government employee suffers permanent total disability for any reason while in service and takes voluntary retirement because they cannot perform official duties, an eligible dependent may receive compassionate appointment. He said the present provision applies only when permanent total disability happens in an accident while on duty. He also said the Cabinet approved an amendment to the Rajasthan Women Empowerment (State and Subordinate) Service Rules , 2017, to update Paper II (Law) for the Protection Officer recruitment examination in line with the Bharatiya Nagarik Suraksha Sanhita, 2023 and the Bharatiya Sakshya Adhiniyam, 2023 . The new laws came into effect on 1 July 2024. Secondary-level posts brought into the common eligibility test Jogaram Patel said the Cabinet amended the Rajasthan Subordinate and Ministerial Services (Common Eligibility Test) Rules , 2022, to include posts requiring a Secondary, or Class 10, qualification within the CET. A total of 34 categories of posts will now come under the test, including 8 posts with a Secondary-level qualification and 26 similar posts under 19 service rules. He said the decision will support 1,500 immediate recruitments and about 20,000 Secondary-level recruitments over the next two years. The CET is already used in the state for recruitment to posts requiring graduate and Senior Secondary-level qualifications. Patel also said the Cabinet amended the Rajasthan Forest Subordinate Service Rules, 2015 , to allow EWS candidates relaxation in minimum qualifying marks under direct recruitment. He said the move will align the two service rules and benefit youth from economically weaker sections. Grievance camps to run from 7 to 25 January Dr. Premchand Bairwa said ‘Gramin evam Shahari Samasya Samadhan Shivir’ will be held at ward level in all Gram Panchayats and urban local bodies across the state from 7 January to 25 January. The Council of Ministers discussed the action plan, preparations and tasks for these camps in detail, and the aim is to resolve grievances while ensuring time-bound delivery of scheme benefits and services. What the rural and urban camps will handle In rural areas, the camps will be held at Gram Panchayat headquarters to deliver services of the Revenue Department , Panchayati Raj and Rural Development Department , and 19 other departments. Work will include rectification of land records, division of accounts by mutual consent, mutation, demarcation, resolution of pathway disputes, granting tenancy rights and farmer registry. The camps will also cover new sanctions under PMAY-G , disbursal of pending instalments, residential plots for eligible landless families, and distribution of Swamitva cards and leases to eligible villagers. In urban areas, the camps will handle leases for urban abadi land, regularisation, plot division or reconstitution, disposal of lease-related cases, regularisation of kachhi bastis, land-use conversion and building construction approvals. They will also address road and government building repairs, drinking water pipeline leakages, drinking water quality testing, and complaints linked to electricity bills, metres, transformers and power supply. Ministers-in-charge, secretaries-in-charge and senior officers will regularly monitor and supervise the camps. Every grievance received will be registered, and where a case cannot be resolved immediately, the concerned officer’s responsibility and a timeframe for resolution will be fixed. Camps will also be organised as required after the Budget Session. Action plan review shows most targets already underway Jogaram Patel said the Council of Ministers reviewed progress on the 60-day action plan launched on 1 December to implement the Urban Development Sankalp Patra and Rural Development Sankalp Patra . Under the urban targets, subsidies worth about ₹34 crore have been given to around 5,334 beneficiaries under PMAY-Urban , 8,665 new insurance covers have been issued under PM SVANidhi se Samriddhi , and 45 kilometres of sewerage network plus 2 sewage treatment plants have been built. Under the rural targets, one lakh Swamitva cards have been distributed, sanctions have been issued for about 36,000 houses under PMAY-G, and 16,913 rooftop solar plants have been installed under the Pradhan Mantri Surya Ghar Yojana . Work has begun on 90 per cent of the set targets within 30 days so far, and all ministers, including the Chief Minister, will regularly review the action plan in their respective districts-in-charge. Land and institutions get fresh approvals Jogaram Patel said the Cabinet approved the allotment of 1,020 hectares of government land for solar energy projects in Bikaner, Barmer, Phalodi and Jaisalmer. He said the projects are expected to generate about 1,240 MW of solar capacity and create new employment opportunities for local youth. Gautam Kumar Dak said the Cabinet also decided to name 69 educational and residential institutions in the Scheduled Area after tribal heroes and heroines. These include 52 ashram hostels, 10 college hostels, 4 multipurpose hostels and 3 residential schools across Dungarpur, Udaipur, Banswara, Pratapgarh, Sirohi and Pali districts. He said the move is meant to inspire students through the valour, sacrifice and social reform of tribal personalities.",
+        "description": "",
+        "fullText": "",
         "category": "Rajasthan",
         "source": "rajasthan.economictimes.indiatimes.com",
-        "link": "https://rajasthan.economictimes.indiatimes.com/news/policy/rajasthan-cabinet-clears-cooperative-policy-social-security-rules-and-cet-expansion/137194043",
-        "imageUrl": "https://etimg.etb2bimg.com/thumb/msid-137194043,imgsize-48436,width-1200,height=627,overlay-etrajasthan,resizemode-75/news/policy/rajasthan-cabinet-clears-cooperative-policy-social-security-rules-and-cet-expansion.jpg",
-        "images": [
-          "https://etimg.etb2bimg.com/thumb/msid-137194043,imgsize-48436,width-1200,height=627,overlay-etrajasthan,resizemode-75/news/policy/rajasthan-cabinet-clears-cooperative-policy-social-security-rules-and-cet-expansion.jpg",
-          "https://etimg.etb2bimg.com/photo/137194039.cms?mod=48436"
-        ],
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSVVyejNJbmRwaUR1Q2JCNzJmd0JEZk84em5KTWR6SmRCUWRIQm1GdzY3X0VOVlpwbGNGN2ZzMGt1TV9SM2p4dkZkQXUyeGg1eVJfOE5jWW9oelF6aWY1ODcxTmxmRjBvWEVRbjNCVDlvMlprUEtWelRyc1dxem53eW5uX0pDVGxZQmIwNXAzY3lTZ29Zd1d1Z2lQSVQ4RC0xeUJxZWYwVWo5TjhoLXFaRTZvOWNJOTlEc01UYWttMU9pbzVKRGl6X1Jya0hqVTUyRkpfLWFMS2owSjZSZDlUb21qMmdYNk3SAewBQVVfeXFMUFhpdlYzNXZwQ3RET0FKN1FPUm8zdHg0WG9EQTVwUFZXZ3RvVU8xUG9udXUtR015Mlo3MFc4S21ydXFMU0lJZF9NWTZBbWtQXzY5XzBKUE4wbHdwOU1kVXZSdzZRM05WSGk3YmZwVVJrcWRnSG42aHRpMGo1LVA5OEgycmJnMVkyUzlFazFiVXJWbU5qenpYUzg0aFFTS0lNeXZwUFVfeVJNbnBPakdiUzlfZlhlRk9Ca1ZOOHZnemVndlJfcXBrN2U3RklXRHhFTUpfMXJiYnJTOVFCdC1kZFJ4WHFOaGs1S3hhZC0?oc=5",
+        "imageUrl": "",
+        "images": [],
         "videoUrl": "",
         "pubTimeMs": 1798728481000,
         "date": "Thu, 31 Dec 2026 14:48:01 GMT"
@@ -5531,16 +5590,13 @@
       {
         "id": "9079c54c7eadfc43",
         "title": "Rajasthan sets January 20 pension court for family pensioners",
-        "description": "Rajasthan's finance department will hold a divisional pension court on January 20 for state civil family pensioners. Applications with complete documents must be submitted by January 5, and unresolved cases will be heard on the spot.",
-        "fullText": "Rajasthan's finance department will hold a divisional pension court on January 20 for state civil family pensioners. Applications with complete documents must be submitted by January 5, and unresolved cases will be heard on the spot.\n\nRajasthan 's finance department has set a divisional-level pension court for January 20 to address problems and complaints linked to pension cases and retirement benefit orders for state civil family pensioners . The department has asked family pensioners to submit their application forms with complete documents by January 5. First reported by dipr.rajasthan.gov.in . Who can submit cases and what documents are needed Director Mahendra Singh Bhukar said cases of unmarried, widowed and divorced daughters, along with disabled sons and daughters, will be taken up on priority in the lok adalat. Family pensioners can send their application form, along with the full set of documents, by January 5 to the concerned department head or office head, the additional director in the regional office of the Pension and Pensioners Welfare Department , and the district treasury office. The application form for the pension court can be downloaded from the pension department website, pension.rajasthan.gov.in. January 5 submission deadline and January 20 hearing date The finance department said the pension court will be held on Wednesday, January 20, to resolve difficulties in presenting pension cases and issuing orders for payment of retirement benefits for state civil family pensioners. The release carrying the announcement was issued from Jaipur on December 30. How the pension court will handle unresolved cases If family pension cases remain unresolved, officers from the pension department and the concerned department who are present will settle them on the spot at the January 20 hearing. Family pensioners will be able to attend in person or join through video conferencing. Issued under the finance department's pension circular and chief secretary's instructions The pension court is being organised in line with the finance (pension) department circular issued on February 18 and a letter issued on Tuesday, and in compliance with Chief Secretary V Srinivas 's instructions. The divisional-level pension court will be coordinated by the additional director of the regional office of the Pension and Pensioners Welfare Department.",
+        "description": "",
+        "fullText": "",
         "category": "Rajasthan",
         "source": "rajasthan.economictimes.indiatimes.com",
-        "link": "https://rajasthan.economictimes.indiatimes.com/news/policy/rajasthan-sets-january-20-pension-court-for-family-pensioners/137194029",
-        "imageUrl": "https://etimg.etb2bimg.com/thumb/msid-137194029,imgsize-42962,width-1200,height=627,overlay-etrajasthan,resizemode-75/news/policy/rajasthan-sets-january-20-pension-court-for-family-pensioners.jpg",
-        "images": [
-          "https://etimg.etb2bimg.com/thumb/msid-137194029,imgsize-42962,width-1200,height=627,overlay-etrajasthan,resizemode-75/news/policy/rajasthan-sets-january-20-pension-court-for-family-pensioners.jpg",
-          "https://etimg.etb2bimg.com/photo/137194028.cms?mod=42962"
-        ],
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTW5mZ0RLaGpLemhRc1NhbnBPV1VnRERwSGRYTnpOQ08tWXM3aTFFbWpGOXVsX2xldjBmY2VJaTZCV25ZN1huV2w5NU5RNlBPLVZxSnliSnFpMUZrU0VCY0xvWG9lcEt6dHlZMEN1ZDZvVXV6c2hNRjNoeFBhSmtnNXRkLTVVNGM0b3YweElZaUJLU0tla1dMZGphUzhqWm1CMXJGNnhXMXprTGwzeWk5MTZJVEFITzFhNE9iQ3ZlSWdmMWlnNWNOb1JB0gHPAUFVX3lxTE5ZSGREYXVDcEE3SVBPclRQeEQ4dHVkSGV2YlhUcXZhUjdESzNXYU9LQ0E3YUVjMUFMSTRSQ3RCRGJEdTNQY0YtemdkYnhDUmVURk9zV1RHZ1lEZTdsVTRqNW43d29NMjc5aFluVnhZUlpjWWFocVNWNVZkN2hXaDNTRXZGNDVBcDBKQnZDS2RaTTU4RW11dmR6cmZPWW5Ub0Z2WmRHOWdXOENVYlRMaWhSaWJqaVdpbHpGaU9pYVhibF9SeGU3MGxwa0tnMFFJcw?oc=5",
+        "imageUrl": "",
+        "images": [],
         "videoUrl": "",
         "pubTimeMs": 1798728477000,
         "date": "Thu, 31 Dec 2026 14:47:57 GMT"
@@ -5548,16 +5604,13 @@
       {
         "id": "4a7948e44bb0652a",
         "title": "Jaipur rail projects move ahead after coordination meeting",
-        "description": "Jaipur’s railway coordination meeting reviewed station upgrades, traffic relief measures and access improvements across key locations. Officials were told to carry out joint inspections and submit coordinated proposals, while nodal officers were proposed for f",
-        "fullText": "Jaipur’s railway coordination meeting reviewed station upgrades, traffic relief measures and access improvements across key locations. Officials were told to carry out joint inspections and submit coordinated proposals, while nodal officers were proposed for follow-up.\n\nMain Secretary V. Srinivas has asked state departments and the railways to work out shared solutions for better passenger facilities and smoother traffic in Jaipur . He chaired a railway coordination meeting at the secretariat on Thursday and directed officials to carry out joint site inspections and submit coordinated proposals. First reported by dipr.rajasthan.gov.in . Stations and traffic fixes discussed for Jaipur The meeting examined the need for a multi-storey car park at the second entrance on the Tonk Road side of Gandhinagar railway station . It also agreed to move ahead jointly on better connectivity with the proposed metro project, an emergency access route and a smoother entry and exit system. For the new terminal station at Khatipura, Srinivas directed the relevant departments to conduct a joint inspection, given the rise in rail operations. He said parking and traffic arrangements at the front of the station, the second entrance and Ganga Marg should be streamlined through coordination. At Jaipur Junction , participants discussed long-term and practical options to ease traffic pressure on the main road outside the station. The ideas included reorganising traffic flow, elevated options and lawful reciprocal land exchange. Discussions also covered strengthening road access from RICO Kanta to Diggi Muhana turn for Sanganer railway station , while moving ahead with joint survey and assessment in balance with station redevelopment and proposed public utility and institutional projects. Work on the second entrance at Dehar Ka Balaji railway station also came up, along with the settlement of land-related issues needed to speed it up. The meeting was held at the secretariat on Thursday The railway coordination meeting was held at the state secretariat on Thursday under the chairmanship of Srinivas. Senior officials from various departments and officers of North Western Railway attended the meeting. Gandhinagar, Khatipura and Jaipur Junction plans The discussion on Gandhinagar station focused on parking, metro linkage, emergency access and smoother movement for passengers. The Khatipura and Jaipur Junction measures were aimed at reducing congestion around the station areas and main roads. According to the report, these steps will benefit passengers from Vaishali Nagar , Jhotwara , Vidyadhar Nagar and nearby areas. Nodal officers and joint inspections to drive follow-up The meeting proposed that each concerned department nominate a joint secretary or an officer of equivalent rank as nodal officer for quick disposal of railway-related cases and updated review on the portal. Srinivas said that continuous dialogue between the state government and the railways, along with coordinated efforts by departments, would give Jaipur’s rail infrastructure a modern, safe and citizen-friendly shape.",
+        "description": "",
+        "fullText": "",
         "category": "Rajasthan",
         "source": "rajasthan.economictimes.indiatimes.com",
-        "link": "https://rajasthan.economictimes.indiatimes.com/news/infrastructure/jaipur-rail-projects-move-ahead-after-coordination-meeting/137194070",
-        "imageUrl": "https://etimg.etb2bimg.com/thumb/msid-137194070,imgsize-68176,width-1200,height=627,overlay-etrajasthan,resizemode-75/news/infrastructure/jaipur-rail-projects-move-ahead-after-coordination-meeting.jpg",
-        "images": [
-          "https://etimg.etb2bimg.com/thumb/msid-137194070,imgsize-68176,width-1200,height=627,overlay-etrajasthan,resizemode-75/news/infrastructure/jaipur-rail-projects-move-ahead-after-coordination-meeting.jpg",
-          "https://etimg.etb2bimg.com/photo/137194069.cms?mod=68176"
-        ],
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdllCb3RnajF0angycnFlN3o4YTFoMkVKQUUwNExsOVdCVGhaREpqTWY0MVRTdGJLd0xlV21palBYR0VyWW1rcXVrX3NScllwc3VUX3BQdFlpZFZRNlJDQXpvTU1ORlNtX2p3b1QtQ2lUejB6RkFJX2dZVkx0anRndEVxQk5KSFhudnVVNjNIbGFIVlR3czNuX3VWckVyQV9wNWUtTW5CNWVmWGhRN2FyRWxabUt5TGkyX2NLaC0wXzhiUG9WVFNyMUFXMmJRWlRZ0gHWAUFVX3lxTE9EbEFfcW1RYnNXN01Gazlydm1XNjB4c2RvcDNCc0RPUjBBOWR5RmhtLVg2WDhSVk51TDhIQ1A2REg5cTNTZGNwRnVZX3NwNE9PZXdJUnpab2lMN0pReEVuRU54NUY1TGdNbzh3bHlQOHJxdVN0cEdYRHVKTzlHN1dYVXNhT2FBMDRJVXFfcTQzVExhWGt2V3BycHhxUXJ3Y2lia2JlWkI1N3pHRFFuYkVnMVIwTEdYUHJFR1Frcmp4aE1Gc0xSLWxjLUg5c3Z0TGZKT1BwSWc?oc=5",
+        "imageUrl": "",
+        "images": [],
         "videoUrl": "",
         "pubTimeMs": 1798728476000,
         "date": "Thu, 31 Dec 2026 14:47:56 GMT"
@@ -5701,65 +5754,103 @@
         "videoUrl": "",
         "pubTimeMs": 1798722776000,
         "date": "Thu, 31 Dec 2026 13:12:56 GMT"
-      },
-      {
-        "id": "7f3054bcead41911",
-        "title": "Rajasthan pushes global tourism pitch on heritage and culture",
-        "description": "",
-        "fullText": "",
-        "category": "Rajasthan",
-        "source": "rajasthan.economictimes.indiatimes.com",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMmhSYzdMQjNqV3JCcldEU3NoTWFnUHJsNGhPV3BpaW5iNW14aTRPRlJ2dVVvRlgzOVlybW50M3AzUzRWSkR3SnZRTFdKVi1PSlU4TF9WMFVlOFdpT1A2cWtYd2dlVHROS2RyWjZveklqeDMzN0l4TUdqWGt0RzRhRjRudzZCbmdQRmpObmNUQWF4VUF5WWNaOUwzcURTcGd4WElhUjIzSDJPR2VwVndPZ1VDUXozMWF0S0cxcFJpQjlDZDhkQ2ttRHRhRdIB0AFBVV95cUxNQlRaNkpqNmdfVkxXNjhUTV8wZ1IySV9XNjFXaEV3ckVwZS0tSWhocG9Cb3RhZ3FtdHVHQnF3UURtWmxFTHNqNldGNlkwLW9GTW01UmRnc3IyWDZrY2RWVjhtTmlxRjI5RXlWcnBfczRZOUh2eUpmaElha2lNN0JxZlcxUzNVdzRReFJmeGlMX0JzYi1SNm5XbU9GWmd6QURJTmxIUk1CYW1DQ2FpQzU0NDVjdldCaTdkWUNwRW5RY0s2c2FlUDFicHRUV29CTXVy?oc=5",
-        "imageUrl": "",
-        "images": [],
-        "videoUrl": "",
-        "pubTimeMs": 1798722776000,
-        "date": "Thu, 31 Dec 2026 13:12:56 GMT"
-      },
-      {
-        "id": "cd30ac668cd2d188",
-        "title": "Rajasthan reviews cost share for Jaipur’s northern ring road",
-        "description": "",
-        "fullText": "",
-        "category": "Rajasthan",
-        "source": "rajasthan.economictimes.indiatimes.com",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVGZCVGJ4LXZ1OXVFdFhRWEo1OEpQWE5nQVMxdi1tc2JJd3V4alY4UF9lRTd0WGlyZG9RckwyRmU5RUI1bHF2Z0VZdUwzSlUxVDNjRXUyVU92QTFKSEdCNFBsd2xoVXl1c1pLa1BJY1lSM2d3cEdaU2pmVlNHTjc2WG42NEpZT3Z4Y3BpRDY5b0kxaGRZbjJQSUdud19qdU80XzllcGtBd3VxYUczWk9XdzRhNkZDTEs2aG5RTEpPTjY5RFlsOXlZ0gHMAUFVX3lxTE4xc0dwS2RiT0FOUVFmcFpXMTJVOURHY0NieVdrMHpsMVhtcGtaVUdHRTk4djdicERqUjh1Y2pWV1VCRkpwbjNmSGpUQTQyOGxzMndPTnBuUE1OT284VzREbVJ4VXBXQk1wQmUyMzRZRXBUZTNHMk5CTEZvS2Q0MXc1ZnlTWHRWbjcxeXpXTXY1aTc1X25wMlFOa0RHelp0RDdXa0ktRWF3SWZxdV9ENzNpUl84Y3pXamRkTTUzOHN6bjZweTNsbEJaaDlqVw?oc=5",
-        "imageUrl": "",
-        "images": [],
-        "videoUrl": "",
-        "pubTimeMs": 1798722487000,
-        "date": "Thu, 31 Dec 2026 13:08:07 GMT"
-      },
-      {
-        "id": "e5ecb6618acb9ec7",
-        "title": "Rajasthan pitches FTAs as route to new export markets for jewellers, farmers and MSMEs",
-        "description": "",
-        "fullText": "",
-        "category": "Rajasthan",
-        "source": "rajasthan.economictimes.indiatimes.com",
-        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPYmF5Z3JCU25QUjB6Qzc3RTlQWERSekFfM3VNY0NlZUVmb1lpd0lpbGExY291RXRDRFVnamJ4bFBEZVJpRWxWbGZZaVdNQUljZ013Q01uWnlLNFpfbmsxNENwNjVCcXU0d1pVNTNuUXlOUzdLckI0ZTFqM0xtZFliTTdmbElFN2JVWnNkSXV3TlBQNGZnUDY3SUxHMldWdXV4aUlkRHk5UXUtMzlRNnpHaXU3V3ZoQTdBWDhPNWx4T1lpbnpOVFo2Tm1qNDBBa1l1TERuTjh6LVpUeUJkaW9TNGFRc0YyRTFRZmfSAe8BQVVfeXFMTm9pYVpCWGFsOFBRUXBkRkpXamN6LWpmTGM0c2JidzFLZ2lCeVFRTXBJek9KZm1za2RhOUdNS2VSVGQ1LWtQTXFRT1ZvbFVLcV9LbmxMMHBBci1VLVM2b2lOd3prSXF1REJTa3BmN29zd3M4d05DYTVBVFlodzFxU2JxejRzTUJwYlhHelVpaFZRVkxTeVBJYVJrMFNfWWRqZVpNV2hVSnFDSW5GdjljcG10TlJiMmNOTWFfTTlCM0xXNUduQzQ4T2k0RjdkT0kxN0owdS1LRGxBeTBnRWRIZWxySndzcjRUa2tBVXNVVUk?oc=5",
-        "imageUrl": "",
-        "images": [],
-        "videoUrl": "",
-        "pubTimeMs": 1798722486000,
-        "date": "Thu, 31 Dec 2026 13:08:06 GMT"
-      },
-      {
-        "id": "770f37ff1c5a3a56",
-        "title": "BKT signs Rajasthan solar pact for captive supply",
-        "description": "",
-        "fullText": "",
-        "category": "Rajasthan",
-        "source": "rajasthan.economictimes.indiatimes.com",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQ0FBaEJNdVp0c1huMXFnaDdFVXJBTTBobE9maFBwX1Rfd2dQUHRtLWF3M0piUE53Uk1BV3pSN3lmOGVPdERnb3FPOU9oSm9ZOURCLXpfejNJVTh6dWdvaTJVR3pxUVBnRlJ6cmh2X055ekVGOUVvYmhmSzFrN2JJSkRGNVdyajd1WVBqNXhmVUYzd0NUbnYzejl4ejFhMHRMSjlQYmd3N0hkajl5dk5rcVlhenZId09pMl9oMDYxQzJHM1FCcVU00gHMAUFVX3lxTE5TOFRCY2pOQ25YblhNOVVqMnRhM3l3dWlvZlY3MG5EUDVqM1FqaE43dlM4TTJuM0VoSEVpRjBuUHM3eXp4SWh4cGFhZy1WcDBwamhBLWVMRnZTUGl3WU9vRGIyQTE2UUM0b1lYaXJyeGNVUDZZYUV2aGRIc3lOQ2pmQ1hRZUNnelg2SDdZOHBpS1RCWmdHa1JaSGl3N0tYWWRaY2FRNXZkUFNxVXNZUnFnZ05SUW9wOW9zbnVsSzFFOHZCbEVYZmotMWowMA?oc=5",
-        "imageUrl": "",
-        "images": [],
-        "videoUrl": "",
-        "pubTimeMs": 1798722480000,
-        "date": "Thu, 31 Dec 2026 13:08:00 GMT"
       }
     ],
     "National": [
+      {
+        "id": "73899ff6b749b451",
+        "title": "Pakistan Says 45 Militants, 23 Soldiers Killed In Two Separate Clashes",
+        "description": "Pakistan's military said on Thursday that 45 militants were killed in two separate clashes in its southwestern Balochistan province and northwestern Khyber Pakhtunkhwa province.",
+        "fullText": "Pakistan's military said on Thursday that 45 militants were killed in two separate clashes in its southwestern Balochistan province and northwestern Khyber Pakhtunkhwa province.\n\nA total of 23 Pakistani soldiers were killed during these operations, the military said.\n\nThe military said security forces killed 10 militants during intelligence-based operations in Noshki and surrounding areas, while another 13 militants were killed after they attacked a security post in the Ani area, north of Noshki, near the Pakistan-Afghanistan border.\n\nIn a separate operation in the northwestern Khyber Pakhtunkhwa province, security forces killed 22 militants during intelligence-based operations across multiple locations, the military said.",
+        "category": "National",
+        "source": "NDTV News Search Records Found 1000",
+        "link": "https://www.ndtv.com/india-news/pakistan-says-45-militants-23-soldiers-killed-in-two-separate-clashes-12536366#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/tqlnmw08s_afghanistan-targets-pakistan_625x300_24_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "images": [
+          "https://c.ndtvimg.com/2026-12/tqlnmw08s_afghanistan-targets-pakistan_625x300_24_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798746753000,
+        "date": "Fri, 01 Jan 2027 01:22:33 +0530"
+      },
+      {
+        "id": "13b788a330599a51",
+        "title": "J&K avalanche updates on December 31, 2026: 31 people dead, 25 missing; rescue efforts continue in Gurez",
+        "description": "PM Modi announces ₹2 lakh ex-gratia for the families of those dead and ₹50,000 for those injured; J&K CM Omar Abdullah meets Amit Shah, seeks additional NDRF teams, helicopters for avalanche rescue operations",
+        "fullText": "You don’t have any Active Subscription.\n\nSubscribed with another email? Logout and Login with that one.\n\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\n\nUpdated - January 01, 2027 01:13 am IST\n\nA man removes snow from a rooftop following heavy snowfall in Dawar village in Gurez Tehsil in Bandipora district, on December 31, 2026. | Photo Credit: Reuters\n\nA massive avalanche buried a remote village in Jammu and Kashmir’s Gurez area along the Line of Control on Thursday (December 31, 2026), killing at least 31 people whose bodies were pulled out from under the debris and trapping more than 25, officials said. A child, Suhail, was pulled out alive.\n\nAmong the 31 bodies recovered till evening, 18 were women.\n\nJammu and Kashmir Chief Minister Omar Abdullah met Union Home Minister Amit Shah in New Delhi on Thursday (December 31, 2026) and sought additional NDRF teams, machinery and helicopters for relief-and-rescue operations following heavy snowfall and avalanches in the Union Territory.\n\nPrime Minister Narendra Modi expressed grief over the loss of lives due to a massive avalanche in the Gurez, and announced an ex-gratia of ₹2 lakh for the next of kin of each deceased and ₹50,000 for each injured.\n\nProf. Shakil Ahmad Romshoo, a well-known earth scientist, on Thursday said the frequency, intensity and ferocity of the avalanches so early in the winter in December in Bandipora’s Gurez is unusual.\n\n“Nearly 65% of the avalanche days recorded in Gurez over 12 years (2011-2023) occurred during February and March, compared to only 8.6% in December,” said Mr. Romshoo.\n\nHe said Gurez and adjoining areas have historically been vulnerable to snow avalanches owing to their peculiar topography, steep slopes and heavy winter snowfall.\n\n“What appears unusual this December is the frequency, intensity and ferocity of the avalanches so early in the winter,” he said.\n\nHe said snowfall historically peaks in January in Gurez and avalanche activity peaks in February.\n\nA frantic phone call to the Bandipora Deputy Commissioner’s office was the first alert about the massive avalanche that struck Gund Gul Sheikh village in the Gurez sector of Jammu and Kashmir, in which 31 people were killed and 25 still missing.",
+        "category": "National",
+        "source": "India Latest News: Top National Headlines Today & Breaking News",
+        "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-avalanche-weather-today-live-updates-december-31-2026/article71875826.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/eexhzv/article71877435.ece/alternates/LANDSCAPE_1200/2026-12-31T113808Z_1973987728_RC2YIPAXAPCC_RTRMADP_3_ASIA-WEATHER-INDIA.JPG",
+        "images": [
+          "https://th-i.thgim.com/public/incoming/eexhzv/article71877435.ece/alternates/LANDSCAPE_1200/2026-12-31T113808Z_1973987728_RC2YIPAXAPCC_RTRMADP_3_ASIA-WEATHER-INDIA.JPG"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798746224000,
+        "date": "Fri, 01 Jan 2027 01:13:44 +0530"
+      },
+      {
+        "id": "1bc348fc47177fa2",
+        "title": "P.C. Mody relinquishes charge as Rajya Sabha Secretary General",
+        "description": "The former Indian Revenue Service officer held the post of Secretary General from November 2021",
+        "fullText": "You don’t have any Active Subscription.\n\nSubscribed with another email? Logout and Login with that one.\n\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\n\nPublished - January 01, 2027 01:03 am IST - New Delhi\n\nP.C. Mody. File | Photo Credit: Bijoy Ghosh\n\nRajya Sabha will have a new Secretary General after P.C. Mody relinquished charge of the post on Thursday (December 31, 2026).\n\n\"P.C. Mody (IRS retd) has relinquished the charge of the office of the Secretary General, Rajya Sabha, on the afternoon of December 31, 2026,\" an official notification from the Rajya Sabha Secretariat said.\n\nMr. Mody was appointed to the post on November 12, 2021. He was a former Indian Revenue Service officer and had also served as chairman of the Central Board of Direct Taxes.\n\nPublished - January 01, 2027 01:03 am IST\n\nTerms & conditions | Institutional Subscriber\n\nComments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments.\n\nWe have migrated to a new commenting platform. If you are already a registered user of The Hindu and logged in, you may continue to engage with our articles. If you do not have an account please register and login to post comments. Users can access their older comments by logging into their accounts on Vuukle.",
+        "category": "National",
+        "source": "India Latest News: Top National Headlines Today & Breaking News",
+        "link": "https://www.thehindu.com/news/national/pc-mody-relinquishes-charge-as-rajya-sabha-secretary-general/article71877860.ece",
+        "imageUrl": "https://th-i.thgim.com/public/business/Economy/5qdjyf/article32252114.ece/alternates/LANDSCAPE_1200/PCMODY",
+        "images": [
+          "https://th-i.thgim.com/public/business/Economy/5qdjyf/article32252114.ece/alternates/LANDSCAPE_1200/PCMODY"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798745614000,
+        "date": "Fri, 01 Jan 2027 01:03:34 +0530"
+      },
+      {
+        "id": "a4f7888ece07900f",
+        "title": "Chennai rings in 2027 with celebrations; elaborate police security in place",
+        "description": "CHENNAI Chennai ushered in 2027 with celebrations across the city, as thousands gathered along Kamarajar Salai off Marina Beach and at Elliot’s Beach. Shopping malls hosted dazzling light shows while beach resorts and hotels organised dance parties and special",
+        "fullText": "CHENNAI Chennai ushered in 2027 with celebrations across the city, as thousands gathered along Kamarajar Salai off Marina Beach and at Elliot’s Beach. Shopping malls hosted dazzling light shows while beach resorts and hotels organised dance parties and special events. Large crowds gathered near the Gandhi Square and Labour Statue on Marina Beach to witness the festivities and join the countdown to the New Year.\n\nAnna Nagar, Broadway, Egmore, Purasawalkam, T. Nagar, and Velachery were also abuzz with activity, with food streets drawing youngsters and families. Churches across the neighbourhood held special prayers and choir performances to mark the occasion.\n\nHeavy traffic was witnessed on the arterial roads such as Anna Salai, Dr. Radhakrishnan Salai, and Sardar Patel Road The Greater Chennai Police made elaborate security arrangements across the city to ensure peaceful celebrations. Police Commissioner A.\n\nAmalraj inspected the security arrangements at key locations. on December 31, vehicle-checking teams were deployed at 425 locations across the city’s 12 police districts. Thirty road safety teams patrolled on two-wheelers, while another 30 special surveillance teams monitored major roads to prevent motorcycle racing and rash driving.\n\nAt Marina, Santhome, Elliot’s, and Neelankarai beaches, people were prohibited from entering the sea or bathing from Thursday evening until Friday morning. Police personnel, mounted police teams and all-terrain vehicles patrolled the beaches. Temporary police assistance booths were set up, while drones were deployed to monitor important locations.\n\nTemporary surveillance towers and mobile surveillance teams equipped with public address systems and flashing lights were also deployed at crowded locations to prevent crimes, particularly offences against women and children. The restrictions were imposed to prevent accidents, curb rash driving and motorcycle racing, and ease traffic congestion in areas expected to witness large gatherings.\n\nOn Kamarajar Salai, the stretch between the War Memorial and the Lighthouse was closed to vehicular traffic from 8 p.m. The Foreshore Estate service road was also closed from 7 p.m. At Elliot’s Beach in Besant Nagar, vehicles were barred from proceeding towards Sixth Avenue from 8 p.m.\n\nSeveral flyovers across the city were also closed to traffic as a precautionary measure. Motorists found driving under the influence of alcohol, overspeeding, driving recklessly, performing stunts, triple-riding on two-wheelers or riding without helmets were intercepted by the police, and action was initiated against violators.",
+        "category": "National",
+        "source": "India Latest News: Top National Headlines Today & Breaking News",
+        "link": "https://www.thehindu.com/news/cities/chennai/chennai-rings-in-2027-with-celebrations-elaborate-police-security-in-place/article71877811.ece",
+        "imageUrl": "",
+        "images": [],
+        "videoUrl": "",
+        "pubTimeMs": 1798745254000,
+        "date": "Fri, 01 Jan 2027 00:57:34 +0530"
+      },
+      {
+        "id": "23ae174744a6d6ef",
+        "title": "New Year celebrations LIVE: India rings in 2027",
+        "description": "Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials",
+        "fullText": "You don’t have any Active Subscription.\n\nSubscribed with another email? Logout and Login with that one.\n\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\n\nUpdated - January 01, 2027 12:51 am IST\n\nPeople gather near the 2027 New Year installation and click selfies at Powai on New Year's Eve, in Mumbai on December 31, 2026 | Photo Credit: ANI\n\nA uckland in New Zealand became the first major city in the world to welcome 2027, setting the stage for New Year celebrations across the globe.\n\nThe city, home to about 1.7 million people, welcomed the new year with a spectacular fireworks display over its downtown area, illuminating the night sky around the iconic Sky Tower, the country’s tallest structure.\n\nAn hour earlier, South Pacific nations including Fiji and Papua New Guinea were among the first places in the world to usher in the new year, well ahead of most countries.\n\nMeanwhile, in view of the New Year celebrations, major cities, towns, beaches, places of worship, tourist destinations, hotels, resorts, clubs, shopping complexes and other public places across India have made elaborate security, law and order and traffic management arrangements.\n\nPolice officials across major Indian cities have appealed to all citizens to follow the rules and welcome the New Year enthusiastically and peacefully.\n\nAstronaut Anil Menon, who is currently aboard the International Space Station, extended New Year greetings as the ISS passed over northern India\n\nWhatsApp Image 2027-01-01 at 00.23.12 (1).jpeg\n\nWhatsApp Image 2027-01-01 at 00.23.12 (2).jpeg\n\nThe Hindu wishes its readers a very happy New Year! 💫\n\nPeople gather in large numbers at Marina Beach to welcome the New Year.",
+        "category": "National",
+        "source": "India Latest News: Top National Headlines Today & Breaking News",
+        "link": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/tuhlzx/article71877828.ece/alternates/LANDSCAPE_1200/20261231726L.jpg",
+        "images": [
+          "https://th-i.thgim.com/public/incoming/tuhlzx/article71877828.ece/alternates/LANDSCAPE_1200/20261231726L.jpg"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798744877000,
+        "date": "Fri, 01 Jan 2027 00:51:17 +0530"
+      },
+      {
+        "id": "1c9145d44480f386",
+        "title": "7 Killed, Including Six-Year-Old In SUV-Dumper Collision In Arunachal",
+        "description": "The incident took place near the Gacham area on the Kalaktang-Rupa road in West Kameng district while a passenger vehicle collided with another vehicle.",
+        "fullText": "At least seven people, including a 6-year-old child and a 17-year-old teenage girl, died in a road mishap in Arunachal Pradesh's West Kameng district on Thursday.The incident took place near the Gacham area on the Kalaktang-Rupa road in West Kameng district while a passenger vehicle collided with another vehicle.BJP MLA of Kalaktang assembly constituency, Tseten Chombay Kee, on X wrote, \"With profound grief and a heavy heart, I am deeply saddened by the tragic road accident involving a passenger vehicle travelling from Kalaktang to Bomdila, which occurred this morning at Rupa in West Kameng District.This heartbreaking tragedy has claimed seven precious lives, leaving behind families and loved ones grappling with an irreparable loss. With deep sorrow and utmost respect, I pay my humble tribute to the departed souls.\"The deceased persons were identified as Kesang Wangmu (34 years), Tashi Tsering Yamnoju (42 years), Dorjee Wangmu (21 years), Tashi Tsering Magar (19 years), Sonam Nampo (33 years), a 17-year-old teenage girl and a 6-year-old child.\"The sudden and untimely loss of these seven lives is an immeasurable tragedy.&nbsp;The loss of a young, innocent child makes this heartbreaking incident even more painful.Their departure has plunged their families, relatives, friends and the entire community into profound grief.&nbsp;I extend my deepest and heartfelt condolences to all the bereaved families during this extremely difficult time.May the Almighty grant eternal peace to the departed souls and bestow strength, courage and patience upon their loved ones to bear this irreparable loss.&nbsp;It is a matter of some relief that four passengers survived this tragic accident,\" he said.\"I sincerely pray for their speedy and complete recovery.&nbsp;In this hour of immense sorrow, let us stand united in solidarity with the affected families, offering them our compassion, support and prayers.May the departed souls attain eternal peace, and may their memories remain cherished in our hearts forever,\" he added.On the other hand, Arunachal Pradesh Chief Minister Pema Khandu expressed deep grief over the tragic incident and said, \"Deeply saddened by the tragic road accident reported near Gacham on the Kalaktang–Rupa road in West Kameng district.My heartfelt condolences to the families who have reportedly lost their loved ones in this unfortunate incident.My thoughts and prayers are with the injured, and I wish them a speedy and complete recovery.\"(Except for the headline, this story has not been edited by NDTV staff and is published from a syndicated feed.)",
+        "category": "National",
+        "source": "NDTV News Search Records Found 1000",
+        "link": "https://www.ndtv.com/india-news/7-killed-including-six-year-old-in-suv-dumper-collision-in-arunachal-12536342#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2023-12/s625qv4o_accident-generic-_625x300_16_December_23.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "images": [
+          "https://c.ndtvimg.com/2023-12/s625qv4o_accident-generic-_625x300_16_December_23.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798744698000,
+        "date": "Fri, 01 Jan 2027 00:48:18 +0530"
+      },
       {
         "id": "f782d038fc6cb8cd",
         "title": "JNU Student Murder Case: Accused Roommate Sent To 14-Day Judicial Custody",
@@ -5824,22 +5915,6 @@
         "videoUrl": "",
         "pubTimeMs": 1798743431000,
         "date": "Fri, 01 Jan 2027 00:27:11 +0530"
-      },
-      {
-        "id": "23ae174744a6d6ef",
-        "title": "New Year celebrations LIVE: India rings in 2027",
-        "description": "Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials",
-        "fullText": "You don’t have any Active Subscription.\n\nSubscribed with another email? Logout and Login with that one.\n\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\n\nUpdated - January 01, 2027 12:26 am IST\n\nPeople gather near the 2027 New Year installation and click selfies at Powai on New Year's Eve, in Mumbai on December 31, 2026 | Photo Credit: ANI\n\nA uckland in New Zealand became the first major city in the world to welcome 2027, setting the stage for New Year celebrations across the globe.\n\nThe city, home to about 1.7 million people, welcomed the new year with a spectacular fireworks display over its downtown area, illuminating the night sky around the iconic Sky Tower, the country’s tallest structure.\n\nAn hour earlier, South Pacific nations including Fiji and Papua New Guinea were among the first places in the world to usher in the new year, well ahead of most countries.\n\nMeanwhile, in view of the New Year celebrations, major cities, towns, beaches, places of worship, tourist destinations, hotels, resorts, clubs, shopping complexes and other public places across India have made elaborate security, law and order and traffic management arrangements.\n\nPolice officials across major Indian cities have appealed to all citizens to follow the rules and welcome the New Year enthusiastically and peacefully.\n\nWhatsApp Image 2027-01-01 at 00.23.12 (1).jpeg\n\nWhatsApp Image 2027-01-01 at 00.23.12 (2).jpeg\n\nThe Hindu wishes its readers a very happy New Year! 💫\n\nPeople gather in large numbers at Marina Beach to welcome the New Year.\n\nWhatsApp Image 2026-12-31 at 22.56.48.jpeg",
-        "category": "National",
-        "source": "India Latest News: Top National Headlines Today & Breaking News",
-        "link": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
-        "imageUrl": "https://th-i.thgim.com/public/incoming/tuhlzx/article71877828.ece/alternates/LANDSCAPE_1200/20261231726L.jpg",
-        "images": [
-          "https://th-i.thgim.com/public/incoming/tuhlzx/article71877828.ece/alternates/LANDSCAPE_1200/20261231726L.jpg"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798743394000,
-        "date": "Fri, 01 Jan 2027 00:26:34 +0530"
       },
       {
         "id": "77efa403232fdb6d",
@@ -5908,8 +5983,8 @@
       {
         "id": "5529cfadeb82035f",
         "title": "SVIMS to expand surgical, ICU and OP wings in 2027",
-        "description": "You don’t have any Active Subscription.",
-        "fullText": "You don’t have any Active Subscription.\n\nSubscribed with another email? Logout and Login with that one.\n\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\n\nUpdated - January 01, 2027 12:00 am IST - TIRUPATI\n\nTTD Joint Executive Officer Prabhala Gopinath, SVIMS Director and Vice-Chancellor Dr. Gudaru Jagadesh and senior architect Meera Natrampalli inspecting the development site at SVIMS campus in Tirupati. | Photo Credit: BY ARRANGEMENT\n\nThe TTD’s Sri Venkateswara Institute of Medical Sciences (SVIMS) super specialty hospital has proposed a major overhaul for 2027, including a five-storey complex with around 20 advanced operation theatres and a 100-bedded postoperative ICU.\n\nSimilarly, a new out-patient building has been planned to serve around 3,000 patients a day, while skybridges have been proposed to connect the major hospital buildings.\n\nTTD Joint Executive Officer Prabhala Gopinath and SVIMS Director and Vice-Chancellor Dr. Gudaru Jagadesh recently inspected the proposed development sites and reviewed the plans recently along with Bengaluru-based senior architect Meera Natrampalli.\n\nThe team also discussed the proposed construction and renovation of the existing buildings.\n\nMs. Meera, a heritage conservation specialist associated with projects including the Sri Ram Janmabhoomi Kshetra in Ayodhya, advised the TTD on architecture, heritage conservation and Building Information Modelling (BIM).\n\nPublished - December 31, 2026 08:55 pm IST\n\nTerms & conditions | Institutional Subscriber\n\nComments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments.\n\nWe have migrated to a new commenting platform. If you are already a registered user of The Hindu and logged in, you may continue to engage with our articles. If you do not have an account please register and login to post comments. Users can access their older comments by logging into their accounts on Vuukle.",
+        "description": "",
+        "fullText": "",
         "category": "National",
         "source": "India Latest News: Top National Headlines Today & Breaking News",
         "link": "https://www.thehindu.com/news/national/andhra-pradesh/svims-to-expand-surgical-icu-and-op-wings-in-2027/article71877042.ece",
@@ -5925,7 +6000,7 @@
         "id": "b8383e70b8d84d42",
         "title": "Leopard cub rescued from stray dog attack in Sri Sathya Sai district",
         "description": "Forest department says veterinary examination confirmed that the cub was healthy and stable; deploy beat officer and an assistant in the surroundings of the farmland anticipating the arrival of its mother",
-        "fullText": "You don’t have any Active Subscription.\n\nSubscribed with another email? Logout and Login with that one.\n\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\n\nUpdated - December 31, 2026 11:58 pm IST - PENUKONDA\n\nThe rescued leopard cub at an animal care centre in Puttaparthi of Sri Sathya Sai district. | Photo Credit: BY ARRANGEMENT\n\nA five-month-old male leopard cub was rescued by Forest officials after it was attacked by a pack of stray dogs at an agricultural field on the outskirts of Gudibanda mandal headquarters in Sri Sathya Sai district on Wednesday.\n\nThe cub was spotted by Bharat, a farmer, who had gone to his field near a hillock. Realising it was a leopard cub, he alerted the Forest department. Forest personnel rushed to the spot, chased away the dogs and rescued the cub without any injuries. Officials initially searched the surrounding area for its mother but could not trace her.\n\nThe Forest officials said that a veterinary examination confirmed that the cub was healthy and stable. It was subsequently shifted to Karuna Society, a Central zoo authority-approved animal care facility in Puttaparthi, for observation and further care.\n\nAnticipating that the mother leopard would search for its cub, a beat officer with an assistant was deployed in the surroundings of the farmland. Surveillance was also mounted to prevent any possible human-wildlife conflict in the surrounding villages.\n\nPublished - December 31, 2026 09:05 pm IST\n\nTerms & conditions | Institutional Subscriber\n\nComments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments.\n\nWe have migrated to a new commenting platform. If you are already a registered user of The Hindu and logged in, you may continue to engage with our articles. If you do not have an account please register and login to post comments. Users can access their older comments by logging into their accounts on Vuukle.",
+        "fullText": "",
         "category": "National",
         "source": "India Latest News: Top National Headlines Today & Breaking News",
         "link": "https://www.thehindu.com/news/national/andhra-pradesh/leopard-cub-rescued-from-stray-dog-attack-in-sri-sathya-sai-district/article71876720.ece",
@@ -5940,8 +6015,8 @@
       {
         "id": "9c966306ed94b1ea",
         "title": "BJP files complaint against Dalit activist for ‘blasphemous’ comments on Lord Venkateswara",
-        "description": "You don’t have any Active Subscription.",
-        "fullText": "You don’t have any Active Subscription.\n\nSubscribed with another email? Logout and Login with that one.\n\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\n\nPublished - December 31, 2026 11:56 pm IST - TIRUPATI\n\nBJP delegation, led by former State spokesperson G. Bhanuprakash Reddy, submitting a complaint against Dalit activist Kathi Padma Rao to Superintendent of Police L. Subbarayudu in Tirupati on Thursday. | Photo Credit: BY ARRANGEMENT\n\nA delegation of Bharatiya Janata Party (BJP) formally met Superintendent of Police (Tirupati) L. Subbarayudu here on Thursday and filed a complaint against Dalit activist and writer Kathi Padma Rao for allegedly making blasphemous comments against Lord Venkateswara.\n\nBJP former State spokesperson G. Bhanuprakash Reddy, who led the delegation, stated in the complaint that the activist had reportedly circulated a video on social media platforms portraying Hindu beliefs and forms of worship at temples in a derogatory manner.\n\nHe also stated that, as a former member of the TTD Trust Board, he had a duty to protect the sentiments of Hindu devotees. Mr. Bhanuprakash Reddy claimed that he found the video had gone beyond the legitimate exercise of freedom of speech and expression, intended to hurt the sentiments of the devout.\n\nHe appealed to the SP to book cases against Mr. Padma Rao.\n\nPublished - December 31, 2026 11:56 pm IST\n\nTerms & conditions | Institutional Subscriber\n\nComments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments.\n\nWe have migrated to a new commenting platform. If you are already a registered user of The Hindu and logged in, you may continue to engage with our articles. If you do not have an account please register and login to post comments. Users can access their older comments by logging into their accounts on Vuukle.",
+        "description": "",
+        "fullText": "",
         "category": "National",
         "source": "India Latest News: Top National Headlines Today & Breaking News",
         "link": "https://www.thehindu.com/news/national/andhra-pradesh/bjp-files-complaint-against-dalit-activist-for-blasphemous-comments-on-lord-venkateswara/article71877182.ece",
@@ -5957,15 +6032,12 @@
         "id": "0062fbc6cbd5ca8d",
         "title": "Ministry of Information and Broadcasting revokes broadcasting licence of Reporter TV",
         "description": "The action followed a complaint and legal petition filed by Kitex Group Managing Director and Twenty20 leader Sabu M. Jacob alleging unauthorised licence transfers",
-        "fullText": "You don’t have any Active Subscription.\n\nSubscribed with another email? Logout and Login with that one.\n\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\n\nPublished - December 31, 2026 11:53 pm IST - KOCHI\n\nThe Union Ministry of Information and Broadcasting revoked the broadcasting permission of Malayalam news channel Reporter TV with immediate effect on Thursday. The permission was revoked after the Ministry found that the channel’s operating licence — originally granted to Indo Asian News Channel Private Limited — was transferred to another entity without prior government approval, and the original licence-holding company was no longer operating the channel.\n\nThe action followed a complaint and legal petition filed by Kitex Group Managing Director and Twenty20 leader Sabu M. Jacob alleging unauthorised licence transfers. He had contended that the channel has been functioning without a valid operating permit since February 2021.\n\nAnto Augustine, Managing Director of Reporter TV, said that the legal fight to restore the broadcasting licence will continue. He alleged that they were not given prior notice before the Ministry decided to cancel the permission for broadcasting. He said the channel will be available through various digital platforms.\n\nA Division Bench of the Kerala High Court had recently stayed a Single Bench’s direction granting one month’s time for the channel management to challenge any adverse order passed by the Ministry of Information and Broadcasting on the renewal of the broadcasting licence.\n\nPublished - December 31, 2026 11:53 pm IST\n\nTerms & conditions | Institutional Subscriber\n\nComments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments.\n\nWe have migrated to a new commenting platform. If you are already a registered user of The Hindu and logged in, you may continue to engage with our articles. If you do not have an account please register and login to post comments. Users can access their older comments by logging into their accounts on Vuukle.",
+        "fullText": "",
         "category": "National",
         "source": "India Latest News: Top National Headlines Today & Breaking News",
         "link": "https://www.thehindu.com/news/national/kerala/ministry-of-information-and-broadcasting-revokes-broadcasting-licence-of-reporter-tv/article71877651.ece",
-        "imageUrl": "https://www.thehindu.com/theme/images/og-image.png",
-        "images": [
-          "https://www.thehindu.com/theme/images/og-image.png",
-          "https://www.thehindu.com/theme/images/amp-og-image.jpg"
-        ],
+        "imageUrl": "",
+        "images": [],
         "videoUrl": "",
         "pubTimeMs": 1798741392000,
         "date": "Thu, 31 Dec 2026 23:53:12 +0530"
@@ -5973,8 +6045,8 @@
       {
         "id": "fb80af1c38a4fa6e",
         "title": "Nellore Collector prefers books over bouquets for New Year",
-        "description": "You don’t have any Active Subscription.",
-        "fullText": "You don’t have any Active Subscription.\n\nSubscribed with another email? Logout and Login with that one.\n\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\n\nPublished - December 31, 2026 11:50 pm IST - NELLORE\n\nSPSR Nellore district Collector Himanshu Shukla. | Photo Credit: BY ARRANGEMENT\n\nNellore district Collector Himanshu Shukla urged the public to avoid presenting him with bouquets, fruit baskets and shawls commemorating the arrival of the English New Year 2027.\n\nHe urged them to instead present him with books to mark the occasion. He expressed hope that the public representatives and employees would also follow the move.\n\n“Books widen knowledge, improve inquisitiveness and stand as a source of inspiration for pursuing all good things,” he said.\n\nThe Collector also urged visitors to buy books such as Wren and Martin English grammar book, Oxford students atlas, advanced learner’s dictionary, mathematics handbook and story books for the benefit of children. Mr. Shukla announced that the inmates of welfare hostels and school libraries would be gifted books.\n\nPublished - December 31, 2026 11:50 pm IST\n\nTerms & conditions | Institutional Subscriber\n\nComments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments.\n\nWe have migrated to a new commenting platform. If you are already a registered user of The Hindu and logged in, you may continue to engage with our articles. If you do not have an account please register and login to post comments. Users can access their older comments by logging into their accounts on Vuukle.",
+        "description": "",
+        "fullText": "",
         "category": "National",
         "source": "India Latest News: Top National Headlines Today & Breaking News",
         "link": "https://www.thehindu.com/news/national/andhra-pradesh/nellore-collector-prefers-books-over-bouquets-for-new-year/article71876885.ece",
@@ -6017,20 +6089,6 @@
         "videoUrl": "",
         "pubTimeMs": 1798740752000,
         "date": "Thu, 31 Dec 2026 23:42:32 +0530"
-      },
-      {
-        "id": "13b788a330599a51",
-        "title": "J&K avalanche LIVE: 31 people dead, 25 missing; rescue efforts continue in Gurez",
-        "description": "PM Modi announces ₹2 lakh ex-gratia for the families of those dead and ₹50,000 for those injured; J&K CM Omar Abdullah meets Amit Shah, seeks additional NDRF teams, helicopters for avalanche rescue operations",
-        "fullText": "",
-        "category": "National",
-        "source": "India Latest News: Top National Headlines Today & Breaking News",
-        "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-avalanche-weather-today-live-updates-december-31-2026/article71875826.ece",
-        "imageUrl": "",
-        "images": [],
-        "videoUrl": "",
-        "pubTimeMs": 1798740438000,
-        "date": "Thu, 31 Dec 2026 23:37:18 +0530"
       },
       {
         "id": "6140be92b2ece45e",
@@ -6175,71 +6233,55 @@
         "videoUrl": "",
         "pubTimeMs": 1798736844000,
         "date": "Thu, 31 Dec 2026 22:37:24 +0530"
-      },
-      {
-        "id": "7b68b9875e93bb18",
-        "title": "Three more bodies recovered from blast-hit Meghalaya coal mine, toll rises to 13",
-        "description": "Five people, including one person from Assam, have been arrested in connection with the December 24 explosion",
-        "fullText": "",
-        "category": "National",
-        "source": "India Latest News: Top National Headlines Today & Breaking News",
-        "link": "https://www.thehindu.com/news/national/three-more-bodies-recovered-from-blast-hit-meghalaya-coal-mine-toll-rises-to-13/article71877233.ece",
-        "imageUrl": "https://th-i.thgim.com/public/incoming/dlkmw2/article71877681.ece/alternates/LANDSCAPE_1200/PTI12_31_2026_000379B.jpg",
-        "images": [
-          "https://th-i.thgim.com/public/incoming/dlkmw2/article71877681.ece/alternates/LANDSCAPE_1200/PTI12_31_2026_000379B.jpg"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798736742000,
-        "date": "Thu, 31 Dec 2026 22:35:42 +0530"
-      },
-      {
-        "id": "0ce9497d6b0341fa",
-        "title": "‘MARS gang’ responsible for Chhattisgarh Assembly vandalism: Bhupesh Baghel",
-        "description": "The senior Congress leader has accused four senior bureaucrats — two IAS and two IPS each — of being responsible for the security breach at the State Assembly earlier this month",
-        "fullText": "",
-        "category": "National",
-        "source": "India Latest News: Top National Headlines Today & Breaking News",
-        "link": "https://www.thehindu.com/news/national/chhattisgarh/mars-gang-responsible-for-chhattisgarh-assembly-vandalism-bhupesh-baghel/article71877530.ece",
-        "imageUrl": "https://th-i.thgim.com/public/incoming/s9l41j/article71877659.ece/alternates/LANDSCAPE_1200/4col_Lead_StoryGLDG7HBC1.3.jpg.jpg",
-        "images": [
-          "https://th-i.thgim.com/public/incoming/s9l41j/article71877659.ece/alternates/LANDSCAPE_1200/4col_Lead_StoryGLDG7HBC1.3.jpg.jpg"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798736189000,
-        "date": "Thu, 31 Dec 2026 22:26:29 +0530"
-      },
-      {
-        "id": "4b7ae1d79ef75e6d",
-        "title": "TVK flag colours on government hospital toilet block repainted at Tirukkoyilur after controversy",
-        "description": "The block was later repainted in blue and white. Kallakurichi Collector J.E. Padmaja said an enquiry has been ordered.",
-        "fullText": "",
-        "category": "National",
-        "source": "India Latest News: Top National Headlines Today & Breaking News",
-        "link": "https://www.thehindu.com/news/national/tamil-nadu/tvk-flag-colours-on-public-toilet-block-repainted-at-tirukkoyilur-govt-hospital-after-controversy/article71875408.ece",
-        "imageUrl": "",
-        "images": [],
-        "videoUrl": "",
-        "pubTimeMs": 1798736026000,
-        "date": "Thu, 31 Dec 2026 22:23:46 +0530"
-      },
-      {
-        "id": "e5c67465d626a926",
-        "title": "Quarry and crusher plant owners’ meet with Karnataka Chief Minister remains inconclusive, strike to continue",
-        "description": "The three associations that have been on a strike for two weeks now announced that they will continue the strike till their demands are met.",
-        "fullText": "",
-        "category": "National",
-        "source": "India Latest News: Top National Headlines Today & Breaking News",
-        "link": "https://www.thehindu.com/news/national/karnataka/quarry-and-crusher-plant-owners-meet-with-karnataka-chief-minister-remains-inconclusive-strike-to-continue/article71873917.ece",
-        "imageUrl": "https://th-i.thgim.com/public/incoming/9hedr5/article71874019.ece/alternates/LANDSCAPE_1200/DJI_0659.JPG",
-        "images": [
-          "https://th-i.thgim.com/public/incoming/9hedr5/article71874019.ece/alternates/LANDSCAPE_1200/DJI_0659.JPG"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798735937000,
-        "date": "Thu, 31 Dec 2026 22:22:17 +0530"
       }
     ],
     "World": [
+      {
+        "id": "55aab9096a0e6103",
+        "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+        "description": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+        "fullText": "",
+        "category": "World",
+        "source": "BBC News",
+        "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+        "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+        "images": [
+          "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798747530000,
+        "date": "Thu, 31 Dec 2026 20:05:30 GMT"
+      },
+      {
+        "id": "ea49b2066135b7e8",
+        "title": "Maldives President faces backlash over remarks against ‘neighbour’ seemingly aimed at India",
+        "description": "Mohamed Muizzu claimed that “one neighbour” wants everything to happen the way they wanted, either by “subjugating the country” or exerting political influence",
+        "fullText": "",
+        "category": "World",
+        "source": "World News: Latest International News & Updates",
+        "link": "https://www.thehindu.com/news/international/maldives-president-faces-backlash-over-remarks-against-neighbour-seemingly-aimed-at-india/article71877855.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/rb61c1/article71877856.ece/alternates/LANDSCAPE_1200/MODI%20RECEPTION_07_10_81.jpg",
+        "images": [
+          "https://th-i.thgim.com/public/incoming/rb61c1/article71877856.ece/alternates/LANDSCAPE_1200/MODI%20RECEPTION_07_10_81.jpg"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798745189000,
+        "date": "Fri, 01 Jan 2027 00:56:29 +0530"
+      },
+      {
+        "id": "23ae174744a6d6ef",
+        "title": "New Year celebrations LIVE: India rings in 2027",
+        "description": "Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials",
+        "fullText": "",
+        "category": "World",
+        "source": "World News: Latest International News & Updates",
+        "link": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
+        "imageUrl": "",
+        "images": [],
+        "videoUrl": "",
+        "pubTimeMs": 1798744877000,
+        "date": "Fri, 01 Jan 2027 00:51:17 +0530"
+      },
       {
         "id": "f54619c810b24f7f",
         "title": "California's Rose Parade postponed for first time ever over relentless storm",
@@ -6285,20 +6327,6 @@
         "videoUrl": "",
         "pubTimeMs": 1798739024000,
         "date": "Thu, 31 Dec 2026 23:13:44 +0530"
-      },
-      {
-        "id": "23ae174744a6d6ef",
-        "title": "New Year celebrations LIVE: World rings in 2027",
-        "description": "Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials",
-        "fullText": "",
-        "category": "World",
-        "source": "World News: Latest International News & Updates",
-        "link": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
-        "imageUrl": "",
-        "images": [],
-        "videoUrl": "",
-        "pubTimeMs": 1798738305000,
-        "date": "Thu, 31 Dec 2026 23:01:45 +0530"
       },
       {
         "id": "c8fa32834cf26c8e",
@@ -6347,22 +6375,6 @@
         "videoUrl": "",
         "pubTimeMs": 1798735812000,
         "date": "Thu, 31 Dec 2026 22:20:12 +0530"
-      },
-      {
-        "id": "55aab9096a0e6103",
-        "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-        "description": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
-        "fullText": "",
-        "category": "World",
-        "source": "BBC News",
-        "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-        "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
-        "images": [
-          "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798728956000,
-        "date": "Thu, 31 Dec 2026 14:55:56 GMT"
       },
       {
         "id": "6125d39af23d9113",
@@ -6695,22 +6707,6 @@
         "videoUrl": "",
         "pubTimeMs": 1798699751000,
         "date": "Thu, 31 Dec 2026 12:19:11 +0530"
-      },
-      {
-        "id": "05d6e130926539f6",
-        "title": "Former Liberia vice-president ordered back to prison over drug charges",
-        "description": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
-        "fullText": "",
-        "category": "World",
-        "source": "BBC News",
-        "link": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
-        "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4c91/live/811c7d20-04e0-11f2-8a76-153b45d63ab9.png",
-        "images": [
-          "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4c91/live/811c7d20-04e0-11f2-8a76-153b45d63ab9.png"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798699732000,
-        "date": "Thu, 31 Dec 2026 06:48:52 GMT"
       }
     ],
     "Economy": [
@@ -7657,6 +7653,36 @@
     ],
     "Sports": [
       {
+        "id": "768fd0ab40b22476",
+        "title": "Could Detroit Red Wings Pursue Nikita Kucherov After Tampa Bay Lightning’s Suspension?",
+        "description": "Nikita Kucherov’s suspension opens up trade possibilities, but his reported $20 million annual contract demand and approaching free agency could complicate the Detroit Red Wings’ pursuit.",
+        "fullText": "",
+        "category": "Sports",
+        "source": "NDTV News Search Records Found 1000",
+        "link": "https://sports.ndtv.com/us/nhl/could-detroit-red-wings-pursue-nikita-kucherov-after-tampa-bay-lightning-s-suspension-12536281#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/wbqg491n9_nikita-kucherov_625x300_29_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+        "images": [
+          "https://c.ndtvimg.com/2026-12/wbqg491n9_nikita-kucherov_625x300_29_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798745846000,
+        "date": "Fri, 01 Jan 2027 01:07:26 +0530"
+      },
+      {
+        "id": "63720d292f5eb115",
+        "title": "Notable NBA Players Who Died in 2026: Brandon Clarke, Jason Collins and Other NBA Legends",
+        "description": "The basketball world mourned several notable losses in 2026, including Brandon Clarke, Jason Collins, Michael Sweetney, Bob Pettit and Cliff Hagan. Here's a look at their careers, legacies and reported causes of death.",
+        "fullText": "",
+        "category": "Sports",
+        "source": "NDTV News Search Records Found 1000",
+        "link": "https://sports.ndtv.com/us/nba/notable-nba-players-who-died-in-2026-brandon-clarke-jason-collins-and-other-basketball-legends-12536293#publisher=newsstand",
+        "imageUrl": "",
+        "images": [],
+        "videoUrl": "",
+        "pubTimeMs": 1798745816000,
+        "date": "Fri, 01 Jan 2027 01:06:56 +0530"
+      },
+      {
         "id": "84e0bc8519124357",
         "title": "‘King’ Carlsen and drama remain inseparable",
         "description": "",
@@ -7719,6 +7745,22 @@
         "videoUrl": "",
         "pubTimeMs": 1798740411000,
         "date": "Thu, 31 Dec 2026 23:36:51 +0530"
+      },
+      {
+        "id": "7b3574dd234fd412",
+        "title": "India need to find rhythm of T20 cricket, play aggressively: Mandhana",
+        "description": "India suffered a 1-2 defeat to South Africa in the just-concluded three-match women's T20I series after taking a 1-0 lead",
+        "fullText": "",
+        "category": "Sports",
+        "source": "Live Scores, Latest Sports News, Results, Cricket Updates",
+        "link": "https://www.thehindu.com/sport/cricket/india-need-to-find-rhythm-of-t20-cricket-play-aggressively-mandhana/article71877732.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/3fn8yq/article71877758.ece/alternates/LANDSCAPE_1200/IMG_TH08SMRITI_2_1_N9GKOOD1.jpg",
+        "images": [
+          "https://th-i.thgim.com/public/incoming/3fn8yq/article71877758.ece/alternates/LANDSCAPE_1200/IMG_TH08SMRITI_2_1_N9GKOOD1.jpg"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798740087000,
+        "date": "Thu, 31 Dec 2026 23:31:27 +0530"
       },
       {
         "id": "dffe776e4f756d25",
@@ -7975,38 +8017,6 @@
         "date": "Thu, 31 Dec 2026 20:52:36 +0530"
       },
       {
-        "id": "b57216256c62a82d",
-        "title": "Josh Allen's Daughter Harper May One Day Discover What Her Father Has Been Quietly Saving From His NFL Career",
-        "description": "Josh Allen keeps his AFC East championship hats and shirts stored in his basement, expecting that daughter Harper may want to see them when she is older. He is enjoying his first season as a father while Buffalo closes in on the AFC's No. 1 seed.",
-        "fullText": "",
-        "category": "Sports",
-        "source": "NDTV News Search Records Found 1000",
-        "link": "https://sports.ndtv.com/us/nfl/josh-allens-daughter-harper-may-one-day-discover-what-her-father-has-been-quietly-saving-from-his-nfl-career-12535671#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/0kbufvls8_josh-allen_625x300_31_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-        "images": [
-          "https://c.ndtvimg.com/2026-12/0kbufvls8_josh-allen_625x300_31_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798728963000,
-        "date": "Thu, 31 Dec 2026 20:26:03 +0530"
-      },
-      {
-        "id": "46a2dbae5ca26d3c",
-        "title": "8 Biggest Controversies That Rocked The UFC In 2026",
-        "description": "The UFC witnessed its share of shocking moments in 2026. From heated fighter clashes to controversial decisions, these eight incidents sparked debate and left fans questioning the promotion.",
-        "fullText": "",
-        "category": "Sports",
-        "source": "NDTV News Search Records Found 1000",
-        "link": "https://sports.ndtv.com/us/mma/8-biggest-controversies-that-rocked-the-ufc-in-2026-12535616#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-12/esunpcdvm_josh-hokit-and-dana-white_625x300_31_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-        "images": [
-          "https://c.ndtvimg.com/2026-12/esunpcdvm_josh-hokit-and-dana-white_625x300_31_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798728952000,
-        "date": "Thu, 31 Dec 2026 20:25:52 +0530"
-      },
-      {
         "id": "e8a6086651986eb3",
         "title": "Jockey Ashad Asbar succumbs to his injuries",
         "description": "",
@@ -8111,22 +8121,6 @@
         "videoUrl": "",
         "pubTimeMs": 1798661615000,
         "date": "Thu, 31 Dec 2026 01:43:35 +0530"
-      },
-      {
-        "id": "8f8926c99b536d59",
-        "title": "South Africa crush India by 7 wickets to take women’s T20I series 2-1",
-        "description": "After restricting India to an under-par 134 for 7, with Tumi Sekhukhune claiming 4/20 on a surface offering variable bounce, the hosts showed far greater intent with the bat",
-        "fullText": "",
-        "category": "Sports",
-        "source": "Live Scores, Latest Sports News, Results, Cricket Updates",
-        "link": "https://www.thehindu.com/sport/cricket/south-africa-crush-india-by-7-wickets-to-take-womens-t20i-series-2-1/article71874115.ece",
-        "imageUrl": "https://th-i.thgim.com/public/incoming/luzhtf/article71874163.ece/alternates/LANDSCAPE_1200/HazV7pqWkAABBQz.jpg",
-        "images": [
-          "https://th-i.thgim.com/public/incoming/luzhtf/article71874163.ece/alternates/LANDSCAPE_1200/HazV7pqWkAABBQz.jpg"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798659668000,
-        "date": "Thu, 31 Dec 2026 01:11:08 +0530"
       }
     ],
     "Science": [
