@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T22:00:09.876971+00:00",
+  "updatedAt": "2027-01-01T22:40:10.048437+00:00",
   "hi": {
     "Alwar": [
       {
@@ -263,8 +263,8 @@
         "imageUrl": "https://images10.gaadi.com/usedcar_image/5824937/original/501ef29171a6cf9b9e000c064905b670.jpeg",
         "images": [
           "https://images10.gaadi.com/usedcar_image/5824937/original/501ef29171a6cf9b9e000c064905b670.jpeg",
-          "https://images10.gaadi.com/usedcar_image/5810830/original/processed_447ce545-495a-40dd-a604-19fe5e656f80.jpeg",
-          "https://images10.gaadi.com/usedcar_image/5790171/original/2fc61aa291f3736c55ea289d01bf4edb.jpg"
+          "https://images10.gaadi.com/usedcar_image/5790171/original/2fc61aa291f3736c55ea289d01bf4edb.jpg",
+          "https://images10.gaadi.com/usedcar_image/5810830/original/processed_447ce545-495a-40dd-a604-19fe5e656f80.jpeg"
         ],
         "videoUrl": "",
         "pubTimeMs": 1798737625000,
@@ -365,7 +365,7 @@
           "https://images10.gaadi.com/usedcar_image/5829949/original/39f1dc94916cee30bb6bf04c3e300350.jpeg",
           "https://images10.gaadi.com/usedcar_image/5768394/original/processed_6ca23141-5856-4754-9311-7f6d31c2fb07.jpg",
           "https://images10.gaadi.com/usedcar_image/5809273/original/f04dfbb551e1c4be883c206629e9351e.JPG",
-          "https://images10.gaadi.com/usedcar_image/5822403/original/552d76744063589ad26cbacae1f00bdf.jpeg",
+          "https://images10.gaadi.com/usedcar_image/5821375/original/e5471c593a120d283f47e4ff38d292cb.jpg",
           "https://images10.gaadi.com/usedcar_image/5817832/original/processed_3029cbaa-39ca-448d-8424-cc1836c26d0d.jpg"
         ],
         "videoUrl": "",
@@ -805,20 +805,6 @@
         "date": "Wed, 30 Dec 2026 08:00:00 GMT"
       },
       {
-        "id": "ab4474ca8ad37b4a",
-        "title": "अलवर में पुरानी टाटा नैनो पेट्रोल कारें - अलवर में 6 सेकंड हैंड टाटा नैनो पेट्रोल कारें देखें (ऑफर्स के साथ!)",
-        "description": "",
-        "fullText": "",
-        "category": "Alwar",
-        "source": "CarDekho",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBJNC0yS2o5ODRoZFNqUFZSOW9DdlpyWU1GX0hsQnlnRzc1SWlpeXJwMEtlY2l3OHRBSzg5ZFp3Z2t1OVpJZlRuQkdYUlVkaTRiQ0piMFRSNVE3TTJvdXdQU3d1UEFHNFp2RTJTWXBkV3A?oc=5",
-        "imageUrl": "",
-        "images": [],
-        "videoUrl": "",
-        "pubTimeMs": 1798617600000,
-        "date": "Wed, 30 Dec 2026 08:00:00 GMT"
-      },
-      {
         "id": "9b450d2ce634cfca",
         "title": "बहरोड़ में पुरानी किया ईवी6 एसयूवी कारें - बिक्री के लिए 5 सेकंड हैंड कारें (ऑफर्स के साथ!)",
         "description": "",
@@ -826,6 +812,20 @@
         "category": "Alwar",
         "source": "CarDekho",
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CT3prOEtrLUZubmdwSFl4SHE4UFR3TEFQd0tuM29HRi1wcXZOOTEwMjFCamNjRUY3VzgxYXZRX1Noczhzb0NLcXFrelZwMGZhNkp6TXlUX3FFcDY4dUxjN1Vqc1hWYVkyRmY4?oc=5",
+        "imageUrl": "",
+        "images": [],
+        "videoUrl": "",
+        "pubTimeMs": 1798617600000,
+        "date": "Wed, 30 Dec 2026 08:00:00 GMT"
+      },
+      {
+        "id": "ab4474ca8ad37b4a",
+        "title": "अलवर में पुरानी टाटा नैनो पेट्रोल कारें - अलवर में 6 सेकंड हैंड टाटा नैनो पेट्रोल कारें देखें (ऑफर्स के साथ!)",
+        "description": "",
+        "fullText": "",
+        "category": "Alwar",
+        "source": "CarDekho",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBJNC0yS2o5ODRoZFNqUFZSOW9DdlpyWU1GX0hsQnlnRzc1SWlpeXJwMEtlY2l3OHRBSzg5ZFp3Z2t1OVpJZlRuQkdYUlVkaTRiQ0piMFRSNVE3TTJvdXdQU3d1UEFHNFp2RTJTWXBkV3A?oc=5",
         "imageUrl": "",
         "images": [],
         "videoUrl": "",
@@ -1513,7 +1513,7 @@
           "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2027/1/1/979ec48d-d5a1-4e82-b266-9298985ba015.jpg.webp"
         ],
         "videoUrl": "",
-        "pubTimeMs": 1798840810193,
+        "pubTimeMs": 1798843210458,
         "date": ""
       },
       {
@@ -1528,13 +1528,13 @@
         "images": [
           "https://staticimg.amarujala.com/assets/images/2025/11/18/breaking-news-live_691c0b2ddafce.jpeg?w=1200&dpr=1.0",
           "https://staticimg.amarujala.com/assets/images/2021/04/15/live-story-desk_1618488062.jpeg",
-          "https://staticimg.amarujala.com/assets/images/4cplus/2027/01/02/satathara-saha_5490b37b3f3678bd3a90f16750a688f0.jpeg",
-          "https://staticimg.amarujala.com/assets/images/4cplus/2027/01/02/halthana-hafa-marathana-ma-10-kalmatara-ka-thaugdha-para-karana-val-paratajania-samata-14-thhavaka-ka-samarata-asha_d46e365c1672d10e06c3662b633e63dd.jpeg",
-          "https://staticimg.amarujala.com/assets/images/4cplus/2027/01/02/ll-kal-para-umaugdha-salnaya-ka-salb-navavarashha-ka-pahal-thana-shakaravara-ka-tajamahal-btha-rahana-ka-karanae-l_4d01900dd6917de3fc0a8252ce2ca5f5.jpeg"
+          "https://staticimg.amarujala.com/assets/images/2027/01/02/1_1166dfec1b3aaef314654c3a9be48772.jpeg",
+          "https://staticimg.amarujala.com/assets/images/2027/01/02/katharana-palrada_12fc5f6aae37956ec6ed0fc060598084.jpeg",
+          "https://staticimg.amarujala.com/assets/images/4cplus/2027/01/01/kanahara-salna-saugdhaka-para-kashhatagarasata-pakaapa-satarata-palsa_9c077ba5072ec1de76d88d9e69eda16f.jpeg"
         ],
         "videoUrl": "",
-        "pubTimeMs": 1798839027000,
-        "date": "Sat, 02 Jan 2027 03:00:27 +0530"
+        "pubTimeMs": 1798842633000,
+        "date": "Sat, 02 Jan 2027 04:00:33 +0530"
       },
       {
         "id": "bda0932001aad788",
@@ -1988,6 +1988,38 @@
     ],
     "World": [
       {
+        "id": "122e6f4ad9b5291d",
+        "title": "दुनिया की खबरें: माइक वॉल्ट्ज बने व्हाइट हाउस के नए प्रेस सचिव, क्यूबा के साथ तनाव से बढ़ी चुनौती",
+        "description": "",
+        "fullText": "",
+        "category": "World",
+        "source": "Latest And Breaking Hindi News Headlines, News In Hindi",
+        "link": "https://www.amarujala.com/world/world-news-updates-mike-waltz-becomes-white-house-press-secretary-donald-trump-escalation-in-cuba-iran-2027-01-02",
+        "imageUrl": "https://staticimg.amarujala.com/assets/images/2024/04/13/thanaya-ka-bugdha-khabra-world-updates_cddc764ac6d496f71c12b9fa65a8c127.jpeg?w=1200&dpr=1.0",
+        "images": [
+          "https://staticimg.amarujala.com/assets/images/2024/04/13/thanaya-ka-bugdha-khabra-world-updates_cddc764ac6d496f71c12b9fa65a8c127.jpeg?w=1200&dpr=1.0"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798843140000,
+        "date": "Sat, 02 Jan 2027 04:09:00 +0530"
+      },
+      {
+        "id": "ceb34c6970089160",
+        "title": "81 साल का इतिहास बदला: पहली बार महिला के हाथों में यूएन की कमान, कैथरीन पोलार्ड बनीं कार्यवाहक महासचिव",
+        "description": "81 साल का इतिहास बदला: पहली बार महिला के हाथों में यूएन की कमान, कैथरीन पोलार्ड बनीं कार्यवाहक महासचिव- UN leadership in female hands first time in 81-year history Catherine Pollard becomes Acting Secretary-General",
+        "fullText": "संयुक्त राष्ट्र के 81 साल के इतिहास में पहली बार किसी महिला ने महासचिव के रूप में संगठन की कमान संभाली है। गुयाना की वरिष्ठ राजनयिक कैथरीन पोलार्ड ने शुक्रवार को यूएन की कार्यवाहक महासचिव के तौर पर पदभार ग्रहण कर लिया। वह इस पद पर 28 फरवरी 2027 तक रहेंगी।\n\nसंयुक्त राष्ट्र महासभा ने 23 दिसंबर 2026 को सुरक्षा परिषद की सिफारिश पर पोलार्ड की नियुक्ति को मंजूरी दी थी। यह व्यवस्था इसलिए करनी पड़ी क्योंकि पुर्तगाल के एंटोनियो गुटेरस का दूसरा 5 साल का कार्यकाल 31 दिसंबर को समाप्त हो गया, लेकिन सुरक्षा परिषद उनके उत्तराधिकारी के नाम पर सहमति नहीं बना सकी।\n\nयूएनडीपी के साथ की थी शुरुआत गुयाना की रहने वाली कैथरीन पोलार्ड संयुक्त राष्ट्र की अनुभवी अधिकारी हैं। 1989 में संयुक्त राष्ट्र विकास कार्यक्रम (यूएनडीपी) के साथ अपने करियर की शुरुआत की थी। करीब 38 वर्षों के अनुभव के दौरान उन्होंने संगठन में कई महत्वपूर्ण पदों पर काम किया है।\n\nफिलहाल संयुक्त राष्ट्र में प्रबंधन रणनीति, नीति और अनुपालन विभाग की अवर महासचिव हैं। इस भूमिका में संगठन के प्रशासनिक कामकाज, संसाधनों के प्रबंधन और नीतिगत व्यवस्था की जिम्मेदारी उनके पास रही है। मानव संसाधन प्रबंधन विभाग में सहायक महासचिव, शांति अभियानों के विभाग में चीफ ऑफ स्टाफ और शांति अभियानों के वित्तीय प्रबंधन से जुड़े अहम पदों पर भी काम किया है।\n\nपोलार्ड ने जमैका की यूनिवर्सिटी ऑफ वेस्ट इंडीज से अकाउंटिंग में स्नातकोत्तर की डिग्री हासिल की है। स्थिरता पर जोर पद की शपथ लेते हुए पोलार्ड ने कहा कि वह इस जिम्मेदारी को विनम्रता और गंभीरता के साथ स्वीकार कर रही हैं। उन्होंने संगठन के कामकाज में निरंतरता, स्थिरता और सेवा को अपनी सर्वोच्च प्राथमिकता बताया।\n\nउन्होंने कहा कि नेतृत्व में बदलाव का मतलब संयुक्त राष्ट्र के काम में रुकावट नहीं होना चाहिए। निवर्तमान महासचिव एंटोनियो गुटेरस ने उनकी नियुक्ति का स्वागत करते हुए इसे वैश्विक कूटनीति में महिलाओं के लिए एक बड़ी उपलब्धि बताया। 1961 के बाद पहली बार अंतरिम नेतृत्व संयुक्त राष्ट्र में अंतरिम महासचिव की व्यवस्था भी असाधारण है।\n\nइससे पहले 1961 में तत्कालीन महासचिव डैग हैमरशोल्ड की विमान दुर्घटना में मृत्यु के बाद यू थांट को कार्यवाहक महासचिव बनाया गया था। अब करीब 65 साल बाद संगठन को फिर अंतरिम नेतृत्व की जरूरत पड़ी है।",
+        "category": "World",
+        "source": "Latest And Breaking Hindi News Headlines, News In Hindi",
+        "link": "https://www.amarujala.com/world/un-leadership-in-female-hands-first-time-in-81-year-history-catherine-pollard-becomes-acting-secretary-general-2027-01-02",
+        "imageUrl": "https://staticimg.amarujala.com/assets/images/2027/01/02/katharana-palrada_12fc5f6aae37956ec6ed0fc060598084.jpeg?w=1200&dpr=1.0",
+        "images": [
+          "https://staticimg.amarujala.com/assets/images/2027/01/02/katharana-palrada_12fc5f6aae37956ec6ed0fc060598084.jpeg?w=1200&dpr=1.0"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798841464000,
+        "date": "Sat, 02 Jan 2027 03:41:04 +0530"
+      },
+      {
         "id": "14f829c698da6c31",
         "title": "बांग्लादेश में फिर भड़की हिंसा: अवामी लीग कार्यकर्ताओं और सुरक्षा बलों में झड़प, एक की मौत; कितने हुए घायल?",
         "description": "बांग्लादेश में फिर भड़की हिंसा: अवामी लीग कार्यकर्ताओं और सुरक्षा बलों में झड़प, एक की मौत; कितने हुए घायल?- Violence flares again in Bangladesh Clashes between Awami League activists and security forces leave one dead",
@@ -2002,22 +2034,6 @@
         "videoUrl": "",
         "pubTimeMs": 1798836302000,
         "date": "Sat, 02 Jan 2027 02:15:02 +0530"
-      },
-      {
-        "id": "122e6f4ad9b5291d",
-        "title": "दुनिया की खबरें: माइक वॉल्ट्ज बने व्हाइट हाउस के नए प्रेस सचिव, क्यूबा के साथ तनाव से बढ़ी चुनौती",
-        "description": "अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप के आधिकारिक प्रवक्ता बनने से पहले ही माइक वॉल्ट्ज प्रशासन का बचाव करते हुए सार्वजनिक मंचों पर नजर आने लगे थे। कैमरे चल रहे थे और वह ट्रंप प्रशासन के फैसलों का मजबूती से बचाव कर रहे थे। क्यूबा पर ट्रंप के सैन्य हमलों को लेकर दुन",
-        "fullText": "अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप के आधिकारिक प्रवक्ता बनने से पहले ही माइक वॉल्ट्ज प्रशासन का बचाव करते हुए सार्वजनिक मंचों पर नजर आने लगे थे। कैमरे चल रहे थे और वह ट्रंप प्रशासन के फैसलों का मजबूती से बचाव कर रहे थे। क्यूबा पर ट्रंप के सैन्य हमलों को लेकर दुनियाभर में उठे विरोध के बीच वॉल्ट्ज ने संयुक्त राष्ट्र सुरक्षा परिषद की बैठक में हिस्सा लिया।\n\nवहां उन्होंने आलोचकों को जवाब दिया और क्यूबा के अधिकारियों के साथ तीखी बहस की। इसके बाद टेलीविजन साक्षात्कारों में भी उन्होंने ट्रंप के तर्कों को दोहराते हुए कहा कि क्यूबा, अमेरिका की राष्ट्रीय सुरक्षा के लिए खतरा है। हालांकि, हथियारों के विशेषज्ञों ने इन दावों पर गंभीर सवाल उठाए हैं।\n\n52 वर्षीय वॉल्ट्ज ने शुक्रवार को औपचारिक रूप से व्हाइट हाउस के प्रेस सचिव का पद संभाल लिया। हालांकि, ट्रंप की हालिया सैन्य कार्रवाई ने उन्हें इससे पहले ही सुर्खियों में ला दिया। अब वह ट्रंप प्रशासन के सबसे चर्चित पदों में से एक की जिम्मेदारी संभालने जा रहे हैं।\n\nहालांकि, यह पद चुनौतीपूर्ण भी है, क्योंकि राष्ट्रपति ट्रंप खुद लगातार मीडिया और सोशल मीडिया के जरिये अपनी बात रखने के लिए जाने जाते हैं। ट्रंप 2027 में क्यूबा और ईरान के खिलाफ आगे भी सैन्य कार्रवाई करने के विकल्पों पर विचार कर रहे हैं। ट्रंप के दूसरे कार्यकाल में इस पद पर रहे अपने पूर्ववर्तियों से अलग, वॉल्ट्ज ऐसे समय में जिम्मेदारी संभाल रहे हैं, जब कांग्रेस के दोनों सदनों में डेमोक्रेटिक पार्टी का नियंत्रण है और वह राष्ट्रपति को चुनौती देने के लिए आक्रामक रणनीति पर काम कर रही है।\n\nमंगलवार को संयुक्त राष्ट्र की बैठक में वॉल्ट्ज ने अपने उस 'लड़ाकू' अंदाज का प्रदर्शन किया, जिसकी ट्रंप व्हाइट हाउस के प्रेस ब्रीफिंग कक्ष में उनसे उम्मीद करते हैं। बैठक में उन्होंने गंभीर तेवर दिखाते हुए क्यूबा के नेताओं पर मानवाधिकारों के उल्लंघन का आरोप लगाया। साथ ही कहा कि बढ़ते आक्रामक खतरे को रोकना ट्रंप की जिम्मेदारी है।",
-        "category": "World",
-        "source": "Latest And Breaking Hindi News Headlines, News In Hindi",
-        "link": "https://www.amarujala.com/world/world-news-updates-mike-waltz-becomes-white-house-press-secretary-donald-trump-escalation-in-cuba-iran-2027-01-02",
-        "imageUrl": "https://staticimg.amarujala.com/assets/images/2024/04/13/thanaya-ka-bugdha-khabra-world-updates_cddc764ac6d496f71c12b9fa65a8c127.jpeg?w=1200&dpr=1.0",
-        "images": [
-          "https://staticimg.amarujala.com/assets/images/2024/04/13/thanaya-ka-bugdha-khabra-world-updates_cddc764ac6d496f71c12b9fa65a8c127.jpeg?w=1200&dpr=1.0"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798835410000,
-        "date": "Sat, 02 Jan 2027 02:00:10 +0530"
       },
       {
         "id": "34b440b72c33e4dc",
@@ -2283,18 +2299,12 @@
         "id": "6a6b0330f9cd8f80",
         "title": "पहलगाम आतंकी हमले में हाफिज सईद के खिलाफ भारत में शुरू हुआ ट्रायल, पाकिस्तान में बैठे आरोपियों पर भी चलेगा मुकदमा",
         "description": "पहलगाम आतंकी हमले में NIA ने हाफिज सईद समेत पाकिस्तान में बैठे आरोपियों के खिलाफ उनकी गैरमौजूदगी में ट्रायल शुरू क‍िया है. इस हमले में 26 लोगों की जान गई थी ज‍िनमें से 25 पर्यटक थे. बताया जाता है क‍ि आतंक‍ियों ने पर्यटकों से पूछ-पूछकर ह‍िंदुओं को न‍िशाना बनाया था. इसी घटना के बाद भारत की सेनाओं ने ऑपरेशन स‍िंदूर को अंजाम द‍िया था और आतंकी ठि‍कानों को ध्‍वस्‍त क‍िया था;",
-        "fullText": "जम्मू-कश्मीर के पहलगाम में अप्रैल 2025 में हुए आतंकी हमले के मामले में पाकिस्तान में बैठे आतंकियों और उनके आकाओं के खिलाफ भारत में मुकदमा शुरू हो गया है. राष्ट्रीय जांच एजेंसी (NIA) ने लश्कर-ए-तैयबा के प्रमुख हाफिज सईद समेत पाकिस्तान में मौजूद आरोपियों के खिलाफ उनकी गैरमौजूदगी में सुनवाई शुरू कर दी है. इसे ट्रायल इन एब्सेंटिया (Trial in Absentia) कहा जाता है. बता दें क‍ि पहलवान हमले में 26 लोगों की जान गई थी. इनमें 25 पर्यटक और एक स्थानीय घोड़ा संचालक शामिल था. ह‍िंंदुस्‍तान टाइम्‍स में छपी खबर के अनुसार एनआईए ने गुरुवार को बयान जारी कर बताया कि इस मामले में जुलाई 2026 में दाखिल की गई पूरक चार्जशीट में हाफिज सईद को आरोपी बनाया गया है. उस पर भारत के खिलाफ युद्ध छेड़ने से जुड़ी कानूनी धाराएं भी लगाई गई हैं. जम्मू की एक अदालत पहले ही उसे इस मामले में भगोड़ा घोषित कर चुकी है. क्या होता है ट्रायल इन एब्सेंटिया? भारतीय नागरिक सुरक्षा संहिता (BNSS) की धारा 356 के तहत किसी घोषित अपराधी की गैरमौजूदगी में भी उसके खिलाफ मुकदमा चलाया जा सकता है. यानी अगर आरोपी विदेश में छिपा है और भारतीय अदालत में पेश नहीं हो रहा है, तब भी कानूनी प्रक्रिया आगे बढ़ सकती है. इस प्रावधान के तहत जांच, सुनवाई और फैसला सुनाने की व्यवस्था है. पाकिस्तान में मौजूद आरोपियों के भारत की अदालत में पेश होने की संभावना कम मानी जा रही है. तीन पाकिस्तानी आतंकियों ने पर्यटकों को बनाया था निशाना NIA ने दिसंबर 2025 में इस मामले में पहली चार्जशीट दाखिल की थी. इसमें तीन पाकिस्तानी आतंकियों फैसल जट्ट उर्फ सुलेमान, हबीब ताहिर उर्फ जिब्रान भाई और हमजा अफगानी को आरोपी बनाया गया था. इन तीनों को सुरक्षा बलों ने जुलाई 2025 में मुठभेड़ में मार गिराया था. इसके अलावा साजिद सैफुल्लाह जट्ट उर्फ लंगड़ा और दो स्थानीय आरोपियों बशीर अहमद जोथट तथा उसके भतीजे परवेज अहमद के नाम भी चार्जशीट में शामिल हैं. पाकिस्तान से रची गई थी हमले की साजिश NIA की जांच के मुताबिक, हमले में धर्म के आधार पर लोगों को निशाना बनाया गया था. एजेंसी का निष्कर्ष है कि हमले की योजना पाकिस्तान में बनाई गई और वहीं से इसे निर्देशित किया गया. इस हमले के जवाब में भारत ने 7 मई 2025 को ऑपरेशन सिंदूर शुरू किया था. इसके तहत पाकिस्तान और पाकिस्तान के कब्जे वाले कश्मीर में आतंकी और सैन्य ठिकानों को निशाना बनाया गया. 10 मई 2025 को दोनों देशों के बीच संघर्ष विराम हुआ था.\n\nपहलगाम आतंकी हमले में NIA ने हाफिज सईद समेत पाकिस्तान में बैठे आरोपियों के खिलाफ उनकी गैरमौजूदगी में ट्रायल शुरू क‍िया है. इस हमले में 26 लोगों की जान गई थी ज‍िनमें से 25 पर्यटक थे. बताया जाता है क‍ि आतंक‍ियों ने पर्यटकों से पूछ-पूछकर ह‍िंदुओं को न‍िशाना बनाया था. इसी घटना के बाद भारत की सेनाओं ने ऑपरेशन स‍िंदूर को अंजाम द‍िया था और आतंकी ठि‍कानों को ध्‍वस्‍त क‍िया था;",
+        "fullText": "",
         "category": "World",
         "source": "दुनिया News in Hindi, दुनिया Latest News, दुनिया News",
         "link": "https://hindi.news18.com/news/nation/pahalgam-terror-attack-in-india-nia-begins-trial-against-hafiz-saeed-and-other-terrorists-for-terror-killing-ws-l-11100283.html",
-        "imageUrl": "https://hindi.news18.com/news/nation/assets/images/Priya Gautam.jpg",
-        "images": [
-          "https://hindi.news18.com/news/nation/assets/images/Priya Gautam.jpg",
-          "https://hindi.news18.com/",
-          "https://hindi.news18.com/news/nation/",
-          "https://hindi.news18.com/cricket/",
-          "https://hindi.news18.com/world/"
-        ],
+        "imageUrl": "",
+        "images": [],
         "videoUrl": "",
         "pubTimeMs": 1798793572000,
         "date": "Fri, 1 Jan 2027 14:22:52 +0530"
@@ -2480,20 +2490,6 @@
         "videoUrl": "",
         "pubTimeMs": 1798776150000,
         "date": "Fri, 01 Jan 2027 09:32:30 +0530"
-      },
-      {
-        "id": "c39bc58e457cb1ac",
-        "title": "गुरेज के मातम में भी बाज नहीं आया पाकिस्तान, दिखा दी मक्कारी, संवेदना के नाम पर रटा कश्मीर का पहाड़ा",
-        "description": "Pakistan Reaction on Gurez: इस वक्त जम्मू कश्मीर की गुरेज घाटी में आए बर्फीले तूफान की वजह से जो तबाही मची है, उसमें जिंदगियां बचाने की जद्दोजहद चल रही है. इसी बीच पड़ोसी देश पाकिस्तान ने इस पर संवेदना जताने के बजाय जो बदमाशी की है, वो इस देश की मानसिकता दिखाती है. इस बुरे दौर में भी उसे दुआओं के बजाय कब्जे का ख्याल आ रहा है.",
-        "fullText": "",
-        "category": "World",
-        "source": "दुनिया News in Hindi, दुनिया Latest News, दुनिया News",
-        "link": "https://hindi.news18.com/world/pakistan-pakistan-reacts-gurez-avalanche-with-political-message-on-kashmir-issue-11099531.html",
-        "imageUrl": "",
-        "images": [],
-        "videoUrl": "",
-        "pubTimeMs": 1798775918000,
-        "date": "Fri, 1 Jan 2027 09:28:38 +0530"
       }
     ],
     "Economy": [
@@ -4357,6 +4353,22 @@
   "en": {
     "Alwar": [
       {
+        "id": "e0a80c9d49276529",
+        "title": "Gold Rate Today in Alwar 2nd January, 2027 : 22 & 24 Carat, Todays Gold Price in Alwar",
+        "description": "Analysing the monthly gold price trend in Alwar for January 2027, 24k gold opened the month at ₹1,26,160 per 10 grams on January 01, 2027. Over the course of the month, market volatility pushed prices to ₹ 1,26,160 and a low of ₹1,26,160 . By January 01, 2027,",
+        "fullText": "Analysing the monthly gold price trend in Alwar for January 2027, 24k gold opened the month at ₹1,26,160 per 10 grams on January 01, 2027. Over the course of the month, market volatility pushed prices to ₹ 1,26,160 and a low of ₹1,26,160 . By January 01, 2027, the rate had settled at ₹1,26,160 per 10 grams\n\nAnalysing the monthly gold price trend in Alwar for December 2026, 24k gold opened the month at ₹1,27,180 per 10 grams on December 01, 2026. Over the course of the month, market volatility pushed prices to ₹1,32,150 and a low of ₹1,25,440 . By December 31, 2026, the rate had settled at ₹1,25,440 per 10 grams\n\nAnalysing the monthly gold price trend in Alwar for November 2026, 24k gold opened the month at ₹1,39,030 per 10 grams on November 01, 2026. Over the course of the month, market volatility pushed prices to ₹1,46,030 and a low of ₹1,23,420 . By November 30, 2026, the rate had settled at ₹1,28,000 per 10 grams\n\nAnalysing the monthly gold price trend in Alwar for October 2026, 24k gold opened the month at ₹1,49,580 per 10 grams on October 01, 2026. Over the course of the month, market volatility pushed prices to ₹1,51,570 and a low of ₹1,39,030 . By October 31, 2026, the rate had settled at ₹1,39,030 per 10 grams\n\nAnalysing the monthly gold price trend in Alwar for September 2026, 24k gold opened the month at ₹1,56,760 per 10 grams on September 01, 2026. Over the course of the month, market volatility pushed prices to ₹1,56,820 and a low of ₹1,48,940 . By September 30, 2026, the rate had settled at ₹1,48,940 per 10 grams\n\nAnalysing the monthly gold price trend in Alwar for August 2026, 24k gold opened the month at ₹1,44,370 per 10 grams on August 01, 2026. Over the course of the month, market volatility pushed prices to ₹1,64,130 and a low of ₹1,44,140 . By August 31, 2026, the rate had settled at ₹1,58,380 per 10 grams\n\nAnalysing the monthly gold price trend in Alwar for July 2026, 24k gold opened the month at ₹1,43,270 per 10 grams on July 09, 2026. Over the course of the month, market volatility pushed prices to ₹1,46,520 and a low of ₹1,42,670 . By July 31, 2026, the rate had settled at ₹1,44,490 per 10 grams\n\nGold purity is measured in karats. Your choice depends on the gold's intended use:\n\n24K (99.9%): The purest form, but too soft for jewellery. Best suited for investment in coins and bars.\n\n22K (91.6%): Standard for traditional Indian jewellery, alloyed with other metals for durability.\n\n18K & 14K: Contains less gold but offers greater strength.\n\nNote on Colours: Yellow, white, and rose gold differ only in the metals used for alloying (such as silver or copper). The karat value determines the actual gold content.\n\nThe daily gold rate you see online is just a benchmark. The final showroom price will always be higher due to the following additions:\n\nThe Final Price Calculation: Base gold price + making charges (which vary by design and are often negotiable) + 3% GST.\n\nStone Deductions: In studded jewellery, the weight of embedded stones is excluded when calculating the net gold weight for pricing.",
+        "category": "Alwar",
+        "source": "Business Today",
+        "link": "https://www.businesstoday.in/commodity/gold-rate-in-alwar-today",
+        "imageUrl": "https://akm-img-a-in.tosshub.com/businesstoday/resource/img/gold-price.jpg",
+        "images": [
+          "https://akm-img-a-in.tosshub.com/businesstoday/resource/img/gold-price.jpg"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798838707000,
+        "date": "Fri, 01 Jan 2027 21:25:07 GMT"
+      },
+      {
         "id": "70079a6d250a8c7d",
         "title": "Silver Rate Today in Alwar, 01 Jan 2027 - Live Silver Prices Per 10gm & kg",
         "description": "Today’s silver price in Alwar is ₹1,60,300/kg or ₹1,603/10g. Retail rates can vary with purity, market movements, demand, GST, and dealer charges.",
@@ -5292,26 +5304,23 @@
         "videoUrl": "",
         "pubTimeMs": 1798501260000,
         "date": "Mon, 28 Dec 2026 23:41:00 GMT"
-      },
-      {
-        "id": "08925effc6627bfb",
-        "title": "Cold intensifies, orange alert for dense fog in six Raj dists",
-        "description": "Jaipur: Cold conditions have intensified across Rajasthan following a weakening western disturbance. Dense fog continues to blanket several northern and eastern districts, while cold northerly winds have increased the chill in western parts of the state. The M",
-        "fullText": "Jaipur: Cold conditions have intensified across Rajasthan following a weakening western disturbance. Dense fog continues to blanket several northern and eastern districts, while cold northerly winds have increased the chill in western parts of the state. The Meteorological Department has issued an orange alert for dense fog in six districts and a yellow alert in four districts for Monday.\n\nMinimum temperatures are expected to fall by 3 to 4 degrees Celsius over the coming days, bringing colder mornings and nights across the state. Dense fog has affected Alwar, Bharatpur, Dausa, Deeg, Dholpur, Jhunjhunu, Khairthal-Tijara, Kotputli-Behror, Sikar, Churu, Didwana-Kuchaman and Hanumangarh.\n\nVisibility in several areas has dropped to between 100 and 200 metres. In Jaipur, visibility was recorded at around 600 metres. Some areas in the Jaipur and Bharatpur divisions also experienced cloudy conditions alongside fog.\n\nMeanwhile, cold northerly winds have intensified the chill in western Rajasthan, particularly in Jaisalmer, Phalodi, Jodhpur, Bikaner and Barmer. Night temperatures have fallen below 10 degrees Celsius in several cities. Jaisalmer and Sri Ganganagar recorded the lowest minimum temperature at 6.8 degrees Celsius each.\n\nJaipur recorded a maximum temperature of 22 degrees Celsius, 1.2 degrees below normal, while Sri Ganganagar registered the state’s lowest maximum at 14.3 degrees Celsius. Dungarpur and Banswara recorded maximum temperatures of 25.2 and 25.3 degrees Celsius, respectively. Of the state’s 17 regular weather observatories, seven recorded minimum temperatures below 10 degrees Celsius, while 14 reported readings below 15 degrees Celsius.\n\nThe Meteorological Centre has forecast a further drop of 3 to 4 degrees Celsius in minimum temperatures over the next few days. Dry weather is likely across most parts of Rajasthan from December 29, although dense fog may persist in northern and eastern districts, particularly in the Jaipur, Bharatpur and Bikaner divisions.",
-        "category": "Alwar",
-        "source": "The Hans India",
-        "link": "https://www.thehansindia.com/news/national/cold-intensifies-orange-alert-for-dense-fog-in-six-raj-dists-1157119",
-        "imageUrl": "https://assets.thehansindia.com/h-upload/2026/12/29/1741093-ol.jpg",
-        "images": [
-          "https://assets.thehansindia.com/h-upload/2026/12/29/1741093-ol.jpg",
-          "https://assets.thehansindia.com/h-upload/2026/12/29/1741093-ol.webp"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798499710000,
-        "date": "Mon, 28 Dec 2026 23:15:10 GMT"
       }
     ],
     "Rajasthan": [
+      {
+        "id": "e2bf47f6cac98fe4",
+        "title": "Rajasthan Cabinet approves Social Security Code, other measures",
+        "description": "News On AIR | December 30, 2026 9:43 PM",
+        "fullText": "News On AIR | December 30, 2026 9:43 PM\n\nRajasthan state cabinet today approved the Social Security Code, along with several other important decisions. With the approval of the new Social Security Code, workers in the unorganised sector and gig workers will be able to access social security benefits similar to those available to workers in the organised sector. Deputy Chief Minister Dr. Premchand Bairwa, Parliamentary Affairs Minister Jogaram Patel and Cooperation Minister Gautam Kumar Dak briefed the media on the decisions taken at a meeting of the State Cabinet and Council of Ministers, chaired by Chief Minister Bhajan Lal Sharma in Jaipur today. Dr. Bairwa said the new Social Security Code would facilitate the registration of workers associated with online platforms and delivery services, bringing them within the ambit of social security benefits.",
+        "category": "Rajasthan",
+        "source": "News On AIR",
+        "link": "https://newsonair.gov.in/rajasthan-cabinet-approves-social-security-code-other-measures/",
+        "imageUrl": "",
+        "images": [],
+        "videoUrl": "",
+        "pubTimeMs": 1798842803000,
+        "date": "Fri, 01 Jan 2027 22:33:23 GMT"
+      },
       {
         "id": "90c3e32c844c2669",
         "title": "Rajasthan Assembly Speaker meets Sri Lankan Deputy Speaker in Colombo, discusses stronger parliamentary ties",
@@ -5764,23 +5773,26 @@
         "videoUrl": "",
         "pubTimeMs": 1798809304000,
         "date": "Fri, 01 Jan 2027 13:15:04 GMT"
-      },
-      {
-        "id": "29115688dcc5659b",
-        "title": "Rajasthan reeling under cold wave; at 0.7 °C, Fatehpur Shekhawati remains coldest place for fourth day",
-        "description": "",
-        "fullText": "",
-        "category": "Rajasthan",
-        "source": "The Statesman",
-        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOV3dzU1lpMjd3MG5FZTlfaGhkS2M4RjZ2Nmo3TmctZ3oxb3hfRWVKM1BQOXlEQWZHVVRrWDYwR3NPSnhxZ2otSDN0ZlBfNFJQWWV5c19yNmlSaHhtTDBZZXQyUWp2WEtjLTB3MWRYOTJLMGhCZWhQTGo0Qng0NjJDVUlOZk5Xa0QzVWxHTk4wb3BOU2FYVVBmNGNTd2NyT1k5ZGlyelVCM3FaWnhkLWJESzJyUzl2eWw1QXlnVS1udXR3UHFtZGM2cGMwRk5qWTJuMTlETmN2dHdsRnZOMDA1MTJBc1rSAeoBQVVfeXFMTTEySms2dHFZUVRwUzdCSjhveGZLSTJ6d3N2MW1TUURkQ2lUVmMxbmdlQ1RJajhLazdCbklMMXIxTEk3eThLMkhWSy1GcU4xSGJKRG1fMlJVT3d6cnlvYTZNRE1LSnFtV01XTGxrSms3Y1F4QW5JdU5RbnVfNmRwQ3RVQzgxTFRvLU9JM1RURVF5dWFKb0RDbWdDSE8zTDBNX1MwZ3hHTnFKd2c2VW9PZXdUNzBXV2dWcUtmOGlteU0zM3E1aFJyZml5aklldEVENmI2SjU1dmJIYmJuZ2xpZWdhYWYyWlFhRnl3?oc=5",
-        "imageUrl": "",
-        "images": [],
-        "videoUrl": "",
-        "pubTimeMs": 1798808340000,
-        "date": "Fri, 01 Jan 2027 12:59:00 GMT"
       }
     ],
     "National": [
+      {
+        "id": "f8d86c1eb78e8084",
+        "title": "Karnataka gets new Chief Justice",
+        "description": "The incumbent Chief Justice of the Karnataka High Court, Justice Vibhu Bakhru, has been transferred to the position of Chief Justice of Jharkhad",
+        "fullText": "You don’t have any Active Subscription.\n\nSubscribed with another email? Logout and Login with that one.\n\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\n\nPublished - January 02, 2027 03:32 am IST - BENGALURU\n\nChief Justice of the High Court of Tripura, M.S. Ramachandra Rao, has been transferred to the position of Chief Justice of the High Court of Karnataka. It may be noted that the incumbent Chief Justice of the Karnataka High Court, Justice Vibhu Bakhru, has been transferred to the position of Chief Justice of Jharkhand.\n\nPublished - January 02, 2027 03:32 am IST\n\nTerms & conditions | Institutional Subscriber\n\nComments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments.\n\nWe have migrated to a new commenting platform. If you are already a registered user of The Hindu and logged in, you may continue to engage with our articles. If you do not have an account please register and login to post comments. Users can access their older comments by logging into their accounts on Vuukle.",
+        "category": "National",
+        "source": "India Latest News: Top National Headlines Today & Breaking News",
+        "link": "https://www.thehindu.com/news/national/karnataka/karnataka-gets-new-chief-justice/article71881192.ece",
+        "imageUrl": "https://www.thehindu.com/theme/images/og-image.png",
+        "images": [
+          "https://www.thehindu.com/theme/images/og-image.png",
+          "https://www.thehindu.com/theme/images/amp-og-image.jpg"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798840939000,
+        "date": "Sat, 02 Jan 2027 03:32:19 +0530"
+      },
       {
         "id": "acb2935d4f2f05aa",
         "title": "J&K avalanche updates on January 1, 2027: Death toll rises to 72; J&K CM says inquiry ordered into delay in mitigation works",
@@ -5963,7 +5975,7 @@
         "id": "099cc2080ece3c79",
         "title": "Karnataka: Tomato prices plunge, farmers struggle to recover money invested for cultivation",
         "description": "While the wholesale price at most APMCs is ₹15 per kg, APMCs in Kolar and Bengaluru South district recorded prices as low as ₹6 and ₹8 per kg, respectively, on Friday (January 1, 2027). Bangarpet APMC recorded ₹10 per kg.",
-        "fullText": "You don’t have any Active Subscription.\n\nSubscribed with another email? Logout and Login with that one.\n\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\n\nUpdated - January 02, 2027 12:54 am IST - Bengaluru\n\nTomatoes were sold for as low as ₹6 at the Kolar APMC on Friday morning. | Photo Credit: Special Arrangement\n\nIn the past few days, tomato prices in Karnataka have seen a sharp decline, especially at wholesale markets and Agricultural Produce Market Committees (APMCs) across the State. While the wholesale price at most APMCs is ₹15 per kg, APMCs in Kolar and Bengaluru South district recorded prices as low as ₹6 and ₹8 per kg, respectively, on Friday (January 1, 2027). Bangarpet APMC recorded ₹10 per kg.\n\nFarmers who sold tomatoes at these APMCs said that the reduction in prices has dampened their spirits while they grapple with facing extreme drought.\n\nC.M.R. Srinath, tomato grower and exporter, said that the prices were relatively better a month ago when tomatoes were selling for ₹20 to ₹25 per kg in wholesale markets. However, over the past 15 to 20 days, prices have fallen sharply to ₹6 to 10 per kg. “One crate weighing 15 kg is priced at ₹150, which is too low to cover the expenses incurred for harvesting and transportation of tomatoes to the market,” he said.\n\nAttributing the decline in prices to various reasons, he explained,“Polluted water from borewells, infertile soil and extreme cold weather have led to diseases and stunted growth of tomatoes. The ideal temperature for tomato cultivation is around 25°C to 35°C. Since the temperature reduced to 18°C, there is no flowering in the plants. Even if the tomato grows, the shelf life is less than 72 hours and it is not suitable to export to other States.”\n\nRamesh Thotli, another farmer, said that repeated cultivation of tomato on the same land also affects productivity. “When grown on fresh soil or for the first time, the yield is good. If farmers cultivate it repeatedly, then the harvest is not up to our expectations. Thrips has also become common in tomatoes during this season, leading to quick rotting of the yield. Farmers use boosters to get better growth. However, that does not guarantee a good shelf life,” he said.\n\nHe added, “When boosters are used for tomatoes, farmers are left with limited options to export it to markets in Tamil Nadu and Andhra Pradesh — the journey to these States takes 24 to 48 hours. There are not many options left for farmers to export tomatoes to States like West Bengal, Maharashtra, and Odisha, to whose markets the journey spans atleast 72 hours.”\n\nMeanwhile, the retail prices of tomatoes in Bengaluru varied depending on the vendors who sourced it from various markets. The majority of vendors sold 3 kg of tomato for ₹50, which comes to roughly ₹16 per kg, while 5 kg of tomato was sold for ₹100. Some sold first-grade quality tomatoes for ₹25 per kg.\n\nPublished - January 01, 2027 07:49 pm IST\n\nTerms & conditions | Institutional Subscriber\n\nComments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments.",
+        "fullText": "",
         "category": "National",
         "source": "India Latest News: Top National Headlines Today & Breaking News",
         "link": "https://www.thehindu.com/news/national/karnataka/karnataka-tomato-prices-plunge-farmers-struggle-to-recover-money-invested-for-cultivation/article71880389.ece",
@@ -6240,25 +6252,25 @@
         "videoUrl": "",
         "pubTimeMs": 1798828328000,
         "date": "Sat, 02 Jan 2027 00:02:08 +0530"
-      },
-      {
-        "id": "ecdb7e9518be47f6",
-        "title": "'Let Sukhbir Badal Contest': Raja Warring's Gidderbaha Gambit In Punjab Polls",
-        "description": "Gidderbaha is more than just an Assembly constituency for Raja Warring. It has been his traditional political stronghold and the seat from which he built his electoral career.",
-        "fullText": "",
-        "category": "National",
-        "source": "NDTV News Search Records Found 1000",
-        "link": "https://www.ndtv.com/india-news/ready-to-take-on-sukhbir-badal-raja-warrings-gidderbaha-challenge-in-punjab-polls-12539893#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2026-11/i98f33oo_amrinder-singh-raja-warring_625x300_17_November_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "images": [
-          "https://c.ndtvimg.com/2026-11/i98f33oo_amrinder-singh-raja-warring_625x300_17_November_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798828316000,
-        "date": "Sat, 02 Jan 2027 00:01:56 +0530"
       }
     ],
     "World": [
+      {
+        "id": "7d7192c04cf7b515",
+        "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+        "description": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+        "fullText": "",
+        "category": "World",
+        "source": "BBC News",
+        "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+        "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+        "images": [
+          "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798842053000,
+        "date": "Fri, 01 Jan 2027 22:20:53 GMT"
+      },
       {
         "id": "ff9dff2248c5fa1d",
         "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
@@ -6306,22 +6318,6 @@
         "videoUrl": "",
         "pubTimeMs": 1798835919000,
         "date": "Fri, 01 Jan 2027 20:38:39 GMT"
-      },
-      {
-        "id": "7d7192c04cf7b515",
-        "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-        "description": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-        "fullText": "",
-        "category": "World",
-        "source": "BBC News",
-        "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-        "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
-        "images": [
-          "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798834167000,
-        "date": "Fri, 01 Jan 2027 20:09:27 GMT"
       },
       {
         "id": "b9bb89953d5c66a6",
@@ -7180,13 +7176,13 @@
         "date": "Thu, 31 Dec 2026 09:42:46 +0530"
       },
       {
-        "id": "f438b247a29d82c3",
-        "title": "Will 2027 be a year of tailwinds for India’s economy?",
-        "description": "India defied multiple shocks in recent years to remain the world’s fastest-growing major economy. Chances are high that 2027 will be kinder.",
+        "id": "6424d1d2613fa7fe",
+        "title": "Plain Facts: The data, charts and stories that explained India in 2026",
+        "description": "This year, our data-driven storytelling delivered incisive insights into why India’s youth felt compelled to protest on the streets, what the long-awaited GDP upgrades meant, and where the government’s priorities faltered. Here is a curated selection of our best work from 2026.",
         "fullText": "",
         "category": "Economy",
         "source": "mint",
-        "link": "https://www.livemint.com/economy/india-2027-economy-outlook-inflation-trade-deals-capex-11798620645420.html",
+        "link": "https://www.livemint.com/economy/plain-facts-the-data-charts-and-stories-that-explained-india-in-2026-11798625222285.html",
         "imageUrl": "",
         "images": [],
         "videoUrl": "",
@@ -7678,6 +7674,38 @@
     ],
     "Sports": [
       {
+        "id": "fc09557d4ba82e49",
+        "title": "Luke Hughes Injury Update: Devils Defenseman Returns Against Ducks After One-Game Absence",
+        "description": "Luke Hughes is back in New Jersey’s lineup against Anaheim after a lower-body injury kept him out of the Devils’ loss in Utah.",
+        "fullText": "",
+        "category": "Sports",
+        "source": "NDTV News Search Records Found 1000",
+        "link": "https://sports.ndtv.com/us/nfl/luke-hughes-injury-update-devils-defenseman-returns-against-ducks-after-one-game-absence-12540040#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2027-01/bku798uv5_luke-hughes-returns-against-ducks-after-one-game-out_625x300_02_January_27.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "images": [
+          "https://c.ndtvimg.com/2027-01/bku798uv5_luke-hughes-returns-against-ducks-after-one-game-out_625x300_02_January_27.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798840287000,
+        "date": "Sat, 02 Jan 2027 03:21:27 +0530"
+      },
+      {
+        "id": "197f447cd73872a8",
+        "title": "Jahmyr Gibbs Injury Update: Dan Campbell Says Lions Star Is \"Good To Go\" Against Bears",
+        "description": "Dan Campbell says Jahmyr Gibbs will be ready for Chicago after a precautionary practice absence, with the NFC North title on the line Sunday.",
+        "fullText": "",
+        "category": "Sports",
+        "source": "NDTV News Search Records Found 1000",
+        "link": "https://sports.ndtv.com/us/nfl/jahmyr-gibbs-injury-update-dan-campbell-says-lions-star-is-good-to-go-against-bears-12539960#publisher=newsstand",
+        "imageUrl": "https://c.ndtvimg.com/2027-01/v24f7mmgx_jahmyr-gibbs-good-to-go-against-bears-says-dan-campbell_625x300_02_January_27.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "images": [
+          "https://c.ndtvimg.com/2027-01/v24f7mmgx_jahmyr-gibbs-good-to-go-against-bears-says-dan-campbell_625x300_02_January_27.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798840167000,
+        "date": "Sat, 02 Jan 2027 03:19:27 +0530"
+      },
+      {
         "id": "e6921d9da72cc59a",
         "title": "Miami Heat Bench Andrew Wiggins And Bobby Portis As Losing Streak Reaches Five",
         "description": "Miami's losing streak has reached five games, and Andrew Wiggins and Bobby Portis were both left out of the rotation against Oklahoma City.",
@@ -7756,6 +7784,22 @@
         "videoUrl": "",
         "pubTimeMs": 1798826330000,
         "date": "Fri, 01 Jan 2027 23:28:50 +0530"
+      },
+      {
+        "id": "4598fa5ef20d852f",
+        "title": "Man Utd face stiff Brighton test as Liverpool eye second spot",
+        "description": "Inspired by a rejuvenated Marcus Rashford, United have beaten Nottingham Forest and Sunderland over the festive period",
+        "fullText": "",
+        "category": "Sports",
+        "source": "Live Scores, Latest Sports News, Results, Cricket Updates",
+        "link": "https://www.thehindu.com/sport/football/man-utd-face-stiff-brighton-test-as-liverpool-eye-second-spot/article71881420.ece",
+        "imageUrl": "https://th-i.thgim.com/public/incoming/qa0nvm/article71881446.ece/alternates/LANDSCAPE_1200/Britain_Premier_League_Soccer_27837.jpg",
+        "images": [
+          "https://th-i.thgim.com/public/incoming/qa0nvm/article71881446.ece/alternates/LANDSCAPE_1200/Britain_Premier_League_Soccer_27837.jpg"
+        ],
+        "videoUrl": "",
+        "pubTimeMs": 1798826090000,
+        "date": "Fri, 01 Jan 2027 23:24:50 +0530"
       },
       {
         "id": "7e0f5b8253b0c1de",
@@ -8094,38 +8138,6 @@
         "date": "Fri, 01 Jan 2027 20:34:06 +0530"
       },
       {
-        "id": "3430560495c2f010",
-        "title": "George Pickens' Awkward Response On Brian Schottenheimer Raises New Questions About Dallas Cowboys' Locker Room Dynamics",
-        "description": "George Pickens broke his media silence on Thursday, a day after the NFL fined him $100,000, but would not discuss his relationship with Cowboys head coach Brian Schottenheimer. The receiver also declined to explain his recent social media posts.",
-        "fullText": "",
-        "category": "Sports",
-        "source": "NDTV News Search Records Found 1000",
-        "link": "https://sports.ndtv.com/us/nfl/george-pickens-awkward-response-on-brian-schottenheimer-raises-new-questions-about-dallas-cowboys-locker-room-dynamics-12539295#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2027-01/rja1jnb3r_george-pickens-and-brian-schottenheimer_625x300_01_January_27.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-        "images": [
-          "https://c.ndtvimg.com/2027-01/rja1jnb3r_george-pickens-and-brian-schottenheimer_625x300_01_January_27.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798815413000,
-        "date": "Fri, 01 Jan 2027 20:26:53 +0530"
-      },
-      {
-        "id": "30aac08948fb069b",
-        "title": "Saim Ayub Slams Highest List A Score For Pakistan, Equals Rohit Sharma's Feat",
-        "description": "Saim hit 18 fours and 20 sixes at a strike rate of 187.23 against Ghani Glass, as Pakistan head coach Mike Hesson watched.",
-        "fullText": "",
-        "category": "Sports",
-        "source": "NDTV News Search Records Found 1000",
-        "link": "https://sports.ndtv.com/cricket/saim-ayub-slams-highest-list-a-score-for-pakistan-joins-rohit-sharmas-feat-12538406#publisher=newsstand",
-        "imageUrl": "https://c.ndtvimg.com/2027-01/ks8yzqkoj_saim-ayub-rohit-sharma_625x300_01_January_27.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "images": [
-          "https://c.ndtvimg.com/2027-01/ks8yzqkoj_saim-ayub-rohit-sharma_625x300_01_January_27.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
-        ],
-        "videoUrl": "",
-        "pubTimeMs": 1798815204000,
-        "date": "Fri, 01 Jan 2027 20:23:24 +0530"
-      },
-      {
         "id": "0b9c59a9c5b3a229",
         "title": "Hazare Trophy: Vidarbha eyeing an encore, says coach Ghani",
         "description": "He is glad the law of averages caught up with the team in the league stage itself, in a narrow one-run loss to Andhra",
@@ -8140,20 +8152,6 @@
         "videoUrl": "",
         "pubTimeMs": 1798814605000,
         "date": "Fri, 01 Jan 2027 20:13:25 +0530"
-      },
-      {
-        "id": "0ca203dc75575066",
-        "title": "Sergeant King wins feature event",
-        "description": "",
-        "fullText": "",
-        "category": "Sports",
-        "source": "Live Scores, Latest Sports News, Results, Cricket Updates",
-        "link": "https://www.thehindu.com/sport/races/sergeant-king-wins-feature-event/article71880530.ece",
-        "imageUrl": "",
-        "images": [],
-        "videoUrl": "",
-        "pubTimeMs": 1798810626000,
-        "date": "Fri, 01 Jan 2027 19:07:06 +0530"
       }
     ],
     "Science": [
